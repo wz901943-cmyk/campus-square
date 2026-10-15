@@ -1,0 +1,178 @@
+{
+  "review_id": "M0-00",
+  "review_date": "2026-10-15",
+  "timezone": "Asia/Shanghai",
+  "baseline": "V1.0",
+  "scope": "document_review_only",
+  "required_files": [
+    {
+      "path": "AGENTS.md",
+      "lines": 48,
+      "sha256": "30b804831a68650768ffc490f59e91bdc52de821e03f543acfaa3aafac042629",
+      "read_scope": "full"
+    },
+    {
+      "path": "PROJECT_PROGRESS.md",
+      "lines": 65,
+      "sha256": "b48fee378229baeab0b9f4b8334f37262d2a4a5f2920594a180b61c545983988",
+      "read_scope": "full"
+    },
+    {
+      "path": "docs/PRD.md",
+      "lines": 235,
+      "sha256": "6072594bacb369b72117beb6f71d55649e90c5c17937fc62e5a722052df2ebef",
+      "read_scope": "full"
+    },
+    {
+      "path": "docs/TECHNICAL_ARCHITECTURE.md",
+      "lines": 89,
+      "sha256": "18ab47e20ea60a1b997a522d604385d0a5b810ae01ab9f690f2474f30ef039cd",
+      "read_scope": "full"
+    },
+    {
+      "path": "docs/DATABASE_DESIGN.md",
+      "lines": 134,
+      "sha256": "0e509b9c9b9815ac7c7fa8ec0099002729500f44a7b53ef3b17afc2f3679b972",
+      "read_scope": "full"
+    },
+    {
+      "path": "docs/ENGINEERING_STANDARDS.md",
+      "lines": 67,
+      "sha256": "0c75aea40d4b74e7dd5e2b0376c0d743587dfdb65f6a19ffa5beb8697a7b2c15",
+      "read_scope": "full"
+    },
+    {
+      "path": "docs/CODEX_DEVELOPMENT_PLAN.md",
+      "lines": 100,
+      "sha256": "5c45cf9986fe2e97d0f9bf2d534961d76b3631e69fa1f311762a13d00bed30a4",
+      "read_scope": "full"
+    },
+    {
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "lines": 113,
+      "sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "read_scope": "full"
+    },
+    {
+      "path": "docs/requirements/PRIORITY_SCOPE.md",
+      "lines": 15,
+      "sha256": "bd6976d517fc816dea22bcf03290654c70bbd56221e3da1b79c0ed204c6c7b74",
+      "read_scope": "full"
+    },
+    {
+      "path": "docs/requirements/OPEN_ITEMS.md",
+      "lines": 20,
+      "sha256": "08d96e8ecb8b4d1efe2cd4b0019365badaf42d498fd8b7755a6ad1ea75b3fc67",
+      "read_scope": "full"
+    },
+    {
+      "path": "docs/tasks/TASK_BACKLOG.md",
+      "lines": 35,
+      "sha256": "94e5d059e345732cf260269471903f269fb0430acc89d8403cf3c68583f28dc1",
+      "read_scope": "full"
+    },
+    {
+      "path": "docs/design/UI_DESIGN_SYSTEM.md",
+      "lines": 182,
+      "sha256": "7639471181b0b5ef3436b91ea5f25505c0eab45dbe3bf2ea746814500d1dfb9a",
+      "read_scope": "full"
+    }
+  ],
+  "supplemental_files": [
+    {
+      "path": "docs/design/UI_AND_INTERACTION.md",
+      "lines": 21,
+      "sha256": "b2a86f02754a9bf9810145fe3d8794c850bf05444ef3e0a5651c1a33cce84384",
+      "read_scope": "full"
+    },
+    {
+      "path": "docs/testing/TEST_PLAN.md",
+      "lines": 40,
+      "sha256": "ec770f329671881a660fda55f50d3b19f0337707a4eb05832a3f1f0b046d59be",
+      "read_scope": "full"
+    },
+    {
+      "path": "docs/decisions/CHANGE_CONTROL.md",
+      "lines": 47,
+      "sha256": "991b05a45b23ee2b8d645610395c726f117257759098ac83c46f6d5a1ca797ed",
+      "read_scope": "full"
+    },
+    {
+      "path": "docs/tasks/TASK_TEMPLATE.md",
+      "lines": 46,
+      "sha256": "1e93f0278e490414118874711fd4178e578a566ba3f9a687ccf5db76200ade87",
+      "read_scope": "full"
+    },
+    {
+      "path": "docs/deployment/RELEASE_CHECKLIST.md",
+      "lines": 39,
+      "sha256": "c3b5bf1f65f341bfd61f5c27fd070a6869ca81382c8601285aedbfcfeafae54d",
+      "read_scope": "full"
+    },
+    {
+      "path": "README.md",
+      "lines": 27,
+      "sha256": "810f903aa2f75cedeee2c65070a3161f7a7810b4c0cc86d566106bfe7a827c0a",
+      "read_scope": "full"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "lines": 7,
+      "sha256": "0943060da30388d14097b42bfd5e1cc3eae721b1c878698874dc277264621c49",
+      "read_scope": "full"
+    }
+  ],
+  "source_evidence_sections_read": {
+    "file": "docs/requirements/SOURCE_EVIDENCE.md",
+    "ranges": [
+      [
+        541,
+        604
+      ],
+      [
+        1027,
+        1071
+      ],
+      [
+        1812,
+        1844
+      ],
+      [
+        2670,
+        2715
+      ],
+      [
+        4524,
+        4572
+      ]
+    ],
+    "sha256": "5f101fd58ad75f4777a8dc78f21c540b4d311287594fd3d0e97621e9eb422d48"
+  },
+  "original_package_manifest": {
+    "path": "../manifest_sha256.txt",
+    "sha256": "830977bcc25b6d78c851cd1eb7cda0249fed9d0f0e0e821a093acf4494bbc2ea",
+    "checked_entries": 24,
+    "matched_entries": 24,
+    "missing_entries": [],
+    "mismatches": [],
+    "ui_design_system_listed": false
+  },
+  "structural_checks": {
+    "matrix_rows": 100,
+    "unique_decision_ids": 100,
+    "missing_ids": [],
+    "duplicate_ids": [],
+    "prd_choice_count": 100,
+    "choice_mismatches": [],
+    "limitation": "Structure and choice equality only; not proof of semantic consistency or human acceptance."
+  },
+  "workspace_observations": {
+    "git_repository_detected": false,
+    "business_code_files_detected": false,
+    "local_reference_image_files_detected": false
+  },
+  "business_tests": "not_run",
+  "human_acceptance": "not_reviewed",
+  "approval": "not_granted",
+  "external_access": "not_performed"
+}
