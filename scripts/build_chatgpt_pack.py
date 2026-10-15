@@ -18,6 +18,7 @@ SOURCES = [
     "docs/PRD.md", "docs/TECHNICAL_ARCHITECTURE.md", "docs/DATABASE_DESIGN.md",
     "docs/ENGINEERING_STANDARDS.md", "docs/CODEX_DEVELOPMENT_PLAN.md",
     "docs/design/UI_DESIGN_SYSTEM.md", "docs/design/UI_AND_INTERACTION.md",
+    "docs/design/PUBLISH_FORM_COMMON_SPEC.md",
     "docs/testing/TEST_PLAN.md", "docs/decisions/CHANGE_CONTROL.md",
 ]
 

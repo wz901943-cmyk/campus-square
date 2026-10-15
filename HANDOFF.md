@@ -7,6 +7,10 @@
 - 私有 GitHub 仓库已存在，本次整理在 docs/organize-shared-knowledge-v1 分支提交，经 PR 人工审查合并后生效。
 - M0 尚未有业务代码；M1–M6 未启动，无任何线上部署、人工产品验收或 CI 业务通过记录。
 
+## 待确认设计资料
+- 《校园信息广场 V1.0 · 发布表单公共规范》已入库至 docs/design/PUBLISH_FORM_COMMON_SPEC.md，状态：**设计初稿，待确认**。包含公共字段、八步发布流程、匿名与审核等约束。
+- 不要将该初稿等同于新审批通过的冻结范围；进入 M2 发布模块开发前，需按正式需求/历史 D001–D100 核对并取得用户确认。
+
 ## 下一步（按顺序）
 1. 审查本次知识库结构 PR：确认七分类、来源文档、Word 档案、根目录 AGENTS.md 和同步规则。
 2. 合并后，在真实工作目录运行 python scripts/check_knowledge.py 与 python scripts/build_chatgpt_pack.py，并提交生成的最新快照。

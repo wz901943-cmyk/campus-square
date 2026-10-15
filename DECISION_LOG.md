@@ -12,6 +12,7 @@
 | BASE-007 | 匿名/私信隔离、内容审核、信息保护及受控生产操作 | 已确认 | AGENTS.md、工程规范 |
 | UI-001 | 第二版手绘校园首页为视觉方向基准、局部黄色卫衣白兔、五栏导航 | 风格基准已确认；详细视觉规范仍为初稿、待最终确认 | docs/design/UI_DESIGN_SYSTEM.md |
 | UI-002 | V2 产品级 UI 优化应保留视觉语言，具体改动经评审后实施 | 迭代讨论中 | UI 设计稿与后续审批 |
+| FORM-DRAFT-001 | 七分类动态发布表单公共字段、流程、审核、隐私和状态处理规范 | 设计初稿，待确认；不可自动视为冻结决策 | docs/design/PUBLISH_FORM_COMMON_SPEC.md |
 | META-001 | GitHub 为权威来源，ChatGPT 使用静态知识快照，Codex 读仓库根目录 AGENTS.md | 本次知识管理约定 | SYNC_POLICY.md |
 
 历史 D001–D100 的精确选择与原消息来源，请直接查阅 docs/requirements/DECISION_MATRIX.md 及 SOURCE_EVIDENCE.md。这里不补写不存在的原始投票。
