@@ -14,7 +14,7 @@
   "baseline_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
   "source_import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
   "issue_url": null,
-  "pr_url": null,
+  "pr_url": "https://github.com/wz901943-cmyk/campus-square/pull/4",
   "owner": null,
   "executor": "Codex",
   "documentation_status": "completed",
@@ -34,8 +34,8 @@
   "blocker_status": "none",
   "blockers": [],
   "pr_review_status": "not_reviewed",
-  "delivery_commit": null,
-  "delivery_commit_note": "Do not fabricate a self-referential final SHA. Read final HEAD from Git and the real PR.",
+  "delivery_commit": "212c016aebc43cc5208e10dea91048f8cbe5f2dc",
+  "delivery_commit_note": "Known content commit before final handoff metadata commit; final SHA is read from Git/PR, not self-embedded.",
   "evidence": [
     "docs/reviews/M0-01/evidence/baseline_sources.json",
     "docs/reviews/M0-01/evidence/requirement_traceability.json",
@@ -44,7 +44,7 @@
     "docs/reviews/M0-01/evidence/validation_results.json"
   ],
   "remaining_risks": "Historical R01-R17 remain open. Task mapping/scope/UI/privacy/permission/external-service gaps are registered for authorized follow-up; not silently approved.",
-  "next_action": "Create and read back the independent PR, then stop for user review and M0-01 acceptance. Do not merge or start M0-02.",
+  "next_action": "Stop for user review of PR #4 and M0-01 acceptance; do not merge or start M0-02.",
   "record_id": "M0-01-DELIVERY",
   "requirement_ids": [
     "D071",
@@ -55,14 +55,14 @@
   "stage": "M0",
   "scope": "V1.0 source/version registry, decision traceability rules, historical conflicts and independent engineering statuses; documentation only.",
   "repository_url": "https://github.com/wz901943-cmyk/campus-square",
-  "checked_out_head": "ddd80c01f4442d820593e961e6999f77894e0aad",
-  "change_commit": null,
+  "checked_out_head": "212c016aebc43cc5208e10dea91048f8cbe5f2dc",
+  "change_commit": "212c016aebc43cc5208e10dea91048f8cbe5f2dc",
   "working_tree_has_uncommitted_changes": true,
   "recorded_by": {
     "role": "Codex",
     "source": "This authorized M0-01 chat and actual Git/GitHub readbacks"
   },
-  "recorded_at": "2026-10-15T16:11:35.252690+00:00",
+  "recorded_at": "2026-10-15T16:17:15.119091+00:00",
   "reviewer": null,
   "accepted_by": null,
   "accepted_at": null,
@@ -130,8 +130,10 @@
   ],
   "blocked_scope": [],
   "next_steps": [
-    "Run final applicable checks",
-    "Submit independent PR and provide verified URL/head",
-    "Stop for user review and acceptance; do not merge or start M0-02"
-  ]
+    "User reviews PR #4 and M0-01 evidence",
+    "Record human acceptance only after a real user conclusion",
+    "No automatic merge or subsequent task execution"
+  ],
+  "pr_number": 4,
+  "working_tree_state_scope": "At this record time before handoff metadata commit; final cleanliness is checked separately."
 }

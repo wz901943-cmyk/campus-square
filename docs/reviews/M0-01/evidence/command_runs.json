@@ -236,6 +236,53 @@
       "exit_code": 0,
       "stdout": "",
       "stderr": ""
+    },
+    {
+      "command": [
+        "D:\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/build_chatgpt_pack.py"
+      ],
+      "cwd": "D:\\suyin\\m0-01-baseline-trace",
+      "started_at_utc": "2026-10-15T16:17:47.365030+00:00",
+      "finished_at_utc": "2026-10-15T16:17:47.719472+00:00",
+      "expected": "Refresh original snapshot after real PR URL and handoff metadata are recorded.",
+      "exit_code": 0,
+      "stdout": "生成：D:\\suyin\\m0-01-baseline-trace\\CHATGPT_KNOWLEDGE_PACK.md (168,168 bytes)，Git HEAD=212c016aebc43cc5208e10dea91048f8cbe5f2dc\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "D:\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/check_knowledge.py"
+      ],
+      "cwd": "D:\\suyin\\m0-01-baseline-trace",
+      "started_at_utc": "2026-10-15T16:17:47.720474+00:00",
+      "finished_at_utc": "2026-10-15T16:17:48.837168+00:00",
+      "expected": "Check the refreshed original snapshot structure.",
+      "exit_code": 0,
+      "stdout": "知识文件结构通过；未检查功能代码、测试或上线资格。\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "D:\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/check_m0_01.py",
+        "--source-root",
+        "D:\\suyin\\campus_square_v1"
+      ],
+      "cwd": "D:\\suyin\\m0-01-baseline-trace",
+      "started_at_utc": "2026-10-15T16:17:48.838172+00:00",
+      "finished_at_utc": "2026-10-15T16:17:52.819174+00:00",
+      "expected": "Validate final PR handoff metadata, independent statuses, references and all protected inputs.",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"passed\", \"check_count\": 11, \"failed_checks\": [], \"output\": \"D:\\\\suyin\\\\m0-01-baseline-trace\\\\docs\\\\reviews\\\\M0-01\\\\evidence\\\\validation_results.json\"}\n",
+      "stderr": ""
     }
   ]
 }

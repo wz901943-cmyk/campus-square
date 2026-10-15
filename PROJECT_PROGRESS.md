@@ -103,4 +103,4 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 
 ## M0-01登记与交付状态
 
-本轮来源基准、实际命令和结果以[来源登记](docs/reviews/M0-01/BASELINE_SOURCE_REGISTER.md)、[验证报告](docs/reviews/M0-01/VALIDATION_REPORT.md)和[任务状态](docs/reviews/M0-01/evidence/task_record.json)为准。原始资料、五份Word、D001–D100及M0-00历史材料不改写；新批准事件另存，DECISION_LOG不制造新产品决策。文档/实现/验证/人工验收/授权/部署/阻断分别记录，不能由一个completed覆盖。
+本轮来源基准、实际命令和结果以[来源登记](docs/reviews/M0-01/BASELINE_SOURCE_REGISTER.md)、[验证报告](docs/reviews/M0-01/VALIDATION_REPORT.md)和[任务状态](docs/reviews/M0-01/evidence/task_record.json)为准。独立[PR #4](https://github.com/wz901943-cmyk/campus-square/pull/4)已创建并回读，目标main、分支 `docs/m0-01-baseline-trace`，内容提交 `212c016aebc43cc5208e10dea91048f8cbe5f2dc`；随后仅补交接元数据，最终SHA以PR实时head为准。PR尚未合并，任务人工验收待进行。原始资料、五份Word、D001–D100及M0-00历史材料不改写；新批准事件另存，DECISION_LOG不制造新产品决策。文档/实现/验证/人工验收/授权/部署/阻断分别记录，不能由一个completed覆盖。

@@ -29,6 +29,8 @@
 
 100项实现与业务验证证据均为空，实现`not_started`、业务验证`not_run`；Issue/PR/负责人及未提供的验收人/时间为null。`human_acceptance.product_design`只标明原产品设计选择已记录，并保留未知批准身份/时间；`human_acceptance.m0_01`全部`not_reviewed`。本次选择对照结果单独放在`choice_comparison`，不填进业务验证证据。
 
+上述逐D的Issue/PR字段属于未来实现证据，当前保持空；本次登记自身的真实[PR #4](https://github.com/wz901943-cmyk/campus-square/pull/4)另见[任务记录](evidence/task_record.json)及[创建后回读](evidence/pr_handoff.json)，不把文档PR记为100项业务实现。
+
 ## 4. 原选择逐项对照与任务登记
 
 下表每行“对照”按矩阵/来源所记选择/PRD索引排列。D001的A是原自然语言与所选方案的已记录语义映射；D029原题号误写但选择C，D028仍A；D097以上下文归题号；D100重复确认仍是一个决定。完整用户回答与消息UUID见JSON。

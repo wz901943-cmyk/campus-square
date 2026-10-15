@@ -5,8 +5,8 @@
   "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
   "scope": "M0-01 document/provenance/structural validation only",
   "status": "passed",
-  "started_at_utc": "2026-10-15T16:14:44.590783+00:00",
-  "finished_at_utc": "2026-10-15T16:14:47.875353+00:00",
+  "started_at_utc": "2026-10-15T16:17:49.179189+00:00",
+  "finished_at_utc": "2026-10-15T16:17:52.525018+00:00",
   "command": [
     "D:\\python\\python.exe",
     "scripts/check_m0_01.py",
@@ -24,8 +24,8 @@
   "checks": [
     {
       "check": "decision_source_and_requirement_traceability",
-      "started_at_utc": "2026-10-15T16:14:45.101272+00:00",
-      "finished_at_utc": "2026-10-15T16:14:45.141497+00:00",
+      "started_at_utc": "2026-10-15T16:17:49.705874+00:00",
+      "finished_at_utc": "2026-10-15T16:17:49.742421+00:00",
       "passed": true,
       "errors": [],
       "compared_decisions": 100,
@@ -72,8 +72,8 @@
     },
     {
       "check": "source_inventory_and_58_baseline_objects",
-      "started_at_utc": "2026-10-15T16:14:45.141497+00:00",
-      "finished_at_utc": "2026-10-15T16:14:45.218016+00:00",
+      "started_at_utc": "2026-10-15T16:17:49.742421+00:00",
+      "finished_at_utc": "2026-10-15T16:17:49.817501+00:00",
       "passed": true,
       "errors": [],
       "actual_source_file_count": 34,
@@ -91,8 +91,8 @@
     },
     {
       "check": "historical_24_inputs_9_outputs_8_unchanged_files",
-      "started_at_utc": "2026-10-15T16:14:45.218016+00:00",
-      "finished_at_utc": "2026-10-15T16:14:45.245104+00:00",
+      "started_at_utc": "2026-10-15T16:17:49.817501+00:00",
+      "finished_at_utc": "2026-10-15T16:17:49.845512+00:00",
       "passed": true,
       "errors": [],
       "input_copies_checked": 24,
@@ -334,12 +334,12 @@
     },
     {
       "check": "working_tree_protection_allowlist_and_whitespace",
-      "started_at_utc": "2026-10-15T16:14:45.245104+00:00",
-      "finished_at_utc": "2026-10-15T16:14:45.937757+00:00",
+      "started_at_utc": "2026-10-15T16:17:49.845512+00:00",
+      "finished_at_utc": "2026-10-15T16:17:50.553784+00:00",
       "passed": true,
       "errors": [],
       "branch": "docs/m0-01-baseline-trace",
-      "checked_out_head": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "checked_out_head": "212c016aebc43cc5208e10dea91048f8cbe5f2dc",
       "baseline_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
       "changed_files": [
         "AGENTS.md",
@@ -363,6 +363,7 @@
         "docs/reviews/M0-01/evidence/historical_integrity.json",
         "docs/reviews/M0-01/evidence/independent_document_review.json",
         "docs/reviews/M0-01/evidence/negative_probes.json",
+        "docs/reviews/M0-01/evidence/pr_handoff.json",
         "docs/reviews/M0-01/evidence/preflight_checks.json",
         "docs/reviews/M0-01/evidence/requirement_traceability.json",
         "docs/reviews/M0-01/evidence/source_comparison.json",
@@ -743,25 +744,25 @@
         {
           "path": "CHANGELOG.md",
           "baseline_sha256": "d1a09c04a8fc1934e63a0cd19b003791452523e23d04968ef6b31e6a38473159",
-          "current_raw_sha256": "831f48e9a85e0b340c4ffe23678e23c9bb1c95bd24788e921a6d320206dba83c",
+          "current_raw_sha256": "56ad8af52d2a0d54ce5d484cff9e4e2efd8a696f2fdbadf473878474004f1089",
           "reason": "Append the authorized document change and actual validation limitations."
         },
         {
           "path": "CHATGPT_KNOWLEDGE_PACK.md",
           "baseline_sha256": "c223f39be479c6c00c8d801062d9353607ff4866a0a10f676c32d2523bd76880",
-          "current_raw_sha256": "09b635a4b8ca20d39bddc6bc5005d79a72b78057b8ca8eb62e0b8ad98ac1b286",
+          "current_raw_sha256": "f09537ce94e7a8406b3fd93185abecce1b8731e98c52f8944890f241662f0a57",
           "reason": "Refresh the existing 18-source snapshot from authorized current documents."
         },
         {
           "path": "HANDOFF.md",
           "baseline_sha256": "979743f2138beac719b508e6b4a96a8fca01ce1d675c10751d23a6661e63539d",
-          "current_raw_sha256": "5f4504cc11a5908cec4f0d15cebbdc34e7fdb8be169ccaa7a9e68b70b393159c",
+          "current_raw_sha256": "f22a7b190b51805074d1a1ad27253c592ddf930d9cea5091aaecc4ae7efad24a",
           "reason": "Record this isolated branch, scope, deliverables, evidence and next gate."
         },
         {
           "path": "PROJECT_PROGRESS.md",
           "baseline_sha256": "041aea1ab9630192997485b1c74eb4aa00b45fe8e3c17b0fcc191e748493cad6",
-          "current_raw_sha256": "21348ca8f9b2b6d74e3e31627ada62ced75b68216760369838179eb6345a8a4f",
+          "current_raw_sha256": "8da8404b59851dfd6f7e065bf3c0eaee987ec630a083554ef67e1921e9b3c416",
           "reason": "Report actual document/check state separately from implementation and acceptance."
         },
         {
@@ -827,8 +828,8 @@
     },
     {
       "check": "five_word_archives_and_ui_source_gaps",
-      "started_at_utc": "2026-10-15T16:14:45.937757+00:00",
-      "finished_at_utc": "2026-10-15T16:14:45.979756+00:00",
+      "started_at_utc": "2026-10-15T16:17:50.553784+00:00",
+      "finished_at_utc": "2026-10-15T16:17:50.590300+00:00",
       "passed": true,
       "errors": [],
       "word_pairs": [
@@ -881,8 +882,8 @@
     },
     {
       "check": "historical_13_findings_and_17_risks",
-      "started_at_utc": "2026-10-15T16:14:45.979756+00:00",
-      "finished_at_utc": "2026-10-15T16:14:46.019759+00:00",
+      "started_at_utc": "2026-10-15T16:17:50.590300+00:00",
+      "finished_at_utc": "2026-10-15T16:17:50.630296+00:00",
       "passed": true,
       "errors": [],
       "finding_ids": [
@@ -928,23 +929,23 @@
     },
     {
       "check": "all_repository_markdown_links_and_anchors",
-      "started_at_utc": "2026-10-15T16:14:46.019759+00:00",
-      "finished_at_utc": "2026-10-15T16:14:46.718982+00:00",
+      "started_at_utc": "2026-10-15T16:17:50.630296+00:00",
+      "finished_at_utc": "2026-10-15T16:17:51.345692+00:00",
       "passed": true,
       "errors": [],
       "markdown_files": 46,
-      "local_targets_checked": 528,
+      "local_targets_checked": 530,
       "local_anchors_checked": 300,
-      "external_url_occurrences_not_probed": 49,
+      "external_url_occurrences_not_probed": 56,
       "parser_scope": "Inline/reference links outside code; GFM headings/HTML IDs/line anchors; snapshot uses original source directories."
     },
     {
       "check": "all_json_local_paths_and_source_lines",
-      "started_at_utc": "2026-10-15T16:14:46.718982+00:00",
-      "finished_at_utc": "2026-10-15T16:14:47.171704+00:00",
+      "started_at_utc": "2026-10-15T16:17:51.345692+00:00",
+      "finished_at_utc": "2026-10-15T16:17:51.829764+00:00",
       "passed": true,
       "errors": [],
-      "json_files": 19,
+      "json_files": 20,
       "local_paths_checked": 1568,
       "line_reference_objects_checked": 418,
       "historical_relative_path_mappings": [
@@ -961,8 +962,8 @@
     },
     {
       "check": "18_knowledge_snapshot_bodies_and_normalized_hashes",
-      "started_at_utc": "2026-10-15T16:14:47.171704+00:00",
-      "finished_at_utc": "2026-10-15T16:14:47.287227+00:00",
+      "started_at_utc": "2026-10-15T16:17:51.829764+00:00",
+      "finished_at_utc": "2026-10-15T16:17:51.937180+00:00",
       "passed": true,
       "errors": [],
       "source_count": 18,
@@ -979,13 +980,13 @@
         },
         {
           "path": "PROJECT_PROGRESS.md",
-          "normalized_utf8_sha256": "fec472a08b6c4a635fdc9c8f698d4a644308444b9ef6406adcffc0870d2c66bf",
-          "index_hash_prefix": "fec472a08b6c4a63"
+          "normalized_utf8_sha256": "70b1dec19e833287b13076a18880fc8482c0d5c3ddf84e7b7e1ff857bcf589ee",
+          "index_hash_prefix": "70b1dec19e833287"
         },
         {
           "path": "HANDOFF.md",
-          "normalized_utf8_sha256": "47b669d24246df19f4694cdb0443be3d6bf10eb18aff112c65409e003e70960f",
-          "index_hash_prefix": "47b669d24246df19"
+          "normalized_utf8_sha256": "4e67894af30c3ad45579cc3e0d7d975e180cd14274d9f5b0de3c7772b4f74b70",
+          "index_hash_prefix": "4e67894af30c3ad4"
         },
         {
           "path": "SYNC_POLICY.md",
@@ -1058,24 +1059,24 @@
           "index_hash_prefix": "cdf6f8a852867698"
         }
       ],
-      "generation_head": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "generation_head": "212c016aebc43cc5208e10dea91048f8cbe5f2dc",
       "hash_convention": "Universal-newline text re-encoded UTF-8; distinct from raw byte SHA-256."
     },
     {
       "check": "credential_private_patterns_including_word_xml",
-      "started_at_utc": "2026-10-15T16:14:47.287227+00:00",
-      "finished_at_utc": "2026-10-15T16:14:47.874353+00:00",
+      "started_at_utc": "2026-10-15T16:17:51.937180+00:00",
+      "finished_at_utc": "2026-10-15T16:17:52.524018+00:00",
       "passed": true,
       "errors": [],
-      "files_scanned": 81,
+      "files_scanned": 82,
       "word_xml_members_scanned": 70,
       "findings": [],
       "limitation": "Pattern scan cannot prove absence of every private fact or secret; no matched content emitted."
     },
     {
       "check": "separate_task_start_and_human_acceptance_states",
-      "started_at_utc": "2026-10-15T16:14:47.874353+00:00",
-      "finished_at_utc": "2026-10-15T16:14:47.875353+00:00",
+      "started_at_utc": "2026-10-15T16:17:52.524018+00:00",
+      "finished_at_utc": "2026-10-15T16:17:52.525018+00:00",
       "passed": true,
       "errors": [],
       "m0_01_human_acceptance": "not_reviewed",

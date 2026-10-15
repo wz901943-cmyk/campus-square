@@ -1,7 +1,7 @@
 # 校园信息广场 · ChatGPT × Codex 知识快照 V1.0
 
-- 生成时间（UTC）：2026-10-15T16:13:09+00:00
-- Git HEAD：ddd80c01f4442d820593e961e6999f77894e0aad
+- 生成时间（UTC）：2026-10-15T16:17:47+00:00
+- Git HEAD：212c016aebc43cc5208e10dea91048f8cbe5f2dc
 - 设计基线：D100，V1.0 冻结、受控变更，M0–M6 阶段交付
 - 注意：这是静态快照；不自动更新 ChatGPT 项目附件，不证明最新 GitHub 仓库状态或业务测试
 
@@ -9,8 +9,8 @@
 
 - PROJECT_CONTEXT.md SHA256 前16位: 7dbd2e7a13ded4d6
 - DECISION_LOG.md SHA256 前16位: 80a787b9e7bcf995
-- PROJECT_PROGRESS.md SHA256 前16位: fec472a08b6c4a63
-- HANDOFF.md SHA256 前16位: 47b669d24246df19
+- PROJECT_PROGRESS.md SHA256 前16位: 70b1dec19e833287
+- HANDOFF.md SHA256 前16位: 4e67894af30c3ad4
 - SYNC_POLICY.md SHA256 前16位: 164670eca141613e
 - AGENTS.md SHA256 前16位: e3f3da61a09bdcdd
 - docs/requirements/DECISION_MATRIX.md SHA256 前16位: 620d3abb153b826e
@@ -217,7 +217,7 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 
 ## M0-01登记与交付状态
 
-本轮来源基准、实际命令和结果以[来源登记](docs/reviews/M0-01/BASELINE_SOURCE_REGISTER.md)、[验证报告](docs/reviews/M0-01/VALIDATION_REPORT.md)和[任务状态](docs/reviews/M0-01/evidence/task_record.json)为准。原始资料、五份Word、D001–D100及M0-00历史材料不改写；新批准事件另存，DECISION_LOG不制造新产品决策。文档/实现/验证/人工验收/授权/部署/阻断分别记录，不能由一个completed覆盖。
+本轮来源基准、实际命令和结果以[来源登记](docs/reviews/M0-01/BASELINE_SOURCE_REGISTER.md)、[验证报告](docs/reviews/M0-01/VALIDATION_REPORT.md)和[任务状态](docs/reviews/M0-01/evidence/task_record.json)为准。独立[PR #4](https://github.com/wz901943-cmyk/campus-square/pull/4)已创建并回读，目标main、分支 `docs/m0-01-baseline-trace`，内容提交 `212c016aebc43cc5208e10dea91048f8cbe5f2dc`；随后仅补交接元数据，最终SHA以PR实时head为准。PR尚未合并，任务人工验收待进行。原始资料、五份Word、D001–D100及M0-00历史材料不改写；新批准事件另存，DECISION_LOG不制造新产品决策。文档/实现/验证/人工验收/授权/部署/阻断分别记录，不能由一个completed覆盖。
 
 
 ---
@@ -241,7 +241,7 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 - 不要将该初稿等同于新审批通过的冻结范围；进入 M2 发布模块开发前，需按正式需求/历史 D001–D100 核对并取得用户确认。
 
 ## 下一步（按顺序）
-1. 本轮仅完成获准M0-01，执行适用检查并提交独立PR；用户人工审查和任务验收仍待真实结论，不自批或合并。
+1. 获准M0-01文档和适用检查已交付，独立[PR #4](https://github.com/wz901943-cmyk/campus-square/pull/4)已创建并回读，状态open、未合并；已知内容提交 `212c016aebc43cc5208e10dea91048f8cbe5f2dc`，其后仅补本交接，最终HEAD由Git/PR实时回读。等待用户人工审查和M0-01验收，不自批或合并。
 2. 完成后停止。M0-00的后来验收已生效，旧历史材料中的待验收不再作为启动阻断；M0-02及后续任务仍未授权，不自行启动工程骨架。
 3. 新会话按AGENTS顺序读取，核对分支/HEAD/工作树及实际PR状态，查看[M0-01任务记录](docs/reviews/M0-01/evidence/task_record.json)和[命令日志](docs/reviews/M0-01/evidence/command_runs.json)。知识包生成时HEAD仅代表检出基准，不是最终提交；完整M0-01交付文件以真实PR head读取，不用旧知识包替代。
 4. ChatGPT项目指令和附件不会自动更新；仅在用户授权相应外部操作时替换，未操作前保持未同步外部附件状态。
