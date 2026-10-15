@@ -1,0 +1,94 @@
+{
+  "date": "2026-10-15",
+  "timezone": "Asia/Shanghai",
+  "scope": "PR #3 management documents only",
+  "branch": "sync/latest-campus-square-v1-20261015",
+  "generation_and_comparison_base": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+  "main_comparison_commit": "25ce87f5c78bcd4c0fa96eae7febb4583a066ea5",
+  "status": "passed",
+  "commands_executed": [
+    {
+      "command": "python scripts/build_chatgpt_pack.py",
+      "result": "Generated current static snapshot; no script changes or external upload."
+    },
+    {
+      "command": "python scripts/check_knowledge.py",
+      "result": "Knowledge file structure passed; not business validation."
+    },
+    {
+      "command": "external validate_management.py (this session)",
+      "result": "Source, history, link, normalized snapshot, governance status, scope and credential-pattern checks passed."
+    },
+    {
+      "command": "git -c core.whitespace=blank-at-eol,space-before-tab,cr-at-eol diff --check",
+      "exit_code": 0
+    }
+  ],
+  "original_local_source_files_unchanged": 34,
+  "source_active_equal": 30,
+  "source_active_intentional_differences": [
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "PROJECT_PROGRESS.md",
+    "README.md"
+  ],
+  "historical_m0_files_unchanged": 8,
+  "historical_manifest_entries_verified_at_import": 9,
+  "current_manifest_expected_mismatches": [
+    "CHANGELOG.md",
+    "PROJECT_PROGRESS.md"
+  ],
+  "old_knowledge_log_bullets_restored": 4,
+  "snapshot_sources_verified": 18,
+  "snapshot_body_and_normalized_hash_match": true,
+  "markdown_files_checked": 41,
+  "local_link_targets_checked": 59,
+  "local_anchor_targets_checked": 0,
+  "broken_local_links": [],
+  "external_url_occurrences_not_probed": 12,
+  "decision_ids": 100,
+  "historical_risk_ids": 17,
+  "candidate_files_scanned": 58,
+  "credential_pattern_findings": [],
+  "files_modified": [
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "CHATGPT_KNOWLEDGE_PACK.md",
+    "HANDOFF.md",
+    "PROJECT_PROGRESS.md",
+    "README.md",
+    "SYNC_POLICY.md"
+  ],
+  "files_added": [
+    "docs/sync/PR3_MANAGEMENT_INTEGRATION.md",
+    "docs/sync/evidence/pr3_management_validation.json",
+    "docs/sync/evidence/pr3_source_comparison.json"
+  ],
+  "files_deleted": [],
+  "original_product_and_ui_documents_unchanged": true,
+  "business_tests": "not_run",
+  "build": "not_run",
+  "migration": "not_run",
+  "ui_preview": "not_run",
+  "M0_01_to_15": "not_started",
+  "human_acceptance": "pending",
+  "approval_record": null,
+  "limitations": [
+    "Structural and text checks do not establish full semantic correctness or business behavior.",
+    "Credential-pattern and file-name scanning cannot prove absence of every kind of sensitive information.",
+    "Local links are checked; external URLs are not bulk-fetched. GitHub PR state is checked separately.",
+    "This evidence has no self hash or fabricated future commit SHA."
+  ],
+  "validation_attempts": [
+    {
+      "attempt": 1,
+      "result": "failed",
+      "reason": "The temporary checker required the literal phrase 安全要求 although AGENTS already specified the concrete pre-commit safety checks. No document or policy was changed to satisfy that literal."
+    },
+    {
+      "attempt": 2,
+      "result": "passed",
+      "resolution": "Adjusted the external checker to assert the actual 提交前检查diff requirement and reran all applicable checks."
+    }
+  ]
+}

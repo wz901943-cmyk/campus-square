@@ -1,0 +1,379 @@
+{
+  "review_date": "2026-10-15",
+  "timezone": "Asia/Shanghai",
+  "original_source_root": "D:\\suyin\\campus_square_v1",
+  "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+  "main_comparison_commit": "25ce87f5c78bcd4c0fa96eae7febb4583a066ea5",
+  "source_file_count": 34,
+  "local_originals_unchanged": true,
+  "source_equal_active_files": 30,
+  "intentionally_different_active_files": [
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "PROJECT_PROGRESS.md",
+    "README.md"
+  ],
+  "files": [
+    {
+      "source_path": "manifest_sha256.txt",
+      "repository_path": "docs/archive/latest_local_source_manifest_sha256.txt",
+      "original_sha256": "830977bcc25b6d78c851cd1eb7cda0249fed9d0f0e0e821a093acf4494bbc2ea",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "78d0cb254a5a9b77b94208b7797af1673e2e6c36",
+      "current_sha256": "830977bcc25b6d78c851cd1eb7cda0249fed9d0f0e0e821a093acf4494bbc2ea",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "repository/AGENTS.md",
+      "repository_path": "AGENTS.md",
+      "original_sha256": "30b804831a68650768ffc490f59e91bdc52de821e03f543acfaa3aafac042629",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "f3dbeef833ac406f31e87ddd3d7881e11ae85cb4",
+      "current_sha256": "1b324d0a798329583f628854d11e69a6adeeeb2734aa04da4d56358cff99a673",
+      "current_equals_source": false,
+      "reason": "Authorized management-document integration; original remains preserved in local source and import commit."
+    },
+    {
+      "source_path": "repository/CHANGELOG.md",
+      "repository_path": "CHANGELOG.md",
+      "original_sha256": "d502969a70e268304b69c51eedb196c1ab2ccca7398c1719e2f81ab8a80bb152",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "d456dce14e7e550201c414b25790d470f8199fd7",
+      "current_sha256": "d1a09c04a8fc1934e63a0cd19b003791452523e23d04968ef6b31e6a38473159",
+      "current_equals_source": false,
+      "reason": "Authorized management-document integration; original remains preserved in local source and import commit."
+    },
+    {
+      "source_path": "repository/docs/CODEX_DEVELOPMENT_PLAN.md",
+      "repository_path": "docs/CODEX_DEVELOPMENT_PLAN.md",
+      "original_sha256": "5c45cf9986fe2e97d0f9bf2d534961d76b3631e69fa1f311762a13d00bed30a4",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "385813f664d2f0f2fe05c29dc95ac8edfbea0402",
+      "current_sha256": "5c45cf9986fe2e97d0f9bf2d534961d76b3631e69fa1f311762a13d00bed30a4",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "repository/docs/DATABASE_DESIGN.md",
+      "repository_path": "docs/DATABASE_DESIGN.md",
+      "original_sha256": "0e509b9c9b9815ac7c7fa8ec0099002729500f44a7b53ef3b17afc2f3679b972",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "93c35833e3a272c25df84b9ebc4ce942d8eaf439",
+      "current_sha256": "0e509b9c9b9815ac7c7fa8ec0099002729500f44a7b53ef3b17afc2f3679b972",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "repository/docs/decisions/CHANGE_CONTROL.md",
+      "repository_path": "docs/decisions/CHANGE_CONTROL.md",
+      "original_sha256": "991b05a45b23ee2b8d645610395c726f117257759098ac83c46f6d5a1ca797ed",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "8e0c0aba0cc033afc37c927689b551aacdb01525",
+      "current_sha256": "991b05a45b23ee2b8d645610395c726f117257759098ac83c46f6d5a1ca797ed",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "repository/docs/deployment/RELEASE_CHECKLIST.md",
+      "repository_path": "docs/deployment/RELEASE_CHECKLIST.md",
+      "original_sha256": "c3b5bf1f65f341bfd61f5c27fd070a6869ca81382c8601285aedbfcfeafae54d",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "0b4ca385762c660d1132ff5e4f30992ba822b459",
+      "current_sha256": "c3b5bf1f65f341bfd61f5c27fd070a6869ca81382c8601285aedbfcfeafae54d",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "repository/docs/design/UI_AND_INTERACTION.md",
+      "repository_path": "docs/design/UI_AND_INTERACTION.md",
+      "original_sha256": "b2a86f02754a9bf9810145fe3d8794c850bf05444ef3e0a5651c1a33cce84384",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "741b7973df31311b808dc453fd59fb0366ef16cd",
+      "current_sha256": "b2a86f02754a9bf9810145fe3d8794c850bf05444ef3e0a5651c1a33cce84384",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "repository/docs/design/UI_DESIGN_SYSTEM.md",
+      "repository_path": "docs/design/UI_DESIGN_SYSTEM.md",
+      "original_sha256": "7639471181b0b5ef3436b91ea5f25505c0eab45dbe3bf2ea746814500d1dfb9a",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "6a2006c40f5a71e1354571a24098f2bacc12b290",
+      "current_sha256": "7639471181b0b5ef3436b91ea5f25505c0eab45dbe3bf2ea746814500d1dfb9a",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "repository/docs/ENGINEERING_STANDARDS.md",
+      "repository_path": "docs/ENGINEERING_STANDARDS.md",
+      "original_sha256": "0c75aea40d4b74e7dd5e2b0376c0d743587dfdb65f6a19ffa5beb8697a7b2c15",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "3a81aa57d7f7e6766cd7d1e5b5f21a0e47e8c0a7",
+      "current_sha256": "0c75aea40d4b74e7dd5e2b0376c0d743587dfdb65f6a19ffa5beb8697a7b2c15",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "repository/docs/PRD.md",
+      "repository_path": "docs/PRD.md",
+      "original_sha256": "6072594bacb369b72117beb6f71d55649e90c5c17937fc62e5a722052df2ebef",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "231d7074d0915049e08773eb96fec3afc9143821",
+      "current_sha256": "6072594bacb369b72117beb6f71d55649e90c5c17937fc62e5a722052df2ebef",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "repository/docs/requirements/DECISION_MATRIX.md",
+      "repository_path": "docs/requirements/DECISION_MATRIX.md",
+      "original_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "f1522956d1281733d96f37ce745e7112f7df9521",
+      "current_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "repository/docs/requirements/OPEN_ITEMS.md",
+      "repository_path": "docs/requirements/OPEN_ITEMS.md",
+      "original_sha256": "08d96e8ecb8b4d1efe2cd4b0019365badaf42d498fd8b7755a6ad1ea75b3fc67",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "cfed049065e5ff407e4886bb5d3739f765702b11",
+      "current_sha256": "08d96e8ecb8b4d1efe2cd4b0019365badaf42d498fd8b7755a6ad1ea75b3fc67",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "repository/docs/requirements/PRIORITY_SCOPE.md",
+      "repository_path": "docs/requirements/PRIORITY_SCOPE.md",
+      "original_sha256": "bd6976d517fc816dea22bcf03290654c70bbd56221e3da1b79c0ed204c6c7b74",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "15dc2b796db70828f2f224508d871b9138c8cb3b",
+      "current_sha256": "bd6976d517fc816dea22bcf03290654c70bbd56221e3da1b79c0ed204c6c7b74",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "repository/docs/requirements/SOURCE_EVIDENCE.md",
+      "repository_path": "docs/requirements/SOURCE_EVIDENCE.md",
+      "original_sha256": "5f101fd58ad75f4777a8dc78f21c540b4d311287594fd3d0e97621e9eb422d48",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "481b190ff56694b3802d424c569f1a89c43ef4f2",
+      "current_sha256": "5f101fd58ad75f4777a8dc78f21c540b4d311287594fd3d0e97621e9eb422d48",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "repository/docs/reviews/M0-00/evidence/input_CHANGELOG.md",
+      "repository_path": "docs/reviews/M0-00/evidence/input_CHANGELOG.md",
+      "original_sha256": "0943060da30388d14097b42bfd5e1cc3eae721b1c878698874dc277264621c49",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "b97bf5f259acbf108f684ceafcc2f60236fc9c9e",
+      "current_sha256": "0943060da30388d14097b42bfd5e1cc3eae721b1c878698874dc277264621c49",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "repository/docs/reviews/M0-00/evidence/input_PROJECT_PROGRESS.md",
+      "repository_path": "docs/reviews/M0-00/evidence/input_PROJECT_PROGRESS.md",
+      "original_sha256": "b48fee378229baeab0b9f4b8334f37262d2a4a5f2920594a180b61c545983988",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "e8d807847f088898063d554b0676220b2767da7b",
+      "current_sha256": "b48fee378229baeab0b9f4b8334f37262d2a4a5f2920594a180b61c545983988",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "repository/docs/reviews/M0-00/evidence/input_snapshot.json",
+      "repository_path": "docs/reviews/M0-00/evidence/input_snapshot.json",
+      "original_sha256": "ee66f5c13d805761491739712f43f5512cfccb3a0466b8b224d8dad1a45b1b37",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "df66dff3c11462fd91400dcf811013b0f54fc29f",
+      "current_sha256": "ee66f5c13d805761491739712f43f5512cfccb3a0466b8b224d8dad1a45b1b37",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "repository/docs/reviews/M0-00/evidence/output_manifest_sha256.txt",
+      "repository_path": "docs/reviews/M0-00/evidence/output_manifest_sha256.txt",
+      "original_sha256": "fd65ac33ef4e3b0ad9b6a9eb950ed8fe9813ca0f0e11e87d84065769aaf3074c",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "6ae4db6c97d1a663544fce316aa68071a4d309cb",
+      "current_sha256": "fd65ac33ef4e3b0ad9b6a9eb950ed8fe9813ca0f0e11e87d84065769aaf3074c",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "repository/docs/reviews/M0-00/evidence/verification_results.json",
+      "repository_path": "docs/reviews/M0-00/evidence/verification_results.json",
+      "original_sha256": "0b775d6e776ab14f3851c207005332797d5d0281bdfd00c47beca6abf15c3d8d",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "ebecd1a5e601924f6ea0b33da29723c54a0e0c45",
+      "current_sha256": "0b775d6e776ab14f3851c207005332797d5d0281bdfd00c47beca6abf15c3d8d",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "repository/docs/reviews/M0-00/REVIEW_REPORT.md",
+      "repository_path": "docs/reviews/M0-00/REVIEW_REPORT.md",
+      "original_sha256": "0382ba035f0e72d10be8dadc48a60d96c4df4fad49b6b70cc0870803ecdfeac5",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "bd023fdd05812dfbe7a2fc2a98d92a9b66fdcbf0",
+      "current_sha256": "0382ba035f0e72d10be8dadc48a60d96c4df4fad49b6b70cc0870803ecdfeac5",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "repository/docs/reviews/M0-00/RISK_REGISTER.md",
+      "repository_path": "docs/reviews/M0-00/RISK_REGISTER.md",
+      "original_sha256": "44a1c6a21232eb935dac885f8e7814ce5777a435c1ae69844f0521174a7e8155",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "847b507b4b5ee60fbf311ec8372199f990de778f",
+      "current_sha256": "44a1c6a21232eb935dac885f8e7814ce5777a435c1ae69844f0521174a7e8155",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "repository/docs/reviews/M0-00/TASK_EXECUTION_ORDER.md",
+      "repository_path": "docs/reviews/M0-00/TASK_EXECUTION_ORDER.md",
+      "original_sha256": "ed2311349fea1847ec51b2b610d971bc0cacdfd24771beb16bcea94cf9f340c0",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "03ee9915d3b0290b1f82f525a1f8ab6e6b4487c8",
+      "current_sha256": "ed2311349fea1847ec51b2b610d971bc0cacdfd24771beb16bcea94cf9f340c0",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "repository/docs/tasks/TASK_BACKLOG.md",
+      "repository_path": "docs/tasks/TASK_BACKLOG.md",
+      "original_sha256": "94e5d059e345732cf260269471903f269fb0430acc89d8403cf3c68583f28dc1",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "9c6b83bc506d9a467a1e3c8f0ae4978855d62bce",
+      "current_sha256": "94e5d059e345732cf260269471903f269fb0430acc89d8403cf3c68583f28dc1",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "repository/docs/tasks/TASK_TEMPLATE.md",
+      "repository_path": "docs/tasks/TASK_TEMPLATE.md",
+      "original_sha256": "1e93f0278e490414118874711fd4178e578a566ba3f9a687ccf5db76200ade87",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "93413016b8b430ce02eb2f348e4e0b625bd836c9",
+      "current_sha256": "1e93f0278e490414118874711fd4178e578a566ba3f9a687ccf5db76200ade87",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "repository/docs/TECHNICAL_ARCHITECTURE.md",
+      "repository_path": "docs/TECHNICAL_ARCHITECTURE.md",
+      "original_sha256": "18ab47e20ea60a1b997a522d604385d0a5b810ae01ab9f690f2474f30ef039cd",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "e11a4e18969cb0becaf23923b0ae1fe217246267",
+      "current_sha256": "18ab47e20ea60a1b997a522d604385d0a5b810ae01ab9f690f2474f30ef039cd",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "repository/docs/testing/TEST_PLAN.md",
+      "repository_path": "docs/testing/TEST_PLAN.md",
+      "original_sha256": "ec770f329671881a660fda55f50d3b19f0337707a4eb05832a3f1f0b046d59be",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "b451c6b5308813f650322d3a9e7b189299103e38",
+      "current_sha256": "ec770f329671881a660fda55f50d3b19f0337707a4eb05832a3f1f0b046d59be",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "repository/PROJECT_PROGRESS.md",
+      "repository_path": "PROJECT_PROGRESS.md",
+      "original_sha256": "57696f9dcb3c057ff8a7146956824339a4bfa21ce0e3839004af4056d2e9a071",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "6e92625fec3cbc623c76d5e9d996185ff56adb6e",
+      "current_sha256": "041aea1ab9630192997485b1c74eb4aa00b45fe8e3c17b0fcc191e748493cad6",
+      "current_equals_source": false,
+      "reason": "Authorized management-document integration; original remains preserved in local source and import commit."
+    },
+    {
+      "source_path": "repository/README.md",
+      "repository_path": "README.md",
+      "original_sha256": "810f903aa2f75cedeee2c65070a3161f7a7810b4c0cc86d566106bfe7a827c0a",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "63f94fe8c24539dbcdcaf4b73c5989d1f1332c18",
+      "current_sha256": "2605efcdd0e8ee7a3b431c5ceaf5e13eaf29f3aa7c8998f7d42b28196b10f240",
+      "current_equals_source": false,
+      "reason": "Authorized management-document integration; original remains preserved in local source and import commit."
+    },
+    {
+      "source_path": "word/01_正式PRD_V1.0.docx",
+      "repository_path": "docs/original_word/01_正式PRD_V1.0.docx",
+      "original_sha256": "e52760d1332be4aeaabfa0ee2590150b4b83e51c7817eb00c4435cfa1c19e642",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "03c30f7ea00aef52fe62b6c1e42a4bda190d51d4",
+      "current_sha256": "e52760d1332be4aeaabfa0ee2590150b4b83e51c7817eb00c4435cfa1c19e642",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "word/02_技术架构_V1.0.docx",
+      "repository_path": "docs/original_word/02_技术架构_V1.0.docx",
+      "original_sha256": "46c7570d68501e318f308d6256288e75e4bfc967a2b21bf51a4ba1172994e624",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "40730c5883417abe6581330ff520f09db82f3ba2",
+      "current_sha256": "46c7570d68501e318f308d6256288e75e4bfc967a2b21bf51a4ba1172994e624",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "word/03_数据库设计_V1.0.docx",
+      "repository_path": "docs/original_word/03_数据库设计_V1.0.docx",
+      "original_sha256": "54dde19ee4c24a8222c06a265e5b3406b588fcec18517188c99a24110a801bbc",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "413b5774b80a8900e77954ebb3fbe8be08c81f2d",
+      "current_sha256": "54dde19ee4c24a8222c06a265e5b3406b588fcec18517188c99a24110a801bbc",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "word/04_工程规范_V1.0.docx",
+      "repository_path": "docs/original_word/04_工程规范_V1.0.docx",
+      "original_sha256": "6fd7aedc9118b32186d53adccb3deaaca72c53e5b641f849c55015040364ed2e",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "504759ec21d03959af22592c5729442c69641c80",
+      "current_sha256": "6fd7aedc9118b32186d53adccb3deaaca72c53e5b641f849c55015040364ed2e",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    },
+    {
+      "source_path": "word/05_Codex分阶段开发方案_V1.0.docx",
+      "repository_path": "docs/original_word/05_Codex分阶段开发方案_V1.0.docx",
+      "original_sha256": "2430257f099dbc3930ddc23c2ea23de2ad1df8085547056b82515ffe9737b086",
+      "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "import_blob_sha1": "07f0664566d46282adedef2d21cac25019d50d39",
+      "current_sha256": "2430257f099dbc3930ddc23c2ea23de2ad1df8085547056b82515ffe9737b086",
+      "current_equals_source": true,
+      "reason": "Original source bytes retained."
+    }
+  ],
+  "other_updated_files": [
+    {
+      "path": "CHATGPT_KNOWLEDGE_PACK.md",
+      "before_sha256": "2a777c7edc28e6098b5d6b192020d8878a85dc68f975ece6139ade193e41cde1",
+      "after_sha256": "c223f39be479c6c00c8d801062d9353607ff4866a0a10f676c32d2523bd76880",
+      "was_in_34_source_files": false
+    },
+    {
+      "path": "HANDOFF.md",
+      "before_sha256": "2c97b081731ee4397462dfe5ed5213716e027fc6a181d05c3434ee09cb07df49",
+      "after_sha256": "979743f2138beac719b508e6b4a96a8fca01ce1d675c10751d23a6661e63539d",
+      "was_in_34_source_files": false
+    },
+    {
+      "path": "SYNC_POLICY.md",
+      "before_sha256": "d63f20550af63bcfca1dac9c6dc1c93252f3e7e646b2174b0a95863694afadd5",
+      "after_sha256": "389aae878478c2c19c1fd1a8ba898e93eeb6110c43b9405f4502d32b69104323",
+      "was_in_34_source_files": false
+    }
+  ],
+  "hash_convention": "SHA-256 over raw file bytes; Git blob SHA-1 over the original bytes. Historical import is not rewritten."
+}

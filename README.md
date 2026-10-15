@@ -1,27 +1,46 @@
-# 校园信息广场 V1.0设计与工程资料
+# 校园信息广场（campus-square）
 
-本仓库资料依据首轮100项实际选择整理。第100项选择C：V1.0冻结、受控变更、M0–M6分阶段交付。首版为完整核心版，只交付P0/P1；P2保留后续。原分享对话来源及每项问答见来源证据。
+本项目是服务“本校”在校学生与经认证校友的独立运营微信小程序。首轮D001–D100冻结为V1.0，首版仅交付P0/P1，P2后续；不暗示学校授权，不经手交易资金。
 
-这是设计资料和可复制工程文档，未包含已实现小程序、后端、数据库、CI或实际GitHub任务，未进行业务测试、部署或取得上线资格。Word检查只是文档排版检查。
+**私有GitHub仓库已经存在。** [PR #1](https://github.com/wz901943-cmyk/campus-square/pull/1)的知识库整理已合并；[PR #3](https://github.com/wz901943-cmyk/campus-square/pull/3)在 `sync/latest-campus-square-v1-20261015` 分支同步最新资料并修复管理文档，尚未合并main。M0-00审查材料已提交PR，仍待人工验收；M0-01～M0-15及M1–M6未由本轮启动，没有业务实现、业务测试或上线通过结论。
 
-## 阅读顺序
+## 新会话读取顺序
 
-1. [正式PRD](docs/PRD.md)与[100项决策矩阵](docs/requirements/DECISION_MATRIX.md)。
-2. [技术架构](docs/TECHNICAL_ARCHITECTURE.md)、[数据库设计](docs/DATABASE_DESIGN.md)。
-3. [工程规范](docs/ENGINEERING_STANDARDS.md)、[AGENTS](AGENTS.md)与[变更管理](docs/decisions/CHANGE_CONTROL.md)。
-4. [Codex分阶段方案](docs/CODEX_DEVELOPMENT_PLAN.md)、[工程任务](docs/tasks/TASK_BACKLOG.md)、[任务模板](docs/tasks/TASK_TEMPLATE.md)及[实际进度](PROJECT_PROGRESS.md)。
-5. [UI交互](docs/design/UI_AND_INTERACTION.md)、[测试计划](docs/testing/TEST_PLAN.md)、[发布门禁](docs/deployment/RELEASE_CHECKLIST.md)及[M0输入核实](docs/requirements/OPEN_ITEMS.md)。
+以当前克隆或worktree的Git根目录为工作目录，依次阅读 [AGENTS](AGENTS.md)、[项目背景](PROJECT_CONTEXT.md)、[决策日志](DECISION_LOG.md)、[实际进度](PROJECT_PROGRESS.md)、[交接](HANDOFF.md)，再读当前任务需求、设计、Issue/PR、测试和验收条件。核对分支、HEAD与未提交修改；待合并资料不能当作main已生效内容。
 
-## 使用方式
+ChatGPT使用 [项目指令](CHATGPT_PROJECT_INSTRUCTIONS.md)和 [静态知识快照](CHATGPT_KNOWLEDGE_PACK.md)，必须结合当前GitHub版本；Codex使用 [新会话入口](prompts/CODEX_NEW_SESSION.md)。模板和文件存在不授予后续开发权限。
 
-将repository目录中的内容复制到实际代码仓库根目录，保留AGENTS.md和PROJECT_PROGRESS.md。它不会自动创建任何外部Issue、启动服务或部署。代码目录、依赖及检查入口在M0依据已授权项目建立，所有占位参数在真实使用时填写。
+## 当前仓库结构
 
-Word与Markdown内容对应，Word用于编辑和评审，仓库Markdown用于持续维护；任一格式实质变化应同步另一格式并登记版本。D001–D100记录原决定，任务编号是工程拆分，不重新编号原决定。原文推荐项不等于用户选项。
+| 路径 | 用途 |
+| --- | --- |
+| 根目录AGENTS、PROJECT_CONTEXT、DECISION_LOG、PROJECT_PROGRESS、HANDOFF、SYNC_POLICY | 工程约束、共享背景、决策、实际进度、交接和同步规则 |
+| [docs/PRD.md](docs/PRD.md)、架构、数据库、工程规范及阶段计划 | V1.0持续维护的需求和工程文档 |
+| [docs/requirements/](docs/requirements/) | 100项决策、原始来源、范围和待核实项 |
+| [docs/design/](docs/design/) | 已确认UI方向；详细视觉规范和发布表单公共规范仍有待确认细节 |
+| [docs/reviews/M0-00/](docs/reviews/M0-00/) | 三份历史审查文件和五个证据文件，保留原文 |
+| [docs/original_word/](docs/original_word/) | 五份未改写的V1.0 Word原件 |
+| [docs/archive/](docs/archive/) | 原资料包清单和导入路径说明；原清单不代表当前工作树 |
+| [docs/sync/PR3_MANAGEMENT_INTEGRATION.md](docs/sync/PR3_MANAGEMENT_INTEGRATION.md) | 本次整合理由、来源差异、哈希语义和检查证据 |
+| [docs/tasks/](docs/tasks/)、[docs/testing/](docs/testing/)、[docs/deployment/](docs/deployment/) | 任务、测试设计及上线门禁，不代表已执行 |
+| [.github/](.github/)、[prompts/](prompts/)、[scripts/](scripts/) | Issue/PR模板、会话提示和现有知识快照脚本 |
 
-非关键字段、路径和内部实现依D100细化，核心范围、匿名隐私、审批与生产安全改变先做影响分析再取得用户批准。保留旧版本及来源。不得把文档存在、计划或测试模板当作实现、审核通过或上线资格。
+资料已经导入：原 `repository/*` 对应仓库根目录，原 `word/*` 对应 `docs/original_word/*`，没有重复嵌套的资料包目录。当前PR树不包含其他本地开发分支的未提交工程骨架。
 
-## 资料来源与版本
+固定七类依次为：校园跑腿、闲置交易、拼车出行、代购拼单、搭子组队、其他求助、校园生活。综合是筛选项，失物归其他求助，活动归搭子组队，不新增一级分类。
 
-[来源证据](docs/requirements/SOURCE_EVIDENCE.md)保存用户选择、所选方案、确认细节、原消息ID和源HTML哈希。D029题号笔误按原对话说明处理，D028保持A；D100重复C只计一项。整理日期为2026年10月14日，属于资料编制日期，不伪造原对话发生时间。
+## 来源、同步与验证
 
-包内manifest_sha256.txt用于核验交付文件完整性，不证明内容已获人工验收或产品通过测试。
+[决策矩阵](docs/requirements/DECISION_MATRIX.md)与 [来源证据](docs/requirements/SOURCE_EVIDENCE.md)保留D001–D100实际选择；D028基础编辑和D029题号说明不变。学校暂写“本校”，原具体校名仅保留溯源。不在本次重新设计或批准UI。Word原件保持不变；若未来核心设计实质改变须受控审批并同步各格式，本次只修正活动管理文档。
+
+原始34份本地资料未改动，原样导入提交为 `cbf7a45b7017fed9a2fc4710f812fbd2619718be`。本次4份活动管理文档相对来源的实际变化见 [比较清单](docs/sync/evidence/pr3_source_comparison.json)。M0-00历史输出清单按历史提交验证，不要求修改后的活动进度和日志继续匹配旧哈希。
+
+在仓库根目录运行现有知识维护命令：
+
+```bash
+python scripts/build_chatgpt_pack.py
+python scripts/check_knowledge.py
+git -c core.whitespace=blank-at-eol,space-before-tab,cr-at-eol diff --check
+```
+
+脚本不自动提交、推送、刷新ChatGPT附件或部署。知识检查仅验证文档结构，业务测试、人工验收和上线批准分别记录。本次实际检查见 [文档验证记录](docs/sync/evidence/pr3_management_validation.json)；快照生成基准与最终提交的关系见 [SYNC_POLICY](SYNC_POLICY.md)。
