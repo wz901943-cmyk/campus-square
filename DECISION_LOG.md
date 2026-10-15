@@ -10,7 +10,7 @@
 | BASE-005 | 微信原生小程序 + FastAPI + Vue 3，模块化 Monorepo | 已确认 | TECHNICAL_ARCHITECTURE.md |
 | BASE-006 | 服务学校当前统一写“本校”，不暗示官方授权 | 已确认 | 原资料补充 |
 | BASE-007 | 匿名/私信隔离、内容审核、信息保护及受控生产操作 | 已确认 | AGENTS.md、工程规范 |
-| UI-001 | 第二版手绘校园首页为 V1.0 视觉基准、局部黄色卫衣白兔、五栏导航 | 已确认 | docs/design/UI_DESIGN_SYSTEM.md |
+| UI-001 | 第二版手绘校园首页为视觉方向基准、局部黄色卫衣白兔、五栏导航 | 风格基准已确认；详细视觉规范仍为初稿、待最终确认 | docs/design/UI_DESIGN_SYSTEM.md |
 | UI-002 | V2 产品级 UI 优化应保留视觉语言，具体改动经评审后实施 | 迭代讨论中 | UI 设计稿与后续审批 |
 | META-001 | GitHub 为权威来源，ChatGPT 使用静态知识快照，Codex 读仓库根目录 AGENTS.md | 本次知识管理约定 | SYNC_POLICY.md |
 
