@@ -1,0 +1,174 @@
+{
+  "review_id": "M0-00",
+  "review_date": "2026-10-15",
+  "timezone": "Asia/Shanghai",
+  "verification_scope": "document and artifact checks only",
+  "protected_required_documents_unchanged": 11,
+  "protected_supplemental_documents_unchanged": 6,
+  "source_evidence_unchanged": true,
+  "original_package_manifest_unchanged": true,
+  "original_package_manifest_at_input": {
+    "matched": 24,
+    "missing": 0,
+    "mismatched": 0
+  },
+  "original_package_manifest_current_expected_differences": [
+    "repository/CHANGELOG.md",
+    "repository/PROJECT_PROGRESS.md"
+  ],
+  "original_progress_and_changelog_backups_verified": true,
+  "intentional_document_updates": [
+    {
+      "path": "PROJECT_PROGRESS.md",
+      "before_sha256": "b48fee378229baeab0b9f4b8334f37262d2a4a5f2920594a180b61c545983988",
+      "after_sha256": "57696f9dcb3c057ff8a7146956824339a4bfa21ce0e3839004af4056d2e9a071",
+      "reason": "M0-00 audit status and deliverable links only; original input copy preserved"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "before_sha256": "0943060da30388d14097b42bfd5e1cc3eae721b1c878698874dc277264621c49",
+      "after_sha256": "d502969a70e268304b69c51eedb196c1ab2ccca7398c1719e2f81ab8a80bb152",
+      "reason": "M0-00 audit status and deliverable links only; original input copy preserved"
+    }
+  ],
+  "unexpected_input_changes": [],
+  "broken_local_links": [],
+  "task_ids": [
+    "M0-00",
+    "M0-01",
+    "M0-02",
+    "M0-03",
+    "M0-04",
+    "M0-05",
+    "M0-06",
+    "M0-07",
+    "M0-08",
+    "M0-09",
+    "M0-10",
+    "M0-11",
+    "M0-12",
+    "M0-13",
+    "M0-14",
+    "M0-15"
+  ],
+  "task_dependency_graph": {
+    "M0-00": [],
+    "M0-01": [
+      "M0-00"
+    ],
+    "M0-02": [
+      "M0-01"
+    ],
+    "M0-03": [
+      "M0-01",
+      "M0-02"
+    ],
+    "M0-04": [
+      "M0-01",
+      "M0-02"
+    ],
+    "M0-05": [
+      "M0-02",
+      "M0-04"
+    ],
+    "M0-06": [
+      "M0-02",
+      "M0-04",
+      "M0-05"
+    ],
+    "M0-07": [
+      "M0-02",
+      "M0-05"
+    ],
+    "M0-08": [
+      "M0-02",
+      "M0-04",
+      "M0-05",
+      "M0-06",
+      "M0-07"
+    ],
+    "M0-09": [
+      "M0-04",
+      "M0-05",
+      "M0-07"
+    ],
+    "M0-10": [
+      "M0-02",
+      "M0-03",
+      "M0-06",
+      "M0-08",
+      "M0-09"
+    ],
+    "M0-11": [
+      "M0-04",
+      "M0-06",
+      "M0-09"
+    ],
+    "M0-12": [
+      "M0-10",
+      "M0-11",
+      "M0-09"
+    ],
+    "M0-13": [
+      "M0-01",
+      "M0-10",
+      "M0-11",
+      "M0-09"
+    ],
+    "M0-14": [
+      "M0-08",
+      "M0-11",
+      "M0-12"
+    ],
+    "M0-15": [
+      "M0-01",
+      "M0-02",
+      "M0-03",
+      "M0-04",
+      "M0-05",
+      "M0-06",
+      "M0-07",
+      "M0-08",
+      "M0-09",
+      "M0-10",
+      "M0-11",
+      "M0-12",
+      "M0-13",
+      "M0-14"
+    ]
+  },
+  "task_dependency_graph_acyclic": true,
+  "valid_execution_order": [
+    "M0-00",
+    "M0-01",
+    "M0-02",
+    "M0-03",
+    "M0-04",
+    "M0-05",
+    "M0-06",
+    "M0-07",
+    "M0-08",
+    "M0-09",
+    "M0-10",
+    "M0-11",
+    "M0-12",
+    "M0-13",
+    "M0-14",
+    "M0-15"
+  ],
+  "business_source_files_detected": [],
+  "business_tests": "not_run",
+  "build": "not_run",
+  "database_migrations": "not_run",
+  "ui_visual_tests": "not_run",
+  "external_access": "not_performed",
+  "github_issues_or_prs_created": false,
+  "production_access": "not_performed",
+  "human_acceptance": "not_reviewed",
+  "approval_record": null,
+  "limitations": [
+    "Decision ID and letter checks do not prove semantic consistency.",
+    "File and link checks do not prove business behavior or UI rendering.",
+    "Future task acceptance criteria have not been executed."
+  ]
+}
