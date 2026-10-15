@@ -1,0 +1,21 @@
+name: Bug 报告
+description: 报告校园信息广场缺陷及复现步骤
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: 问题描述
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: 复现步骤、环境及预期/实际
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 日志、测试证据与安全影响（勿粘贴密钥/真实学生数据）
