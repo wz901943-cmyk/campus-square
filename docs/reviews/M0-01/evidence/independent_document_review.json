@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "review_type": "independent_agent_document_inspection",
+  "recorded_at_utc": "2026-10-15T16:11:35.256694+00:00",
+  "agent": "/root/m01_independent_review",
+  "scope": [
+    "126 source-layer records recomputed with raw bytes and Git blobs",
+    "100 D IDs, source UUIDs and locations",
+    "24 original inputs, 9 historical outputs, 8 M0-00 files",
+    "37 conflicts with all 17 historical risks open",
+    "Generator/checker scope and 11-group first passing validation",
+    "Approval timestamp distinctions and empty M0-01 human acceptance fields"
+  ],
+  "findings_repaired": [
+    "Historical input source layer corrected before regeneration",
+    "Word XML metadata now read from the same pinned Git bytes as its hashes",
+    "AGENTS and SYNC snapshot commit wording made consistent",
+    "22 local autocrlf checkout representations restored to pinned raw bytes; protection standard retained",
+    "External URL and historical relative source path parser fixes"
+  ],
+  "conclusion": "No further submission-blocking document defect found in reviewed files; final updated report/status/snapshot still require final revalidation.",
+  "human_acceptance": false,
+  "note": "Agent technical review is not a GitHub PR Review or user task acceptance."
+}

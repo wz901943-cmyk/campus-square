@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "task_id": "M0-01",
+  "approval_evidence": "docs/reviews/M0-01/evidence/approval_record.json",
+  "reading_scope": "Required five entry files read in order; subsequent required M0-00, requirement, PRD, task, sync and historical evidence files read by root/assigned read-only agents. Pinned requirement files hash-checked against complete prior reads.",
+  "git": {
+    "remote": "https://github.com/wz901943-cmyk/campus-square.git",
+    "isolated_clone": "D:/suyin/m0-01-baseline-trace",
+    "initial_branch": "docs/m0-01-baseline-trace",
+    "initial_head": "ddd80c01f4442d820593e961e6999f77894e0aad",
+    "start_source": "Fresh clone origin/main; target branch absent before creation",
+    "latest_main_recheck": "ddd80c01f4442d820593e961e6999f77894e0aad",
+    "existing_workspaces": "No switch, cleanup, source editing or commit performed in other workspaces."
+  },
+  "available_tools": {
+    "git": "2.55.0.windows.5",
+    "python": "3.12.3",
+    "github_connector": "Available, used to read approval comment/PR/main and later create/read PR",
+    "gh": "Not found; not required"
+  },
+  "read_only_initial_transport_failure": {
+    "command": "git ls-remote origin refs/heads/main refs/heads/sync/latest-campus-square-v1-20261015",
+    "context": "Earlier pre-authorization read-only turn, no exact separate timestamp captured",
+    "result": "Credential helper/MSYS process was denied in sandbox; no ref result used",
+    "resolution": "GitHub connector verified remote. Subsequent authorized isolated clone using existing Git credentials completed successfully."
+  },
+  "implementation_scope": [
+    "M0-01 documentation and repeatable registration scripts only"
+  ],
+  "excluded_scope": [
+    "M0-02 through M0-15 execution",
+    "M1 through M6 business development",
+    "Word or product decision edits",
+    "Historical manifest edits",
+    "CI or Monorepo initialization",
+    "Production access or deployment",
+    "Automatic PR merge or human acceptance"
+  ]
+}

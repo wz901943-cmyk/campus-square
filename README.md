@@ -2,7 +2,7 @@
 
 本项目是服务“本校”在校学生与经认证校友的独立运营微信小程序。首轮D001–D100冻结为V1.0，首版仅交付P0/P1，P2后续；不暗示学校授权，不经手交易资金。
 
-**私有GitHub仓库已经存在。** [PR #1](https://github.com/wz901943-cmyk/campus-square/pull/1)的知识库整理已合并；[PR #3](https://github.com/wz901943-cmyk/campus-square/pull/3)在 `sync/latest-campus-square-v1-20261015` 分支同步最新资料并修复管理文档，尚未合并main。M0-00审查材料已提交PR，仍待人工验收；M0-01～M0-15及M1–M6未由本轮启动，没有业务实现、业务测试或上线通过结论。
+**私有GitHub仓库已经存在。** [PR #1](https://github.com/wz901943-cmyk/campus-square/pull/1)和 [PR #3](https://github.com/wz901943-cmyk/campus-square/pull/3)已合并。用户于2026-10-15明确验收M0-00审查材料，并[单独授权M0-01](https://github.com/wz901943-cmyk/campus-square/pull/3#issuecomment-6194460372)。本轮仅交付[基线、来源与追踪登记](docs/reviews/M0-01/BASELINE_SOURCE_REGISTER.md)，其人工验收仍待进行；M0整体未通过，M0-02以后及M1–M6未启动，无业务实现、业务测试或上线通过结论。
 
 ## 新会话读取顺序
 
@@ -19,6 +19,7 @@ ChatGPT使用 [项目指令](CHATGPT_PROJECT_INSTRUCTIONS.md)和 [静态知识�
 | [docs/requirements/](docs/requirements/) | 100项决策、原始来源、范围和待核实项 |
 | [docs/design/](docs/design/) | 已确认UI方向；详细视觉规范和发布表单公共规范仍有待确认细节 |
 | [docs/reviews/M0-00/](docs/reviews/M0-00/) | 三份历史审查文件和五个证据文件，保留原文 |
+| [docs/reviews/M0-01/](docs/reviews/M0-01/) | 来源版本、需求追踪、冲突、状态规则及本轮真实验证 |
 | [docs/original_word/](docs/original_word/) | 五份未改写的V1.0 Word原件 |
 | [docs/archive/](docs/archive/) | 原资料包清单和导入路径说明；原清单不代表当前工作树 |
 | [docs/sync/PR3_MANAGEMENT_INTEGRATION.md](docs/sync/PR3_MANAGEMENT_INTEGRATION.md) | 本次整合理由、来源差异、哈希语义和检查证据 |
@@ -33,7 +34,7 @@ ChatGPT使用 [项目指令](CHATGPT_PROJECT_INSTRUCTIONS.md)和 [静态知识�
 
 [决策矩阵](docs/requirements/DECISION_MATRIX.md)与 [来源证据](docs/requirements/SOURCE_EVIDENCE.md)保留D001–D100实际选择；D028基础编辑和D029题号说明不变。学校暂写“本校”，原具体校名仅保留溯源。不在本次重新设计或批准UI。Word原件保持不变；若未来核心设计实质改变须受控审批并同步各格式，本次只修正活动管理文档。
 
-原始34份本地资料未改动，原样导入提交为 `cbf7a45b7017fed9a2fc4710f812fbd2619718be`。本次4份活动管理文档相对来源的实际变化见 [比较清单](docs/sync/evidence/pr3_source_comparison.json)。M0-00历史输出清单按历史提交验证，不要求修改后的活动进度和日志继续匹配旧哈希。
+原始34份本地资料未改动，原样导入提交为 `cbf7a45b7017fed9a2fc4710f812fbd2619718be`。PR #3的4份活动管理文档差异见[历史比较清单](docs/sync/evidence/pr3_source_comparison.json)；M0-01对当前基准重新计算的结果见[本轮来源登记](docs/reviews/M0-01/evidence/source_comparison.json)。本轮活动更新由新验证证据登记，不改旧清单或要求活动进度继续匹配旧哈希。
 
 在仓库根目录运行现有知识维护命令：
 
@@ -43,4 +44,4 @@ python scripts/check_knowledge.py
 git -c core.whitespace=blank-at-eol,space-before-tab,cr-at-eol diff --check
 ```
 
-脚本不自动提交、推送、刷新ChatGPT附件或部署。知识检查仅验证文档结构，业务测试、人工验收和上线批准分别记录。本次实际检查见 [文档验证记录](docs/sync/evidence/pr3_management_validation.json)；快照生成基准与最终提交的关系见 [SYNC_POLICY](SYNC_POLICY.md)。
+脚本不自动提交、推送、刷新ChatGPT附件或部署。知识检查仅验证文档结构，业务测试、人工验收和上线批准分别记录。本次实际检查见 [M0-01验证报告](docs/reviews/M0-01/VALIDATION_REPORT.md)；PR #3历史结果继续保留。快照生成基准与最终提交的关系见 [SYNC_POLICY](SYNC_POLICY.md)。

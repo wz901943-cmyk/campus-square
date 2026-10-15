@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0",
+  "recorded_at_utc": "2026-10-15T16:08:09.058341+00:00",
+  "scope": "This new isolated clone only",
+  "config_before": "file:C:/Program Files/Git/etc/gitconfig\ttrue",
+  "config_after": "local core.autocrlf=false",
+  "reason": "Preserve raw-byte fidelity in the task checkout. No Git object, original source, manifest value or historical source document was edited. Only an automatic checkout representation was materialized again from its exact pinned Git blob.",
+  "files": [
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug.yml",
+      "baseline_raw_sha256": "abce0fbae278b8cbdf8b11d985c25e0474313d9c6c6022f60b446861df85b0db",
+      "observed_checkout_raw_sha256": "e1b62015c02161975562da46c6c067341a105be6bc69ab2b39e01fa65351e1d0",
+      "observed_transform": "Git clone autocrlf converted LF to CRLF; Git tracked content was clean.",
+      "restored_sha256": "abce0fbae278b8cbdf8b11d985c25e0474313d9c6c6022f60b446861df85b0db"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature.yml",
+      "baseline_raw_sha256": "c6c1d1ef963b05128b3c7d7af9a0cdb237d40d33fe6d5aec4bccb232fba40eff",
+      "observed_checkout_raw_sha256": "e2d99348ef76f17cbd3828d7e79701a962d146d72e9168d96a2eee5580421c91",
+      "observed_transform": "Git clone autocrlf converted LF to CRLF; Git tracked content was clean.",
+      "restored_sha256": "c6c1d1ef963b05128b3c7d7af9a0cdb237d40d33fe6d5aec4bccb232fba40eff"
+    },
+    {
+      "path": ".github/pull_request_template.md",
+      "baseline_raw_sha256": "6a3b1db19ecc539d4c18f8ff24f19729bfb9f2212e55398f0cd83846505a5ac0",
+      "observed_checkout_raw_sha256": "33ecce56f7506372a7a7cafe38e6acdc961a60624e4492fa00c2bd581f0e945b",
+      "observed_transform": "Git clone autocrlf converted LF to CRLF; Git tracked content was clean.",
+      "restored_sha256": "6a3b1db19ecc539d4c18f8ff24f19729bfb9f2212e55398f0cd83846505a5ac0"
+    },
+    {
+      "path": ".gitignore",
+      "baseline_raw_sha256": "79d078a945c1cdfd42226e8b67f2c5e790bf50319693cdfd8e68d2ee8c4e35b8",
+      "observed_checkout_raw_sha256": "625c2e0bfead1145bf8805cd0c450fcd56835854720ec2a3bfcf795433404c87",
+      "observed_transform": "Git clone autocrlf converted LF to CRLF; Git tracked content was clean.",
+      "restored_sha256": "79d078a945c1cdfd42226e8b67f2c5e790bf50319693cdfd8e68d2ee8c4e35b8"
+    },
+    {
+      "path": "CHATGPT_PROJECT_INSTRUCTIONS.md",
+      "baseline_raw_sha256": "9e432375556b1cc36816ef723656dbd248e8dae6f2534eee424fbed448bab0e1",
+      "observed_checkout_raw_sha256": "2d5f4d5a7d58557ab3eeb75fb9cb651d793731ab4200202d1336abf8d2ad4d0a",
+      "observed_transform": "Git clone autocrlf converted LF to CRLF; Git tracked content was clean.",
+      "restored_sha256": "9e432375556b1cc36816ef723656dbd248e8dae6f2534eee424fbed448bab0e1"
+    },
+    {
+      "path": "CR_TEMPLATE.md",
+      "baseline_raw_sha256": "a84b090a9442294a6ae337054b8950a06d625491afddc1e8bd90ebab8fa45d34",
+      "observed_checkout_raw_sha256": "adea971cede2670525bee9c069dd64fedd38cccdcb6dab96eaa88a1a693745eb",
+      "observed_transform": "Git clone autocrlf converted LF to CRLF; Git tracked content was clean.",
+      "restored_sha256": "a84b090a9442294a6ae337054b8950a06d625491afddc1e8bd90ebab8fa45d34"
+    },
+    {
+      "path": "DECISION_LOG.md",
+      "baseline_raw_sha256": "80a787b9e7bcf995e605af2472436aaae5af351adb81606a6365b00c21139aa7",
+      "observed_checkout_raw_sha256": "a4dfe3ee68d82d9ff31494f3261cc3377e9f92848515aae93d8a7f267695de66",
+      "observed_transform": "Git clone autocrlf converted LF to CRLF; Git tracked content was clean.",
+      "restored_sha256": "80a787b9e7bcf995e605af2472436aaae5af351adb81606a6365b00c21139aa7"
+    },
+    {
+      "path": "INSTALL_GUIDE.md",
+      "baseline_raw_sha256": "d3fea499b999262bfeb2a3d200751688c208332adbed2a6f06ef975c5040e8a6",
+      "observed_checkout_raw_sha256": "34f9f9ef49cf3517d3e9a389782a75edec13ac50896208a0810dd140a55bf697",
+      "observed_transform": "Git clone autocrlf converted LF to CRLF; Git tracked content was clean.",
+      "restored_sha256": "d3fea499b999262bfeb2a3d200751688c208332adbed2a6f06ef975c5040e8a6"
+    },
+    {
+      "path": "PROJECT_CONTEXT.md",
+      "baseline_raw_sha256": "7dbd2e7a13ded4d69d8dd8d9699aac71f7e3a2fcf5709f1001e01fd05248feb5",
+      "observed_checkout_raw_sha256": "84d08526cf4ea8910ac788e2c9c78ef22c3bf1363ea059505db08854085d38ee",
+      "observed_transform": "Git clone autocrlf converted LF to CRLF; Git tracked content was clean.",
+      "restored_sha256": "7dbd2e7a13ded4d69d8dd8d9699aac71f7e3a2fcf5709f1001e01fd05248feb5"
+    },
+    {
+      "path": "docs/archive/README.md",
+      "baseline_raw_sha256": "471af05e28bf6b5da39b9ed1205b59c05d82f7f302e5a8acc294bf58e10a062c",
+      "observed_checkout_raw_sha256": "536d0b115b214ae9e0a8f48c3ae65623f8c8ac3764fc91e618fe99d509dc5002",
+      "observed_transform": "Git clone autocrlf converted LF to CRLF; Git tracked content was clean.",
+      "restored_sha256": "471af05e28bf6b5da39b9ed1205b59c05d82f7f302e5a8acc294bf58e10a062c"
+    },
+    {
+      "path": "docs/design/PUBLISH_FORM_COMMON_SPEC.md",
+      "baseline_raw_sha256": "bcd64ae7ff9231869d65118f5902b3758f562c1bb32ee25aaada294f5fa4af36",
+      "observed_checkout_raw_sha256": "1f5783e7c819b7d3ff9e852309a63b78bc2dd9cc4a45e95e3e46acc4ea217805",
+      "observed_transform": "Git clone autocrlf converted LF to CRLF; Git tracked content was clean.",
+      "restored_sha256": "bcd64ae7ff9231869d65118f5902b3758f562c1bb32ee25aaada294f5fa4af36"
+    },
+    {
+      "path": "docs/design/UI_DESIGN_SYSTEM.md",
+      "baseline_raw_sha256": "7639471181b0b5ef3436b91ea5f25505c0eab45dbe3bf2ea746814500d1dfb9a",
+      "observed_checkout_raw_sha256": "d48a5e45a639f730d6ed08bb00525ce86c9768902c563d3c9d77a17749191356",
+      "observed_transform": "Git clone autocrlf converted LF to CRLF; Git tracked content was clean.",
+      "restored_sha256": "7639471181b0b5ef3436b91ea5f25505c0eab45dbe3bf2ea746814500d1dfb9a"
+    },
+    {
+      "path": "docs/original_word/README.md",
+      "baseline_raw_sha256": "a2822c7352f80265afa17e29a7cafb2784ce4cdb860c569d24b61d429292af72",
+      "observed_checkout_raw_sha256": "e5de6e20c02f0fdecad7c38f510d66a640d5b3e522f1fe0bc6628860cc9a3561",
+      "observed_transform": "Git clone autocrlf converted LF to CRLF; Git tracked content was clean.",
+      "restored_sha256": "a2822c7352f80265afa17e29a7cafb2784ce4cdb860c569d24b61d429292af72"
+    },
+    {
+      "path": "docs/reviews/M0-00/REVIEW_REPORT.md",
+      "baseline_raw_sha256": "0382ba035f0e72d10be8dadc48a60d96c4df4fad49b6b70cc0870803ecdfeac5",
+      "observed_checkout_raw_sha256": "b1bda76159b806b2f767bd2ef317d6407d5a7d3b1c5fc1f5b3a6da601a74f050",
+      "observed_transform": "Git clone autocrlf converted LF to CRLF; Git tracked content was clean.",
+      "restored_sha256": "0382ba035f0e72d10be8dadc48a60d96c4df4fad49b6b70cc0870803ecdfeac5"
+    },
+    {
+      "path": "docs/reviews/M0-00/RISK_REGISTER.md",
+      "baseline_raw_sha256": "44a1c6a21232eb935dac885f8e7814ce5777a435c1ae69844f0521174a7e8155",
+      "observed_checkout_raw_sha256": "7b879317b97a7638c42fce2d0fedd2381f433d8491820510937665e538ed9626",
+      "observed_transform": "Git clone autocrlf converted LF to CRLF; Git tracked content was clean.",
+      "restored_sha256": "44a1c6a21232eb935dac885f8e7814ce5777a435c1ae69844f0521174a7e8155"
+    },
+    {
+      "path": "docs/reviews/M0-00/TASK_EXECUTION_ORDER.md",
+      "baseline_raw_sha256": "ed2311349fea1847ec51b2b610d971bc0cacdfd24771beb16bcea94cf9f340c0",
+      "observed_checkout_raw_sha256": "89eed6924f8b12bc07d6695ead61f8d7d15166c13b88f9d0f7ef610cb25e8365",
+      "observed_transform": "Git clone autocrlf converted LF to CRLF; Git tracked content was clean.",
+      "restored_sha256": "ed2311349fea1847ec51b2b610d971bc0cacdfd24771beb16bcea94cf9f340c0"
+    },
+    {
+      "path": "docs/sync/PR3_MANAGEMENT_INTEGRATION.md",
+      "baseline_raw_sha256": "6f99457577750894b4b07d83cecf4cd10b68ce5ec710b72e7d832e6a4f082377",
+      "observed_checkout_raw_sha256": "2b6e3700794b02342ca7a3b5ce9c78d7f46054e44c246a86b75ca7aa8b6e1388",
+      "observed_transform": "Git clone autocrlf converted LF to CRLF; Git tracked content was clean.",
+      "restored_sha256": "6f99457577750894b4b07d83cecf4cd10b68ce5ec710b72e7d832e6a4f082377"
+    },
+    {
+      "path": "prompts/CHATGPT_REVIEW_SESSION.md",
+      "baseline_raw_sha256": "ba8bcff7989de32f793e21ca042c6f9201d048a2ddda8d0ff4901306eaa280f4",
+      "observed_checkout_raw_sha256": "c822194308761d9e2565f95a92d60ffc3315d9492e7852d70c0f07dbafffafcd",
+      "observed_transform": "Git clone autocrlf converted LF to CRLF; Git tracked content was clean.",
+      "restored_sha256": "ba8bcff7989de32f793e21ca042c6f9201d048a2ddda8d0ff4901306eaa280f4"
+    },
+    {
+      "path": "prompts/CODEX_M0_START.md",
+      "baseline_raw_sha256": "2c6bfcdf7e9e096b02b9ea1e84006f9ac0ad6adea798187cb5a5567071e8bdf5",
+      "observed_checkout_raw_sha256": "cf3f09d6d550bbe9c4ea6090d107f7f054b2f2f3b6ae584af8c80b8fe2713b45",
+      "observed_transform": "Git clone autocrlf converted LF to CRLF; Git tracked content was clean.",
+      "restored_sha256": "2c6bfcdf7e9e096b02b9ea1e84006f9ac0ad6adea798187cb5a5567071e8bdf5"
+    },
+    {
+      "path": "prompts/CODEX_NEW_SESSION.md",
+      "baseline_raw_sha256": "12b2e357ce6d4d3037d04cba3fffd939a644c99ea471d71bef6d6024c0f51ec2",
+      "observed_checkout_raw_sha256": "b988f214009775590e90017d23a24076bc3e89a5f51c59abf2ca1fd286d4a383",
+      "observed_transform": "Git clone autocrlf converted LF to CRLF; Git tracked content was clean.",
+      "restored_sha256": "12b2e357ce6d4d3037d04cba3fffd939a644c99ea471d71bef6d6024c0f51ec2"
+    },
+    {
+      "path": "scripts/build_chatgpt_pack.py",
+      "baseline_raw_sha256": "4cb5cf8377f011aa9377a4e1d6432cd96a4397a053da69aff59ee66b2a014f5e",
+      "observed_checkout_raw_sha256": "c2ba304151de7461376a72749a4866da9214e36df5cba5e3dae0c7559f12bc76",
+      "observed_transform": "Git clone autocrlf converted LF to CRLF; Git tracked content was clean.",
+      "restored_sha256": "4cb5cf8377f011aa9377a4e1d6432cd96a4397a053da69aff59ee66b2a014f5e"
+    },
+    {
+      "path": "scripts/check_knowledge.py",
+      "baseline_raw_sha256": "78c14eae63633bb742954a8b0b66844e9eb2ea04508c39b0a761706363aa92d5",
+      "observed_checkout_raw_sha256": "a084baa06d3ac81603ef0892a8f52ddba64719a0c59f023255bc9d738a676f0f",
+      "observed_transform": "Git clone autocrlf converted LF to CRLF; Git tracked content was clean.",
+      "restored_sha256": "78c14eae63633bb742954a8b0b66844e9eb2ea04508c39b0a761706363aa92d5"
+    }
+  ],
+  "all_protected_working_bytes_match_pinned_git": true
+}

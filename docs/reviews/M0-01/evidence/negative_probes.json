@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "probes": [
+    {
+      "probe": "Reject modified original bytes in an isolated copy",
+      "started_at_utc": "2026-10-15T16:04:20.460968+00:00",
+      "finished_at_utc": "2026-10-15T16:04:22.066261+00:00",
+      "command": [
+        "D:\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/build_m0_01_register.py",
+        "--source-root",
+        "C:\\Users\\19857\\AppData\\Local\\Packages\\sandbox.{60c8a638-eadd-46ce-9c3f-e2bd257cd5ed}\\AC\\Temp\\m01-source-guard-7n9gwv61\\source"
+      ],
+      "cwd": "D:\\suyin\\m0-01-baseline-trace",
+      "expected": "Nonzero exit before writing registry outputs; real source tree and existing evidence unchanged.",
+      "actual_exit_code": 1,
+      "stdout": "",
+      "stderr": "Unexpected source/import bytes: repository/README.md; original or historical import must not be repaired silently.\n",
+      "guard_rejected_tampering": true,
+      "actual_sources_and_outputs_unchanged": true,
+      "status": "passed",
+      "fixture": "Temporary copy only; real originals and repo inputs were not edited."
+    }
+  ]
+}

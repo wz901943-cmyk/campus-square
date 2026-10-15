@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "task_id": "M0-01",
+  "title": "基线、来源与追踪登记",
+  "decision_ids": [
+    "D071",
+    "D092",
+    "D098",
+    "D100"
+  ],
+  "milestone": "M0",
+  "priority": "engineering_assurance; does not change product P0/P1/P2",
+  "branch": "docs/m0-01-baseline-trace",
+  "baseline_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+  "source_import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+  "issue_url": null,
+  "pr_url": null,
+  "owner": null,
+  "executor": "Codex",
+  "documentation_status": "completed",
+  "implementation_status": "not_applicable",
+  "implementation_status_reason": "Documentation task; maintenance tooling is delivered separately, no business implementation.",
+  "registration_tooling_status": "completed",
+  "validation_status": "passed",
+  "human_acceptance_status": "not_reviewed",
+  "human_reviewer": null,
+  "human_accepted_at": null,
+  "human_acceptance_evidence": null,
+  "approval_status": "approved",
+  "approval_scope": "M0-01 execution only; M0-00 material acceptance recorded separately",
+  "approval_evidence": "docs/reviews/M0-01/evidence/approval_record.json",
+  "deployment_status": "not_run",
+  "deployment_reason": "Outside documentation task scope; no environment access/deployment authorized.",
+  "blocker_status": "none",
+  "blockers": [],
+  "pr_review_status": "not_reviewed",
+  "delivery_commit": null,
+  "delivery_commit_note": "Do not fabricate a self-referential final SHA. Read final HEAD from Git and the real PR.",
+  "evidence": [
+    "docs/reviews/M0-01/evidence/baseline_sources.json",
+    "docs/reviews/M0-01/evidence/requirement_traceability.json",
+    "docs/reviews/M0-01/evidence/conflicts.json",
+    "docs/reviews/M0-01/evidence/command_runs.json",
+    "docs/reviews/M0-01/evidence/validation_results.json"
+  ],
+  "remaining_risks": "Historical R01-R17 remain open. Task mapping/scope/UI/privacy/permission/external-service gaps are registered for authorized follow-up; not silently approved.",
+  "next_action": "Create and read back the independent PR, then stop for user review and M0-01 acceptance. Do not merge or start M0-02.",
+  "record_id": "M0-01-DELIVERY",
+  "requirement_ids": [
+    "D071",
+    "D092",
+    "D098",
+    "D100"
+  ],
+  "stage": "M0",
+  "scope": "V1.0 source/version registry, decision traceability rules, historical conflicts and independent engineering statuses; documentation only.",
+  "repository_url": "https://github.com/wz901943-cmyk/campus-square",
+  "checked_out_head": "ddd80c01f4442d820593e961e6999f77894e0aad",
+  "change_commit": null,
+  "working_tree_has_uncommitted_changes": true,
+  "recorded_by": {
+    "role": "Codex",
+    "source": "This authorized M0-01 chat and actual Git/GitHub readbacks"
+  },
+  "recorded_at": "2026-10-15T16:11:35.252690+00:00",
+  "reviewer": null,
+  "accepted_by": null,
+  "accepted_at": null,
+  "acceptance_evidence": null,
+  "validation_scope": "Document/source/hash/traceability/link/snapshot/credential-pattern checks only.",
+  "validation_results": [
+    {
+      "path": "docs/reviews/M0-01/evidence/validation_results.json",
+      "scope": "11 applicable document/provenance check groups",
+      "result": "passed"
+    },
+    {
+      "path": "docs/reviews/M0-01/evidence/negative_probes.json",
+      "scope": "Isolated source tampering guard",
+      "result": "passed"
+    },
+    {
+      "path": "docs/reviews/M0-01/evidence/validation_attempt_01.json",
+      "scope": "Retained first failed unified validation; repaired and rechecked",
+      "result": "failed_then_revalidated"
+    }
+  ],
+  "not_run_reasons": {
+    "business_tests": "No business implementation in this documentation task",
+    "build": "No business build changes",
+    "database_migrations": "Outside authorized task",
+    "ui_preview": "No UI generation or implementation",
+    "wechat_integration": "No platform integration changes",
+    "production_deployment": "Not authorized or performed"
+  },
+  "not_applicable_reasons": {
+    "implementation": "No business functionality in M0-01",
+    "business_quality_layers": "No corresponding business implementation or environment change"
+  },
+  "approval_target": "start_m0_01",
+  "approved_by": "User; GitHub approval record authored by wz901943-cmyk",
+  "approval_date": "2026-10-15",
+  "approval_recorded_at": "2026-10-15T14:26:51Z",
+  "excluded_scope": [
+    "M0-01 human acceptance",
+    "M0 overall acceptance",
+    "M0-02+ execution",
+    "Candidate product changes",
+    "Production access or deployment",
+    "Automatic PR merge"
+  ],
+  "risk_ids": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17"
+  ],
+  "blocked_scope": [],
+  "next_steps": [
+    "Run final applicable checks",
+    "Submit independent PR and provide verified URL/head",
+    "Stop for user review and acceptance; do not merge or start M0-02"
+  ]
+}

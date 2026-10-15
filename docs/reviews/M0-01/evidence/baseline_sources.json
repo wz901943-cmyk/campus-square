@@ -1,0 +1,2416 @@
+{
+  "schema_version": "1.0",
+  "baseline_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+  "hash_algorithm": "SHA-256 of raw file bytes (no decoding or newline normalization)",
+  "git_blob_algorithm": "Git blob SHA-1 including blob header; local original has null Git fields",
+  "summary": {
+    "actual_source_file_count": 34,
+    "historical_comparison_count": 34,
+    "originals_matching_historical_hash": 34,
+    "exact_first_imports": 34,
+    "baseline_equal_source": 30,
+    "baseline_different_source": [
+      "AGENTS.md",
+      "CHANGELOG.md",
+      "PROJECT_PROGRESS.md",
+      "README.md"
+    ],
+    "pinned_main_tracked_files": 58
+  },
+  "sources": [
+    {
+      "source_id": "SRC-001-O",
+      "path": "manifest_sha256.txt",
+      "source_path": "D:\\suyin\\campus_square_v1\\manifest_sha256.txt",
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "830977bcc25b6d78c851cd1eb7cda0249fed9d0f0e0e821a093acf4494bbc2ea",
+      "baseline_status": "preserved_original",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-001-I",
+      "path": "docs/archive/latest_local_source_manifest_sha256.txt",
+      "source_path": "D:\\suyin\\campus_square_v1\\manifest_sha256.txt",
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "78d0cb254a5a9b77b94208b7797af1673e2e6c36",
+      "sha256": "830977bcc25b6d78c851cd1eb7cda0249fed9d0f0e0e821a093acf4494bbc2ea",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-002-O",
+      "path": "repository/AGENTS.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\AGENTS.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "30b804831a68650768ffc490f59e91bdc52de821e03f543acfaa3aafac042629",
+      "baseline_status": "preserved_original",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "active_management_divergence_registered",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-002-I",
+      "path": "AGENTS.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\AGENTS.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "f3dbeef833ac406f31e87ddd3d7881e11ae85cb4",
+      "sha256": "30b804831a68650768ffc490f59e91bdc52de821e03f543acfaa3aafac042629",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "active_management_divergence_registered",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-003-O",
+      "path": "repository/CHANGELOG.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\CHANGELOG.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "d502969a70e268304b69c51eedb196c1ab2ccca7398c1719e2f81ab8a80bb152",
+      "baseline_status": "preserved_original",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "active_management_divergence_registered",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-003-I",
+      "path": "CHANGELOG.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\CHANGELOG.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "d456dce14e7e550201c414b25790d470f8199fd7",
+      "sha256": "d502969a70e268304b69c51eedb196c1ab2ccca7398c1719e2f81ab8a80bb152",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "active_management_divergence_registered",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-004-O",
+      "path": "repository/PROJECT_PROGRESS.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\PROJECT_PROGRESS.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "57696f9dcb3c057ff8a7146956824339a4bfa21ce0e3839004af4056d2e9a071",
+      "baseline_status": "preserved_original",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "active_management_divergence_registered",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-004-I",
+      "path": "PROJECT_PROGRESS.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\PROJECT_PROGRESS.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "6e92625fec3cbc623c76d5e9d996185ff56adb6e",
+      "sha256": "57696f9dcb3c057ff8a7146956824339a4bfa21ce0e3839004af4056d2e9a071",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "active_management_divergence_registered",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-005-O",
+      "path": "repository/README.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\README.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "810f903aa2f75cedeee2c65070a3161f7a7810b4c0cc86d566106bfe7a827c0a",
+      "baseline_status": "preserved_original",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "active_management_divergence_registered",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-005-I",
+      "path": "README.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\README.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "63f94fe8c24539dbcdcaf4b73c5989d1f1332c18",
+      "sha256": "810f903aa2f75cedeee2c65070a3161f7a7810b4c0cc86d566106bfe7a827c0a",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "active_management_divergence_registered",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-006-O",
+      "path": "repository/docs/CODEX_DEVELOPMENT_PLAN.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\CODEX_DEVELOPMENT_PLAN.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "5c45cf9986fe2e97d0f9bf2d534961d76b3631e69fa1f311762a13d00bed30a4",
+      "baseline_status": "preserved_original",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-006-I",
+      "path": "docs/CODEX_DEVELOPMENT_PLAN.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\CODEX_DEVELOPMENT_PLAN.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "385813f664d2f0f2fe05c29dc95ac8edfbea0402",
+      "sha256": "5c45cf9986fe2e97d0f9bf2d534961d76b3631e69fa1f311762a13d00bed30a4",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-007-O",
+      "path": "repository/docs/DATABASE_DESIGN.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\DATABASE_DESIGN.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "0e509b9c9b9815ac7c7fa8ec0099002729500f44a7b53ef3b17afc2f3679b972",
+      "baseline_status": "preserved_original",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-007-I",
+      "path": "docs/DATABASE_DESIGN.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\DATABASE_DESIGN.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "93c35833e3a272c25df84b9ebc4ce942d8eaf439",
+      "sha256": "0e509b9c9b9815ac7c7fa8ec0099002729500f44a7b53ef3b17afc2f3679b972",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-008-O",
+      "path": "repository/docs/ENGINEERING_STANDARDS.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\ENGINEERING_STANDARDS.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "0c75aea40d4b74e7dd5e2b0376c0d743587dfdb65f6a19ffa5beb8697a7b2c15",
+      "baseline_status": "preserved_original",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-008-I",
+      "path": "docs/ENGINEERING_STANDARDS.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\ENGINEERING_STANDARDS.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "3a81aa57d7f7e6766cd7d1e5b5f21a0e47e8c0a7",
+      "sha256": "0c75aea40d4b74e7dd5e2b0376c0d743587dfdb65f6a19ffa5beb8697a7b2c15",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-009-O",
+      "path": "repository/docs/PRD.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\PRD.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "6072594bacb369b72117beb6f71d55649e90c5c17937fc62e5a722052df2ebef",
+      "baseline_status": "preserved_original",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-009-I",
+      "path": "docs/PRD.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\PRD.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "231d7074d0915049e08773eb96fec3afc9143821",
+      "sha256": "6072594bacb369b72117beb6f71d55649e90c5c17937fc62e5a722052df2ebef",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-010-O",
+      "path": "repository/docs/TECHNICAL_ARCHITECTURE.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\TECHNICAL_ARCHITECTURE.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "18ab47e20ea60a1b997a522d604385d0a5b810ae01ab9f690f2474f30ef039cd",
+      "baseline_status": "preserved_original",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-010-I",
+      "path": "docs/TECHNICAL_ARCHITECTURE.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\TECHNICAL_ARCHITECTURE.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "e11a4e18969cb0becaf23923b0ae1fe217246267",
+      "sha256": "18ab47e20ea60a1b997a522d604385d0a5b810ae01ab9f690f2474f30ef039cd",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-011-O",
+      "path": "repository/docs/decisions/CHANGE_CONTROL.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\decisions\\CHANGE_CONTROL.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "991b05a45b23ee2b8d645610395c726f117257759098ac83c46f6d5a1ca797ed",
+      "baseline_status": "preserved_original",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-011-I",
+      "path": "docs/decisions/CHANGE_CONTROL.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\decisions\\CHANGE_CONTROL.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "8e0c0aba0cc033afc37c927689b551aacdb01525",
+      "sha256": "991b05a45b23ee2b8d645610395c726f117257759098ac83c46f6d5a1ca797ed",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-012-O",
+      "path": "repository/docs/deployment/RELEASE_CHECKLIST.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\deployment\\RELEASE_CHECKLIST.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "c3b5bf1f65f341bfd61f5c27fd070a6869ca81382c8601285aedbfcfeafae54d",
+      "baseline_status": "preserved_original",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-012-I",
+      "path": "docs/deployment/RELEASE_CHECKLIST.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\deployment\\RELEASE_CHECKLIST.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "0b4ca385762c660d1132ff5e4f30992ba822b459",
+      "sha256": "c3b5bf1f65f341bfd61f5c27fd070a6869ca81382c8601285aedbfcfeafae54d",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-013-O",
+      "path": "repository/docs/design/UI_AND_INTERACTION.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\design\\UI_AND_INTERACTION.md",
+      "source_type": "design_document",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "b2a86f02754a9bf9810145fe3d8794c850bf05444ef3e0a5651c1a33cce84384",
+      "baseline_status": "preserved_original",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-013-I",
+      "path": "docs/design/UI_AND_INTERACTION.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\design\\UI_AND_INTERACTION.md",
+      "source_type": "design_document",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "741b7973df31311b808dc453fd59fb0366ef16cd",
+      "sha256": "b2a86f02754a9bf9810145fe3d8794c850bf05444ef3e0a5651c1a33cce84384",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-014-O",
+      "path": "repository/docs/design/UI_DESIGN_SYSTEM.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\design\\UI_DESIGN_SYSTEM.md",
+      "source_type": "design_document",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "7639471181b0b5ef3436b91ea5f25505c0eab45dbe3bf2ea746814500d1dfb9a",
+      "baseline_status": "preserved_original",
+      "approval_status": "visual_direction_confirmed; detailed_spec_draft_not_final_approved",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-014-I",
+      "path": "docs/design/UI_DESIGN_SYSTEM.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\design\\UI_DESIGN_SYSTEM.md",
+      "source_type": "design_document",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "6a2006c40f5a71e1354571a24098f2bacc12b290",
+      "sha256": "7639471181b0b5ef3436b91ea5f25505c0eab45dbe3bf2ea746814500d1dfb9a",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "visual_direction_confirmed; detailed_spec_draft_not_final_approved",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-015-O",
+      "path": "repository/docs/requirements/DECISION_MATRIX.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\requirements\\DECISION_MATRIX.md",
+      "source_type": "decision_register",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "baseline_status": "preserved_original",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-015-I",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\requirements\\DECISION_MATRIX.md",
+      "source_type": "decision_register",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "f1522956d1281733d96f37ce745e7112f7df9521",
+      "sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-016-O",
+      "path": "repository/docs/requirements/OPEN_ITEMS.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\requirements\\OPEN_ITEMS.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "08d96e8ecb8b4d1efe2cd4b0019365badaf42d498fd8b7755a6ad1ea75b3fc67",
+      "baseline_status": "preserved_original",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-016-I",
+      "path": "docs/requirements/OPEN_ITEMS.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\requirements\\OPEN_ITEMS.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "cfed049065e5ff407e4886bb5d3739f765702b11",
+      "sha256": "08d96e8ecb8b4d1efe2cd4b0019365badaf42d498fd8b7755a6ad1ea75b3fc67",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-017-O",
+      "path": "repository/docs/requirements/PRIORITY_SCOPE.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\requirements\\PRIORITY_SCOPE.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "bd6976d517fc816dea22bcf03290654c70bbd56221e3da1b79c0ed204c6c7b74",
+      "baseline_status": "preserved_original",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-017-I",
+      "path": "docs/requirements/PRIORITY_SCOPE.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\requirements\\PRIORITY_SCOPE.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "15dc2b796db70828f2f224508d871b9138c8cb3b",
+      "sha256": "bd6976d517fc816dea22bcf03290654c70bbd56221e3da1b79c0ed204c6c7b74",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-018-O",
+      "path": "repository/docs/requirements/SOURCE_EVIDENCE.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\requirements\\SOURCE_EVIDENCE.md",
+      "source_type": "original_message_evidence",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "5f101fd58ad75f4777a8dc78f21c540b4d311287594fd3d0e97621e9eb422d48",
+      "baseline_status": "preserved_original",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-018-I",
+      "path": "docs/requirements/SOURCE_EVIDENCE.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\requirements\\SOURCE_EVIDENCE.md",
+      "source_type": "original_message_evidence",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "481b190ff56694b3802d424c569f1a89c43ef4f2",
+      "sha256": "5f101fd58ad75f4777a8dc78f21c540b4d311287594fd3d0e97621e9eb422d48",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-019-O",
+      "path": "repository/docs/reviews/M0-00/REVIEW_REPORT.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\REVIEW_REPORT.md",
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "0382ba035f0e72d10be8dadc48a60d96c4df4fad49b6b70cc0870803ecdfeac5",
+      "baseline_status": "preserved_original",
+      "approval_status": "historical_content_preserved; later_material_acceptance_in_approval_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-019-I",
+      "path": "docs/reviews/M0-00/REVIEW_REPORT.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\REVIEW_REPORT.md",
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "bd023fdd05812dfbe7a2fc2a98d92a9b66fdcbf0",
+      "sha256": "0382ba035f0e72d10be8dadc48a60d96c4df4fad49b6b70cc0870803ecdfeac5",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "historical_content_preserved; later_material_acceptance_in_approval_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-020-O",
+      "path": "repository/docs/reviews/M0-00/RISK_REGISTER.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\RISK_REGISTER.md",
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "44a1c6a21232eb935dac885f8e7814ce5777a435c1ae69844f0521174a7e8155",
+      "baseline_status": "preserved_original",
+      "approval_status": "historical_content_preserved; later_material_acceptance_in_approval_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-020-I",
+      "path": "docs/reviews/M0-00/RISK_REGISTER.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\RISK_REGISTER.md",
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "847b507b4b5ee60fbf311ec8372199f990de778f",
+      "sha256": "44a1c6a21232eb935dac885f8e7814ce5777a435c1ae69844f0521174a7e8155",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "historical_content_preserved; later_material_acceptance_in_approval_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-021-O",
+      "path": "repository/docs/reviews/M0-00/TASK_EXECUTION_ORDER.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\TASK_EXECUTION_ORDER.md",
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "ed2311349fea1847ec51b2b610d971bc0cacdfd24771beb16bcea94cf9f340c0",
+      "baseline_status": "preserved_original",
+      "approval_status": "historical_content_preserved; later_material_acceptance_in_approval_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-021-I",
+      "path": "docs/reviews/M0-00/TASK_EXECUTION_ORDER.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\TASK_EXECUTION_ORDER.md",
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "03ee9915d3b0290b1f82f525a1f8ab6e6b4487c8",
+      "sha256": "ed2311349fea1847ec51b2b610d971bc0cacdfd24771beb16bcea94cf9f340c0",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "historical_content_preserved; later_material_acceptance_in_approval_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-022-O",
+      "path": "repository/docs/reviews/M0-00/evidence/input_CHANGELOG.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\evidence\\input_CHANGELOG.md",
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "0943060da30388d14097b42bfd5e1cc3eae721b1c878698874dc277264621c49",
+      "baseline_status": "preserved_original",
+      "approval_status": "historical_content_preserved; later_material_acceptance_in_approval_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-022-I",
+      "path": "docs/reviews/M0-00/evidence/input_CHANGELOG.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\evidence\\input_CHANGELOG.md",
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "b97bf5f259acbf108f684ceafcc2f60236fc9c9e",
+      "sha256": "0943060da30388d14097b42bfd5e1cc3eae721b1c878698874dc277264621c49",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "historical_content_preserved; later_material_acceptance_in_approval_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-023-O",
+      "path": "repository/docs/reviews/M0-00/evidence/input_PROJECT_PROGRESS.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\evidence\\input_PROJECT_PROGRESS.md",
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "b48fee378229baeab0b9f4b8334f37262d2a4a5f2920594a180b61c545983988",
+      "baseline_status": "preserved_original",
+      "approval_status": "historical_content_preserved; later_material_acceptance_in_approval_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-023-I",
+      "path": "docs/reviews/M0-00/evidence/input_PROJECT_PROGRESS.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\evidence\\input_PROJECT_PROGRESS.md",
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "e8d807847f088898063d554b0676220b2767da7b",
+      "sha256": "b48fee378229baeab0b9f4b8334f37262d2a4a5f2920594a180b61c545983988",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "historical_content_preserved; later_material_acceptance_in_approval_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-024-O",
+      "path": "repository/docs/reviews/M0-00/evidence/input_snapshot.json",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\evidence\\input_snapshot.json",
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "ee66f5c13d805761491739712f43f5512cfccb3a0466b8b224d8dad1a45b1b37",
+      "baseline_status": "preserved_original",
+      "approval_status": "historical_content_preserved; later_material_acceptance_in_approval_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-024-I",
+      "path": "docs/reviews/M0-00/evidence/input_snapshot.json",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\evidence\\input_snapshot.json",
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "df66dff3c11462fd91400dcf811013b0f54fc29f",
+      "sha256": "ee66f5c13d805761491739712f43f5512cfccb3a0466b8b224d8dad1a45b1b37",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "historical_content_preserved; later_material_acceptance_in_approval_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-025-O",
+      "path": "repository/docs/reviews/M0-00/evidence/output_manifest_sha256.txt",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\evidence\\output_manifest_sha256.txt",
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "fd65ac33ef4e3b0ad9b6a9eb950ed8fe9813ca0f0e11e87d84065769aaf3074c",
+      "baseline_status": "preserved_original",
+      "approval_status": "historical_content_preserved; later_material_acceptance_in_approval_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-025-I",
+      "path": "docs/reviews/M0-00/evidence/output_manifest_sha256.txt",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\evidence\\output_manifest_sha256.txt",
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "6ae4db6c97d1a663544fce316aa68071a4d309cb",
+      "sha256": "fd65ac33ef4e3b0ad9b6a9eb950ed8fe9813ca0f0e11e87d84065769aaf3074c",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "historical_content_preserved; later_material_acceptance_in_approval_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-026-O",
+      "path": "repository/docs/reviews/M0-00/evidence/verification_results.json",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\evidence\\verification_results.json",
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "0b775d6e776ab14f3851c207005332797d5d0281bdfd00c47beca6abf15c3d8d",
+      "baseline_status": "preserved_original",
+      "approval_status": "historical_content_preserved; later_material_acceptance_in_approval_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-026-I",
+      "path": "docs/reviews/M0-00/evidence/verification_results.json",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\evidence\\verification_results.json",
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "ebecd1a5e601924f6ea0b33da29723c54a0e0c45",
+      "sha256": "0b775d6e776ab14f3851c207005332797d5d0281bdfd00c47beca6abf15c3d8d",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "historical_content_preserved; later_material_acceptance_in_approval_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-027-O",
+      "path": "repository/docs/tasks/TASK_BACKLOG.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\tasks\\TASK_BACKLOG.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "94e5d059e345732cf260269471903f269fb0430acc89d8403cf3c68583f28dc1",
+      "baseline_status": "preserved_original",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-027-I",
+      "path": "docs/tasks/TASK_BACKLOG.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\tasks\\TASK_BACKLOG.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "9c6b83bc506d9a467a1e3c8f0ae4978855d62bce",
+      "sha256": "94e5d059e345732cf260269471903f269fb0430acc89d8403cf3c68583f28dc1",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-028-O",
+      "path": "repository/docs/tasks/TASK_TEMPLATE.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\tasks\\TASK_TEMPLATE.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "1e93f0278e490414118874711fd4178e578a566ba3f9a687ccf5db76200ade87",
+      "baseline_status": "preserved_original",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-028-I",
+      "path": "docs/tasks/TASK_TEMPLATE.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\tasks\\TASK_TEMPLATE.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "93413016b8b430ce02eb2f348e4e0b625bd836c9",
+      "sha256": "1e93f0278e490414118874711fd4178e578a566ba3f9a687ccf5db76200ade87",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-029-O",
+      "path": "repository/docs/testing/TEST_PLAN.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\testing\\TEST_PLAN.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "ec770f329671881a660fda55f50d3b19f0337707a4eb05832a3f1f0b046d59be",
+      "baseline_status": "preserved_original",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-029-I",
+      "path": "docs/testing/TEST_PLAN.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\testing\\TEST_PLAN.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "b451c6b5308813f650322d3a9e7b189299103e38",
+      "sha256": "ec770f329671881a660fda55f50d3b19f0337707a4eb05832a3f1f0b046d59be",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-030-O",
+      "path": "word/01_正式PRD_V1.0.docx",
+      "source_path": "D:\\suyin\\campus_square_v1\\word\\01_正式PRD_V1.0.docx",
+      "source_type": "word_archive",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "e52760d1332be4aeaabfa0ee2590150b4b83e51c7817eb00c4435cfa1c19e642",
+      "baseline_status": "preserved_original",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-030-I",
+      "path": "docs/original_word/01_正式PRD_V1.0.docx",
+      "source_path": "D:\\suyin\\campus_square_v1\\word\\01_正式PRD_V1.0.docx",
+      "source_type": "word_archive",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "03c30f7ea00aef52fe62b6c1e42a4bda190d51d4",
+      "sha256": "e52760d1332be4aeaabfa0ee2590150b4b83e51c7817eb00c4435cfa1c19e642",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-031-O",
+      "path": "word/02_技术架构_V1.0.docx",
+      "source_path": "D:\\suyin\\campus_square_v1\\word\\02_技术架构_V1.0.docx",
+      "source_type": "word_archive",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "46c7570d68501e318f308d6256288e75e4bfc967a2b21bf51a4ba1172994e624",
+      "baseline_status": "preserved_original",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-031-I",
+      "path": "docs/original_word/02_技术架构_V1.0.docx",
+      "source_path": "D:\\suyin\\campus_square_v1\\word\\02_技术架构_V1.0.docx",
+      "source_type": "word_archive",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "40730c5883417abe6581330ff520f09db82f3ba2",
+      "sha256": "46c7570d68501e318f308d6256288e75e4bfc967a2b21bf51a4ba1172994e624",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-032-O",
+      "path": "word/03_数据库设计_V1.0.docx",
+      "source_path": "D:\\suyin\\campus_square_v1\\word\\03_数据库设计_V1.0.docx",
+      "source_type": "word_archive",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "54dde19ee4c24a8222c06a265e5b3406b588fcec18517188c99a24110a801bbc",
+      "baseline_status": "preserved_original",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-032-I",
+      "path": "docs/original_word/03_数据库设计_V1.0.docx",
+      "source_path": "D:\\suyin\\campus_square_v1\\word\\03_数据库设计_V1.0.docx",
+      "source_type": "word_archive",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "413b5774b80a8900e77954ebb3fbe8be08c81f2d",
+      "sha256": "54dde19ee4c24a8222c06a265e5b3406b588fcec18517188c99a24110a801bbc",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-033-O",
+      "path": "word/04_工程规范_V1.0.docx",
+      "source_path": "D:\\suyin\\campus_square_v1\\word\\04_工程规范_V1.0.docx",
+      "source_type": "word_archive",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "6fd7aedc9118b32186d53adccb3deaaca72c53e5b641f849c55015040364ed2e",
+      "baseline_status": "preserved_original",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-033-I",
+      "path": "docs/original_word/04_工程规范_V1.0.docx",
+      "source_path": "D:\\suyin\\campus_square_v1\\word\\04_工程规范_V1.0.docx",
+      "source_type": "word_archive",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "504759ec21d03959af22592c5729442c69641c80",
+      "sha256": "6fd7aedc9118b32186d53adccb3deaaca72c53e5b641f849c55015040364ed2e",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-034-O",
+      "path": "word/05_Codex分阶段开发方案_V1.0.docx",
+      "source_path": "D:\\suyin\\campus_square_v1\\word\\05_Codex分阶段开发方案_V1.0.docx",
+      "source_type": "word_archive",
+      "layer": "original",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": null,
+      "git_blob": null,
+      "sha256": "2430257f099dbc3930ddc23c2ea23de2ad1df8085547056b82515ffe9737b086",
+      "baseline_status": "preserved_original",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-034-I",
+      "path": "docs/original_word/05_Codex分阶段开发方案_V1.0.docx",
+      "source_path": "D:\\suyin\\campus_square_v1\\word\\05_Codex分阶段开发方案_V1.0.docx",
+      "source_type": "word_archive",
+      "layer": "first_git_import",
+      "version": "V1.0 source package / M0-00 review dated 2026-10-15 where applicable",
+      "git_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+      "git_blob": "07f0664566d46282adedef2d21cac25019d50d39",
+      "sha256": "2430257f099dbc3930ddc23c2ea23de2ad1df8085547056b82515ffe9737b086",
+      "baseline_status": "first_import_preserved",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "no_byte_divergence_at_baseline",
+      "evidence": [
+        "docs/sync/evidence/pr3_source_comparison.json",
+        "docs/reviews/M0-01/evidence/approval_record.json"
+      ],
+      "notes": "Raw file byte SHA-256. A local original has no Git blob; import and main are separate records."
+    },
+    {
+      "source_id": "SRC-MAIN-001",
+      "path": ".github/ISSUE_TEMPLATE/bug.yml",
+      "source_path": null,
+      "source_type": "engineering_template",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "1f704dfa692ae230ad5ee419baab124d0252f02a",
+      "sha256": "abce0fbae278b8cbdf8b11d985c25e0474313d9c6c6022f60b446861df85b0db",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-002",
+      "path": ".github/ISSUE_TEMPLATE/feature.yml",
+      "source_path": null,
+      "source_type": "engineering_template",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "f071f7daf119aa7299a6ffbf7c255285d679e0c7",
+      "sha256": "c6c1d1ef963b05128b3c7d7af9a0cdb237d40d33fe6d5aec4bccb232fba40eff",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-003",
+      "path": ".github/pull_request_template.md",
+      "source_path": null,
+      "source_type": "engineering_template",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "29183477550494418c2c06c14bab1172ae756788",
+      "sha256": "6a3b1db19ecc539d4c18f8ff24f19729bfb9f2212e55398f0cd83846505a5ac0",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-004",
+      "path": ".gitignore",
+      "source_path": null,
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "c7a750e5b8a46abba8da64188a76063edf391b91",
+      "sha256": "79d078a945c1cdfd42226e8b67f2c5e790bf50319693cdfd8e68d2ee8c4e35b8",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-005",
+      "path": "AGENTS.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\AGENTS.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "53c984a93bdd74509a7322fc2e7bb049b892d5ff",
+      "sha256": "1b324d0a798329583f628854d11e69a6adeeeb2734aa04da4d56358cff99a673",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "known_source_divergence",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-006",
+      "path": "CHANGELOG.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\CHANGELOG.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "d3f5e0750f72466a5905a2369ffaf8f695b88778",
+      "sha256": "d1a09c04a8fc1934e63a0cd19b003791452523e23d04968ef6b31e6a38473159",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "known_source_divergence",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-007",
+      "path": "CHATGPT_KNOWLEDGE_PACK.md",
+      "source_path": null,
+      "source_type": "generated_knowledge_snapshot",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "8e7e578ffee5e4db2340232bd36b87f2bf3df51f",
+      "sha256": "c223f39be479c6c00c8d801062d9353607ff4866a0a10f676c32d2523bd76880",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Snapshot is derived; raw messages are embedded historical evidence, not a claim that remote HTML remains accessible."
+    },
+    {
+      "source_id": "SRC-MAIN-008",
+      "path": "CHATGPT_PROJECT_INSTRUCTIONS.md",
+      "source_path": null,
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "478286174ebe5162aecaca372ec0850a47ee9d2d",
+      "sha256": "9e432375556b1cc36816ef723656dbd248e8dae6f2534eee424fbed448bab0e1",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-009",
+      "path": "CR_TEMPLATE.md",
+      "source_path": null,
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "d7a6b83b21e60a85392485e9315399c8f0056586",
+      "sha256": "a84b090a9442294a6ae337054b8950a06d625491afddc1e8bd90ebab8fa45d34",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-010",
+      "path": "DECISION_LOG.md",
+      "source_path": null,
+      "source_type": "decision_register",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "26e70973377219d026060ce4dfa013e2e1f6865e",
+      "sha256": "80a787b9e7bcf995e605af2472436aaae5af351adb81606a6365b00c21139aa7",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-011",
+      "path": "HANDOFF.md",
+      "source_path": null,
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "b47339c6f8ba74f907bb91658098ac2d4ab3d7a5",
+      "sha256": "979743f2138beac719b508e6b4a96a8fca01ce1d675c10751d23a6661e63539d",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-012",
+      "path": "INSTALL_GUIDE.md",
+      "source_path": null,
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "c532a49e4f53f650d469ecd10a9ccf33fbfc04fd",
+      "sha256": "d3fea499b999262bfeb2a3d200751688c208332adbed2a6f06ef975c5040e8a6",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-013",
+      "path": "PROJECT_CONTEXT.md",
+      "source_path": null,
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "31a088cda98e2dc6daeba432e25fc4208a1c668a",
+      "sha256": "7dbd2e7a13ded4d69d8dd8d9699aac71f7e3a2fcf5709f1001e01fd05248feb5",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-014",
+      "path": "PROJECT_PROGRESS.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\PROJECT_PROGRESS.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "8728a2e8a29259099eec453f7a8e41655dc2c8b5",
+      "sha256": "041aea1ab9630192997485b1c74eb4aa00b45fe8e3c17b0fcc191e748493cad6",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "known_source_divergence",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-015",
+      "path": "README.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\README.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "26bc9e427eb7c6b0f4e5a38f66a2c967f9e33f76",
+      "sha256": "2605efcdd0e8ee7a3b431c5ceaf5e13eaf29f3aa7c8998f7d42b28196b10f240",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "known_source_divergence",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-016",
+      "path": "SYNC_POLICY.md",
+      "source_path": null,
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "8c2edeb3f36e3774befe7dfe28df4fd1516b8314",
+      "sha256": "389aae878478c2c19c1fd1a8ba898e93eeb6110c43b9405f4502d32b69104323",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-017",
+      "path": "docs/CODEX_DEVELOPMENT_PLAN.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\CODEX_DEVELOPMENT_PLAN.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "385813f664d2f0f2fe05c29dc95ac8edfbea0402",
+      "sha256": "5c45cf9986fe2e97d0f9bf2d534961d76b3631e69fa1f311762a13d00bed30a4",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-018",
+      "path": "docs/DATABASE_DESIGN.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\DATABASE_DESIGN.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "93c35833e3a272c25df84b9ebc4ce942d8eaf439",
+      "sha256": "0e509b9c9b9815ac7c7fa8ec0099002729500f44a7b53ef3b17afc2f3679b972",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-019",
+      "path": "docs/ENGINEERING_STANDARDS.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\ENGINEERING_STANDARDS.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "3a81aa57d7f7e6766cd7d1e5b5f21a0e47e8c0a7",
+      "sha256": "0c75aea40d4b74e7dd5e2b0376c0d743587dfdb65f6a19ffa5beb8697a7b2c15",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-020",
+      "path": "docs/PRD.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\PRD.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "231d7074d0915049e08773eb96fec3afc9143821",
+      "sha256": "6072594bacb369b72117beb6f71d55649e90c5c17937fc62e5a722052df2ebef",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-021",
+      "path": "docs/TECHNICAL_ARCHITECTURE.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\TECHNICAL_ARCHITECTURE.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "e11a4e18969cb0becaf23923b0ae1fe217246267",
+      "sha256": "18ab47e20ea60a1b997a522d604385d0a5b810ae01ab9f690f2474f30ef039cd",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-022",
+      "path": "docs/archive/README.md",
+      "source_path": null,
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "caeee7e10d570f52081c81fb004d5580ffaa03c0",
+      "sha256": "471af05e28bf6b5da39b9ed1205b59c05d82f7f302e5a8acc294bf58e10a062c",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-023",
+      "path": "docs/archive/latest_local_source_manifest_sha256.txt",
+      "source_path": "D:\\suyin\\campus_square_v1\\manifest_sha256.txt",
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "78d0cb254a5a9b77b94208b7797af1673e2e6c36",
+      "sha256": "830977bcc25b6d78c851cd1eb7cda0249fed9d0f0e0e821a093acf4494bbc2ea",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-024",
+      "path": "docs/archive/original_upload_manifest_sha256.txt",
+      "source_path": null,
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "78d0cb254a5a9b77b94208b7797af1673e2e6c36",
+      "sha256": "830977bcc25b6d78c851cd1eb7cda0249fed9d0f0e0e821a093acf4494bbc2ea",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-025",
+      "path": "docs/decisions/CHANGE_CONTROL.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\decisions\\CHANGE_CONTROL.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "8e0c0aba0cc033afc37c927689b551aacdb01525",
+      "sha256": "991b05a45b23ee2b8d645610395c726f117257759098ac83c46f6d5a1ca797ed",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-026",
+      "path": "docs/deployment/RELEASE_CHECKLIST.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\deployment\\RELEASE_CHECKLIST.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "0b4ca385762c660d1132ff5e4f30992ba822b459",
+      "sha256": "c3b5bf1f65f341bfd61f5c27fd070a6869ca81382c8601285aedbfcfeafae54d",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-027",
+      "path": "docs/design/PUBLISH_FORM_COMMON_SPEC.md",
+      "source_path": null,
+      "source_type": "design_document",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "c17d65d5d20abb8af21588ffa121819175feb6b9",
+      "sha256": "bcd64ae7ff9231869d65118f5902b3758f562c1bb32ee25aaada294f5fa4af36",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "design_draft_not_approved",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-028",
+      "path": "docs/design/UI_AND_INTERACTION.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\design\\UI_AND_INTERACTION.md",
+      "source_type": "design_document",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "741b7973df31311b808dc453fd59fb0366ef16cd",
+      "sha256": "b2a86f02754a9bf9810145fe3d8794c850bf05444ef3e0a5651c1a33cce84384",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-029",
+      "path": "docs/design/UI_DESIGN_SYSTEM.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\design\\UI_DESIGN_SYSTEM.md",
+      "source_type": "design_document",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "6a2006c40f5a71e1354571a24098f2bacc12b290",
+      "sha256": "7639471181b0b5ef3436b91ea5f25505c0eab45dbe3bf2ea746814500d1dfb9a",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "visual_direction_confirmed; detailed_spec_draft_not_final_approved",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-030",
+      "path": "docs/original_word/01_正式PRD_V1.0.docx",
+      "source_path": "D:\\suyin\\campus_square_v1\\word\\01_正式PRD_V1.0.docx",
+      "source_type": "word_archive",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "03c30f7ea00aef52fe62b6c1e42a4bda190d51d4",
+      "sha256": "e52760d1332be4aeaabfa0ee2590150b4b83e51c7817eb00c4435cfa1c19e642",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-031",
+      "path": "docs/original_word/02_技术架构_V1.0.docx",
+      "source_path": "D:\\suyin\\campus_square_v1\\word\\02_技术架构_V1.0.docx",
+      "source_type": "word_archive",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "40730c5883417abe6581330ff520f09db82f3ba2",
+      "sha256": "46c7570d68501e318f308d6256288e75e4bfc967a2b21bf51a4ba1172994e624",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-032",
+      "path": "docs/original_word/03_数据库设计_V1.0.docx",
+      "source_path": "D:\\suyin\\campus_square_v1\\word\\03_数据库设计_V1.0.docx",
+      "source_type": "word_archive",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "413b5774b80a8900e77954ebb3fbe8be08c81f2d",
+      "sha256": "54dde19ee4c24a8222c06a265e5b3406b588fcec18517188c99a24110a801bbc",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-033",
+      "path": "docs/original_word/04_工程规范_V1.0.docx",
+      "source_path": "D:\\suyin\\campus_square_v1\\word\\04_工程规范_V1.0.docx",
+      "source_type": "word_archive",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "504759ec21d03959af22592c5729442c69641c80",
+      "sha256": "6fd7aedc9118b32186d53adccb3deaaca72c53e5b641f849c55015040364ed2e",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-034",
+      "path": "docs/original_word/05_Codex分阶段开发方案_V1.0.docx",
+      "source_path": "D:\\suyin\\campus_square_v1\\word\\05_Codex分阶段开发方案_V1.0.docx",
+      "source_type": "word_archive",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "07f0664566d46282adedef2d21cac25019d50d39",
+      "sha256": "2430257f099dbc3930ddc23c2ea23de2ad1df8085547056b82515ffe9737b086",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-035",
+      "path": "docs/original_word/README.md",
+      "source_path": null,
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "8fa49579beac641e5d3a76ab4adc1de17b2cc8f1",
+      "sha256": "a2822c7352f80265afa17e29a7cafb2784ce4cdb860c569d24b61d429292af72",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-036",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\requirements\\DECISION_MATRIX.md",
+      "source_type": "decision_register",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "f1522956d1281733d96f37ce745e7112f7df9521",
+      "sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-037",
+      "path": "docs/requirements/OPEN_ITEMS.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\requirements\\OPEN_ITEMS.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "cfed049065e5ff407e4886bb5d3739f765702b11",
+      "sha256": "08d96e8ecb8b4d1efe2cd4b0019365badaf42d498fd8b7755a6ad1ea75b3fc67",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-038",
+      "path": "docs/requirements/PRIORITY_SCOPE.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\requirements\\PRIORITY_SCOPE.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "15dc2b796db70828f2f224508d871b9138c8cb3b",
+      "sha256": "bd6976d517fc816dea22bcf03290654c70bbd56221e3da1b79c0ed204c6c7b74",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-039",
+      "path": "docs/requirements/SOURCE_EVIDENCE.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\requirements\\SOURCE_EVIDENCE.md",
+      "source_type": "original_message_evidence",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "481b190ff56694b3802d424c569f1a89c43ef4f2",
+      "sha256": "5f101fd58ad75f4777a8dc78f21c540b4d311287594fd3d0e97621e9eb422d48",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-040",
+      "path": "docs/reviews/M0-00/REVIEW_REPORT.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\REVIEW_REPORT.md",
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "bd023fdd05812dfbe7a2fc2a98d92a9b66fdcbf0",
+      "sha256": "0382ba035f0e72d10be8dadc48a60d96c4df4fad49b6b70cc0870803ecdfeac5",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "historical_content_preserved; later_material_acceptance_in_approval_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-041",
+      "path": "docs/reviews/M0-00/RISK_REGISTER.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\RISK_REGISTER.md",
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "847b507b4b5ee60fbf311ec8372199f990de778f",
+      "sha256": "44a1c6a21232eb935dac885f8e7814ce5777a435c1ae69844f0521174a7e8155",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "historical_content_preserved; later_material_acceptance_in_approval_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-042",
+      "path": "docs/reviews/M0-00/TASK_EXECUTION_ORDER.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\TASK_EXECUTION_ORDER.md",
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "03ee9915d3b0290b1f82f525a1f8ab6e6b4487c8",
+      "sha256": "ed2311349fea1847ec51b2b610d971bc0cacdfd24771beb16bcea94cf9f340c0",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "historical_content_preserved; later_material_acceptance_in_approval_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-043",
+      "path": "docs/reviews/M0-00/evidence/input_CHANGELOG.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\evidence\\input_CHANGELOG.md",
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "b97bf5f259acbf108f684ceafcc2f60236fc9c9e",
+      "sha256": "0943060da30388d14097b42bfd5e1cc3eae721b1c878698874dc277264621c49",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "historical_content_preserved; later_material_acceptance_in_approval_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-044",
+      "path": "docs/reviews/M0-00/evidence/input_PROJECT_PROGRESS.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\evidence\\input_PROJECT_PROGRESS.md",
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "e8d807847f088898063d554b0676220b2767da7b",
+      "sha256": "b48fee378229baeab0b9f4b8334f37262d2a4a5f2920594a180b61c545983988",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "historical_content_preserved; later_material_acceptance_in_approval_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-045",
+      "path": "docs/reviews/M0-00/evidence/input_snapshot.json",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\evidence\\input_snapshot.json",
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "df66dff3c11462fd91400dcf811013b0f54fc29f",
+      "sha256": "ee66f5c13d805761491739712f43f5512cfccb3a0466b8b224d8dad1a45b1b37",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "historical_content_preserved; later_material_acceptance_in_approval_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-046",
+      "path": "docs/reviews/M0-00/evidence/output_manifest_sha256.txt",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\evidence\\output_manifest_sha256.txt",
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "6ae4db6c97d1a663544fce316aa68071a4d309cb",
+      "sha256": "fd65ac33ef4e3b0ad9b6a9eb950ed8fe9813ca0f0e11e87d84065769aaf3074c",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "historical_content_preserved; later_material_acceptance_in_approval_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-047",
+      "path": "docs/reviews/M0-00/evidence/verification_results.json",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\evidence\\verification_results.json",
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "ebecd1a5e601924f6ea0b33da29723c54a0e0c45",
+      "sha256": "0b775d6e776ab14f3851c207005332797d5d0281bdfd00c47beca6abf15c3d8d",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "historical_content_preserved; later_material_acceptance_in_approval_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-048",
+      "path": "docs/sync/PR3_MANAGEMENT_INTEGRATION.md",
+      "source_path": null,
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "dc4716d4e6bc1a429eb97333d8f2c07f8aba1dd3",
+      "sha256": "6f99457577750894b4b07d83cecf4cd10b68ce5ec710b72e7d832e6a4f082377",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-049",
+      "path": "docs/sync/evidence/pr3_management_validation.json",
+      "source_path": null,
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "bf193e00605fea931e4d9dfc9d14d36f1e75b9d3",
+      "sha256": "01bb6a1dc9f2fa7b147f8982024caeeda197d66844298fc29a61571a5f476867",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-050",
+      "path": "docs/sync/evidence/pr3_source_comparison.json",
+      "source_path": null,
+      "source_type": "historical_review_or_import_evidence",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "32ee4fb94de49301ef9dee753c318cd169cd1eb5",
+      "sha256": "d238b1bdc23b74f39e60b66a7e60cce823092077261cf7a042a129134d51b5ec",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-051",
+      "path": "docs/tasks/TASK_BACKLOG.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\tasks\\TASK_BACKLOG.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "9c6b83bc506d9a467a1e3c8f0ae4978855d62bce",
+      "sha256": "94e5d059e345732cf260269471903f269fb0430acc89d8403cf3c68583f28dc1",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-052",
+      "path": "docs/tasks/TASK_TEMPLATE.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\tasks\\TASK_TEMPLATE.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "93413016b8b430ce02eb2f348e4e0b625bd836c9",
+      "sha256": "1e93f0278e490414118874711fd4178e578a566ba3f9a687ccf5db76200ade87",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-053",
+      "path": "docs/testing/TEST_PLAN.md",
+      "source_path": "D:\\suyin\\campus_square_v1\\repository\\docs\\testing\\TEST_PLAN.md",
+      "source_type": "active_document_or_engineering_policy",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "b451c6b5308813f650322d3a9e7b189299103e38",
+      "sha256": "ec770f329671881a660fda55f50d3b19f0337707a4eb05832a3f1f0b046d59be",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-054",
+      "path": "prompts/CHATGPT_REVIEW_SESSION.md",
+      "source_path": null,
+      "source_type": "engineering_template",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "ab827e515e7dd7a8eda7f7cf2f4aa5d167ccc8cb",
+      "sha256": "ba8bcff7989de32f793e21ca042c6f9201d048a2ddda8d0ff4901306eaa280f4",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-055",
+      "path": "prompts/CODEX_M0_START.md",
+      "source_path": null,
+      "source_type": "engineering_template",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "5a0ba5bc475e1df36a3b94e4c46a1448867cbb21",
+      "sha256": "2c6bfcdf7e9e096b02b9ea1e84006f9ac0ad6adea798187cb5a5567071e8bdf5",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-056",
+      "path": "prompts/CODEX_NEW_SESSION.md",
+      "source_path": null,
+      "source_type": "engineering_template",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "9e63ad4a4c1daf5a314e22dd45ea37688c87c3b7",
+      "sha256": "12b2e357ce6d4d3037d04cba3fffd939a644c99ea471d71bef6d6024c0f51ec2",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-057",
+      "path": "scripts/build_chatgpt_pack.py",
+      "source_path": null,
+      "source_type": "knowledge_maintenance_script",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "f3f7e27818c1c73ce0a62669f9ff58eaa1cfdb8a",
+      "sha256": "4cb5cf8377f011aa9377a4e1d6432cd96a4397a053da69aff59ee66b2a014f5e",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    },
+    {
+      "source_id": "SRC-MAIN-058",
+      "path": "scripts/check_knowledge.py",
+      "source_path": null,
+      "source_type": "knowledge_maintenance_script",
+      "layer": "main_baseline",
+      "version": "V1.0 / pinned main before M0-01; individual document status retained",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "git_blob": "bc5e8a280f6d51d86a8b8b5d40473f3d7974f1dd",
+      "sha256": "78c14eae63633bb742954a8b0b66844e9eb2ea04508c39b0a761706363aa92d5",
+      "baseline_status": "pinned_main_input",
+      "approval_status": "source_or_merged_document_record; product_approval_only_per_D_and_explicit_user_record",
+      "conflict_status": "see_conflict_register_for_semantics",
+      "evidence": [
+        "docs/reviews/M0-01/evidence/baseline_context.json",
+        "docs/reviews/M0-01/CONFLICT_REGISTER.md"
+      ],
+      "notes": "Baseline bytes, not a future final working-tree or commit hash."
+    }
+  ]
+}
