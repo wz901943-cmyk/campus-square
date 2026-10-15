@@ -1,0 +1,26 @@
+name: 工程任务
+description: 依据冻结的 V1.0 需求拆分工程任务
+title: "[M0] "
+body:
+  - type: input
+    id: refs
+    attributes:
+      label: 对应决策 D/REQ、M 阶段、P 优先级
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 已批准的范围、输入文档、交付内容
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: 验收标准与测试证据
+    validations:
+      required: true
+  - type: textarea
+    id: risk
+    attributes:
+      label: 风险、权限边界、是否需要 CR/人工审批
