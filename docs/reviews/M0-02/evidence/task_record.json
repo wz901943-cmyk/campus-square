@@ -9,7 +9,7 @@
   "documentation_status": "completed",
   "implementation_status": "not_applicable",
   "validation_status": "passed",
-  "human_acceptance_status": "not_reviewed",
+  "human_acceptance_status": "accepted",
   "approval_status": "approved",
   "approval_scope": "Current user explicitly authorizes registering SC-01..SC-06 approved product scope, documentation synchronization, applicable checks and existing Draft PR #5 update; excludes task final human acceptance, merge and M0-03+",
   "scope_approval_status": "approved",
@@ -19,12 +19,11 @@
   "deployment_status": "not_run",
   "blocker_status": "partially_blocked",
   "blockers": [
-    "M0-02 final human acceptance remains not_reviewed",
     "Future contracts/data policies/platform checks and residual atomic scope must be resolved in separately authorized tasks"
   ],
-  "human_reviewer": null,
+  "human_reviewer": "current_user",
   "human_accepted_at": null,
-  "human_acceptance_evidence": null,
+  "human_acceptance_evidence": "docs/reviews/M0-02/evidence/human_acceptance_20261016.json",
   "scope_approver": "current_user",
   "scope_approved_at": null,
   "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
@@ -34,7 +33,7 @@
   "database_migrations": "not_applicable",
   "wechat_platform_integration": "not_run",
   "chatgpt_attachment_sync": "not_performed",
-  "notes": "Six product scope approvals are now approved from current explicit user instruction. Historical pending evidence stays unchanged at 06775ecc. Final SHA read from Git/PR; no self-referential commit claim.",
+  "notes": "Six product scope approvals are now approved from current explicit user instruction. Historical pending evidence stays unchanged at 06775ecc. Final SHA read from Git/PR; no self-referential commit claim. Subsequent user event 2026-10-16: M0-02 final human acceptance passed; PR merge and downstream start explicitly prohibited. See human_acceptance_20261016.json and verified PR comment.",
   "record_id": "M0-02-CONTINUATION-20261016",
   "requirement_ids": [
     "REQ-D014-01",
@@ -82,10 +81,10 @@
   "owner": null,
   "recorded_by": "Codex root; independent AI document review separate from user acceptance",
   "recorded_at": "2026-10-16T04:45:31.912809+00:00",
-  "reviewer": null,
-  "accepted_by": null,
+  "reviewer": "current_user",
+  "accepted_by": "current_user",
   "accepted_at": null,
-  "acceptance_evidence": null,
+  "acceptance_evidence": "docs/reviews/M0-02/evidence/human_acceptance_20261016.json",
   "approval_target": "register_approved_m0_02_scope_validate_and_update_existing_pr",
   "approved_by": "user in current chat; no independent identity or exact message timestamp asserted",
   "approval_date": null,
@@ -111,7 +110,6 @@
     "CF-H07"
   ],
   "blocked_scope": [
-    "M0-02 final human acceptance",
     "PR merge",
     "M0-03 and later task start",
     "Business implementation and real platform validation"
@@ -133,11 +131,11 @@
     "Word_rendering": "Five historical Word archives unchanged byte-for-byte; this task creates no new Word/layout artifact"
   },
   "next_steps": [
-    "User reviews updated PR #5 and actual checks, then gives separate M0-02 final human acceptance",
-    "Keep PR Draft; merge requires separate authorization",
-    "Do not start M0-03 or business development"
+    "M0-02 final human acceptance recorded",
+    "Keep PR #5 Draft and unmerged until new explicit authorization",
+    "Do not start M0-03 or any downstream task"
   ],
-  "range_closure_status": "six_group_product_scope_approved_pending_task_acceptance",
+  "range_closure_status": "scope_approved_and_task_human_accepted_pending_PR_merge",
   "working_tree_has_uncommitted_changes": true,
   "change_commit_note": "Record prepared before its own commit; final delivery SHA comes from live Git/PR rather than self-referential metadata.",
   "scope_decisions_approved": [
@@ -150,5 +148,8 @@
   ],
   "approved_former_candidate_count": 14,
   "approval_recorded_at_note": "Actual time the current source record was written, not the unknown original ChatGPT approval time",
-  "approval_date_note": "Original ChatGPT product approval date is unknown. Current registration date is recorded separately in scope_approval_record.recorded_on; no exact prior approval timestamp inferred."
+  "approval_date_note": "Original ChatGPT product approval date is unknown. Current registration date is recorded separately in scope_approval_record.recorded_on; no exact prior approval timestamp inferred.",
+  "human_acceptance_comment_url": "https://github.com/wz901943-cmyk/campus-square/pull/5#issuecomment-6215375249",
+  "human_acceptance_recorded_on": "2026-10-16",
+  "human_acceptance_exact_time_unknown": true
 }
