@@ -2,6 +2,8 @@
 
 日期2026-10-16（Asia/Shanghai）。本轮从实时main `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`独立目录/分支开始：`D:/suyin/cr-app-001` / `docs/cr-app-001-flutter-impact`；无业务实现。
 
+独立[Draft PR #6](https://github.com/wz901943-cmyk/campus-square/pull/6)已创建并回读，内容提交`f491cce114914e7f348ff9295f91baccabd19f5d`；完整远端树与本地验证暂存树相等，证据见[交付记录](docs/reviews/CR-APP-001/evidence/pr_delivery.json)。随后仅补PR交接与真实验证证据，最终HEAD以PR为准。当前16/16适用文档检查通过，人工验收仍not_reviewed；未合并或启动后续任务。
+
 2026-10-16 当前受控变更层：用户已确认目标客户端为 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七分类、五栏导航、奶油手绘UI及黄色卫衣白兔局部插画、P0/P1与P2边界、M0–M6治理继续保留。原微信小程序文本按冻结历史/待修订设计阅读，不得覆盖此明确方向。具体登录/推送/分享替代尚待决定，合规上线未验证。
 
 [CR-APP-001独立评估](docs/reviews/CR-APP-001/README.md)是当前唯一授权任务；不创建Flutter工程、不写业务代码、不启动M0-03及以后、不合并PR或部署。PR #5的SC-01～SC-06产品范围已approved，但open/draft/未合并、M0-02最终人验not_reviewed；SC-04小程序码替代局部待批，其他批准不得回退。其历史日期/URL未知保留null。

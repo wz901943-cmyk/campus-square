@@ -31,7 +31,7 @@
 | 匿名/隐私/安全/API/数据/UI影响 | 见[架构及依赖](ARCHITECTURE_AND_DEPENDENCIES.md)、[风险合规](RISK_AND_COMPLIANCE.md)及[性能验收建议](UI_PERFORMANCE_ACCEPTANCE.md) |
 | 数据迁移与回滚 | main无业务数据；不假设需迁移现有用户。未来身份绑定/设备令牌等变更先设计兼容、备份、隔离预演及恢复，禁止按相同昵称/手机号自动合并账号 |
 | 测试与验收计划 | 六层业务测试仍按后续阶段；本次只运行真实文档/来源/知识检查，见[验证报告](VALIDATION_REPORT.md) |
-| 关联PR | 独立CR评估PR；创建后的真实URL写入任务记录与交接；PR #5为只读依赖，非本CR交付PR |
+| 关联PR | 独立[Draft PR #6](https://github.com/wz901943-cmyk/campus-square/pull/6)，内容提交f491cce114914e7f348ff9295f91baccabd19f5d；随后补交接证据，最终HEAD由PR回读。PR #5为只读依赖，非本CR交付PR |
 | 用户明确决定 | Flutter + Dart / Android + iOS方向 approved；不代表本评估验收、具体登录/分享方案批准或上线资格 |
 | 实际执行 | 影响评估、官方来源核验、文档与证据；业务实现not_started，部署not_run，人工验收not_reviewed |
 

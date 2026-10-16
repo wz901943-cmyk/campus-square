@@ -21,10 +21,10 @@
   "m0_02_scope_status": "approved",
   "m0_02_final_acceptance_status": "not_reviewed",
   "downstream_started": false,
-  "pr_url": null,
-  "content_commit": null,
-  "delivery_head": "read actual Git/PR head, not knowledge generation baseline",
-  "remote_tree_verification": "pending",
+  "pr_url": "https://github.com/wz901943-cmyk/campus-square/pull/6",
+  "content_commit": "f491cce114914e7f348ff9295f91baccabd19f5d",
+  "delivery_head": "Read actual PR head after handoff supplement; not embedded self-referential SHA",
+  "remote_tree_verification": "verified: first complete remote tree equals local validated staged tree; final supplement tree checked on publication",
   "blockers": [
     "B01 entity/channel/filing",
     "B02 Apple anonymous-chat review",
@@ -46,5 +46,12 @@
   "flutter_project_created": false,
   "existing_pr_merged": false,
   "chatgpt_attachment_updated": false,
-  "validation_groups": 16
+  "validation_groups": 16,
+  "pr_number": 6,
+  "pr_state": "open",
+  "pr_draft": true,
+  "pr_merged": false,
+  "content_tree": "49c37b8cdf1516004b2372ab6b1b42e7b30019f5",
+  "git_transport": "connected GitHub API; no force; expected SHA fast-forward on independent branch",
+  "other_workspaces": "3 accessible unchanged by status/hash comparison; 1 inaccessible exit128, no unchanged claim"
 }

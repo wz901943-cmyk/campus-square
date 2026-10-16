@@ -377,6 +377,140 @@
       "exit_code": 0,
       "stdout": "",
       "stderr": ""
+    },
+    {
+      "command": [
+        "GitHub API",
+        "create_blob AGENTS first attempt"
+      ],
+      "observed_result": "auto-review rejected before mutation; destination/governance export trust not verified",
+      "timestamp": null
+    },
+    {
+      "command": [
+        "GitHub API",
+        "get_repo, get_user_login, fetch main AGENTS.md"
+      ],
+      "observed_result": "same authenticated user owns private destination; admin/push permission; original AGENTS already exists",
+      "timestamp": null
+    },
+    {
+      "command": [
+        "GitHub API",
+        "same create_blob AGENTS retry plus 33 independent blobs"
+      ],
+      "observed_result": "34 success; every returned blob SHA equals local staged blob SHA",
+      "timestamp": null
+    },
+    {
+      "command": [
+        "GitHub API",
+        "create_tree/create_branch/create_commit/update_ref expected main SHA"
+      ],
+      "observed_result": "success; complete tree49c37b8cdf1516004b2372ab6b1b42e7b30019f5 equals local staged tree; parent main9d58836; new commit f491cce114914e7f348ff9295f91baccabd19f5d",
+      "timestamp": null
+    },
+    {
+      "command": [
+        "GitHub API",
+        "create Draft PR #6; GET exact Git commit"
+      ],
+      "observed_result": "open/draft/unmerged at requested private repository; full metadata and exact tree verified",
+      "timestamp": null
+    },
+    {
+      "command": [
+        "python",
+        "D:/suyin/cr-app-001-tools/import_remote_commit.py",
+        "remote_commit_1.json"
+      ],
+      "observed_exit_code": 1,
+      "stderr_summary": "Initial UTC-offset assumption could not reconstruct exact SHA; no local ref mutated",
+      "timestamp": null
+    },
+    {
+      "command": [
+        "python",
+        "D:/suyin/cr-app-001-tools/import_remote_commit.py",
+        "remote_commit_1.json"
+      ],
+      "observed_exit_code": 0,
+      "effect": "Reconstructed exact SHA using retained absolute timestamp and tested timezone encodings; wrote verified commit and updated only local task branch/tracking ref. Initial 34-file content clean, handoff evidence untracked.",
+      "timestamp": null
+    },
+    {
+      "round": "handoff",
+      "command": [
+        "python",
+        "scripts/build_chatgpt_pack.py"
+      ],
+      "cwd": "D:\\suyin\\cr-app-001",
+      "started_at_utc": "2026-10-16T11:54:46.779841+00:00",
+      "finished_at_utc": "2026-10-16T11:54:47.104315+00:00",
+      "exit_code": 0,
+      "stdout": "生成：D:\\suyin\\cr-app-001\\CHATGPT_KNOWLEDGE_PACK.md (179,377 bytes)，Git HEAD=f491cce114914e7f348ff9295f91baccabd19f5d\r\n",
+      "stderr": ""
+    },
+    {
+      "round": "handoff",
+      "command": [
+        "python",
+        "scripts/check_knowledge.py"
+      ],
+      "cwd": "D:\\suyin\\cr-app-001",
+      "started_at_utc": "2026-10-16T11:54:47.105316+00:00",
+      "finished_at_utc": "2026-10-16T11:54:48.260506+00:00",
+      "exit_code": 0,
+      "stdout": "知识文件结构通过；未检查功能代码、测试或上线资格。\r\n",
+      "stderr": ""
+    },
+    {
+      "round": "handoff",
+      "command": [
+        "python",
+        "scripts/check_cr_app_001.py",
+        "--source-root",
+        "D:/suyin/campus_square_v1",
+        "--output",
+        "D:\\suyin\\cr-app-001\\docs\\reviews\\CR-APP-001\\evidence\\validation_handoff.json"
+      ],
+      "cwd": "D:\\suyin\\cr-app-001",
+      "started_at_utc": "2026-10-16T11:54:48.262504+00:00",
+      "finished_at_utc": "2026-10-16T11:55:02.380163+00:00",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"passed\", \"groups\": 16, \"failed_checks\": [], \"output\": \"D:\\\\suyin\\\\cr-app-001\\\\docs\\\\reviews\\\\CR-APP-001\\\\evidence\\\\validation_handoff.json\"}\r\n",
+      "stderr": ""
+    },
+    {
+      "round": "handoff",
+      "command": [
+        "git",
+        "-c",
+        "core.whitespace=blank-at-eol,space-before-tab,cr-at-eol",
+        "diff",
+        "--check"
+      ],
+      "cwd": "D:\\suyin\\cr-app-001",
+      "started_at_utc": "2026-10-16T11:55:02.382161+00:00",
+      "finished_at_utc": "2026-10-16T11:55:03.528320+00:00",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "round": "handoff",
+      "command": [
+        "git",
+        "fsck",
+        "--full",
+        "--no-dangling"
+      ],
+      "cwd": "D:\\suyin\\cr-app-001",
+      "started_at_utc": "2026-10-16T11:55:03.529327+00:00",
+      "finished_at_utc": "2026-10-16T11:55:03.871790+00:00",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
     }
   ],
   "preparation_checks": [

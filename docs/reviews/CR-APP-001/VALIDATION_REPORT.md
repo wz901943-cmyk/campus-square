@@ -43,3 +43,7 @@ documentation_status=completed（影响评估文档）；业务实现not_started
 知识刷新后原样再跑旧M0-01检查仍exit1，11组中9组通过，仅旧任务分支/范围白名单、PR #5版本化输入的本地路径假设2组不适用；见[旧检查复验](evidence/legacy_validation_after_refresh.json)。未修改旧脚本、未把整体失败标passed。本轮检查用精确Git对象核实这些输入，活动入口保留原main字节。
 
 三处可访问的其他工作区status及逐文件SHA256前后相同；一处D:/Projects/campus-square仍不可访问，见[对照结果](evidence/other_workspaces_after.json)。同一执行代理进行了第二遍文档核对，记录为[文档复查](evidence/document_review.json)，不称独立代理复核或人工批准。独立PR仍需用户审查；创建/回读与树一致性由任务记录补入。
+
+独立[Draft PR #6](https://github.com/wz901943-cmyk/campus-square/pull/6)已创建并回读，内容提交f491cce114914e7f348ff9295f91baccabd19f5d，完整远端树49c37b8cdf1516004b2372ab6b1b42e7b30019f5与已验证暂存树完全相等。该提交以main为单一父，API按expected SHA快进新分支；没有合并PR #5或改main。[交付文件哈希](evidence/pr_delivery.json)记录首次34文件，补交接后的最终HEAD从PR回读。
+
+首次AGENTS.md blob上传被自动审批拒绝，原因是目标可信/出站授权证据不足；随后实际get_repo/get_user_login/读取同仓库main已有AGENTS证明目标为当前账号本人拥有的私有仓库且文件已存在，再经同一create_blob获准成功。未改用间接绕过路径，见[审批与信任核实](evidence/publication_trust_verification.json)。首次本地重建API提交假设+0000时区导致哈希不符、exit1且未改ref；改用API保留的绝对时间与候选时区按完整SHA验证后成功写入精确对象，旧失败记录保留；不是新造不同历史提交。

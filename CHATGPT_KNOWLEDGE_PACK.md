@@ -1,7 +1,7 @@
 # 校园信息广场 · ChatGPT × Codex 知识快照 V1.0
 
-- 生成时间（UTC）：2026-10-16T11:47:26+00:00
-- Git HEAD：9d58836f5fc08e9040b6cb9fa86cccec72de55bc
+- 生成时间（UTC）：2026-10-16T11:54:46+00:00
+- Git HEAD：f491cce114914e7f348ff9295f91baccabd19f5d
 - 设计基线：D100，V1.0 冻结、受控变更，M0–M6 阶段交付
 - 注意：这是静态快照；不自动更新 ChatGPT 项目附件，不证明最新 GitHub 仓库状态或业务测试
 
@@ -9,8 +9,8 @@
 
 - PROJECT_CONTEXT.md SHA256 前16位: 6cb891e868a10750
 - DECISION_LOG.md SHA256 前16位: dca51dd1fc29d6f4
-- PROJECT_PROGRESS.md SHA256 前16位: 15111807c0458b5b
-- HANDOFF.md SHA256 前16位: 0cc369283278992a
+- PROJECT_PROGRESS.md SHA256 前16位: 4bfcf0758728bf54
+- HANDOFF.md SHA256 前16位: ac193282cc13f5d1
 - SYNC_POLICY.md SHA256 前16位: 0448bce539369c36
 - AGENTS.md SHA256 前16位: 68ad766fe1309183
 - docs/requirements/DECISION_MATRIX.md SHA256 前16位: 620d3abb153b826e
@@ -134,6 +134,8 @@ GitHub 仓库经审批合并后的代码、文档与实际测试为权威事实�
 # PROJECT_PROGRESS｜当前CR-APP-001独立平台迁移评估
 
 日期2026-10-16（Asia/Shanghai）。本轮从实时main `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`独立目录/分支开始：`D:/suyin/cr-app-001` / `docs/cr-app-001-flutter-impact`；无业务实现。
+
+独立[Draft PR #6](https://github.com/wz901943-cmyk/campus-square/pull/6)已创建并回读，内容提交`f491cce114914e7f348ff9295f91baccabd19f5d`；完整远端树与本地验证暂存树相等，证据见[交付记录](docs/reviews/CR-APP-001/evidence/pr_delivery.json)。随后仅补PR交接与真实验证证据，最终HEAD以PR为准。当前16/16适用文档检查通过，人工验收仍not_reviewed；未合并或启动后续任务。
 
 2026-10-16 当前受控变更层：用户已确认目标客户端为 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七分类、五栏导航、奶油手绘UI及黄色卫衣白兔局部插画、P0/P1与P2边界、M0–M6治理继续保留。原微信小程序文本按冻结历史/待修订设计阅读，不得覆盖此明确方向。具体登录/推送/分享替代尚待决定，合规上线未验证。
 
@@ -268,6 +270,8 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 # HANDOFF｜CR-APP-001当前交接
 
 日期2026-10-16；先读AGENTS→PROJECT_CONTEXT→DECISION_LOG→PROJECT_PROGRESS→本文件，再看[CR入口](docs/reviews/CR-APP-001/README.md)、[任务记录](docs/reviews/CR-APP-001/evidence/task_record.json)与独立PR实际HEAD。
+
+交付入口为[Draft PR #6](https://github.com/wz901943-cmyk/campus-square/pull/6)，内容提交f491cce114914e7f348ff9295f91baccabd19f5d已回读；初次完整远端树49c37b8cdf1516004b2372ab6b1b42e7b30019f5与本地验证树一致。本轮补充交接后再次复验并按expected SHA快进同一独立分支，最终HEAD从PR回读，不把内容提交当最后补充提交。PR与评估均待人工审查。
 
 2026-10-16 当前受控变更层：用户已确认目标客户端为 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七分类、五栏导航、奶油手绘UI及黄色卫衣白兔局部插画、P0/P1与P2边界、M0–M6治理继续保留。原微信小程序文本按冻结历史/待修订设计阅读，不得覆盖此明确方向。具体登录/推送/分享替代尚待决定，合规上线未验证。
 

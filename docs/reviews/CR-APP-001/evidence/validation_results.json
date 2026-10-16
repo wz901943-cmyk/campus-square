@@ -2,15 +2,15 @@
   "schema": "cr-app-001-validation-v1",
   "task_id": "CR-APP-001",
   "status": "passed",
-  "started_at_utc": "2026-10-16T11:47:27.854131+00:00",
-  "finished_at_utc": "2026-10-16T11:47:44.171731+00:00",
+  "started_at_utc": "2026-10-16T11:54:48.582223+00:00",
+  "finished_at_utc": "2026-10-16T11:55:02.091615+00:00",
   "command": [
     "D:\\python\\python.exe",
     "scripts/check_cr_app_001.py",
     "--source-root",
     "D:/suyin/campus_square_v1",
     "--output",
-    "D:\\suyin\\cr-app-001\\docs\\reviews\\CR-APP-001\\evidence\\validation_prepublish.json"
+    "D:\\suyin\\cr-app-001\\docs\\reviews\\CR-APP-001\\evidence\\validation_handoff.json"
   ],
   "cwd": "D:\\suyin\\cr-app-001",
   "environment": {
@@ -734,10 +734,13 @@
         "docs/reviews/CR-APP-001/evidence/official_sources.json",
         "docs/reviews/CR-APP-001/evidence/other_workspaces_after.json",
         "docs/reviews/CR-APP-001/evidence/other_workspaces_before.json",
+        "docs/reviews/CR-APP-001/evidence/pr_delivery.json",
+        "docs/reviews/CR-APP-001/evidence/publication_trust_verification.json",
         "docs/reviews/CR-APP-001/evidence/repository_snapshot.json",
         "docs/reviews/CR-APP-001/evidence/source_manifest.json",
         "docs/reviews/CR-APP-001/evidence/task_record.json",
         "docs/reviews/CR-APP-001/evidence/validation_initial.json",
+        "docs/reviews/CR-APP-001/evidence/validation_prepublish.json",
         "docs/reviews/CR-APP-001/evidence/validation_repaired.json",
         "docs/reviews/CR-APP-001/evidence/validation_results.json",
         "scripts/check_cr_app_001.py"
@@ -845,9 +848,9 @@
       "passed": true,
       "errors": [],
       "markdown_files": 53,
-      "local_targets_checked": 805,
+      "local_targets_checked": 809,
       "local_anchors_checked": 500,
-      "external_url_occurrences_not_probed": 73,
+      "external_url_occurrences_not_probed": 80,
       "parser_scope": "Inline/reference links outside code; GFM headings/HTML IDs/line anchors; snapshot uses original source directories."
     },
     {
@@ -887,13 +890,13 @@
         },
         {
           "path": "PROJECT_PROGRESS.md",
-          "normalized_utf8_sha256": "15111807c0458b5bb6e01ed9cdcd1d7b4b333e78c46e7fcabcaf12a93df53587",
-          "index_hash_prefix": "15111807c0458b5b"
+          "normalized_utf8_sha256": "4bfcf0758728bf54c325549e1f808f101113be2319a0c41fab7b47b7981c8a89",
+          "index_hash_prefix": "4bfcf0758728bf54"
         },
         {
           "path": "HANDOFF.md",
-          "normalized_utf8_sha256": "0cc369283278992ab3be04c7499f935ed0fbea70c00e1063e8280a7260ac792c",
-          "index_hash_prefix": "0cc369283278992a"
+          "normalized_utf8_sha256": "ac193282cc13f5d17ad9bfcb3c24a0253096c378bcf42cc8874a1386cdbecca4",
+          "index_hash_prefix": "ac193282cc13f5d1"
         },
         {
           "path": "SYNC_POLICY.md",
@@ -966,14 +969,14 @@
           "index_hash_prefix": "cdf6f8a852867698"
         }
       ],
-      "generation_head": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "generation_head": "f491cce114914e7f348ff9295f91baccabd19f5d",
       "hash_convention": "Universal-newline text re-encoded UTF-8; distinct from raw byte SHA-256."
     },
     {
       "check": "sensitive_patterns_all_text_and_Word_XML",
       "passed": true,
       "errors": [],
-      "files_scanned": 106,
+      "files_scanned": 109,
       "word_xml_members_scanned": 70,
       "findings": [],
       "limitation": "Pattern scan cannot prove absence of every private fact or secret; no matched content emitted."
@@ -1021,7 +1024,7 @@
       "check": "all_CR_JSON_syntax_and_contextual_references",
       "passed": true,
       "errors": [],
-      "cr_json_files": 16,
+      "cr_json_files": 19,
       "reference_conventions": "Git-versioned input paths checked against exact objects; current-document source spans checked separately; inaccessible workspace records are observations."
     },
     {
