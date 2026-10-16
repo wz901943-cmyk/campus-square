@@ -1,3 +1,13 @@
+# 当前状态：M0-02 最终人工验收通过（2026-10-16）
+
+- 用户已在当前ChatGPT对话明确确认M0-02最终人工验收通过：[人工验收登记](docs/reviews/M0-02/HUMAN_ACCEPTANCE_20261016.md)、[GitHub PR #5批准记录](https://github.com/wz901943-cmyk/campus-square/pull/5#issuecomment-6215375249)；任务当前`human_acceptance_status=accepted`。SC-01～06原产品范围批准及35条子REQ保持不变（原14候选11P1/3P2）。
+- [PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5) 仍为Draft/open/未合并；main在登记前核验为`9d58836f5fc08e9040b6cb9fa86cccec72de55bc`。合并授权仍为空，不启动M0-03及后续任务。独立Flutter迁移评估PR #6仍待单独审查和合并决定。
+- 原14/14适用文档检查和22/22负例为验收**之前**记录的真实结果；本次仅登记用户批准，未在Codex原Windows工作区重跑完整Python检查，未执行业务六层测试、构建、真机、数据库迁移或部署。历史报告的`not_reviewed`与失败记录按其时点保留；当前状态以上述批准证据为准。M0整体未验收。
+
+---
+
+以下为人工验收前的活动/历史状态快照，以上方新增记录为当前依据。
+
 # PROJECT_PROGRESS.md
 
 ## 当前状态：2026-10-16 M0-02 六组范围批准登记
