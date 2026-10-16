@@ -1,0 +1,14 @@
+{
+  "url": "https://github.com/wz901943-cmyk/campus-square/pull/4",
+  "number": 4,
+  "state": "open",
+  "merged": false,
+  "mergeable": true,
+  "base": "main",
+  "base_sha": "ddd80c01f4442d820593e961e6999f77894e0aad",
+  "head": "docs/m0-01-baseline-trace",
+  "head_sha": "212c016aebc43cc5208e10dea91048f8cbe5f2dc",
+  "created_at_utc": "2026-10-15T16:16:01Z",
+  "verified_at_utc": "2026-10-15 16:17:12 UTC",
+  "scope": "Readback after PR creation, before final handoff metadata commit; final head must be re-read from GitHub."
+}

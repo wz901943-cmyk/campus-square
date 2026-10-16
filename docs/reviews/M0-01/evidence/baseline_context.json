@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "task_id": "M0-01",
+  "baseline_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+  "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+  "pr1_merge_commit": "25ce87f5c78bcd4c0fa96eae7febb4583a066ea5",
+  "branch": "docs/m0-01-baseline-trace",
+  "remote": "https://github.com/wz901943-cmyk/campus-square.git",
+  "worktree_strategy": "isolated_clone",
+  "workspace": "D:/suyin/m0-01-baseline-trace",
+  "original_source_root": "D:/suyin/campus_square_v1",
+  "created_at_utc": "2026-10-15 14:33:51 UTC",
+  "reason": "Separate clone avoids modifying the shared Git administration and unrelated dirty branch at D:/Projects/campus-square.",
+  "baseline_tree_scope": "All tracked files in the pinned latest origin/main commit before M0-01; new outputs are covered by validation/diff, not circular baseline hashes."
+}

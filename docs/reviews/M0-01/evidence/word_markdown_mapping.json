@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0",
+  "baseline_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+  "pairs": [
+    {
+      "word_path": "docs/original_word/01_正式PRD_V1.0.docx",
+      "word_sha256": "e52760d1332be4aeaabfa0ee2590150b4b83e51c7817eb00c4435cfa1c19e642",
+      "markdown_path": "docs/PRD.md",
+      "markdown_sha256": "6072594bacb369b72117beb6f71d55649e90c5c17937fc62e5a722052df2ebef",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "word_heading_excerpt": [
+        "校园信息广场 正式PRD",
+        "设计基线 V1.0　整理日期 2026年10月14日",
+        "适用对象 产品负责人、开发人员、测试人员与运营人员",
+        "本产品是仅服务本校在校学生与经认证校友的微信小程序，为校园需求发布、交流响应和主要校园服务提供统一入口。首轮100项设计以第100项选择C正式收尾，冻结为V1.0；首版交付P0上线必要条件及P1完整核心功能，P2留待后续迭代。设计冻结不表示代码、测试、平台审核、学校授权或上线资格已经完成。"
+      ],
+      "markdown_heading_excerpt": [
+        "# 校园信息广场 正式PRD",
+        "",
+        "设计基线 V1.0　整理日期 2026年10月14日",
+        ""
+      ],
+      "word_paragraph_count": 415,
+      "extracted_word_text_sha256": "cbe2cb02c02d3aaf7f633ae72e7697e985997b0be9a0040d7e695cb464fa0d2c",
+      "extracted_text_hash_convention": "UTF-8 of XML w:p paragraphs, concatenated w:t text, joined by LF; distinct from raw DOCX bytes",
+      "embedded_media": [],
+      "zip_crc_bad_member": null,
+      "semantic_equivalence": "not_established",
+      "layout_review": "not_run_existing_archives_unmodified",
+      "notes": "Same V1.0 document family, different representations; no blanket semantic or layout equality is inferred."
+    },
+    {
+      "word_path": "docs/original_word/02_技术架构_V1.0.docx",
+      "word_sha256": "46c7570d68501e318f308d6256288e75e4bfc967a2b21bf51a4ba1172994e624",
+      "markdown_path": "docs/TECHNICAL_ARCHITECTURE.md",
+      "markdown_sha256": "18ab47e20ea60a1b997a522d604385d0a5b810ae01ab9f690f2474f30ef039cd",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "word_heading_excerpt": [
+        "校园信息广场 技术架构设计",
+        "版本：设计基线 V1.0 · 文档整理版",
+        "日期：2026-10-14",
+        "状态：首轮设计已结束；代码实现、技术验收、合规核验与正式部署尚未完成"
+      ],
+      "markdown_heading_excerpt": [
+        "# 校园信息广场 技术架构设计",
+        "",
+        "版本：设计基线 V1.0 · 文档整理版  ",
+        "日期：2026-10-14  "
+      ],
+      "word_paragraph_count": 95,
+      "extracted_word_text_sha256": "badbe4f5e9bfd1b5948a6f66e2d8c46f0d2ed4679abaad6977efaf85226ba536",
+      "extracted_text_hash_convention": "UTF-8 of XML w:p paragraphs, concatenated w:t text, joined by LF; distinct from raw DOCX bytes",
+      "embedded_media": [],
+      "zip_crc_bad_member": null,
+      "semantic_equivalence": "not_established",
+      "layout_review": "not_run_existing_archives_unmodified",
+      "notes": "Same V1.0 document family, different representations; no blanket semantic or layout equality is inferred."
+    },
+    {
+      "word_path": "docs/original_word/03_数据库设计_V1.0.docx",
+      "word_sha256": "54dde19ee4c24a8222c06a265e5b3406b588fcec18517188c99a24110a801bbc",
+      "markdown_path": "docs/DATABASE_DESIGN.md",
+      "markdown_sha256": "0e509b9c9b9815ac7c7fa8ec0099002729500f44a7b53ef3b17afc2f3679b972",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "word_heading_excerpt": [
+        "校园信息广场 数据库设计",
+        "版本：设计基线 V1.0 · 数据模型实施设计",
+        "日期：2026-10-14",
+        "状态：设计资料已整理；迁移、实际数据库与验证结果尚未生成"
+      ],
+      "markdown_heading_excerpt": [
+        "# 校园信息广场 数据库设计",
+        "",
+        "版本：设计基线 V1.0 · 数据模型实施设计  ",
+        "日期：2026-10-14  "
+      ],
+      "word_paragraph_count": 206,
+      "extracted_word_text_sha256": "3b0020fee8c43ffd4c93767b17c9534d158b3a425ef7f562cc5bf947c4a111c2",
+      "extracted_text_hash_convention": "UTF-8 of XML w:p paragraphs, concatenated w:t text, joined by LF; distinct from raw DOCX bytes",
+      "embedded_media": [],
+      "zip_crc_bad_member": null,
+      "semantic_equivalence": "not_established",
+      "layout_review": "not_run_existing_archives_unmodified",
+      "notes": "Same V1.0 document family, different representations; no blanket semantic or layout equality is inferred."
+    },
+    {
+      "word_path": "docs/original_word/04_工程规范_V1.0.docx",
+      "word_sha256": "6fd7aedc9118b32186d53adccb3deaaca72c53e5b641f849c55015040364ed2e",
+      "markdown_path": "docs/ENGINEERING_STANDARDS.md",
+      "markdown_sha256": "0c75aea40d4b74e7dd5e2b0376c0d743587dfdb65f6a19ffa5beb8697a7b2c15",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "word_heading_excerpt": [
+        "校园信息广场 工程规范 V1.0",
+        "状态：依据首轮设计基线编制的工程文档；尚未开展项目实现、业务测试、生产部署或上线审批。 日期：2026-10-14。100 项决策已经从用户提供的分享对话恢复；D029 的题号笔误按原对话明确解释记录，D028 保持 A。文档中的目录、工具组合与任务字段属于实施细化；改变核心需求、隐私规则或优先级必须按 D100 审批。",
+        "1 基线与首版范围",
+        "D100 选择 C：V1.0 设计冻结、受控变更、M0–M6 分阶段交付。D059 与 D098 定义完整核心版：首版完成 P0/P1，高级功能列入 P2。设计决定保留不等于首版一次性实现 100 项全部能力。"
+      ],
+      "markdown_heading_excerpt": [
+        "# 校园信息广场 工程规范 V1.0",
+        "",
+        "**状态：依据首轮设计基线编制的工程文档；尚未开展项目实现、业务测试、生产部署或上线审批。** 日期：2026-10-14。100 项决策已经从用户提供的分享对话恢复；D029 的题号笔误按原对话明确解释记录，D028 保持 A。文档中的目录、工具组合与任务字段属于实施细化；改变核心需求、隐私规则或优先级必须按 D100 审批。",
+        ""
+      ],
+      "word_paragraph_count": 59,
+      "extracted_word_text_sha256": "54fa915a3a80cb06f69e7fa89b5d785afa1bc15b46c0929ab97a3fd6afd95c99",
+      "extracted_text_hash_convention": "UTF-8 of XML w:p paragraphs, concatenated w:t text, joined by LF; distinct from raw DOCX bytes",
+      "embedded_media": [],
+      "zip_crc_bad_member": null,
+      "semantic_equivalence": "not_established",
+      "layout_review": "not_run_existing_archives_unmodified",
+      "notes": "Same V1.0 document family, different representations; no blanket semantic or layout equality is inferred."
+    },
+    {
+      "word_path": "docs/original_word/05_Codex分阶段开发方案_V1.0.docx",
+      "word_sha256": "2430257f099dbc3930ddc23c2ea23de2ad1df8085547056b82515ffe9737b086",
+      "markdown_path": "docs/CODEX_DEVELOPMENT_PLAN.md",
+      "markdown_sha256": "5c45cf9986fe2e97d0f9bf2d534961d76b3631e69fa1f311762a13d00bed30a4",
+      "git_commit": "ddd80c01f4442d820593e961e6999f77894e0aad",
+      "word_heading_excerpt": [
+        "校园信息广场 Codex 分阶段开发方案 V1.0",
+        "状态：首轮设计已按 D100 收尾并形成文档基线；项目尚未实现、测试、部署或批准上线。 日期：2026-10-14。阶段名称和业务范围来自 D099 原始决定；以下任务细分、验收场景和停止条件为实施细化，须在相应任务启动时确认参数，不改变基线。",
+        "1 交付原则与依赖",
+        "D098：P0 身份权限、匿名、必要审核、隐私数据安全、基础部署及上线验收贯穿所有阶段；P1 首版核心功能按 M1–M4 交付；P2 高级社交、完整组织管理、增强聊天、复杂运营自动化和增强分析后续实施。D059 已保留所有设计决定，但不要求首版实现全部。"
+      ],
+      "markdown_heading_excerpt": [
+        "# 校园信息广场 Codex 分阶段开发方案 V1.0",
+        "",
+        "**状态：首轮设计已按 D100 收尾并形成文档基线；项目尚未实现、测试、部署或批准上线。** 日期：2026-10-14。阶段名称和业务范围来自 D099 原始决定；以下任务细分、验收场景和停止条件为实施细化，须在相应任务启动时确认参数，不改变基线。",
+        ""
+      ],
+      "word_paragraph_count": 50,
+      "extracted_word_text_sha256": "c02028c0c75c8c5935141a206d7368375b8fe68b0010d0d12a23e8274c7f98d9",
+      "extracted_text_hash_convention": "UTF-8 of XML w:p paragraphs, concatenated w:t text, joined by LF; distinct from raw DOCX bytes",
+      "embedded_media": [],
+      "zip_crc_bad_member": null,
+      "semantic_equivalence": "not_established",
+      "layout_review": "not_run_existing_archives_unmodified",
+      "notes": "Same V1.0 document family, different representations; no blanket semantic or layout equality is inferred."
+    }
+  ],
+  "ui_asset_inventory": {
+    "tracked_reference_images": [],
+    "original_source_images": [],
+    "word_embedded_media_count": 0,
+    "ui_word_counterpart": null,
+    "reference_image_provenance": "not_provided_in_checked_files",
+    "reference_image_approval_and_license": "not_verifiable_from_available_assets",
+    "followup_task": "M0-03"
+  }
+}
