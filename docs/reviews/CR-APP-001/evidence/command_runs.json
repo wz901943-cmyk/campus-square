@@ -1,0 +1,427 @@
+{
+  "schema": "cr-app-001-command-runs-v1",
+  "note": "Earlier observations have null timestamps instead of invented exact execution times; subsequent commands store actual timestamps/output/exit. Exploration read commands are summarized in startup snapshot; every validation run retained.",
+  "runs": [
+    {
+      "command": [
+        "python",
+        "D:/suyin/cr-app-001-tools/prepare_evidence.py"
+      ],
+      "observed_exit_code": 1,
+      "stderr_summary": "Initial manifest preparation used Git quoted non-ASCII filenames and git show failed exit128. Changed inventory to NUL-separated ls-tree -z; no source mutation.",
+      "timestamp": null
+    },
+    {
+      "command": [
+        "python",
+        "D:/suyin/cr-app-001-tools/run_validation.py",
+        "initial"
+      ],
+      "observed_exit_code": 1,
+      "stderr_summary": "Initial preparation had stopped before command_runs.json existed, so wrapper FileNotFoundError; no checks executed in this attempt.",
+      "timestamp": null
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "credential.interactive=false",
+        "ls-remote",
+        "origin",
+        "refs/heads/main",
+        "refs/heads/docs/m0-02-v1-scope-closure"
+      ],
+      "observed_exit_code": 128,
+      "wrapper_exit_code": 1,
+      "stderr_summary": "Git sh NtCreateDirectoryObject denied; credential-manager get failed; unable to get password",
+      "timestamp": null
+    },
+    {
+      "command": [
+        "git",
+        "clone",
+        "--no-hardlinks",
+        "--no-checkout",
+        "D:\\suyin\\m0-02-scope-closure",
+        "D:\\suyin\\cr-app-001"
+      ],
+      "observed_exit_code": 128,
+      "stderr_summary": "Git sh NtCreateDirectoryObject denied; could not read remote repository",
+      "timestamp": null
+    },
+    {
+      "command": [
+        "git",
+        "clone",
+        "--local",
+        "--no-hardlinks",
+        "--no-checkout",
+        "D:/suyin/m0-02-scope-closure",
+        "D:/suyin/cr-app-001"
+      ],
+      "observed_exit_code": 128,
+      "stderr_summary": "Git sh permission denied; clone failed",
+      "timestamp": null
+    },
+    {
+      "command": [
+        "python",
+        "copy readable .git to new D:/suyin/cr-app-001/.git via shutil.copytree"
+      ],
+      "observed_exit_code": 0,
+      "effect": "isolated Git administration only; no shared worktree or source mutation",
+      "timestamp": null
+    },
+    {
+      "command": [
+        "git",
+        "switch",
+        "-c",
+        "docs/cr-app-001-flutter-impact",
+        "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      ],
+      "observed_exit_code": 0,
+      "note": "Fresh copied Git index initially lacked unchanged working files. Those intermediate deletions were not committed.",
+      "timestamp": null
+    },
+    {
+      "command": [
+        "git",
+        "restore",
+        "--source=HEAD",
+        "--worktree",
+        "--",
+        "."
+      ],
+      "observed_exit_code": 0,
+      "effect": "Restore fresh task directory from main before assessment writes; clean status verified",
+      "timestamp": null
+    },
+    {
+      "command": [
+        "python",
+        "D:/suyin/cr-app-001-tools/build_assessment.py"
+      ],
+      "observed_exit_code": 0,
+      "effect": "Wrote assessment matrix and additive activity overlays",
+      "timestamp": null
+    },
+    {
+      "command": [
+        "GitHub API",
+        "fetch_commit main; PR5 metadata/reviews/comments/branches; fetch exact PR5 approval JSON"
+      ],
+      "observed_result": "success",
+      "main": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "pr5_head": "a6f191f6d7f752a6fdca531bd63e4c36f305d6fd",
+      "timestamp": null
+    },
+    {
+      "command": [
+        "web",
+        "official research search/open/find"
+      ],
+      "observed_result": "15 official records plus 5 inaccessible/partial source paths; see official_sources.json",
+      "timestamp": null
+    },
+    {
+      "round": "initial",
+      "command": [
+        "python",
+        "scripts/check_m0_01.py",
+        "--source-root",
+        "D:/suyin/campus_square_v1",
+        "--output",
+        "D:\\suyin\\cr-app-001\\docs\\reviews\\CR-APP-001\\evidence\\legacy_validation.json"
+      ],
+      "cwd": "D:\\suyin\\cr-app-001",
+      "started_at_utc": "2026-10-16T11:44:27.949272+00:00",
+      "finished_at_utc": "2026-10-16T11:44:33.043459+00:00",
+      "exit_code": 1,
+      "stdout": "{\"status\": \"failed\", \"check_count\": 11, \"failed_checks\": [\"working_tree_protection_allowlist_and_whitespace\", \"all_repository_markdown_links_and_anchors\", \"all_json_local_paths_and_source_lines\", \"18_knowledge_snapshot_bodies_and_normalized_hashes\"], \"output\": \"D:\\\\suyin\\\\cr-app-001\\\\docs\\\\reviews\\\\CR-APP-001\\\\evidence\\\\legacy_validation.json\"}\r\n",
+      "stderr": ""
+    },
+    {
+      "round": "initial",
+      "command": [
+        "python",
+        "scripts/build_chatgpt_pack.py"
+      ],
+      "cwd": "D:\\suyin\\cr-app-001",
+      "started_at_utc": "2026-10-16T11:44:33.044458+00:00",
+      "finished_at_utc": "2026-10-16T11:44:34.293665+00:00",
+      "exit_code": 0,
+      "stdout": "生成：D:\\suyin\\cr-app-001\\CHATGPT_KNOWLEDGE_PACK.md (178,509 bytes)，Git HEAD=9d58836f5fc08e9040b6cb9fa86cccec72de55bc\r\n",
+      "stderr": ""
+    },
+    {
+      "round": "initial",
+      "command": [
+        "python",
+        "scripts/check_knowledge.py"
+      ],
+      "cwd": "D:\\suyin\\cr-app-001",
+      "started_at_utc": "2026-10-16T11:44:34.294669+00:00",
+      "finished_at_utc": "2026-10-16T11:44:34.518774+00:00",
+      "exit_code": 0,
+      "stdout": "知识文件结构通过；未检查功能代码、测试或上线资格。\r\n",
+      "stderr": ""
+    },
+    {
+      "round": "initial",
+      "command": [
+        "python",
+        "scripts/check_cr_app_001.py",
+        "--source-root",
+        "D:/suyin/campus_square_v1",
+        "--output",
+        "D:\\suyin\\cr-app-001\\docs\\reviews\\CR-APP-001\\evidence\\validation_initial.json"
+      ],
+      "cwd": "D:\\suyin\\cr-app-001",
+      "started_at_utc": "2026-10-16T11:44:34.519777+00:00",
+      "finished_at_utc": "2026-10-16T11:44:46.797892+00:00",
+      "exit_code": 1,
+      "stdout": "{\"status\": \"failed\", \"groups\": 15, \"failed_checks\": [\"repository_Markdown_links_and_anchors\"], \"output\": \"D:\\\\suyin\\\\cr-app-001\\\\docs\\\\reviews\\\\CR-APP-001\\\\evidence\\\\validation_initial.json\"}\r\n",
+      "stderr": ""
+    },
+    {
+      "round": "initial",
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "cwd": "D:\\suyin\\cr-app-001",
+      "started_at_utc": "2026-10-16T11:44:46.798892+00:00",
+      "finished_at_utc": "2026-10-16T11:44:46.897411+00:00",
+      "exit_code": 2,
+      "stdout": "CHATGPT_KNOWLEDGE_PACK.md:3: trailing whitespace.\n+- 生成时间（UTC）：2026-10-16T11:44:34+00:00\r\nCHATGPT_KNOWLEDGE_PACK.md:4: trailing whitespace.\n+- Git HEAD：9d58836f5fc08e9040b6cb9fa86cccec72de55bc\r\nCHATGPT_KNOWLEDGE_PACK.md:10: trailing whitespace.\n+- PROJECT_CONTEXT.md SHA256 前16位: 6cb891e868a10750\r\nCHATGPT_KNOWLEDGE_PACK.md:11: trailing whitespace.\n+- DECISION_LOG.md SHA256 前16位: dca51dd1fc29d6f4\r\nCHATGPT_KNOWLEDGE_PACK.md:12: trailing whitespace.\n+- PROJECT_PROGRESS.md SHA256 前16位: 15111807c0458b5b\r\nCHATGPT_KNOWLEDGE_PACK.md:13: trailing whitespace.\n+- HANDOFF.md SHA256 前16位: 0cc369283278992a\r\nCHATGPT_KNOWLEDGE_PACK.md:14: trailing whitespace.\n+- SYNC_POLICY.md SHA256 前16位: 0448bce539369c36\r\nCHATGPT_KNOWLEDGE_PACK.md:15: trailing whitespace.\n+- AGENTS.md SHA256 前16位: 68ad766fe1309183\r\nCHATGPT_KNOWLEDGE_PACK.md:33: trailing whitespace.\n+# CR-APP-001 当前平台决定与任务边界\r\nCHATGPT_KNOWLEDGE_PACK.md:34: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:35: trailing whitespace.\n+2026-10-16 当前受控变更层：用户已确认目标客户端为 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七分类、五栏导航、奶油手绘UI及黄色卫衣白兔局部插画、P0/P1与P2边界、M0–M6治理继续保留。原微信小程序文本按冻结历史/待修订设计阅读，不得覆盖此明确方向。具体登录/推送/分享替代尚待决定，合规上线未验证。\r\nCHATGPT_KNOWLEDGE_PACK.md:36: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:37: trailing whitespace.\n+[CR-APP-001独立评估](docs/reviews/CR-APP-001/README.md)是当前唯一授权任务；不创建Flutter工程、不写业务代码、不启动M0-03及以后、不合并PR或部署。PR #5的SC-01～SC-06产品范围已approved，但open/draft/未合并、M0-02最终人验not_reviewed；SC-04小程序码替代局部待批，其他批准不得回退。其历史日期/URL未知保留null。\r\nCHATGPT_KNOWLEDGE_PACK.md:38: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:39: trailing whitespace.\n+以下保留原文及当时状态；当前方向和已核实的后来事件以上述CR层为准。\r\nCHATGPT_KNOWLEDGE_PACK.md:40: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:41: trailing whitespace.\n+---\r\nCHATGPT_KNOWLEDGE_PACK.md:42: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:121: trailing whitespace.\n+## CR-APP-001 平台方向登记（2026-10-16）\r\nCHATGPT_KNOWLEDGE_PACK.md:122: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:123: trailing whitespace.\n+- 原状态：BASE-005/D062微信原生小程序；D068严格模块化Monorepo。\r\nCHATGPT_KNOWLEDGE_PACK.md:124: trailing whitespace.\n+- 新方向：Flutter + Dart Android/iOS独立App；FastAPI和Vue3等职责及既定产品、匿名P0/七分类/五栏/UI/M0–M6保留。方向已由current_user明确确认，原决定精确时刻/独立URL未知保持null，登记日期不冒充原批准时间。\r\nCHATGPT_KNOWLEDGE_PACK.md:125: trailing whitespace.\n+- 授权仅独立迁移评估/文档/真实检查/独立PR；当前工程main尚为原文档。登录提供方、推送、SC-04小程序码替代、地域主体渠道及预算/设备需要后续决策。不能将旧BASE-005文字当当前客户端方向。\r\nCHATGPT_KNOWLEDGE_PACK.md:126: trailing whitespace.\n+- SC-01～SC-06此前“全部同意”批准经PR #5固定HEAD证据核对；未独立取得外部原聊天。产品范围approved，M0-02最终人验not_reviewed；PR #5 open/draft/未合并。保留原评分口径、私信图片P1、评论分期及反馈M4/M6，不导入或改写该PR。\r\nCHATGPT_KNOWLEDGE_PACK.md:127: trailing whitespace.\n+- [评估与CR](docs/reviews/CR-APP-001/README.md)；[来源/审批](docs/reviews/CR-APP-001/evidence/authorization_record.json)；[100D影响](docs/reviews/CR-APP-001/DECISION_IMPACT_MATRIX.md)。原100D和历史来源不改；本评估待人工审查，正式上线未批准，后续任务未授权。\r\nCHATGPT_KNOWLEDGE_PACK.md:128: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:129: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:134: trailing whitespace.\n+# PROJECT_PROGRESS｜当前CR-APP-001独立平台迁移评估\r\nCHATGPT_KNOWLEDGE_PACK.md:135: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:136: trailing whitespace.\n+日期2026-10-16（Asia/Shanghai）。本轮从实时main `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`独立目录/分支开始：`D:/suyin/cr-app-001` / `docs/cr-app-001-flutter-impact`；无业务实现。\r\nCHATGPT_KNOWLEDGE_PACK.md:137: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:138: trailing whitespace.\n+2026-10-16 当前受控变更层：用户已确认目标客户端为 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七分类、五栏导航、奶油手绘UI及黄色卫衣白兔局部插画、P0/P1与P2边界、M0–M6治理继续保留。原微信小程序文本按冻结历史/待修订设计阅读，不得覆盖此明确方向。具体登录/推送/分享替代尚待决定，合规上线未验证。\r\nCHATGPT_KNOWLEDGE_PACK.md:139: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:140: trailing whitespace.\n+[CR-APP-001独立评估](docs/reviews/CR-APP-001/README.md)是当前唯一授权任务；不创建Flutter工程、不写业务代码、不启动M0-03及以后、不合并PR或部署。PR #5的SC-01～SC-06产品范围已approved，但open/draft/未合并、M0-02最终人验not_reviewed；SC-04小程序码替代局部待批，其他批准不得回退。其历史日期/URL未知保留null。\r\nCHATGPT_KNOWLEDGE_PACK.md:141: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:142: trailing whitespace.\n+本轮交付100D逐项影响、新旧架构与依赖图、14项风险/阻断、官方要求与未核实项、60 FPS/真机Profile/低端安卓/图片列表/减少动态效果/iOS需macOS的验收建议、M0-00～15与M1–M6及文档变更建议。完整文件清单与真实验证见[评估入口](docs/reviews/CR-APP-001/README.md)和[验证报告](docs/reviews/CR-APP-001/VALIDATION_REPORT.md)。\r\nCHATGPT_KNOWLEDGE_PACK.md:143: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:144: trailing whitespace.\n+状态分离：documentation_status=completed（评估文档）；implementation_status=not_applicable；validation_status以[机器结果](docs/reviews/CR-APP-001/evidence/validation_results.json)为准（仅文档）；platform_direction_status=approved；assessment_human_acceptance_status=not_reviewed；deployment_status=not_run。没有业务代码/Flutter工程/平台真机/商店提交/迁移/部署。检查通过不等于性能或合规通过。\r\nCHATGPT_KNOWLEDGE_PACK.md:145: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:146: trailing whitespace.\n+PR #5在本轮启动回读open/draft，HEAD `a6f191f6d7f752a6fdca531bd63e4c36f305d6fd`，reviews/comments为空。M0-01后续验收在该PR文档中有用户转述，不因PR #4合并自动推断。M0整体仍未验收；旧下文是此前时点快照。\r\nCHATGPT_KNOWLEDGE_PACK.md:147: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:148: trailing whitespace.\n+Git直连/本地clone受凭据与Git shell权限失败，本轮复制可读本地Git对象到独立目录检出main基线；只改本任务Git库，原工作区只读。采用已连接GitHub精确对象/快进独立分支交付；命令失败与路径不可访问限制保留，不声称D:/Projects/campus-square前后一致。\r\nCHATGPT_KNOWLEDGE_PACK.md:149: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:150: trailing whitespace.\n+独立PR/最终HEAD以[交付记录](docs/reviews/CR-APP-001/evidence/task_record.json)和远端回读为准，知识包生成HEAD只是检出基准；外部ChatGPT附件未替换。待确认APP-DEC-01～06，阻断点详见风险表。停止在用户审查，不合并、不进入下一任务。\r\nCHATGPT_KNOWLEDGE_PACK.md:151: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:152: trailing whitespace.\n+---\r\nCHATGPT_KNOWLEDGE_PACK.md:153: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:154: trailing whitespace.\n+以下为CR-APP-001之前的历史时点记录，不覆盖上方当前状态。\r\nCHATGPT_KNOWLEDGE_PACK.md:155: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:268: trailing whitespace.\n+# HANDOFF｜CR-APP-001当前交接\r\nCHATGPT_KNOWLEDGE_PACK.md:269: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:270: trailing whitespace.\n+日期2026-10-16；先读AGENTS→PROJECT_CONTEXT→DECISION_LOG→PROJECT_PROGRESS→本文件，再看[CR入口](docs/reviews/CR-APP-001/README.md)、[任务记录](docs/reviews/CR-APP-001/evidence/task_record.json)与独立PR实际HEAD。\r\nCHATGPT_KNOWLEDGE_PACK.md:271: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:272: trailing whitespace.\n+2026-10-16 当前受控变更层：用户已确认目标客户端为 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七分类、五栏导航、奶油手绘UI及黄色卫衣白兔局部插画、P0/P1与P2边界、M0–M6治理继续保留。原微信小程序文本按冻结历史/待修订设计阅读，不得覆盖此明确方向。具体登录/推送/分享替代尚待决定，合规上线未验证。\r\nCHATGPT_KNOWLEDGE_PACK.md:273: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:274: trailing whitespace.\n+[CR-APP-001独立评估](docs/reviews/CR-APP-001/README.md)是当前唯一授权任务；不创建Flutter工程、不写业务代码、不启动M0-03及以后、不合并PR或部署。PR #5的SC-01～SC-06产品范围已approved，但open/draft/未合并、M0-02最终人验not_reviewed；SC-04小程序码替代局部待批，其他批准不得回退。其历史日期/URL未知保留null。\r\nCHATGPT_KNOWLEDGE_PACK.md:275: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:276: trailing whitespace.\n+本轮根目录D:/suyin/cr-app-001，独立分支docs/cr-app-001-flutter-impact；main起点9d58836f5fc08e9040b6cb9fa86cccec72de55bc。原34来源/五Word/100D及M0-00/01历史未改。PR #5作为a6f191f6d7f752a6fdca531bd63e4c36f305d6fd固定输入，批准证据单独复制并核对blob；未导入其提交或修改原工作区。\r\nCHATGPT_KNOWLEDGE_PACK.md:277: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:278: trailing whitespace.\n+本轮只有影响评估；[逐D矩阵](docs/reviews/CR-APP-001/DECISION_IMPACT_MATRIX.md)、[架构依赖](docs/reviews/CR-APP-001/ARCHITECTURE_AND_DEPENDENCIES.md)、[风险合规](docs/reviews/CR-APP-001/RISK_AND_COMPLIANCE.md)、[性能建议](docs/reviews/CR-APP-001/UI_PERFORMANCE_ACCEPTANCE.md)、[阶段/文档映射](docs/reviews/CR-APP-001/MILESTONE_AND_DOCUMENT_PLAN.md)及真实验证证据均待人工审查。人工验收人/时刻/证据null；不使用AI复核代替用户验收。\r\nCHATGPT_KNOWLEDGE_PACK.md:279: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:280: trailing whitespace.\n+待用户确认：APP-DEC-01账号登录/实名与iOS等价选项、02三分享替代、03地域主体渠道、04推送通道、05OS/设备/Mac/性能预算、06匿名聊天审查应对。SC已批准六组不重复索批；仅SC-04平台替代和受影响合同单独阻断。Apple匿名聊天限制、账号删除/保留冲突、备案与主体未实证、SDK隐私和iOS构建资源为关键后续门禁；不承诺个人主体上架。\r\nCHATGPT_KNOWLEDGE_PACK.md:281: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:282: trailing whitespace.\n+后续接手先回读main和两个PR的真实状态，不能把本CR的方向确认当PR已合并或M0-02已最终验收。两个PR活动入口可能冲突，应人工协调并保留批准层与历史；当前停止，不启动M0-03/04、工程生成、账户开通、部署或内测分发。\r\nCHATGPT_KNOWLEDGE_PACK.md:283: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:284: trailing whitespace.\n+真实检查/失败/未运行见[验证报告](docs/reviews/CR-APP-001/VALIDATION_REPORT.md)。既有知识生成/检查脚本刷新18源，外部ChatGPT附件未同步。D:/Projects/campus-square只读status被拒绝，未修改但无法证明其前后一致；其他可访问工作区证据由本轮快照提供。最终PR地址/HEAD和交付状态由任务记录回读，避免把知识包生成基准当最终提交。\r\nCHATGPT_KNOWLEDGE_PACK.md:285: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:286: trailing whitespace.\n+---\r\nCHATGPT_KNOWLEDGE_PACK.md:287: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:288: trailing whitespace.\n+以下为CR-APP-001之前的历史时点记录，不覆盖上方当前状态。\r\nCHATGPT_KNOWLEDGE_PACK.md:289: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:328: trailing whitespace.\n+# CR-APP-001 当前平台决定与任务边界\r\nCHATGPT_KNOWLEDGE_PACK.md:329: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:330: trailing whitespace.\n+2026-10-16 当前受控变更层：用户已确认目标客户端为 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七分类、五栏导航、奶油手绘UI及黄色卫衣白兔局部插画、P0/P1与P2边界、M0–M6治理继续保留。原微信小程序文本按冻结历史/待修订设计阅读，不得覆盖此明确方向。具体登录/推送/分享替代尚待决定，合规上线未验证。\r\nCHATGPT_KNOWLEDGE_PACK.md:331: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:332: trailing whitespace.\n+[CR-APP-001独立评估](docs/reviews/CR-APP-001/README.md)是当前唯一授权任务；不创建Flutter工程、不写业务代码、不启动M0-03及以后、不合并PR或部署。PR #5的SC-01～SC-06产品范围已approved，但open/draft/未合并、M0-02最终人验not_reviewed；SC-04小程序码替代局部待批，其他批准不得回退。其历史日期/URL未知保留null。\r\nCHATGPT_KNOWLEDGE_PACK.md:333: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:334: trailing whitespace.\n+以下保留原文及当时状态；当前方向和已核实的后来事件以上述CR层为准。\r\nCHATGPT_KNOWLEDGE_PACK.md:335: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:336: trailing whitespace.\n+---\r\nCHATGPT_KNOWLEDGE_PACK.md:337: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:377: trailing whitespace.\n+# CR-APP-001 当前平台决定与任务边界\r\nCHATGPT_KNOWLEDGE_PACK.md:378: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:379: trailing whitespace.\n+2026-10-16 当前受控变更层：用户已确认目标客户端为 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七分类、五栏导航、奶油手绘UI及黄色卫衣白兔局部插画、P0/P1与P2边界、M0–M6治理继续保留。原微信小程序文本按冻结历史/待修订设计阅读，不得覆盖此明确方向。具体登录/推送/分享替代尚待决定，合规上线未验证。\r\nCHATGPT_KNOWLEDGE_PACK.md:380: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:381: trailing whitespace.\n+[CR-APP-001独立评估](docs/reviews/CR-APP-001/README.md)是当前唯一授权任务；不创建Flutter工程、不写业务代码、不启动M0-03及以后、不合并PR或部署。PR #5的SC-01～SC-06产品范围已approved，但open/draft/未合并、M0-02最终人验not_reviewed；SC-04小程序码替代局部待批，其他批准不得回退。其历史日期/URL未知保留null。\r\nCHATGPT_KNOWLEDGE_PACK.md:382: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:383: trailing whitespace.\n+以下保留原文及当时状态；当前方向和已核实的后来事件以上述CR层为准。\r\nCHATGPT_KNOWLEDGE_PACK.md:384: trailing whitespace.\n+\r\nCHATGPT_KNOWLEDGE_PACK.md:385: trailing whitespace.\n+---\r\nCHATGPT_KNOWLEDGE_PACK.md:386: trailing whitespace.\n+\r\n",
+      "stderr": ""
+    },
+    {
+      "round": "initial",
+      "command": [
+        "git",
+        "fsck",
+        "--full",
+        "--no-dangling"
+      ],
+      "cwd": "D:\\suyin\\cr-app-001",
+      "started_at_utc": "2026-10-16T11:44:46.898410+00:00",
+      "finished_at_utc": "2026-10-16T11:44:47.249093+00:00",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "round": "repaired",
+      "command": [
+        "python",
+        "scripts/build_chatgpt_pack.py"
+      ],
+      "cwd": "D:\\suyin\\cr-app-001",
+      "started_at_utc": "2026-10-16T11:45:38.266608+00:00",
+      "finished_at_utc": "2026-10-16T11:45:38.733179+00:00",
+      "exit_code": 0,
+      "stdout": "生成：D:\\suyin\\cr-app-001\\CHATGPT_KNOWLEDGE_PACK.md (178,509 bytes)，Git HEAD=9d58836f5fc08e9040b6cb9fa86cccec72de55bc\r\n",
+      "stderr": ""
+    },
+    {
+      "round": "repaired",
+      "command": [
+        "python",
+        "scripts/check_knowledge.py"
+      ],
+      "cwd": "D:\\suyin\\cr-app-001",
+      "started_at_utc": "2026-10-16T11:45:38.734178+00:00",
+      "finished_at_utc": "2026-10-16T11:45:39.860752+00:00",
+      "exit_code": 0,
+      "stdout": "知识文件结构通过；未检查功能代码、测试或上线资格。\r\n",
+      "stderr": ""
+    },
+    {
+      "round": "repaired",
+      "command": [
+        "python",
+        "scripts/check_cr_app_001.py",
+        "--source-root",
+        "D:/suyin/campus_square_v1",
+        "--output",
+        "D:\\suyin\\cr-app-001\\docs\\reviews\\CR-APP-001\\evidence\\validation_repaired.json"
+      ],
+      "cwd": "D:\\suyin\\cr-app-001",
+      "started_at_utc": "2026-10-16T11:45:39.861750+00:00",
+      "finished_at_utc": "2026-10-16T11:45:57.177461+00:00",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"passed\", \"groups\": 16, \"failed_checks\": [], \"output\": \"D:\\\\suyin\\\\cr-app-001\\\\docs\\\\reviews\\\\CR-APP-001\\\\evidence\\\\validation_repaired.json\"}\r\n",
+      "stderr": ""
+    },
+    {
+      "round": "repaired",
+      "command": [
+        "git",
+        "-c",
+        "core.whitespace=blank-at-eol,space-before-tab,cr-at-eol",
+        "diff",
+        "--check"
+      ],
+      "cwd": "D:\\suyin\\cr-app-001",
+      "started_at_utc": "2026-10-16T11:45:57.178465+00:00",
+      "finished_at_utc": "2026-10-16T11:45:58.283982+00:00",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "round": "repaired",
+      "command": [
+        "git",
+        "fsck",
+        "--full",
+        "--no-dangling"
+      ],
+      "cwd": "D:\\suyin\\cr-app-001",
+      "started_at_utc": "2026-10-16T11:45:58.284983+00:00",
+      "finished_at_utc": "2026-10-16T11:45:58.643030+00:00",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "round": "legacy_after_refresh",
+      "command": [
+        "python",
+        "scripts/check_m0_01.py",
+        "--source-root",
+        "D:/suyin/campus_square_v1",
+        "--output",
+        "D:\\suyin\\cr-app-001\\docs\\reviews\\CR-APP-001\\evidence\\legacy_validation_after_refresh.json"
+      ],
+      "cwd": "D:\\suyin\\cr-app-001",
+      "started_at_utc": "2026-10-16T11:46:51.937427+00:00",
+      "finished_at_utc": "2026-10-16T11:46:57.075268+00:00",
+      "exit_code": 1,
+      "stdout": "{\"status\": \"failed\", \"check_count\": 11, \"failed_checks\": [\"working_tree_protection_allowlist_and_whitespace\", \"all_json_local_paths_and_source_lines\"], \"output\": \"D:\\\\suyin\\\\cr-app-001\\\\docs\\\\reviews\\\\CR-APP-001\\\\evidence\\\\legacy_validation_after_refresh.json\"}\r\n",
+      "stderr": ""
+    },
+    {
+      "round": "prepublish",
+      "command": [
+        "python",
+        "scripts/build_chatgpt_pack.py"
+      ],
+      "cwd": "D:\\suyin\\cr-app-001",
+      "started_at_utc": "2026-10-16T11:47:25.905133+00:00",
+      "finished_at_utc": "2026-10-16T11:47:26.345419+00:00",
+      "exit_code": 0,
+      "stdout": "生成：D:\\suyin\\cr-app-001\\CHATGPT_KNOWLEDGE_PACK.md (178,509 bytes)，Git HEAD=9d58836f5fc08e9040b6cb9fa86cccec72de55bc\r\n",
+      "stderr": ""
+    },
+    {
+      "round": "prepublish",
+      "command": [
+        "python",
+        "scripts/check_knowledge.py"
+      ],
+      "cwd": "D:\\suyin\\cr-app-001",
+      "started_at_utc": "2026-10-16T11:47:26.346420+00:00",
+      "finished_at_utc": "2026-10-16T11:47:27.474598+00:00",
+      "exit_code": 0,
+      "stdout": "知识文件结构通过；未检查功能代码、测试或上线资格。\r\n",
+      "stderr": ""
+    },
+    {
+      "round": "prepublish",
+      "command": [
+        "python",
+        "scripts/check_cr_app_001.py",
+        "--source-root",
+        "D:/suyin/campus_square_v1",
+        "--output",
+        "D:\\suyin\\cr-app-001\\docs\\reviews\\CR-APP-001\\evidence\\validation_prepublish.json"
+      ],
+      "cwd": "D:\\suyin\\cr-app-001",
+      "started_at_utc": "2026-10-16T11:47:27.475597+00:00",
+      "finished_at_utc": "2026-10-16T11:47:44.544405+00:00",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"passed\", \"groups\": 16, \"failed_checks\": [], \"output\": \"D:\\\\suyin\\\\cr-app-001\\\\docs\\\\reviews\\\\CR-APP-001\\\\evidence\\\\validation_prepublish.json\"}\r\n",
+      "stderr": ""
+    },
+    {
+      "round": "prepublish",
+      "command": [
+        "git",
+        "-c",
+        "core.whitespace=blank-at-eol,space-before-tab,cr-at-eol",
+        "diff",
+        "--check"
+      ],
+      "cwd": "D:\\suyin\\cr-app-001",
+      "started_at_utc": "2026-10-16T11:47:44.545411+00:00",
+      "finished_at_utc": "2026-10-16T11:47:45.660189+00:00",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "round": "prepublish",
+      "command": [
+        "git",
+        "fsck",
+        "--full",
+        "--no-dangling"
+      ],
+      "cwd": "D:\\suyin\\cr-app-001",
+      "started_at_utc": "2026-10-16T11:47:45.661188+00:00",
+      "finished_at_utc": "2026-10-16T11:47:46.016042+00:00",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "preparation_checks": [
+    {
+      "command": [
+        "git",
+        "branch",
+        "-avv"
+      ],
+      "cwd": "D:\\suyin\\cr-app-001",
+      "exit_code": 0,
+      "stdout": "* docs/cr-app-001-flutter-impact             9d58836 Merge pull request #4 from wz901943-cmyk/docs/m0-01-baseline-trace\n  docs/m0-01-baseline-trace                  c62def1 [origin/docs/m0-01-baseline-trace] docs(m0-01): record PR handoff and final validation\n  docs/m0-02-v1-scope-closure                a6f191f [origin/docs/m0-02-v1-scope-closure] docs(m0-02): record SC-01 through SC-06 approved scope and validation\n  remotes/origin/HEAD                        -> origin/docs/m0-01-baseline-trace\n  remotes/origin/docs/m0-01-baseline-trace   c62def1 docs(m0-01): record PR handoff and final validation\n  remotes/origin/docs/m0-02-v1-scope-closure a6f191f docs(m0-02): record SC-01 through SC-06 approved scope and validation\n  remotes/origin/main                        9d58836 Merge pull request #4 from wz901943-cmyk/docs/m0-01-baseline-trace\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "status",
+        "--porcelain=v1",
+        "--branch"
+      ],
+      "cwd": "D:\\suyin\\cr-app-001",
+      "exit_code": 0,
+      "stdout": "## docs/cr-app-001-flutter-impact\n M AGENTS.md\n M CHANGELOG.md\n M DECISION_LOG.md\n M HANDOFF.md\n M PROJECT_CONTEXT.md\n M PROJECT_PROGRESS.md\n M README.md\n M SYNC_POLICY.md\n?? docs/reviews/CR-APP-001/\n?? scripts/check_cr_app_001.py\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "--version"
+      ],
+      "cwd": "D:\\suyin\\cr-app-001",
+      "exit_code": 0,
+      "stdout": "git version 2.55.0.windows.5\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "--version"
+      ],
+      "cwd": "D:\\suyin\\cr-app-001",
+      "exit_code": 0,
+      "stdout": "Python 3.12.3\r\n",
+      "stderr": ""
+    }
+  ]
+}

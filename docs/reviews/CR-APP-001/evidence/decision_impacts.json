@@ -1,0 +1,2903 @@
+{
+  "schema": "cr-app-001-decision-impacts-v1",
+  "baseline_main": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+  "scope_note": "100 design decisions; non-exclusive impact tags, not feature completion denominator",
+  "tag_counts": {
+    "可复用": 90,
+    "必须修改": 80,
+    "不适用": 10,
+    "待用户决定": 10
+  },
+  "decisions": [
+    {
+      "decision_id": "D001",
+      "original_choice": "A",
+      "original_question": "你希望这个平台最核心的定位是什么？",
+      "original_selected_summary": "A. 校园信息广场：任何校园需求都可以发布，其他人联系响应",
+      "original_source_messages": "S003／S005／S006",
+      "original_priority": "P1",
+      "original_stage": "M0/M2",
+      "classifications": [
+        "可复用"
+      ],
+      "impact": "校园需求发布撮合定位与免费边界保留，不因独立App变成悬赏或支付平台",
+      "future_acceptance": "原业务闭环在Android/iOS分别验收",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 11,
+          "end_line": 11
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 12,
+          "end_line": 39
+        }
+      ]
+    },
+    {
+      "decision_id": "D002",
+      "original_choice": "C",
+      "original_question": "学生如何回应别人的帖子？",
+      "original_selected_summary": "C. 两者都有，可以评论，也可以私信",
+      "original_source_messages": "S006／S007／S009",
+      "original_priority": "P1",
+      "original_stage": "M3",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "评论与基础私信同时保留，交互改为Flutter页面和生命周期",
+      "future_acceptance": "双端评论至按帖联系链路及越权拒绝",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 12,
+          "end_line": 12
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 40,
+          "end_line": 68
+        }
+      ]
+    },
+    {
+      "decision_id": "D003",
+      "original_choice": "A",
+      "original_question": "你希望平台面向哪些学校？",
+      "original_selected_summary": "A. 只服务我们学校 先专注苏州大学应用技术学院，不考虑其他学校。",
+      "original_source_messages": "S009／S010／S012",
+      "original_priority": "P1",
+      "original_stage": "M0/M1",
+      "classifications": [
+        "可复用"
+      ],
+      "impact": "单校服务不扩多校；历史具体校名不进入目标配置，继续本校",
+      "future_acceptance": "学校配置和跨校权限检查",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 13,
+          "end_line": 13
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 69,
+          "end_line": 107
+        }
+      ]
+    },
+    {
+      "decision_id": "D004",
+      "original_choice": "B",
+      "original_question": "如何限制用户身份？",
+      "original_selected_summary": "B. 微信登录 + 本校学生认证 可以浏览信息，但发布帖子、评论和私信需要完成学生身份认证。",
+      "original_source_messages": "S012／S013／S015",
+      "original_priority": "P0/P1",
+      "original_stage": "M1",
+      "classifications": [
+        "必须修改",
+        "不适用",
+        "待用户决定"
+      ],
+      "impact": "微信小程序登录链路不适用；App主账号方案待APP-DEC-01，未认证浏览/写入门槛保留",
+      "future_acceptance": "实名与校园认证分层、登录绑定撤销和未认证写入拒绝",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 14,
+          "end_line": 14
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 108,
+          "end_line": 144
+        }
+      ]
+    },
+    {
+      "decision_id": "D005",
+      "original_choice": "A",
+      "original_question": "信息广场应该如何分类？",
+      "original_selected_summary": "A. 固定分类 使用上面的六个分类，每条帖子必须选择一个。",
+      "original_source_messages": "S015／S016／S018",
+      "original_priority": "P1",
+      "original_stage": "M2",
+      "classifications": [
+        "可复用"
+      ],
+      "impact": "固定类别规则复用并与D022合成七类；无第八类",
+      "future_acceptance": "七类顺序及服务端枚举一致",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 15,
+          "end_line": 15
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 145,
+          "end_line": 186
+        }
+      ]
+    },
+    {
+      "decision_id": "D006",
+      "original_choice": "C",
+      "original_question": "学生发布信息时，可以填写哪些内容？",
+      "original_selected_summary": "C. 根据分类显示不同发布表单（推荐） 闲置交易填写价格、成色；跑腿填写报酬、截止时间；拼车填写目的地、出发时间等。",
+      "original_source_messages": "S018／S019／S021",
+      "original_priority": "P1",
+      "original_stage": "M2",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "分类差异表单规则保留，Flutter重建输入/校验/图片及键盘交互",
+      "future_acceptance": "七分类字段正反例及真机表单",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 16,
+          "end_line": 16
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 187,
+          "end_line": 231
+        }
+      ]
+    },
+    {
+      "decision_id": "D007",
+      "original_choice": "C",
+      "original_question": "如何管理帖子的状态？",
+      "original_selected_summary": "C. 完成状态 + 自动过期（推荐） 可以手动标记完成；有截止时间的帖子到期自动关闭，已结束的帖子默认不出现在活跃信息流。",
+      "original_source_messages": "S021／S022／S024",
+      "original_priority": "P1",
+      "original_stage": "M2",
+      "classifications": [
+        "可复用"
+      ],
+      "impact": "手动完成与自动过期由服务端事实驱动，不依赖App前后台计时",
+      "future_acceptance": "完成/过期/删除流与补拉一致",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 17,
+          "end_line": 17
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 232,
+          "end_line": 273
+        }
+      ]
+    },
+    {
+      "decision_id": "D008",
+      "original_choice": "C",
+      "original_question": "首页应该如何设计？",
+      "original_selected_summary": "C. 综合信息流 + 分类切换（推荐） 顶部可以切换全部、跑腿、闲置等分类，下方显示按时间排列的帖子，支持搜索和筛选。",
+      "original_source_messages": "S024／S025／S027",
+      "original_priority": "P1",
+      "original_stage": "M2",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "综合信息流/分类/搜索规则保留，改原生列表分页与返回位置恢复",
+      "future_acceptance": "列表性能及筛选组合真实验收",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 18,
+          "end_line": 18
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 274,
+          "end_line": 314
+        }
+      ]
+    },
+    {
+      "decision_id": "D009",
+      "original_choice": "C",
+      "original_question": "用户收到回复时，应该如何通知？",
+      "original_selected_summary": "C. 站内消息 + 微信订阅提醒（推荐） 所有通知保存在站内消息中心，重要回复在用户授权和平台支持的条件下通过微信提醒。",
+      "original_source_messages": "S027／S028／S030",
+      "original_priority": "P0/P1",
+      "original_stage": "M3",
+      "classifications": [
+        "必须修改",
+        "不适用",
+        "待用户决定"
+      ],
+      "impact": "站内中心保留；微信订阅提醒机制不适用，APNs及Android通道待APP-DEC-04",
+      "future_acceptance": "拒绝权限/杀进程/补拉去重/锁屏匿名和真实通道分开验收",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 19,
+          "end_line": 19
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 315,
+          "end_line": 351
+        }
+      ]
+    },
+    {
+      "decision_id": "D010",
+      "original_choice": "D",
+      "original_question": "如何认证本校学生身份？",
+      "original_selected_summary": "D. 分阶段认证（推荐） 初期通过最少必要的证明材料人工审核；未来如果能对接学校邮箱或官方认证系统，再升级为自动认证。",
+      "original_source_messages": "S030／S031／S033",
+      "original_priority": "P0/P1",
+      "original_stage": "M1",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "最少必要材料人工认证保留，App选择与私有上传/授权告知替换wx接口",
+      "future_acceptance": "本人/审核员材料ACL、拒绝权限及审核撤销",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 20,
+          "end_line": 20
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 352,
+          "end_line": 388
+        }
+      ]
+    },
+    {
+      "decision_id": "D011",
+      "original_choice": "B",
+      "original_question": "是否允许匿名发布信息？",
+      "original_selected_summary": "B. 所有分类均可匿名发布 发帖时可以选择匿名，其他用户无法直接看到发布者身份。",
+      "original_source_messages": "S033／S034／S036",
+      "original_priority": "P0/P1",
+      "original_stage": "M1–M3",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "全分类匿名不删；新增设备推送/链接/缓存/崩溃采样泄露面，Apple审查风险另列",
+      "future_acceptance": "列表详情主页私信分享锁屏日志无真实关联",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 21,
+          "end_line": 21
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 389,
+          "end_line": 434
+        }
+      ]
+    },
+    {
+      "decision_id": "D012",
+      "original_choice": "C",
+      "original_question": "平台应该采用怎样的内容审核机制？",
+      "original_selected_summary": "C. 自动检测 + 人工复核（推荐） 文字和图片先经过安全检测。正常内容快速发布，疑似违规内容进入人工审核，同时支持用户举报。",
+      "original_source_messages": "S036／S037／S039",
+      "original_priority": "P0",
+      "original_stage": "M2/M4",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "自动检测与人工复核/举报保留；不能假设小程序内容安全资格可用于App",
+      "future_acceptance": "服务商资格与实际安全链/隔离审核验证",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 22,
+          "end_line": 22
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 435,
+          "end_line": 498
+        }
+      ]
+    },
+    {
+      "decision_id": "D013",
+      "original_choice": "B",
+      "original_question": "平台是否需要支持在线交易和支付？",
+      "original_selected_summary": "B. 信息交流 + 简单交易管理（推荐） 支持“我有意向”“我可以帮忙”等响应操作，发布者可以确认响应者并标记完成。资金由双方自行结算，平台不经手。",
+      "original_source_messages": "S039／S040／S042",
+      "original_priority": "P0/P1",
+      "original_stage": "M2/M4",
+      "classifications": [
+        "可复用"
+      ],
+      "impact": "响应者确认与简单交易管理保留，资金双方结算，不新增App支付",
+      "future_acceptance": "响应/完成事务及无资金托管边界",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 23,
+          "end_line": 23
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 499,
+          "end_line": 540
+        }
+      ]
+    },
+    {
+      "decision_id": "D014",
+      "original_choice": "C",
+      "original_question": "是否需要用户评价和信用体系？",
+      "original_selected_summary": "C. 用户评价 + 信用档案（推荐） 展示历史完成次数、好评率和评价记录，帮助学生判断是否值得信任。",
+      "original_source_messages": "S042／S043／S045",
+      "original_priority": "P1/P2",
+      "original_stage": "M0/M4/后续",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "SC-01/06最小评价P1及匿名P0保留；Flutter展示真实完成/星级/好评率，增强档案P2",
+      "future_acceptance": "双方同一完成事实、唯一有效评价、零样本和无效排除口径",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 24,
+          "end_line": 24
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 541,
+          "end_line": 602
+        }
+      ]
+    },
+    {
+      "decision_id": "D015",
+      "original_choice": "D",
+      "original_question": "是否需要收藏、点赞和分享功能？",
+      "original_selected_summary": "D. 完整社交互动 点赞、收藏、分享之外，还可以关注其他学生，查看他们公开发布的动态。",
+      "original_source_messages": "S045／S046／S048",
+      "original_priority": "P1",
+      "original_stage": "M3",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "点赞收藏关注可复用业务；分享交给系统/获批SDK与安全链接，具体物料见D020",
+      "future_acceptance": "幂等可见性、匿名分享与跨App返回",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 25,
+          "end_line": 25
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 603,
+          "end_line": 651
+        }
+      ]
+    },
+    {
+      "decision_id": "D016",
+      "original_choice": "D",
+      "original_question": "个人主页应该如何设计？",
+      "original_selected_summary": "D. 高度个性化主页 除了隐私设置，还支持自定义背景、主页装饰、个人标签等功能。",
+      "original_source_messages": "S048／S049／S051",
+      "original_priority": "P1/P2",
+      "original_stage": "M3/后续",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "基础主页隐私保留，Flutter页面重建；高级背景装饰继续P2",
+      "future_acceptance": "分级可见性、匿名活动不反向进入主页",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 26,
+          "end_line": 26
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 652,
+          "end_line": 701
+        }
+      ]
+    },
+    {
+      "decision_id": "D017",
+      "original_choice": "D",
+      "original_question": "站内私信应该如何管理？",
+      "original_selected_summary": "D. 完整私信系统 + 隐私控制（推荐） 支持陌生人消息请求、聊天、图片、拉黑、举报，还可以设置谁能给自己发私信。",
+      "original_source_messages": "S051／S052／S054",
+      "original_priority": "P0/P1/P2",
+      "original_stage": "M3/后续",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "陌生请求/接收设置/拉黑举报及SC-03图片P1保留；后台socket不能作保证",
+      "future_acceptance": "会话鉴权、图片安全、挂起/换号/离线补拉及匿名隔离",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 27,
+          "end_line": 27
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 702,
+          "end_line": 748
+        }
+      ]
+    },
+    {
+      "decision_id": "D018",
+      "original_choice": "C",
+      "original_question": "如何处理校园地点信息？",
+      "original_selected_summary": "C. 常用地点 + 自定义地点（推荐） 优先选择校内常用区域，也可以手动填写具体位置，并支持按地点筛选帖子。",
+      "original_source_messages": "S054／S055／S057",
+      "original_priority": "P1",
+      "original_stage": "M2",
+      "classifications": [
+        "可复用"
+      ],
+      "impact": "常用/自填地点及筛选保留，不因App新增GPS或持续定位",
+      "future_acceptance": "手工地点可用、无非必要定位权限",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 28,
+          "end_line": 28
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 749,
+          "end_line": 793
+        }
+      ]
+    },
+    {
+      "decision_id": "D019",
+      "original_choice": "C",
+      "original_question": "管理员后台应该具备哪些功能？",
+      "original_selected_summary": "C. 完整运营后台 + 多管理员权限（推荐） 包含 B 的全部功能，还能设置超级管理员、审核员、运营人员等角色，不同人员拥有不同操作权限。",
+      "original_source_messages": "S057／S058／S060",
+      "original_priority": "P0/P1/P2",
+      "original_stage": "M1/M4/后续",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "Vue3必要后台及多角色保留，审核页面适配账号提供方/设备授权，复杂运营P2",
+      "future_acceptance": "MFA、任务授权、敏感审计与越权拒绝",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 29,
+          "end_line": 29
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 794,
+          "end_line": 841
+        }
+      ]
+    },
+    {
+      "decision_id": "D020",
+      "original_choice": "B",
+      "original_question": "如何让更多本校学生使用小程序？",
+      "original_selected_summary": "B. 分享传播 生成帖子分享卡片、小程序码、分享海报，方便学生通过群聊推广。",
+      "original_source_messages": "S060／S061／S063",
+      "original_priority": "P1",
+      "original_stage": "M2/M6",
+      "classifications": [
+        "必须修改",
+        "不适用",
+        "待用户决定"
+      ],
+      "impact": "SC-04三物料P1仍已批准；纯App小程序码不适用，HTTPS二维码/系统卡片替代须APP-DEC-02",
+      "future_acceptance": "不将普通QR当小程序码通过；M2主要能力/M3联动/M6真实传播",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 30,
+          "end_line": 30
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 842,
+          "end_line": 889
+        }
+      ]
+    },
+    {
+      "decision_id": "D021",
+      "original_choice": "A",
+      "original_question": "这个校园信息广场未来要不要赚钱？",
+      "original_selected_summary": "A. 完全免费，不考虑盈利 把它当作校园公益项目或个人作品，专注解决学生需求。",
+      "original_source_messages": "S063／S064／S066",
+      "original_priority": "P1",
+      "original_stage": "M0/M6",
+      "classifications": [
+        "可复用"
+      ],
+      "impact": "免费公益、不商业化的决定保留；商店分发不自动批准广告/IAP",
+      "future_acceptance": "定价与SDK无未批商业化",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 31,
+          "end_line": 31
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 890,
+          "end_line": 934
+        }
+      ]
+    },
+    {
+      "decision_id": "D022",
+      "original_choice": "B",
+      "original_question": "是否允许发布普通校园生活动态？",
+      "original_selected_summary": "B. 增加“校园生活”分类（推荐） 在原有六类基础上增加第七类，支持日常分享、校园见闻、活动信息等。",
+      "original_source_messages": "S066／S067／S069",
+      "original_priority": "P1",
+      "original_stage": "M2",
+      "classifications": [
+        "可复用"
+      ],
+      "impact": "校园生活仍第七类，与前六类顺序不变",
+      "future_acceptance": "单列/图片类布局与七类枚举",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 32,
+          "end_line": 32
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 935,
+          "end_line": 984
+        }
+      ]
+    },
+    {
+      "decision_id": "D023",
+      "original_choice": "D",
+      "original_question": "帖子应该支持哪些媒体内容？",
+      "original_selected_summary": "D. 分阶段增加媒体功能 第一版只支持文字和图片，等平台稳定且运营成本可控后再增加视频、音频等功能。",
+      "original_source_messages": "S069／S070／S072",
+      "original_priority": "P1/P2",
+      "original_stage": "M2/后续",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "首版文字图片、视频音频后续；系统图片选择上传替换小程序媒体接口",
+      "future_acceptance": "图片允许格式/拒绝视频音频/元数据清理",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 33,
+          "end_line": 33
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 985,
+          "end_line": 1026
+        }
+      ]
+    },
+    {
+      "decision_id": "D024",
+      "original_choice": "C",
+      "original_question": "评论区应该具备哪些功能？",
+      "original_selected_summary": "C. 完整互动评论区（推荐） 支持楼中楼回复、点赞、@用户、图片评论、作者标识、评论排序、删除和举报。",
+      "original_source_messages": "S072／S073／S075",
+      "original_priority": "P1/P2",
+      "original_stage": "M0/M3/后续",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "SC-02文本楼中楼等P1与匿名保护保留；@/图片评论/高级排序P2",
+      "future_acceptance": "六项核心及稳定排序、授权删除举报、作者匿名",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 34,
+          "end_line": 34
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1027,
+          "end_line": 1073
+        }
+      ]
+    },
+    {
+      "decision_id": "D025",
+      "original_choice": "B",
+      "original_question": "搜索与筛选功能应该做到什么程度？",
+      "original_selected_summary": "B. 高级搜索与筛选（推荐） 支持关键词、分类、价格范围、发布时间、校园地点、帖子状态等条件组合筛选，并支持最新优先等排序方式。",
+      "original_source_messages": "S075／S076／S078",
+      "original_priority": "P1",
+      "original_stage": "M2",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "关键词分类价格时间地点状态组合规则保留；Flutter筛选UI重写",
+      "future_acceptance": "查询契约/中文检索/分页及返回状态",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 35,
+          "end_line": 35
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1074,
+          "end_line": 1120
+        }
+      ]
+    },
+    {
+      "decision_id": "D026",
+      "original_choice": "C",
+      "original_question": "如何防止学生刷屏和重复发布？",
+      "original_selected_summary": "C. 智能防刷屏机制（推荐） 限制短时间连续发布，自动识别重复内容，对异常高频账号加强限制，正常学生不受严格的每日数量约束。",
+      "original_source_messages": "S078／S079／S081",
+      "original_priority": "P0/P1",
+      "original_stage": "M2",
+      "classifications": [
+        "可复用"
+      ],
+      "impact": "防刷频率/重复由后端账户/行为约束，不以设备标识替代认证或无限采集",
+      "future_acceptance": "重试幂等、绕过客户端的直接接口限流",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 36,
+          "end_line": 36
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1121,
+          "end_line": 1164
+        }
+      ]
+    },
+    {
+      "decision_id": "D027",
+      "original_choice": "A",
+      "original_question": "如何处理紧急求助信息？",
+      "original_selected_summary": "A. 不区分紧急程度 所有信息按正常时间顺序展示，避免增加系统复杂度。",
+      "original_source_messages": "S081／S082／S084",
+      "original_priority": "P1",
+      "original_stage": "M2",
+      "classifications": [
+        "可复用"
+      ],
+      "impact": "正常时间序，不加紧急等级或专区",
+      "future_acceptance": "排序和排除项回归",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 37,
+          "end_line": 37
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1165,
+          "end_line": 1205
+        }
+      ]
+    },
+    {
+      "decision_id": "D028",
+      "original_choice": "A",
+      "original_question": "帖子发布后可以怎样修改和管理？",
+      "original_selected_summary": "A. 基础帖子编辑 已发布的帖子可以修改文字、价格、图片等内容，也可以删除。",
+      "original_source_messages": "S084／S085／S087",
+      "original_priority": "P1",
+      "original_stage": "M2",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "基础编辑/删除含文字价格图片保留；切后台不自动产生草稿/重发历史",
+      "future_acceptance": "图片替换重审、幂等与无草稿扩张",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 38,
+          "end_line": 38
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1206,
+          "end_line": 1253
+        }
+      ]
+    },
+    {
+      "decision_id": "D029",
+      "original_choice": "C",
+      "original_question": "你希望小程序采用什么 UI 设计风格？",
+      "original_selected_summary": "C. 活泼社交风",
+      "original_source_messages": "S087／S088／S090",
+      "original_priority": "P1",
+      "original_stage": "M0–M4",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "奶油手绘风及黄卫衣白兔局部图保留；Flutter组件/令牌重建，详细UI仍待确认",
+      "future_acceptance": "素材来源/许可、可读性/视觉对照而非整图背景",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 39,
+          "end_line": 39
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1254,
+          "end_line": 1329
+        }
+      ]
+    },
+    {
+      "decision_id": "D030",
+      "original_choice": "C",
+      "original_question": "小程序底部导航栏如何设计？",
+      "original_selected_summary": "C. 五栏社交导航（推荐） 广场｜关注｜发布｜消息｜我的。把可爱的发布按钮放在最中间。",
+      "original_source_messages": "S090／S091／S093",
+      "original_priority": "P1",
+      "original_stage": "M2–M3",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "五栏广场/关注/发布/消息/我的保持；替换微信TabBar、返回与安全区",
+      "future_acceptance": "双端手势/系统返回、中央七类面板及字体缩放",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 40,
+          "end_line": 40
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1330,
+          "end_line": 1373
+        }
+      ]
+    },
+    {
+      "decision_id": "D031",
+      "original_choice": "C",
+      "original_question": "首页帖子采用什么布局？",
+      "original_selected_summary": "C. 混合布局（推荐） 首页综合信息流采用单列；校园生活、闲置交易等图片较多的分类可以采用双列布局。",
+      "original_source_messages": "S093／S094／S096",
+      "original_priority": "P1",
+      "original_stage": "M2",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "综合单列、图片类别可双列规则保留；懒构建/解码预算需Flutter真机测",
+      "future_acceptance": "长列表/冷热缓存/内存/掉帧与设备分组",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 41,
+          "end_line": 41
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1374,
+          "end_line": 1420
+        }
+      ]
+    },
+    {
+      "decision_id": "D032",
+      "original_choice": "C",
+      "original_question": "帖子卡片应该展示多少信息？",
+      "original_selected_summary": "C. 按分类智能展示（推荐） 跑腿突出报酬和地点；闲置交易突出图片和价格；拼车突出出发时间和目的地；校园生活突出图片和社交互动。",
+      "original_source_messages": "S096／S097／S099",
+      "original_priority": "P1",
+      "original_stage": "M2",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "分类卡片信息重点保留，原生布局/图片占位及匿名字段白名单",
+      "future_acceptance": "类别字段、长文本/大字体、公开DTO无关联",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 42,
+          "end_line": 42
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1421,
+          "end_line": 1459
+        }
+      ]
+    },
+    {
+      "decision_id": "D033",
+      "original_choice": "B",
+      "original_question": "首页顶部应该如何设计？",
+      "original_selected_summary": "B. 搜索 + 分类 + 校园公告（推荐） 在 A 的基础上，增加可折叠的校园公告栏，方便管理员发布重要通知。",
+      "original_source_messages": "S099／S100／S102",
+      "original_priority": "P1",
+      "original_stage": "M2/M4",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "搜索分类与可折叠公告保留，App重建展开/阅读状态",
+      "future_acceptance": "公告权限、可来源校园信息与无学校背书",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 43,
+          "end_line": 43
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1460,
+          "end_line": 1522
+        }
+      ]
+    },
+    {
+      "decision_id": "D034",
+      "original_choice": "C",
+      "original_question": "消息中心应该如何布局？",
+      "original_selected_summary": "C. 社交型消息中心（推荐） 顶部展示评论回复、点赞关注、系统通知、消息请求等快捷入口，下方直接展示私信聊天列表，类似主流社交 App。",
+      "original_source_messages": "S102／S103／S105",
+      "original_priority": "P1",
+      "original_stage": "M3",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "快捷入口/私信会话列表/未读保留，站内事实与系统通知权限分开",
+      "future_acceptance": "后台恢复/角标/重复提示、匿名预览及点击鉴权",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 44,
+          "end_line": 44
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1523,
+          "end_line": 1559
+        }
+      ]
+    },
+    {
+      "decision_id": "D035",
+      "original_choice": "C",
+      "original_question": "「我的」页面应该如何布局？",
+      "original_selected_summary": "C. 社交资料 + 功能管理分区（推荐） 顶部为可爱的个人资料卡片，中间为我的发布、收藏、互助、评价快捷入口，底部为认证、隐私及设置。",
+      "original_source_messages": "S105／S106／S108",
+      "original_priority": "P1/P2",
+      "original_stage": "M3/后续",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "资料/管理分区及SC-01评价入口保留，增加App权限/隐私入口需合同",
+      "future_acceptance": "真实评价能力一致、无样本不假100%、注销可达",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 45,
+          "end_line": 45
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1560,
+          "end_line": 1623
+        }
+      ]
+    },
+    {
+      "decision_id": "D036",
+      "original_choice": "B",
+      "original_question": "「关注」页面应该如何设计？",
+      "original_selected_summary": "B. 关注动态 + 关注列表 顶部可以切换“最新动态”和“关注的人”，方便查看帖子与管理关注关系。",
+      "original_source_messages": "S108／S109／S111",
+      "original_priority": "P1",
+      "original_stage": "M3",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "关注动态与人员列表保留，Widget重建与列表缓存需隐私限定",
+      "future_acceptance": "取关/隐私变更立即生效、不暴露匿名作者",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 46,
+          "end_line": 46
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1624,
+          "end_line": 1679
+        }
+      ]
+    },
+    {
+      "decision_id": "D037",
+      "original_choice": "C",
+      "original_question": "你希望「发布帖子」页面采用什么交互方式？",
+      "original_selected_summary": "C. 底部弹出可爱分类面板（推荐） 点击中间的「+」按钮，弹出带有彩色图标的七大分类面板，选择后进入发布编辑器。",
+      "original_source_messages": "S111／S112／S114",
+      "original_priority": "P1",
+      "original_stage": "M2",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "中间发布唤起七分类面板的交互保留，改Flutter模态及无障碍焦点",
+      "future_acceptance": "七类入口、返回键/手势/屏幕阅读及防重复提交",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 47,
+          "end_line": 47
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1680,
+          "end_line": 1722
+        }
+      ]
+    },
+    {
+      "decision_id": "D038",
+      "original_choice": "C",
+      "original_question": "帖子详情页应该如何设计？",
+      "original_selected_summary": "C. 分类自适应详情页（推荐） 闲置交易突出价格和联系卖家；跑腿突出报酬和响应按钮；拼车突出时间与地点；校园生活突出图片和评论互动。",
+      "original_source_messages": "S114／S115／S117",
+      "original_priority": "P1",
+      "original_stage": "M2",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "分类自适应详情保留，外链/推送可入详情但必须重验可见性",
+      "future_acceptance": "未审核/删除/过期/无权限链接拒绝和合法详情",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 48,
+          "end_line": 48
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1723,
+          "end_line": 1773
+        }
+      ]
+    },
+    {
+      "decision_id": "D039",
+      "original_choice": "C",
+      "original_question": "新用户第一次进入小程序时，应该如何引导？",
+      "original_selected_summary": "C. 欢迎页 + 渐进式功能引导（推荐） 首次进入显示可爱的欢迎介绍；浏览时不受打扰，首次使用发布、评论等功能时再进行简短引导和认证提示。",
+      "original_source_messages": "S117／S118／S120",
+      "original_priority": "P1",
+      "original_stage": "M1–M3",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "欢迎+渐进引导保留，App首次启动区分隐私告知/登录/按需OS权限",
+      "future_acceptance": "拒绝非必要权限仍浏览，不首启强要全权限",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 49,
+          "end_line": 49
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1774,
+          "end_line": 1811
+        }
+      ]
+    },
+    {
+      "decision_id": "D040",
+      "original_choice": "A",
+      "original_question": "要不要设计专属校园吉祥物？",
+      "original_selected_summary": "A. 不需要专属吉祥物 保持可爱 UI 风格，通过图标、配色和插画体现特色。",
+      "original_source_messages": "S120／S121／S123",
+      "original_priority": "P1约束",
+      "original_stage": "M0–M4",
+      "classifications": [
+        "可复用"
+      ],
+      "impact": "不设计专属吉祥物；黄卫衣白兔仍局部装饰",
+      "future_acceptance": "素材与交互无新增养成/角色系统",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 50,
+          "end_line": 50
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1812,
+          "end_line": 1848
+        }
+      ]
+    },
+    {
+      "decision_id": "D041",
+      "original_choice": "C",
+      "original_question": "小程序是否需要支持深色模式？",
+      "original_selected_summary": "C. 跟随系统 + 手动切换（推荐） 默认跟随手机深浅色设置，也允许用户选择始终浅色或始终深色。",
+      "original_source_messages": "S123／S124／S126",
+      "original_priority": "P1",
+      "original_stage": "M2–M4",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "跟随系统加手动深浅色保留，Flutter Theme和系统状态栏需适配",
+      "future_acceptance": "冷启动/主题切换/文字对比与系统栏",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 51,
+          "end_line": 51
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1849,
+          "end_line": 1893
+        }
+      ]
+    },
+    {
+      "decision_id": "D042",
+      "original_choice": "C",
+      "original_question": "小程序的动画和交互效果应该做到什么程度？",
+      "original_selected_summary": "C. 精致可爱动效 + 性能优化（推荐） 增加爱心弹跳、柔和转场、发布成功反馈、加载骨架屏等，同时支持减少动态效果，避免影响性能。",
+      "original_source_messages": "S126／S127／S129",
+      "original_priority": "P1",
+      "original_stage": "M2–M4",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "轻动效和减少动态效果保留；提出60 FPS基础及真机Profile口径，不当实测",
+      "future_acceptance": "系统偏好/应用设置/低端机动效关闭仍有反馈",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 52,
+          "end_line": 52
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1894,
+          "end_line": 1930
+        }
+      ]
+    },
+    {
+      "decision_id": "D043",
+      "original_choice": "C",
+      "original_question": "个人资料默认对谁可见？",
+      "original_selected_summary": "C. 分级隐私保护（推荐） 默认展示昵称、头像、简介及公开动态；关注列表、点赞记录等默认隐藏，用户可以逐项设置公开范围。",
+      "original_source_messages": "S129／S130／S132",
+      "original_priority": "P0/P1",
+      "original_stage": "M1/M3",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "公开昵称头像简介与分级隐私保留；App分享/通知/缓存/SDK纳入检查",
+      "future_acceptance": "默认隐藏、设置切换、匿名DTO与本地清理",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 53,
+          "end_line": 53
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1981
+        }
+      ]
+    },
+    {
+      "decision_id": "D044",
+      "original_choice": "C",
+      "original_question": "用户注销账号后，历史帖子应该如何处理？",
+      "original_selected_summary": "C. 注销前让用户自主选择（推荐） 用户可选择删除自己的公开内容，或在明确同意后保留去身份化内容；注销时清除不再需要的个人信息。",
+      "original_source_messages": "S132／S133／S135",
+      "original_priority": "P0/P1",
+      "original_stage": "M1/M5",
+      "classifications": [
+        "可复用",
+        "必须修改",
+        "待用户决定"
+      ],
+      "impact": "注销清理/选择处理内容原权利保留；去身份化留UGC与Apple删除指引需受控核对",
+      "future_acceptance": "真正删除入口、跨端会话撤销/设备解绑、备份删除重放",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 54,
+          "end_line": 54
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1982,
+          "end_line": 2030
+        }
+      ]
+    },
+    {
+      "decision_id": "D045",
+      "original_choice": "D",
+      "original_question": "聊天记录应该如何保存和管理？",
+      "original_selected_summary": "D. 增强型聊天系统 在 C 的基础上支持消息已读状态、引用回复、置顶聊天、免打扰和自动消失消息。",
+      "original_source_messages": "S135／S136／S138",
+      "original_priority": "P1/P2",
+      "original_stage": "M3/后续",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "基础记录安全及可靠性保留，增强聊天继续P2；未拆残余不删除或重分P",
+      "future_acceptance": "授权补拉/图片预览及搜索删除边界后续追踪，不加对方已读",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 55,
+          "end_line": 55
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2031,
+          "end_line": 2081
+        }
+      ]
+    },
+    {
+      "decision_id": "D046",
+      "original_choice": "C",
+      "original_question": "如何处理违规用户？",
+      "original_selected_summary": "C. 分级处罚 + 违规记录 + 申诉机制（推荐） 包含 B 的全部功能，并向用户说明处罚原因、期限和申诉方式，后台保留必要的处理记录。",
+      "original_source_messages": "S138／S139／S141",
+      "original_priority": "P0/P1",
+      "original_stage": "M4",
+      "classifications": [
+        "可复用"
+      ],
+      "impact": "分级处罚/原因期限/申诉记录保留，跨端冻结统一服务端",
+      "future_acceptance": "冻结旧token、申诉复核和通知敏感内容",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 56,
+          "end_line": 56
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2082,
+          "end_line": 2127
+        }
+      ]
+    },
+    {
+      "decision_id": "D047",
+      "original_choice": "C",
+      "original_question": "如何保障校园交易和互助安全？",
+      "original_selected_summary": "C. 完整交易安全保护（推荐） 包含 B 的功能，并增加可疑链接和诈骗话术识别、异常交易提醒、风险确认提示，以及管理员风险处理机制。",
+      "original_source_messages": "S141／S142／S144",
+      "original_priority": "P0/P1",
+      "original_stage": "M2/M4",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "诈骗/可疑链接识别与风险确认保留；加入App外部URL/跳转目标白名单",
+      "future_acceptance": "恶意scheme/open redirect/钓鱼/短链接与用户确认",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 57,
+          "end_line": 57
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2128,
+          "end_line": 2174
+        }
+      ]
+    },
+    {
+      "decision_id": "D048",
+      "original_choice": "D",
+      "original_question": "学生毕业后，账号应该如何处理？",
+      "original_selected_summary": "D. 在校生与校友共同使用 允许毕业生继续使用大部分功能，个人主页显示校友身份，还可以发布经验分享和校园生活回忆。",
+      "original_source_messages": "S144／S145／S147",
+      "original_priority": "P1",
+      "original_stage": "M1/M4",
+      "classifications": [
+        "可复用"
+      ],
+      "impact": "在校生与校友继续共同使用，App入口不改变毕业权限",
+      "future_acceptance": "校友标签、历史帖子评价关系和场景授权",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 58,
+          "end_line": 58
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2175,
+          "end_line": 2217
+        }
+      ]
+    },
+    {
+      "decision_id": "D049",
+      "original_choice": "C",
+      "original_question": "是否需要专门的失物招领功能？",
+      "original_selected_summary": "C. 独立失物招领专区（推荐） 设置专门入口，分开展示寻物和招领信息，支持物品分类、地点、时间筛选，以及找回状态管理。",
+      "original_source_messages": "S147／S148／S150",
+      "original_priority": "P1",
+      "original_stage": "M4",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "寻物/招领专区及状态保留，仍归其他求助；App图片/链接涉及隐私",
+      "future_acceptance": "公开证件遮挡、认领私有核验、找回幂等",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 59,
+          "end_line": 59
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2218,
+          "end_line": 2266
+        }
+      ]
+    },
+    {
+      "decision_id": "D050",
+      "original_choice": "B",
+      "original_question": "是否需要校园活动组织功能？",
+      "original_selected_summary": "B. 活动发布 + 在线报名（推荐） 发布者填写活动时间、地点、人数上限。其他学生一键报名，发布者可以管理报名名单。",
+      "original_source_messages": "S150／S151／S153",
+      "original_priority": "P1",
+      "original_stage": "M4",
+      "classifications": [
+        "可复用"
+      ],
+      "impact": "基础活动/一键报名/名单管理保留，归搭子组队",
+      "future_acceptance": "双端报名闭环、名额事务与名单权限",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 60,
+          "end_line": 60
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2267,
+          "end_line": 2310
+        }
+      ]
+    },
+    {
+      "decision_id": "D051",
+      "original_choice": "C",
+      "original_question": "活动报名是否需要组织者审核？",
+      "original_selected_summary": "C. 组织者自由选择（推荐） 发布活动时可以选择「直接报名」或「审核报名」，适应不同类型活动。",
+      "original_source_messages": "S153／S154／S156",
+      "original_priority": "P0/P1",
+      "original_stage": "M4",
+      "classifications": [
+        "可复用"
+      ],
+      "impact": "直接或审核报名不变，待审核不占正式名额；超时重试幂等",
+      "future_acceptance": "并发最后名额和审批重放一致",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 61,
+          "end_line": 61
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2311,
+          "end_line": 2355
+        }
+      ]
+    },
+    {
+      "decision_id": "D052",
+      "original_choice": "C",
+      "original_question": "毕业校友可以参与哪些校园功能？",
+      "original_selected_summary": "C. 校友保留大部分功能 + 场景限制（推荐） 校友可以发布内容、交易闲置、参与活动和社交。涉及校内即时跑腿等需求时，需要确认能够实际履行，不因校友身份一律禁止。",
+      "original_source_messages": "S156／S157／S159",
+      "original_priority": "P1",
+      "original_stage": "M1/M4",
+      "classifications": [
+        "可复用"
+      ],
+      "impact": "校友大部分权限与即时场景实际履行确认保留",
+      "future_acceptance": "不按客户端平台一律禁止校友，服务端情境权限",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 62,
+          "end_line": 62
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2356,
+          "end_line": 2389
+        }
+      ]
+    },
+    {
+      "decision_id": "D053",
+      "original_choice": "C",
+      "original_question": "学生毕业后，如何转换为校友身份？",
+      "original_selected_summary": "C. 学生申请 + 管理员审核（推荐） 学生可以主动申请切换为校友，提交最少必要的证明；管理员审核后更新身份，原有帖子、粉丝和评价全部保留。",
+      "original_source_messages": "S159／S160／S162",
+      "original_priority": "P1",
+      "original_stage": "M1",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "申请人工审核转校友保留且历史数据不丢；App材料入口替换",
+      "future_acceptance": "最小材料ACL、审核审计和转换回归",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 63,
+          "end_line": 63
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2390,
+          "end_line": 2423
+        }
+      ]
+    },
+    {
+      "decision_id": "D054",
+      "original_choice": "C",
+      "original_question": "已经毕业的校友，第一次使用平台时如何认证？",
+      "original_selected_summary": "C. 新校友可以申请人工认证（推荐） 微信登录后提交本校毕业证明或其他可靠材料，管理员核实后开通校友权限。",
+      "original_source_messages": "S162／S163／S165",
+      "original_priority": "P1",
+      "original_stage": "M1",
+      "classifications": [
+        "必须修改",
+        "不适用",
+        "待用户决定"
+      ],
+      "impact": "新校友先登录再人工认证保留；微信小程序入口不适用，账号渠道随APP-DEC-01",
+      "future_acceptance": "毕业材料最小化与初次校友审核，不用手机号证明毕业",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 64,
+          "end_line": 64
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2424,
+          "end_line": 2463
+        }
+      ]
+    },
+    {
+      "decision_id": "D055",
+      "original_choice": "C",
+      "original_question": "是否允许校园社团、学生组织拥有专属主页？",
+      "original_selected_summary": "C. 独立组织主页 + 组织认证（推荐） 允许经审核的本校学生社团、学生组织创建主页，设置头像、简介、负责人，并发布动态、组织活动。",
+      "original_source_messages": "S165／S166／S168",
+      "original_priority": "P2",
+      "original_stage": "后续",
+      "classifications": [
+        "可复用"
+      ],
+      "impact": "独立组织主页及认证仍P2，不因App移植提前开发",
+      "future_acceptance": "后续组织认证与平台角色分离，首版排除",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 65,
+          "end_line": 65
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2464,
+          "end_line": 2513
+        }
+      ]
+    },
+    {
+      "decision_id": "D056",
+      "original_choice": "B",
+      "original_question": "校园组织主页应该由谁管理？",
+      "original_selected_summary": "B. 负责人 + 多名管理员（推荐） 组织负责人可以邀请经过认证的学生成为管理员，共同发布信息、回复评论和管理活动。",
+      "original_source_messages": "S168／S169／S171",
+      "original_priority": "P2",
+      "original_stage": "后续",
+      "classifications": [
+        "可复用"
+      ],
+      "impact": "组织负责人/多管理员P2与最小权限保留",
+      "future_acceptance": "后续组织成员对象隔离，未经授权不启动",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 66,
+          "end_line": 66
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2514,
+          "end_line": 2560
+        }
+      ]
+    },
+    {
+      "decision_id": "D057",
+      "original_choice": "C",
+      "original_question": "社团换届时，如何移交组织主页？",
+      "original_selected_summary": "C. 负责人转让 + 安全审核（推荐） 现任负责人发起交接，新负责人确认接收，平台进行必要的身份和组织授权核验后完成转让。",
+      "original_source_messages": "S171／S172／S174",
+      "original_priority": "P2",
+      "original_stage": "后续",
+      "classifications": [
+        "可复用"
+      ],
+      "impact": "负责人转让双方确认及平台核验P2保留",
+      "future_acceptance": "后续交接审核记录，不自动继承平台权限",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 67,
+          "end_line": 67
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2561,
+          "end_line": 2614
+        }
+      ]
+    },
+    {
+      "decision_id": "D058",
+      "original_choice": "C",
+      "original_question": "如何收集学生对小程序的意见和建议？",
+      "original_selected_summary": "C. 反馈中心 + 功能建议投票（推荐） 包含 B 的全部功能，并增加公开的功能建议广场，学生可以给喜欢的建议投票，帮助确定开发优先级。",
+      "original_source_messages": "S174／S175／S177",
+      "original_priority": "P1/P2",
+      "original_stage": "M6/后续",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "SC-05 M4基础反馈开发/M6真实运营，投票P2；Flutter反馈与附件权限需合同",
+      "future_acceptance": "敏感反馈不公开、授权处理回复审计与真实跟进",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 68,
+          "end_line": 68
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2615,
+          "end_line": 2666
+        }
+      ]
+    },
+    {
+      "decision_id": "D059",
+      "original_choice": "B",
+      "original_question": "第一版小程序准备开发到什么程度？",
+      "original_selected_summary": "B. 完整核心版（推荐） 第一版实现主要信息与社交功能，包括点赞、关注、消息中心、帖子管理、失物招领、基础活动报名和管理后台。高级聊天、组织管理等功能后续上线。",
+      "original_source_messages": "S177／S178／S180",
+      "original_priority": "P0/P1/P2",
+      "original_stage": "M0–M6",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "完整核心版P0/P1不变；小程序术语换App但不隐减能力或首版分母",
+      "future_acceptance": "采用批准子REQ+CR映射，不按100D算完成率",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 69,
+          "end_line": 69
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2713
+        }
+      ]
+    },
+    {
+      "decision_id": "D060",
+      "original_choice": "C",
+      "original_question": "第一版小程序采用什么上线策略？",
+      "original_selected_summary": "C. 分阶段校园测试（推荐） 先由自己和少量同学进行内部测试，再邀请约 50～100 名学生试用，最后逐步向全校开放。",
+      "original_source_messages": "S180／S181／S183",
+      "original_priority": "P0/P1",
+      "original_stage": "M5/M6",
+      "classifications": [
+        "可复用",
+        "必须修改",
+        "待用户决定"
+      ],
+      "impact": "内部→约50–100自愿用户→逐步开放保持；双平台合法分发方式待APP-DEC-03",
+      "future_acceptance": "TestFlight/Android测试渠道资格及用户授权，不作内测豁免",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 70,
+          "end_line": 70
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2714,
+          "end_line": 2758
+        }
+      ]
+    },
+    {
+      "decision_id": "D061",
+      "original_choice": "D",
+      "original_question": "你愿意为小程序承担多少运营费用？",
+      "original_selected_summary": "D. 根据实际需求决定 先分析技术方案和预计费用，只要成本合理、体验好，可以接受更高预算。",
+      "original_source_messages": "S183／S184／S186",
+      "original_priority": "P0实施",
+      "original_stage": "M0/M5/M6",
+      "classifications": [
+        "可复用",
+        "必须修改",
+        "待用户决定"
+      ],
+      "impact": "按实际合理成本原则保留，增加Mac/真机/商店账号/短信推送和维护成本",
+      "future_acceptance": "预算与采购授权待确认，不引未核报价",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 71,
+          "end_line": 71
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2759,
+          "end_line": 2792
+        }
+      ]
+    },
+    {
+      "decision_id": "D062",
+      "original_choice": "B",
+      "original_question": "小程序采用哪种技术架构？",
+      "original_selected_summary": "B. 独立前后端，优先自主可控",
+      "original_source_messages": "S186／S187／S189",
+      "original_priority": "P0/P1",
+      "original_stage": "M0–M4",
+      "classifications": [
+        "必须修改",
+        "不适用"
+      ],
+      "impact": "用户已确认Flutter+Dart Android/iOS替换微信原生客户端；FastAPI/Vue3及存储职责保留",
+      "future_acceptance": "双平台构建/API集成与人工评审，旧wx技术不作新标准",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 72,
+          "end_line": 72
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2793,
+          "end_line": 2862
+        }
+      ]
+    },
+    {
+      "decision_id": "D063",
+      "original_choice": "D",
+      "original_question": "站内聊天采用什么实时通信方案？",
+      "original_selected_summary": "D. WebSocket + 消息可靠性保障（推荐） 以 WebSocket 实时聊天为主，同时实现消息持久化、断线重连、离线消息同步、失败重试与去重。",
+      "original_source_messages": "S189／S190／S192",
+      "original_priority": "P0/P1",
+      "original_stage": "M3",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "WebSocket+持久化/ACK/重连/离线/重试去重复用，移动挂起恢复重新定义",
+      "future_acceptance": "杀进程/ACK丢失/乱序/权限撤销补拉与推送分离",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 73,
+          "end_line": 73
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2863,
+          "end_line": 2906
+        }
+      ]
+    },
+    {
+      "decision_id": "D064",
+      "original_choice": "C",
+      "original_question": "如何划分开发、测试和正式运行环境？",
+      "original_selected_summary": "C. 开发 + 测试 + 正式三环境（推荐） 三个环境分别隔离。新功能先开发，再在测试环境验收，通过后发布到正式环境。",
+      "original_source_messages": "S192／S193／S195",
+      "original_priority": "P0",
+      "original_stage": "M0/M5",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "三环境数据凭据隔离保留，增加App flavor、包标识/推送sandbox和release配置",
+      "future_acceptance": "不可连错环境/串token，签名材料隔离",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 74,
+          "end_line": 74
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2907,
+          "end_line": 2950
+        }
+      ]
+    },
+    {
+      "decision_id": "D065",
+      "original_choice": "C",
+      "original_question": "如何备份和保护学生数据？",
+      "original_selected_summary": "C. 自动备份 + 异地备份 + 恢复验证（推荐） 定期自动备份数据库和重要图片，备份副本与生产环境隔离，定期测试能否成功恢复，并监控备份失败情况。",
+      "original_source_messages": "S195／S196／S198",
+      "original_priority": "P0",
+      "original_stage": "M5",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "服务端异地备份恢复保留，App本地缓存与OS备份也需排除敏感数据",
+      "future_acceptance": "恢复不重曝已删数据，备份访问和客户端清理",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 75,
+          "end_line": 75
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2951,
+          "end_line": 2994
+        }
+      ]
+    },
+    {
+      "decision_id": "D066",
+      "original_choice": "C",
+      "original_question": "系统出现故障时，如何及时发现和处理？",
+      "original_selected_summary": "C. 完整监控 + 自动故障告警（推荐） 包含 B 的功能，增加接口响应时间、聊天服务状态、错误统计和自动告警，并通过管理后台查看运行情况。",
+      "original_source_messages": "S198／S199／S201",
+      "original_priority": "P0",
+      "original_stage": "M5/M6",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "API/WSS/数据库告警保留，增加双端崩溃/帧与通道失败观测候选",
+      "future_acceptance": "采样最小化、私信/材料/匿名关联不上报，告警真实演练",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 76,
+          "end_line": 76
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2995,
+          "end_line": 3043
+        }
+      ]
+    },
+    {
+      "decision_id": "D067",
+      "original_choice": "C",
+      "original_question": "Codex 开发时，应该采用怎样的自动化测试体系？",
+      "original_selected_summary": "C. 完整自动化测试体系（推荐） 包括单元测试、接口测试、数据库测试、前端组件测试、端到端流程测试，以及自动回归测试。",
+      "original_source_messages": "S201／S202／S204",
+      "original_priority": "P0",
+      "original_stage": "M0–M5",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "六层测试保留；小程序组件/E2E替换Flutter单元Widget/真机集成与后台/API数据库测试",
+      "future_acceptance": "真实报告区分模拟/设备/平台与未运行项",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 77,
+          "end_line": 77
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3044,
+          "end_line": 3093
+        }
+      ]
+    },
+    {
+      "decision_id": "D068",
+      "original_choice": "D",
+      "original_question": "Codex 应该如何组织整个项目的代码？",
+      "original_selected_summary": "D. 模块化 Monorepo + 严格开发规范 在 C 的基础上，制定强制的开发检查清单、代码审核、版本管理、模块依赖规则和发布流程。",
+      "original_source_messages": "S204／S205／S207",
+      "original_priority": "P0实施",
+      "original_stage": "M0–M5",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "严格模块化Monorepo原则保留；候选mobile/admin/api模块和Dart原生锁定/CI/依赖边界需修改",
+      "future_acceptance": "结构/跨语言契约/格式分析/双平台构建，不生成工程",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 78,
+          "end_line": 78
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3094,
+          "end_line": 3139
+        }
+      ]
+    },
+    {
+      "decision_id": "D069",
+      "original_choice": "C",
+      "original_question": "Git 版本管理和代码发布应该采用什么流程？",
+      "original_selected_summary": "C. 规范化 Git 工作流（推荐） 功能分支 + Pull Request 代码审核 + 合并前测试 + 正式版本标签 + 更新日志，确保每次修改都能追踪。",
+      "original_source_messages": "S207／S208／S210",
+      "original_priority": "P0实施",
+      "original_stage": "M0–M5",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "功能分支PR审核版本标签更新日志保留；增加Android/iOS产物签名/版本与商店审核",
+      "future_acceptance": "分平台可追踪构建，人工审核和发布批准独立",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 79,
+          "end_line": 79
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3140,
+          "end_line": 3177
+        }
+      ]
+    },
+    {
+      "decision_id": "D070",
+      "original_choice": "D",
+      "original_question": "Codex 应该如何拆分开发任务和验收成果？",
+      "original_selected_summary": "D. 完整自动化项目管理 在 C 的基础上，结合 GitHub Issues、Projects 等工具自动跟踪任务、关联 PR、统计进度并生成开发报告。",
+      "original_source_messages": "S210／S211／S213",
+      "original_priority": "P0实施",
+      "original_stage": "M0–M6",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "Issue/PR/进度追踪保留，增加平台渠道与CR/设备结果关联",
+      "future_acceptance": "不把PR创建当验收或默认配置Projects",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 80,
+          "end_line": 80
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3178,
+          "end_line": 3227
+        }
+      ]
+    },
+    {
+      "decision_id": "D071",
+      "original_choice": "D",
+      "original_question": "Codex 应该建立怎样的项目文档体系？",
+      "original_selected_summary": "D. 完整文档 + 自动化维护 在 C 的基础上，让 Codex 根据代码和任务变更自动更新相关文档、生成 API 文档及版本报告，并检查文档与实际代码的一致性。",
+      "original_source_messages": "S213／S214／S216",
+      "original_priority": "P0实施",
+      "original_stage": "M0–M6",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "完整文档维护保留，当前App覆盖层与小程序冻结历史明确分层",
+      "future_acceptance": "知识正文哈希/来源追踪、原Word和原消息不覆写",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 81,
+          "end_line": 81
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3228,
+          "end_line": 3275
+        }
+      ]
+    },
+    {
+      "decision_id": "D072",
+      "original_choice": "C",
+      "original_question": "Codex 可以自动执行哪些工程操作？",
+      "original_selected_summary": "C. 分级权限 + 高风险操作审批（推荐） Codex 可以自动编码、测试、更新文档、管理开发任务，并在授权范围内操作隔离的开发和测试环境；正式部署、真实数据删除、破坏性数据库迁移、敏感权限变更等必须经你批准。",
+      "original_source_messages": "S216／S217／S219",
+      "original_priority": "P0",
+      "original_stage": "M0–M6",
+      "classifications": [
+        "可复用"
+      ],
+      "impact": "分级授权保留；本次仅评估和独立PR，不启动工程/部署/高风险权限变更",
+      "future_acceptance": "授权证据、待人工验收与未做项分开",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 82,
+          "end_line": 82
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3276,
+          "end_line": 3322
+        }
+      ]
+    },
+    {
+      "decision_id": "D073",
+      "original_choice": "C",
+      "original_question": "如何管理数据库密码、API 密钥和服务器凭据？",
+      "original_selected_summary": "C. 专业密钥管理方案（推荐） 包含 B 的功能；正式环境使用云服务商的密钥管理能力或专用 Secrets Manager，限制访问权限，支持密钥轮换和泄露应急处理。",
+      "original_source_messages": "S219／S220／S222",
+      "original_priority": "P0",
+      "original_stage": "M0/M5",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "Secrets最小权限轮换保留，新增移动签名/APNs/厂商密钥仅受控环境",
+      "future_acceptance": "App包不含服务端秘密，签名泄露与轮换恢复记录",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 83,
+          "end_line": 83
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3323,
+          "end_line": 3366
+        }
+      ]
+    },
+    {
+      "decision_id": "D074",
+      "original_choice": "D",
+      "original_question": "如何检查代码漏洞和第三方依赖安全？",
+      "original_selected_summary": "D. 自动化安全修复系统 在 C 的基础上，由 Codex 自动创建漏洞修复分支、更新依赖、生成 PR、运行回归测试，审核通过后合并。",
+      "original_source_messages": "S222／S223／S225",
+      "original_priority": "P0/P2",
+      "original_stage": "M5/后续",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "首版依赖漏洞扫描修复审核保留；Dart/原生插件/传递依赖/许可均纳入",
+      "future_acceptance": "依赖清单/锁文件/扫描和修复PR，不扩复杂自动化P2",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 84,
+          "end_line": 84
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3367,
+          "end_line": 3414
+        }
+      ]
+    },
+    {
+      "decision_id": "D075",
+      "original_choice": "D",
+      "original_question": "如果平台发生安全事件，应该如何应急处理？",
+      "original_selected_summary": "D. 自动化安全应急系统 在 C 的基础上，针对明确的高风险事件自动执行预先批准的临时防护措施，并由 Codex 辅助分析日志、定位漏洞和提出修复建议，重大操作仍需人工确认。",
+      "original_source_messages": "S225／S226／S228",
+      "original_priority": "P0/P2",
+      "original_stage": "M5/M6/后续",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "预授权临时应急/重大动作人审保留；商店下架/禁用需真实权限和既定预案",
+      "future_acceptance": "不假设可远程抹除或即时回退所有已装App",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 85,
+          "end_line": 85
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3415,
+          "end_line": 3462
+        }
+      ]
+    },
+    {
+      "decision_id": "D076",
+      "original_choice": "D",
+      "original_question": "新版本应该如何发布和回滚？",
+      "original_selected_summary": "D. 灰度发布 + 功能开关 + 自动化回滚（推荐） 包含 C 的能力，并支持远程关闭异常功能、监控灰度指标，以及在预先授权的范围内自动停止放量或回退兼容的应用版本。",
+      "original_source_messages": "S228／S229／S231",
+      "original_priority": "P0/P2",
+      "original_stage": "M5/M6/后续",
+      "classifications": [
+        "必须修改",
+        "不适用"
+      ],
+      "impact": "功能开关/兼容发布保留；微信版本回退不适用，已装移动二进制不能承诺强制降级",
+      "future_acceptance": "旧版API支持/停放量/服务端兼容与恢复分案，禁代码热更新绕审",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 86,
+          "end_line": 86
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3463,
+          "end_line": 3508
+        }
+      ]
+    },
+    {
+      "decision_id": "D077",
+      "original_choice": "C",
+      "original_question": "如何保证校园信息广场在用户增多后仍能流畅运行？",
+      "original_selected_summary": "C. 完整性能测试与容量规划（推荐） 在 B 的基础上，制定关键接口性能指标，测试高并发场景，识别瓶颈，并规划数据库、缓存、对象存储和服务器的扩容方式。",
+      "original_source_messages": "S231／S232／S234",
+      "original_priority": "P0",
+      "original_stage": "M5",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "后端容量压测保留，新增Flutter帧预算/图片内存/低端机热与耗电观测",
+      "future_acceptance": "真实设备Profile与后端压测分别报告，60 FPS为建议基础",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 87,
+          "end_line": 87
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3509,
+          "end_line": 3555
+        }
+      ]
+    },
+    {
+      "decision_id": "D078",
+      "original_choice": "C",
+      "original_question": "校园信息广场应该如何部署到云服务器？",
+      "original_selected_summary": "C. 分阶段云原生部署（推荐） 采用 Docker 容器化、独立的数据库与数据存储、对象存储及 HTTPS；根据规模选择云托管服务，并使用版本化部署配置管理基础设施，逐步扩容。",
+      "original_source_messages": "S234／S235／S237",
+      "original_priority": "P0",
+      "original_stage": "M0/M5",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "Docker独立存储HTTPS版本配置保留；App由签名和分发渠道交付不部署成网页",
+      "future_acceptance": "服务端部署与双端商店包独立审批，不增K8s要求",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 88,
+          "end_line": 88
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3556,
+          "end_line": 3601
+        }
+      ]
+    },
+    {
+      "decision_id": "D079",
+      "original_choice": "C",
+      "original_question": "平台的后台异步任务应该如何处理？",
+      "original_selected_summary": "C. 完整异步任务与定时调度体系（推荐） 在 B 的基础上增加定时任务、失败重试、任务去重、超时控制、失败任务追踪和后台监控。",
+      "original_source_messages": "S237／S238／S240",
+      "original_priority": "P0/P1",
+      "original_stage": "M2–M5",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "队列定时/重试去重监控保留，通知投递增加设备token失效和有限重试",
+      "future_acceptance": "不重复消息/推送、不延用注销绑定，任务可追踪",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 89,
+          "end_line": 89
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3602,
+          "end_line": 3646
+        }
+      ]
+    },
+    {
+      "decision_id": "D080",
+      "original_choice": "C",
+      "original_question": "数据库升级应该采用什么安全策略？",
+      "original_selected_summary": "C. 完整数据库安全迁移体系（推荐） 在 B 的基础上，增加迁移前备份、测试环境演练、数据兼容性检查、迁移验证、回退或恢复预案及生产高风险操作人工审批。",
+      "original_source_messages": "S240／S241／S243",
+      "original_priority": "P0",
+      "original_stage": "M0/M5",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "备份预演兼容恢复审批保留；未来账号/设备/授权模型变化要版本迁移",
+      "future_acceptance": "无业务数据不执行迁移；旧客户端与恢复隐私专项",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 90,
+          "end_line": 90
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3647,
+          "end_line": 3691
+        }
+      ]
+    },
+    {
+      "decision_id": "D081",
+      "original_choice": "C",
+      "original_question": "如何安全地处理学生上传的图片和文件？",
+      "original_selected_summary": "C. 完整文件安全管理体系（推荐） 包含 B 的功能，增加文件内容真实性校验、恶意文件扫描、隐私元数据清理、上传隔离区、内容审核、访问权限控制和定期文件清理。",
+      "original_source_messages": "S243／S244／S246",
+      "original_priority": "P0",
+      "original_stage": "M1–M5",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "服务端格式真实性/扫描/隔离审核/EXIF/GPS/分权生命周期保留，适配系统选择URI和临时文件",
+      "future_acceptance": "公开/私信/认证访问矩阵、伪造格式/取消中断/清理",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 91,
+          "end_line": 91
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3692,
+          "end_line": 3736
+        }
+      ]
+    },
+    {
+      "decision_id": "D082",
+      "original_choice": "C",
+      "original_question": "平台应该如何管理学生个人数据的保存期限与删除？",
+      "original_selected_summary": "C. 完整数据生命周期与隐私管理（推荐） 在 B 的基础上，实施数据最小化、分类分级、访问权限控制、用户数据查阅与更正申请、注销处理、删除记录和备份清理规则，并定期检查隐私合规性。",
+      "original_source_messages": "S246／S247／S249",
+      "original_priority": "P0",
+      "original_stage": "M1/M5",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "最小化/查阅更正/注销删除保留，增加本地缓存/设备推送/SDK数据与OS备份",
+      "future_acceptance": "留存表/撤回删除/恢复抑制，Apple删除差异待裁定",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 92,
+          "end_line": 92
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3737,
+          "end_line": 3784
+        }
+      ]
+    },
+    {
+      "decision_id": "D083",
+      "original_choice": "C",
+      "original_question": "学生使用小程序时，如何进行隐私告知与信息授权？",
+      "original_selected_summary": "C. 完整透明隐私授权体系（推荐） 在 B 基础上，提供隐私管理中心，支持查看授权状态、撤回可撤回的授权、了解第三方数据处理情况，并保留必要的授权记录。",
+      "original_source_messages": "S249／S250／S252",
+      "original_priority": "P0/P1",
+      "original_stage": "M1/M5",
+      "classifications": [
+        "必须修改",
+        "不适用"
+      ],
+      "impact": "微信隐私授权界面不适用；改App隐私中心、OS权限和SDK逐项告知撤回",
+      "future_acceptance": "同意≠系统权限；拒绝非必要仍可用、三处申报一致",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 93,
+          "end_line": 93
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3785,
+          "end_line": 3829
+        }
+      ]
+    },
+    {
+      "decision_id": "D084",
+      "original_choice": "C",
+      "original_question": "如何防止管理员滥用权限查看学生隐私？",
+      "original_selected_summary": "C. 精细权限 + 完整安全审计（推荐） 包含 B，并对敏感资料设置按任务授权、访问理由及审计记录；重要操作要求复核，定期检查管理员权限，防止越权访问。",
+      "original_source_messages": "S252／S253／S255",
+      "original_priority": "P0",
+      "original_stage": "M1/M4",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "管理员最小权限/按任务理由审计复核保留，增加移动身份绑定/设备运维敏感面",
+      "future_acceptance": "普通管理员不得任查匿名关联、私信或认证材料",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 94,
+          "end_line": 94
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3830,
+          "end_line": 3874
+        }
+      ]
+    },
+    {
+      "decision_id": "D085",
+      "original_choice": "C",
+      "original_question": "如何保护管理后台账号，防止管理员账号被盗？",
+      "original_selected_summary": "C. 完整管理员账号安全体系（推荐） 在 B 基础上，增加异常登录检测、登录限流、会话过期与撤销、设备及会话管理，以及高风险操作再次验证。",
+      "original_source_messages": "S255／S256／S258",
+      "original_priority": "P0",
+      "original_stage": "M1/M5",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "Vue后台MFA/异常限流会话/敏感再验证保留，变更登录提供方不得弱化后台",
+      "future_acceptance": "后台独立会话权限与失效真实测试",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 95,
+          "end_line": 95
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3875,
+          "end_line": 3919
+        }
+      ]
+    },
+    {
+      "decision_id": "D086",
+      "original_choice": "C",
+      "original_question": "如何保护普通学生的微信登录账号？",
+      "original_selected_summary": "C. 完整学生账号安全体系（推荐） 包含 B，并增加异常登录识别、可疑请求限流、账号冻结后的会话失效、设备会话管理、注销后的凭证撤销和安全事件记录。",
+      "original_source_messages": "S258／S259／S261",
+      "original_priority": "P0",
+      "original_stage": "M1/M5",
+      "classifications": [
+        "必须修改",
+        "不适用",
+        "待用户决定"
+      ],
+      "impact": "小程序微信账号安全细则不适用；泛化App账号多设备/安全存储/刷新撤销及找回",
+      "future_acceptance": "绑定防劫持、冻结注销全部失效、换号推送不串号",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 96,
+          "end_line": 96
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3920,
+          "end_line": 3964
+        }
+      ]
+    },
+    {
+      "decision_id": "D087",
+      "original_choice": "C",
+      "original_question": "如何保证小程序与后端 API 的长期兼容？",
+      "original_selected_summary": "C. 完整 API 规范与版本兼容（推荐） 在 B 的基础上，增加 API 版本策略、旧版客户端兼容、接口废弃流程、分页和错误规范、数据结构校验及兼容性测试。",
+      "original_source_messages": "S261／S262／S264",
+      "original_priority": "P0",
+      "original_stage": "M0–M5",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "OpenAPI版本分页错误兼容保留，商店旧App长期存在需明确支持窗口",
+      "future_acceptance": "服务端不要求全体同时升级，旧/新客户端契约回归",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 97,
+          "end_line": 97
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3965,
+          "end_line": 4011
+        }
+      ]
+    },
+    {
+      "decision_id": "D088",
+      "original_choice": "C",
+      "original_question": "如何处理校园网络不稳定、断网和请求失败？",
+      "original_selected_summary": "C. 完整弱网优化与断线恢复（推荐） 在 B 的基础上，增加近期内容缓存、网络恢复后的数据刷新、请求去重、操作状态反馈，以及避免重复发布和重复报名的保护机制。",
+      "original_source_messages": "S264／S265／S267",
+      "original_priority": "P0/P1",
+      "original_stage": "M2–M5",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "非敏感近期缓存/重试恢复去重保留，移动进程与网络切换需独立验证",
+      "future_acceptance": "不误报成功、不加草稿/复杂离线队列，权限变更清缓存",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 98,
+          "end_line": 98
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4012,
+          "end_line": 4057
+        }
+      ]
+    },
+    {
+      "decision_id": "D089",
+      "original_choice": "C",
+      "original_question": "如何保证小程序在不同手机上都能正常使用？",
+      "original_selected_summary": "C. 完整兼容性与体验优化（推荐） 包含 B，并增加低性能手机优化、页面加载性能测试、深浅色主题适配、系统字体缩放支持、必要的无障碍设计和异常降级处理。",
+      "original_source_messages": "S267／S268／S270",
+      "original_priority": "P0/P1",
+      "original_stage": "M2–M5",
+      "classifications": [
+        "必须修改",
+        "不适用",
+        "待用户决定"
+      ],
+      "impact": "微信基础库/微信版本矩阵不适用，改Android/iOS OS/厂商/字体主题/无障碍与低端机",
+      "future_acceptance": "最低OS/机型待APP-DEC-05，真机Profile和Release验证",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 99,
+          "end_line": 99
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4058,
+          "end_line": 4102
+        }
+      ]
+    },
+    {
+      "decision_id": "D090",
+      "original_choice": "D",
+      "original_question": "如何统计平台运营情况，并利用数据持续优化产品？",
+      "original_selected_summary": "D. 数据驱动的自动化产品优化 在 C 基础上，支持受控 A/B 测试、功能效果对比，以及 Codex 根据统计结果生成产品优化建议和 GitHub 开发任务，重要变更仍需人工批准。",
+      "original_source_messages": "S270／S271／S273",
+      "original_priority": "P2",
+      "original_stage": "后续",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "增强分析/受控AB仍P2；App第三方分析数据最小化不因P2而免除",
+      "future_acceptance": "不默认集成追踪SDK，匿名数据/同意与重大变化审批",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 100,
+          "end_line": 100
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4103,
+          "end_line": 4149
+        }
+      ]
+    },
+    {
+      "decision_id": "D091",
+      "original_choice": "D",
+      "original_question": "如何管理平台的云服务器成本？",
+      "original_selected_summary": "D. AI 自动化成本优化体系 在 C 基础上，让 Codex 定期分析费用变化、识别异常消耗和资源浪费，自动创建优化任务与配置修改 PR；仅在预先授权的非生产范围内自动调整资源，其他变更经审批执行。",
+      "original_source_messages": "S273／S274／S276",
+      "original_priority": "P0/P2",
+      "original_stage": "M5/M6/后续",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "基础成本可控/生产调整审批保留，移动构建/推送短信等预算另列",
+      "future_acceptance": "不自动停服/删资源，AI成本优化P2",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 101,
+          "end_line": 101
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4150,
+          "end_line": 4195
+        }
+      ]
+    },
+    {
+      "decision_id": "D092",
+      "original_choice": "D",
+      "original_question": "如何保证 Codex 不遗漏、不擅自修改已经确定的需求？",
+      "original_selected_summary": "D. 自动化需求一致性管理（推荐） 在 C 的基础上，由 Codex 自动检查需求与代码、测试、文档是否一致，发现遗漏或冲突时生成报告和 GitHub 任务，重大变更必须经过你的批准。",
+      "original_source_messages": "S276／S277／S279",
+      "original_priority": "P0实施",
+      "original_stage": "M0–M6",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "双向追踪与重大变更批准保留，新增CR平台覆盖层/SC-04待决及检查适配",
+      "future_acceptance": "来源不丢、知识同步、实现/测试/人验分开",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 102,
+          "end_line": 102
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4196,
+          "end_line": 4242
+        }
+      ]
+    },
+    {
+      "decision_id": "D093",
+      "original_choice": "D",
+      "original_question": "校园信息广场每个版本上线前，应该怎样进行最终验收？",
+      "original_selected_summary": "D. 自动化质量门禁 + 发布验收报告（推荐） 在 C 的基础上，由 Codex 自动汇总质量检查结果、识别阻断问题、生成版本验收报告。只有达到发布标准并经过你的最终批准，才能部署正式环境。",
+      "original_source_messages": "S279／S280／S282",
+      "original_priority": "P0",
+      "original_stage": "M5",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "阻断质量门禁和用户最终批准不变，增加双平台包/签名/商店审核与真机证据",
+      "future_acceptance": "合规/业务/性能任一阻断不发布，Codex不自批",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 103,
+          "end_line": 103
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4243,
+          "end_line": 4286
+        }
+      ]
+    },
+    {
+      "decision_id": "D094",
+      "original_choice": "D",
+      "original_question": "正式上线前，如何处理微信平台审核、学校关联和合规要求？",
+      "original_selected_summary": "D. 持续自动化合规管理（推荐） 在 C 基础上，让 Codex 根据可核验的平台规则和监管要求协助检查产品、维护合规清单、生成整改任务及报告，重大决定仍由你或相关专业人员审核。",
+      "original_source_messages": "S282／S283／S285",
+      "original_priority": "P0/P2",
+      "original_stage": "M5/M6/后续",
+      "classifications": [
+        "必须修改",
+        "不适用",
+        "待用户决定"
+      ],
+      "impact": "微信小程序平台审核门禁不适用；改实际商店/主体/类目/APP备案/实名隐私核验",
+      "future_acceptance": "已核官方要求与项目满足状态分离，不承诺个人上架",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 104,
+          "end_line": 104
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4287,
+          "end_line": 4331
+        }
+      ]
+    },
+    {
+      "decision_id": "D095",
+      "original_choice": "C",
+      "original_question": "校园信息广场应该与学校建立怎样的关系？",
+      "original_selected_summary": "C. 独立运营 + 未来争取学校合作（推荐） 初期按照 B 独立开发和运营，不冒用学校官方身份；待产品稳定后，可向学校申请合作、推广支持或品牌授权。",
+      "original_source_messages": "S285／S286／S288",
+      "original_priority": "P0/P1",
+      "original_stage": "M5/M6",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "独立非官方运营保留，App名称图标商店文案/校园公告不暗示学校背书",
+      "future_acceptance": "学校标识/系统接口需真实授权，主体与品牌一致",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 105,
+          "end_line": 105
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4332,
+          "end_line": 4375
+        }
+      ]
+    },
+    {
+      "decision_id": "D096",
+      "original_choice": "C",
+      "original_question": "校园信息广场刚上线时，如何解决没有内容、没有用户的问题？",
+      "original_selected_summary": "C. 分阶段校园社区冷启动（推荐） 在 B 基础上，邀请自愿参与的校园种子用户，鼓励真实发帖和互动，结合七大分类策划校园话题、收集反馈并持续优化，不使用虚假账号或邀请奖励。",
+      "original_source_messages": "S288／S289／S291",
+      "original_priority": "P1运营",
+      "original_stage": "M6",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "真实自愿种子用户、七类内容、无奖励假用户保留；安装成本与双端试用路径增加",
+      "future_acceptance": "真实渠道/自愿知情/反馈证据，不能用模拟用户充数",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 106,
+          "end_line": 106
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4376,
+          "end_line": 4420
+        }
+      ]
+    },
+    {
+      "decision_id": "D097",
+      "original_choice": "C",
+      "original_question": "平台上线后，应该如何安排日常运营和人工审核？",
+      "original_selected_summary": "C. 分阶段运营团队体系（推荐） 初期由你主导，配合自动化审核；用户增长后可引入经过授权和培训的学生志愿管理员，建立审核规范、响应优先级、申诉复核与交接制度。",
+      "original_source_messages": "S291／S292／S294",
+      "original_priority": "P0/P1",
+      "original_stage": "M5/M6",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "初期用户主导与授权志愿管理员机制保留，App举报/商店联系/响应需落地",
+      "future_acceptance": "人员职责与值守待明确，不把自动检测代替人工复核",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 107,
+          "end_line": 107
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4421,
+          "end_line": 4505
+        }
+      ]
+    },
+    {
+      "decision_id": "D098",
+      "original_choice": "C",
+      "original_question": "如何冻结第一版功能范围？",
+      "original_selected_summary": "C. 完整核心版 + P0/P1/P2 优先级冻结（推荐） 保留第 59 项核心范围，将安全与上线必要条件列为 P0，首版核心功能列为 P1，高级功能列为 P2；先完成 P0/P1，后续再迭代 P2。",
+      "original_source_messages": "S294／S295／S297",
+      "original_priority": "P0/P1/P2",
+      "original_stage": "M0–M6",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "P0/P1/P2冻结原则保留，引用SC批准和CR影响覆盖层；不改变评价/图片/反馈范围",
+      "future_acceptance": "P2不计首版，平台替代另批，不将100D作为分母",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 108,
+          "end_line": 108
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4564
+        }
+      ]
+    },
+    {
+      "decision_id": "D099",
+      "original_choice": "C",
+      "original_question": "Codex 应该如何安排开发里程碑与阶段验收？",
+      "original_selected_summary": "C. 分阶段里程碑 + 完整业务闭环验收（推荐） 先建立工程基础，再以可运行的前后端业务闭环逐步完成核心功能。每个里程碑都有明确交付物、测试标准和人工验收，最后进入校园试运行。",
+      "original_source_messages": "S297／S298／S300",
+      "original_priority": "P0/P1",
+      "original_stage": "M0–M6",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "M0–M6闭环/自动化证据/人工验收不变，新增双平台依赖和真实渠道验证",
+      "future_acceptance": "每阶段独立人验，CR通过不授予后续启动",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 109,
+          "end_line": 109
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4565,
+          "end_line": 4618
+        }
+      ]
+    },
+    {
+      "decision_id": "D100",
+      "original_choice": "C",
+      "original_question": "如何正式冻结首轮设计，并开始 Codex 开发？",
+      "original_selected_summary": "C. 正式设计冻结 + 受控变更 + 分阶段交付（推荐） 将 100 项决定整理为 V1.0 设计基线，确认 P0/P1/P2 和 M0–M6 路线图。Codex 可以按规范完善非关键技术细节，但改变核心需求必须进行影响分析并获得你的批准，之后正式进入开发。",
+      "original_source_messages": "S300／S301／S302",
+      "original_priority": "P0实施",
+      "original_stage": "M0–M6",
+      "classifications": [
+        "可复用",
+        "必须修改"
+      ],
+      "impact": "冻结原历史、受控变更与阶段交付继续；当前用户只确认平台方向和评估授权",
+      "future_acceptance": "新CR评估待人工审查，不改原选择/来源，不自批合并或上线",
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "source_refs": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "start_line": 110,
+          "end_line": 110
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4643
+        }
+      ]
+    }
+  ]
+}

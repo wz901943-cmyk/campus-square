@@ -1,3 +1,11 @@
+# 2026-10-16｜CR-APP-001 Flutter独立App迁移影响评估
+
+- 用户确认Flutter+Dart Android/iOS方向，独立分支/PR只交付评估、100D影响、架构依赖、合规风险、性能和阶段/文档建议。保留FastAPI、Vue3、七类/五栏、UI与M0–M6治理；无业务代码/Flutter工程/SDK安装。
+- 核实main和Draft PR #5；SC-01～06产品批准已存在，人验/合并未发生；小程序码替代单独待批。新增固定来源与原字节哈希，不覆盖原件、100D、五Word或旧审查。
+- 同步活动入口/进度/交接/决策与知识包；真实检查、失败/未运行及限制见[CR验证报告](docs/reviews/CR-APP-001/VALIDATION_REPORT.md)。人工评估验收not_reviewed，正式上线not_approved；停在用户审查。
+
+---
+
 # 资料变更记录
 
 ## 2026-10-16 — M0-01 基线、来源与追踪登记（任务人工验收待进行）

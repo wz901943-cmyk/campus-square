@@ -1,0 +1,98 @@
+{
+  "schema": "cr-app-001-repository-snapshot-v1",
+  "recorded_on": "2026-10-16",
+  "timezone": "Asia/Shanghai",
+  "repository": "wz901943-cmyk/campus-square",
+  "base_main_sha": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+  "pr5": {
+    "url": "https://github.com/wz901943-cmyk/campus-square/pull/5",
+    "number": 5,
+    "state": "open",
+    "merged": false,
+    "mergeable": true,
+    "draft": true,
+    "body": "## M0-02 六组产品子范围批准登记（任务待人工验收）\n\n用户在当前指令明确报告：ChatGPT前一助手消息列出SC-01～SC-06完整方案，随后用户回复“全部同意”；本次指令完整重述并重申批准，授权登记/验证/更新本PR。原外部消息未被Codex独立获取，原批准日期、精确时间及独立URL保持null；未制造GitHub批准链接。\n\n基线 main `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`；本轮起点 `06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df`；最终HEAD `a6f191f6d7f752a6fdca531bd63e4c36f305d6fd`。沿用既有分支和PR #5，未创建新PR、改main、强推或合并。\n\n### 本轮变更\n- 35个稳定子REQ、11父D和原P保留；原14候选逐项 **approved（11 P1 / 3 P2），0 pending**；其余21条继续保留基线来源性质。\n- 六组均approved，产品范围批准与M0-02任务最终人工验收分开：\n\n| 决策 | 正式登记内容 |\n|---|---|\n| SC-01 | P1真实完成次数、双方有效资格、最小评价提交/展示/记录、“我的”入口；适用互助/交易双方分别确认同一完成事实；普通帖子规则不改；匿名P0；增强信用展示P2，无信用分/权重/排行榜 |\n| SC-02 | P1楼中楼文本、点赞取消、作者/匿名标识、至少一种稳定排序、本人/授权管理员删除、举报必要审核；@/图评/未另批高级排序P2，八项保留 |\n| SC-03 | 图片收发P1，必须有会话授权、真实类型/安全检测、隔离审核、EXIF/GPS、私有存储/生命周期及离线补拉/幂等；基础文本/匿名/拉黑举报/可靠性不延期 |\n| SC-04 | 卡片/小程序码/海报P1；M2实现主要分享能力、M3所需社交联动、M6实际平台传播验证；资格/可见性/匿名/许可/真机仍待真实检查 |\n| SC-05 | M4基础反馈提交存储后台受理回复，M6真实运营收集处理跟进；公开建议/投票P2；敏感不公开、授权访问和审计 |\n| SC-06 | 5星、4/5好评；有效好评数÷有效评价总数×100%；零样本“暂无评价”；每参与者每合格完成记录至多一条有效对方评价；正式无效争议/撤销评价排除；资格/统计/展示匿名P0 |\n\n- 更新范围矩阵/JSON、影响、验收和任务状态；DECISION_LOG、PRD、PRIORITY_SCOPE、CHANGE_CONTROL仅尾部追加批准层；新增批准补充单及后续任务映射。\n- 原件、五Word、原D/消息、M0-00/M0-01及17份此前M0-02历史证据保持字节；旧pending/失败按旧HEAD保留。\n- 本轮38个文件变化；同步进度、交接、CHANGELOG和原脚本18源知识包；原TASK_BACKLOG保留，不创建外部实现任务。\n\n### 真实验证\nWindows / Python 3.12.3 / Git 2.55.0.windows.5 / PowerShell 7.6.5。\n- **14/14组适用文档检查通过，实际exit0；22/22隔离文档负例通过；18源正文/索引一致。**\n- 34原件及首次导入、24输入/9输出、100D与五Word、82个main基线文件及旧证据保护检查通过。\n- 56 Markdown / 693本地链接 / 335锚点；57 JSON / 3739路径 / 688来源区间；130文件及70 Word XML敏感模式扫描。\n- 六批准规则、14状态、评分统计/隐私、阶段/依赖/风险/任务人验门禁与矩阵同步检查通过；独立AI完成性复核无新增阻断。\n- 旧M0-01脚本最终仍exit1，仅旧任务分支/白名单组不适配，其余10组通过；未改旧脚本、未伪称整体通过。所有初测失败、修复、复验与真实命令/退出码保留。\n- Git直连schannel凭据失败真实exit128；使用连接GitHub API向同一分支按expected old SHA fast-forward提交，远端完整树SHA **aa4dce258ed48f294e1991bbd44481254dc1c55d** 与本地已验证暂存树相同；本地fsck/diff检查通过、工作区干净。\n\n[批准来源准确摘录](https://github.com/wz901943-cmyk/campus-square/blob/a6f191f6d7f752a6fdca531bd63e4c36f305d6fd/docs/reviews/M0-02/evidence/scope_approval_record.json) · [六组登记与映射](https://github.com/wz901943-cmyk/campus-square/blob/a6f191f6d7f752a6fdca531bd63e4c36f305d6fd/docs/reviews/M0-02/SCOPE_DECISION_REGISTER.md) · [本轮验证报告](https://github.com/wz901943-cmyk/campus-square/blob/a6f191f6d7f752a6fdca531bd63e4c36f305d6fd/docs/reviews/M0-02/VALIDATION_REPORT.md) · [机器结果](https://github.com/wz901943-cmyk/campus-square/blob/a6f191f6d7f752a6fdca531bd63e4c36f305d6fd/docs/reviews/M0-02/evidence/scope_approval_validation.json)\n\n### 剩余事项与停止点\n- 人工验收 **not_reviewed**，验收人/时间/证据null；PR保持 **Draft**，不合并，不启动M0-03。\n- 业务实现/测试、微信真实联调、迁移、设备预览、部署未运行。Word仅核验不变字节/CRC/XML，未渲染；外链未全量网络探测，ChatGPT附件未替换。\n- D045撤回/删除/搜索/图片预览、未读提醒、反馈截图等原能力保留来源，不自行删除或重分P；争议/重评工作流、生命周期、真实平台条件后续按授权细化。\n- 原工程目录D:\\Projects\\campus-square最终只读status回读exit128，已记录其比较限制，未修复或写入该目录；不宣称其状态前后一致。M0-02隔离目录正常。\n- 历史风险不整批resolved；本次只登记对应产品范围批准。\n\n**documentation=completed；validation=passed（仅文档）；scope_approval=approved；human_acceptance=not_reviewed；deployment=not_run。等待用户单独M0-02人工验收。**",
+    "title": "docs(M0-02): 六组子范围批准登记与文档验证（待人工验收）",
+    "base": "main",
+    "base_sha": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+    "head": "docs/m0-02-v1-scope-closure",
+    "head_sha": "a6f191f6d7f752a6fdca531bd63e4c36f305d6fd",
+    "head_repo_id": 1420051703,
+    "head_repo_full_name": "wz901943-cmyk/campus-square",
+    "merge_commit_sha": "6b644936860ef3db97a65012eb573306d18582df",
+    "user": {
+      "login": "wz901943-cmyk",
+      "name": "wz901943-cmyk",
+      "email": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/336780111?v=4",
+      "id": 336780111
+    },
+    "requested_reviewers": null,
+    "requested_team_reviewers": null,
+    "diff": null,
+    "comments": null,
+    "created_at": "2026-10-16T02:39:41Z",
+    "updated_at": "2026-10-16T11:02:24Z",
+    "closed_at": null,
+    "merged_at": null,
+    "commits": 7,
+    "changed_files": 56,
+    "additions": 33466,
+    "deletions": 12,
+    "display_url": "https://github.com/wz901943-cmyk/campus-square/pull/5",
+    "display_title": "docs(M0-02): 六组子范围批准登记与文档验证（待人工验收）"
+  },
+  "pr5_reviews": {
+    "reviews": []
+  },
+  "pr5_comments": {
+    "comments": [],
+    "url": "https://github.com/wz901943-cmyk/campus-square/issues/5",
+    "title": "wz901943-cmyk/campus-square Issue #5 comments",
+    "display_url": "https://github.com/wz901943-cmyk/campus-square/issues/5",
+    "display_title": "wz901943-cmyk/campus-square Issue #5 comments"
+  },
+  "branches": {
+    "branches": [
+      {
+        "branch": "docs/m0-01-baseline-trace"
+      },
+      {
+        "branch": "docs/m0-02-v1-scope-closure"
+      },
+      {
+        "branch": "docs/organize-shared-knowledge-v1"
+      },
+      {
+        "branch": "main"
+      },
+      {
+        "branch": "sync/latest-campus-square-v1-20261015"
+      }
+    ],
+    "cursor": "NQ"
+  },
+  "branch": "docs/cr-app-001-flutter-impact",
+  "independent_directory": "D:/suyin/cr-app-001",
+  "git_direct_transport": {
+    "status": "fulfilled",
+    "value": {
+      "chunk_id": "bbee3f",
+      "wall_time_seconds": 3.788317,
+      "exit_code": 1,
+      "original_token_count": 70,
+      "output": "      0 [main] sh (29296) C:\\Program Files\\Git\\usr\\bin\\sh.exe: *** fatal error - NtCreateDirectoryObject(\\BaseNamedObjects\\msys-2.0S5-1888ae32e00d56aa): 0xC0000022\nerror: waitpid for git credential-manager get failed: No child processes\nfatal: unable to get password from user\n"
+    }
+  },
+  "other_workspaces_start": {
+    "status": "fulfilled",
+    "value": {
+      "chunk_id": "872dbf",
+      "wall_time_seconds": 1.9940359,
+      "exit_code": 0,
+      "original_token_count": 1530,
+      "output": "WARNING: Resulting JSON is truncated as serialization has exceeded the set depth of 4.\r\n{\"path\":\"D:\\\\suyin\\\\campus_square_v1\\\\repository\",\"exit_code\":128,\"status\":[{\"Exception\":{\"SerializedRemoteException\":null,\"SerializedRemoteInvocationInfo\":null,\"ErrorRecord\":{\"Exception\":\"System.Management.Automation.ParentContainsErrorRecordException: fatal: not a git repository (or any of the parent directories): .git\",\"TargetObject\":null,\"CategoryInfo\":\"NotSpecified: (:) [], ParentContainsErrorRecordException\",\"FullyQualifiedErrorId\":\"RuntimeException\",\"ErrorDetails\":null,\"InvocationInfo\":null,\"ScriptStackTrace\":null,\"PipelineIterationInfo\":\"\"},\"WasThrownFromThrowStatement\":false,\"TargetSite\":null,\"Message\":\"fatal: not a git repository (or any of the parent directories): .git\",\"Data\":{},\"InnerException\":null,\"HelpLink\":null,\"Source\":null,\"HResult\":-2146233087,\"StackTrace\":null},\"TargetObject\":\"fatal: not a git repository (or any of the parent directories): .git\",\"CategoryInfo\":{\"Category\":0,\"Activity\":\"\",\"Reason\":\"RemoteException\",\"TargetName\":\"fatal: not a git repository (or any of the parent directories): .git\",\"TargetType\":\"String\"},\"FullyQualifiedErrorId\":\"NativeCommandError\",\"ErrorDetails\":null,\"InvocationInfo\":{\"MyCommand\":{\"Path\":\"C:\\\\Program Files\\\\Git\\\\cmd\\\\git.exe\",\"Extension\":\".exe\",\"Definition\":\"C:\\\\Program Files\\\\Git\\\\cmd\\\\git.exe\",\"Source\":\"C:\\\\Program Files\\\\Git\\\\cmd\\\\git.exe\",\"Version\":\"2.55.0.5\",\"Visibility\":0,\"OutputType\":\"System.String\",\"Name\":\"git.exe\",\"CommandType\":32,\"ModuleName\":\"\",\"Module\":null,\"RemotingCapability\":1,\"Parameters\":null,\"ParameterSets\":null},\"BoundParameters\":{},\"UnboundArguments\":[],\"ScriptLineNumber\":2,\"OffsetInLine\":224,\"HistoryId\":-1,\"ScriptName\":\"\",\"Line\":\"$paths=@('D:\\\\suyin\\\\campus_square_v1\\\\repository','D:\\\\suyin\\\\m0-01-baseline-trace','D:\\\\suyin\\\\m0-02-scope-closure','D:\\\\suyin\\\\sync_runs\\\\20261015-latest-baseline\\\\worktree','D:\\\\Projects\\\\campus-square'); foreach($p in $paths){ $r= & git -C $p status --porcelain=v1 --branch 2>&1; [pscustomobject]@{path=$p;exit_code=$LASTEXITCODE;status=@($r)} | ConvertTo-Json -Depth 4 -Compress }; Get-ChildItem -Path D:\\\\AGENTS.md,D:\\\\suyin\\\\AGENTS.md -ErrorAction SilentlyContinue; python --version; git --version; $PSVersionTable.PSVersion.ToString()\",\"Statement\":\"& git -C $p status --porcelain=v1 --branch 2>&1\",\"PositionMessage\":\"At line:2 char:224\\r\\n+ …  $paths){ $r= & git -C $p status --porcelain=v1 --branch 2>&1; [pscus …\\r\\n+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\",\"PSScriptRoot\":\"\",\"PSCommandPath\":null,\"InvocationName\":\"&\",\"PipelineLength\":0,\"PipelinePosition\":0,\"ExpectingInput\":false,\"CommandOrigin\":1,\"DisplayScriptPosition\":null},\"ScriptStackTrace\":\"at <ScriptBlock>, <No file>: line 2\",\"PipelineIterationInfo\":[0,0],\"PSMessageDetails\":null}]}\r\n{\"path\":\"D:\\\\suyin\\\\m0-01-baseline-trace\",\"exit_code\":0,\"status\":[\"## docs/m0-01-baseline-trace...origin/docs/m0-01-baseline-trace\"]}\r\n{\"path\":\"D:\\\\suyin\\\\m0-02-scope-closure\",\"exit_code\":0,\"status\":[\"## docs/m0-02-v1-scope-closure...origin/docs/m0-02-v1-scope-closure\"]}\r\n{\"path\":\"D:\\\\suyin\\\\sync_runs\\\\20261015-latest-baseline\\\\worktree\",\"exit_code\":0,\"status\":[\"## sync/latest-campus-square-v1-20261015...origin/sync/latest-campus-square-v1-20261015\"]}\r\nWARNING: Resulting JSON is truncated as serialization has exceeded the set depth of 4.\r\n{\"path\":\"D:\\\\Projects\\\\campus-square\",\"exit_code\":128,\"status\":[{\"Exception\":{\"SerializedRemoteException\":null,\"SerializedRemoteInvocationInfo\":null,\"ErrorRecord\":{\"Exception\":\"System.Management.Automation.ParentContainsErrorRecordException: fatal: cannot change to 'D:\\\\Projects\\\\campus-square': Permission denied\",\"TargetObject\":null,\"CategoryInfo\":\"NotSpecified: (:) [], ParentContainsErrorRecordException\",\"FullyQualifiedErrorId\":\"RuntimeException\",\"ErrorDetails\":null,\"InvocationInfo\":null,\"ScriptStackTrace\":null,\"PipelineIterationInfo\":\"\"},\"WasThrownFromThrowStatement\":false,\"TargetSite\":null,\"Message\":\"fatal: cannot change to 'D:\\\\Projects\\\\campus-square': Permission denied\",\"Data\":{},\"InnerException\":null,\"HelpLink\":null,\"Source\":null,\"HResult\":-2146233087,\"StackTrace\":null},\"TargetObject\":\"fatal: cannot change to 'D:\\\\Projects\\\\campus-square': Permission denied\",\"CategoryInfo\":{\"Category\":0,\"Activity\":\"\",\"Reason\":\"RemoteException\",\"TargetName\":\"fatal: cannot change to 'D:\\\\Projects\\\\campus-square': Permission denied\",\"TargetType\":\"String\"},\"FullyQualifiedErrorId\":\"NativeCommandError\",\"ErrorDetails\":null,\"InvocationInfo\":{\"MyCommand\":{\"Path\":\"C:\\\\Program Files\\\\Git\\\\cmd\\\\git.exe\",\"Extension\":\".exe\",\"Definition\":\"C:\\\\Program Files\\\\Git\\\\cmd\\\\git.exe\",\"Source\":\"C:\\\\Program Files\\\\Git\\\\cmd\\\\git.exe\",\"Version\":\"2.55.0.5\",\"Visibility\":0,\"OutputType\":\"System.String\",\"Name\":\"git.exe\",\"CommandType\":32,\"ModuleName\":\"\",\"Module\":null,\"RemotingCapability\":1,\"Parameters\":null,\"ParameterSets\":null},\"BoundParameters\":{},\"UnboundArguments\":[],\"ScriptLineNumber\":2,\"OffsetInLine\":224,\"HistoryId\":-1,\"ScriptName\":\"\",\"Line\":\"$paths=@('D:\\\\suyin\\\\campus_square_v1\\\\repository','D:\\\\suyin\\\\m0-01-baseline-trace','D:\\\\suyin\\\\m0-02-scope-closure','D:\\\\suyin\\\\sync_runs\\\\20261015-latest-baseline\\\\worktree','D:\\\\Projects\\\\campus-square'); foreach($p in $paths){ $r= & git -C $p status --porcelain=v1 --branch 2>&1; [pscustomobject]@{path=$p;exit_code=$LASTEXITCODE;status=@($r)} | ConvertTo-Json -Depth 4 -Compress }; Get-ChildItem -Path D:\\\\AGENTS.md,D:\\\\suyin\\\\AGENTS.md -ErrorAction SilentlyContinue; python --version; git --version; $PSVersionTable.PSVersion.ToString()\",\"Statement\":\"& git -C $p status --porcelain=v1 --branch 2>&1\",\"PositionMessage\":\"At line:2 char:224\\r\\n+ …  $paths){ $r= & git -C $p status --porcelain=v1 --branch 2>&1; [pscus …\\r\\n+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\",\"PSScriptRoot\":\"\",\"PSCommandPath\":null,\"InvocationName\":\"&\",\"PipelineLength\":0,\"PipelinePosition\":0,\"ExpectingInput\":false,\"CommandOrigin\":1,\"DisplayScriptPosition\":null},\"ScriptStackTrace\":\"at <ScriptBlock>, <No file>: line 2\",\"PipelineIterationInfo\":[0,0],\"PSMessageDetails\":null}]}\r\nPython 3.12.3\r\ngit version 2.55.0.windows.5\n7.6.5\r\n"
+    }
+  },
+  "limitation": "Point-in-time API reads; PR merge_commit_sha on open PR is a synthetic test merge, not proof of merge. D:/Projects/campus-square status denied; unchanged state cannot be asserted for inaccessible directory."
+}

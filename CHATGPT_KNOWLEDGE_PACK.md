@@ -1,18 +1,18 @@
 # 校园信息广场 · ChatGPT × Codex 知识快照 V1.0
 
-- 生成时间（UTC）：2026-10-15T16:17:47+00:00
-- Git HEAD：212c016aebc43cc5208e10dea91048f8cbe5f2dc
+- 生成时间（UTC）：2026-10-16T11:47:26+00:00
+- Git HEAD：9d58836f5fc08e9040b6cb9fa86cccec72de55bc
 - 设计基线：D100，V1.0 冻结、受控变更，M0–M6 阶段交付
 - 注意：这是静态快照；不自动更新 ChatGPT 项目附件，不证明最新 GitHub 仓库状态或业务测试
 
 ## 知识源索引
 
-- PROJECT_CONTEXT.md SHA256 前16位: 7dbd2e7a13ded4d6
-- DECISION_LOG.md SHA256 前16位: 80a787b9e7bcf995
-- PROJECT_PROGRESS.md SHA256 前16位: 70b1dec19e833287
-- HANDOFF.md SHA256 前16位: 4e67894af30c3ad4
-- SYNC_POLICY.md SHA256 前16位: 164670eca141613e
-- AGENTS.md SHA256 前16位: e3f3da61a09bdcdd
+- PROJECT_CONTEXT.md SHA256 前16位: 6cb891e868a10750
+- DECISION_LOG.md SHA256 前16位: dca51dd1fc29d6f4
+- PROJECT_PROGRESS.md SHA256 前16位: 15111807c0458b5b
+- HANDOFF.md SHA256 前16位: 0cc369283278992a
+- SYNC_POLICY.md SHA256 前16位: 0448bce539369c36
+- AGENTS.md SHA256 前16位: 68ad766fe1309183
 - docs/requirements/DECISION_MATRIX.md SHA256 前16位: 620d3abb153b826e
 - docs/requirements/PRIORITY_SCOPE.md SHA256 前16位: ac031c6bbef4702e
 - docs/PRD.md SHA256 前16位: 49efc920ef58daa1
@@ -29,6 +29,16 @@
 ---
 
 ## 来源：PROJECT_CONTEXT.md
+
+# CR-APP-001 当前平台决定与任务边界
+
+2026-10-16 当前受控变更层：用户已确认目标客户端为 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七分类、五栏导航、奶油手绘UI及黄色卫衣白兔局部插画、P0/P1与P2边界、M0–M6治理继续保留。原微信小程序文本按冻结历史/待修订设计阅读，不得覆盖此明确方向。具体登录/推送/分享替代尚待决定，合规上线未验证。
+
+[CR-APP-001独立评估](docs/reviews/CR-APP-001/README.md)是当前唯一授权任务；不创建Flutter工程、不写业务代码、不启动M0-03及以后、不合并PR或部署。PR #5的SC-01～SC-06产品范围已approved，但open/draft/未合并、M0-02最终人验not_reviewed；SC-04小程序码替代局部待批，其他批准不得回退。其历史日期/URL未知保留null。
+
+以下保留原文及当时状态；当前方向和已核实的后来事件以上述CR层为准。
+
+---
 
 # 校园信息广场｜稳定项目背景
 
@@ -108,9 +118,40 @@ GitHub 仓库经审批合并后的代码、文档与实际测试为权威事实�
 - 测试证据及人工验收：
 
 
+## CR-APP-001 平台方向登记（2026-10-16）
+
+- 原状态：BASE-005/D062微信原生小程序；D068严格模块化Monorepo。
+- 新方向：Flutter + Dart Android/iOS独立App；FastAPI和Vue3等职责及既定产品、匿名P0/七分类/五栏/UI/M0–M6保留。方向已由current_user明确确认，原决定精确时刻/独立URL未知保持null，登记日期不冒充原批准时间。
+- 授权仅独立迁移评估/文档/真实检查/独立PR；当前工程main尚为原文档。登录提供方、推送、SC-04小程序码替代、地域主体渠道及预算/设备需要后续决策。不能将旧BASE-005文字当当前客户端方向。
+- SC-01～SC-06此前“全部同意”批准经PR #5固定HEAD证据核对；未独立取得外部原聊天。产品范围approved，M0-02最终人验not_reviewed；PR #5 open/draft/未合并。保留原评分口径、私信图片P1、评论分期及反馈M4/M6，不导入或改写该PR。
+- [评估与CR](docs/reviews/CR-APP-001/README.md)；[来源/审批](docs/reviews/CR-APP-001/evidence/authorization_record.json)；[100D影响](docs/reviews/CR-APP-001/DECISION_IMPACT_MATRIX.md)。原100D和历史来源不改；本评估待人工审查，正式上线未批准，后续任务未授权。
+
+
 ---
 
 ## 来源：PROJECT_PROGRESS.md
+
+# PROJECT_PROGRESS｜当前CR-APP-001独立平台迁移评估
+
+日期2026-10-16（Asia/Shanghai）。本轮从实时main `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`独立目录/分支开始：`D:/suyin/cr-app-001` / `docs/cr-app-001-flutter-impact`；无业务实现。
+
+2026-10-16 当前受控变更层：用户已确认目标客户端为 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七分类、五栏导航、奶油手绘UI及黄色卫衣白兔局部插画、P0/P1与P2边界、M0–M6治理继续保留。原微信小程序文本按冻结历史/待修订设计阅读，不得覆盖此明确方向。具体登录/推送/分享替代尚待决定，合规上线未验证。
+
+[CR-APP-001独立评估](docs/reviews/CR-APP-001/README.md)是当前唯一授权任务；不创建Flutter工程、不写业务代码、不启动M0-03及以后、不合并PR或部署。PR #5的SC-01～SC-06产品范围已approved，但open/draft/未合并、M0-02最终人验not_reviewed；SC-04小程序码替代局部待批，其他批准不得回退。其历史日期/URL未知保留null。
+
+本轮交付100D逐项影响、新旧架构与依赖图、14项风险/阻断、官方要求与未核实项、60 FPS/真机Profile/低端安卓/图片列表/减少动态效果/iOS需macOS的验收建议、M0-00～15与M1–M6及文档变更建议。完整文件清单与真实验证见[评估入口](docs/reviews/CR-APP-001/README.md)和[验证报告](docs/reviews/CR-APP-001/VALIDATION_REPORT.md)。
+
+状态分离：documentation_status=completed（评估文档）；implementation_status=not_applicable；validation_status以[机器结果](docs/reviews/CR-APP-001/evidence/validation_results.json)为准（仅文档）；platform_direction_status=approved；assessment_human_acceptance_status=not_reviewed；deployment_status=not_run。没有业务代码/Flutter工程/平台真机/商店提交/迁移/部署。检查通过不等于性能或合规通过。
+
+PR #5在本轮启动回读open/draft，HEAD `a6f191f6d7f752a6fdca531bd63e4c36f305d6fd`，reviews/comments为空。M0-01后续验收在该PR文档中有用户转述，不因PR #4合并自动推断。M0整体仍未验收；旧下文是此前时点快照。
+
+Git直连/本地clone受凭据与Git shell权限失败，本轮复制可读本地Git对象到独立目录检出main基线；只改本任务Git库，原工作区只读。采用已连接GitHub精确对象/快进独立分支交付；命令失败与路径不可访问限制保留，不声称D:/Projects/campus-square前后一致。
+
+独立PR/最终HEAD以[交付记录](docs/reviews/CR-APP-001/evidence/task_record.json)和远端回读为准，知识包生成HEAD只是检出基准；外部ChatGPT附件未替换。待确认APP-DEC-01～06，阻断点详见风险表。停止在用户审查，不合并、不进入下一任务。
+
+---
+
+以下为CR-APP-001之前的历史时点记录，不覆盖上方当前状态。
 
 # PROJECT_PROGRESS.md
 
@@ -224,6 +265,28 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 
 ## 来源：HANDOFF.md
 
+# HANDOFF｜CR-APP-001当前交接
+
+日期2026-10-16；先读AGENTS→PROJECT_CONTEXT→DECISION_LOG→PROJECT_PROGRESS→本文件，再看[CR入口](docs/reviews/CR-APP-001/README.md)、[任务记录](docs/reviews/CR-APP-001/evidence/task_record.json)与独立PR实际HEAD。
+
+2026-10-16 当前受控变更层：用户已确认目标客户端为 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七分类、五栏导航、奶油手绘UI及黄色卫衣白兔局部插画、P0/P1与P2边界、M0–M6治理继续保留。原微信小程序文本按冻结历史/待修订设计阅读，不得覆盖此明确方向。具体登录/推送/分享替代尚待决定，合规上线未验证。
+
+[CR-APP-001独立评估](docs/reviews/CR-APP-001/README.md)是当前唯一授权任务；不创建Flutter工程、不写业务代码、不启动M0-03及以后、不合并PR或部署。PR #5的SC-01～SC-06产品范围已approved，但open/draft/未合并、M0-02最终人验not_reviewed；SC-04小程序码替代局部待批，其他批准不得回退。其历史日期/URL未知保留null。
+
+本轮根目录D:/suyin/cr-app-001，独立分支docs/cr-app-001-flutter-impact；main起点9d58836f5fc08e9040b6cb9fa86cccec72de55bc。原34来源/五Word/100D及M0-00/01历史未改。PR #5作为a6f191f6d7f752a6fdca531bd63e4c36f305d6fd固定输入，批准证据单独复制并核对blob；未导入其提交或修改原工作区。
+
+本轮只有影响评估；[逐D矩阵](docs/reviews/CR-APP-001/DECISION_IMPACT_MATRIX.md)、[架构依赖](docs/reviews/CR-APP-001/ARCHITECTURE_AND_DEPENDENCIES.md)、[风险合规](docs/reviews/CR-APP-001/RISK_AND_COMPLIANCE.md)、[性能建议](docs/reviews/CR-APP-001/UI_PERFORMANCE_ACCEPTANCE.md)、[阶段/文档映射](docs/reviews/CR-APP-001/MILESTONE_AND_DOCUMENT_PLAN.md)及真实验证证据均待人工审查。人工验收人/时刻/证据null；不使用AI复核代替用户验收。
+
+待用户确认：APP-DEC-01账号登录/实名与iOS等价选项、02三分享替代、03地域主体渠道、04推送通道、05OS/设备/Mac/性能预算、06匿名聊天审查应对。SC已批准六组不重复索批；仅SC-04平台替代和受影响合同单独阻断。Apple匿名聊天限制、账号删除/保留冲突、备案与主体未实证、SDK隐私和iOS构建资源为关键后续门禁；不承诺个人主体上架。
+
+后续接手先回读main和两个PR的真实状态，不能把本CR的方向确认当PR已合并或M0-02已最终验收。两个PR活动入口可能冲突，应人工协调并保留批准层与历史；当前停止，不启动M0-03/04、工程生成、账户开通、部署或内测分发。
+
+真实检查/失败/未运行见[验证报告](docs/reviews/CR-APP-001/VALIDATION_REPORT.md)。既有知识生成/检查脚本刷新18源，外部ChatGPT附件未同步。D:/Projects/campus-square只读status被拒绝，未修改但无法证明其前后一致；其他可访问工作区证据由本轮快照提供。最终PR地址/HEAD和交付状态由任务记录回读，避免把知识包生成基准当最终提交。
+
+---
+
+以下为CR-APP-001之前的历史时点记录，不覆盖上方当前状态。
+
 # 新 ChatGPT / Codex 会话交接
 
 **日期：2026-10-16｜仓库：wz901943-cmyk/campus-square**
@@ -261,6 +324,16 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：SYNC_POLICY.md
+
+# CR-APP-001 当前平台决定与任务边界
+
+2026-10-16 当前受控变更层：用户已确认目标客户端为 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七分类、五栏导航、奶油手绘UI及黄色卫衣白兔局部插画、P0/P1与P2边界、M0–M6治理继续保留。原微信小程序文本按冻结历史/待修订设计阅读，不得覆盖此明确方向。具体登录/推送/分享替代尚待决定，合规上线未验证。
+
+[CR-APP-001独立评估](docs/reviews/CR-APP-001/README.md)是当前唯一授权任务；不创建Flutter工程、不写业务代码、不启动M0-03及以后、不合并PR或部署。PR #5的SC-01～SC-06产品范围已approved，但open/draft/未合并、M0-02最终人验not_reviewed；SC-04小程序码替代局部待批，其他批准不得回退。其历史日期/URL未知保留null。
+
+以下保留原文及当时状态；当前方向和已核实的后来事件以上述CR层为准。
+
+---
 
 # ChatGPT × Codex × GitHub 知识同步政策
 
@@ -300,6 +373,16 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：AGENTS.md
+
+# CR-APP-001 当前平台决定与任务边界
+
+2026-10-16 当前受控变更层：用户已确认目标客户端为 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七分类、五栏导航、奶油手绘UI及黄色卫衣白兔局部插画、P0/P1与P2边界、M0–M6治理继续保留。原微信小程序文本按冻结历史/待修订设计阅读，不得覆盖此明确方向。具体登录/推送/分享替代尚待决定，合规上线未验证。
+
+[CR-APP-001独立评估](docs/reviews/CR-APP-001/README.md)是当前唯一授权任务；不创建Flutter工程、不写业务代码、不启动M0-03及以后、不合并PR或部署。PR #5的SC-01～SC-06产品范围已approved，但open/draft/未合并、M0-02最终人验not_reviewed；SC-04小程序码替代局部待批，其他批准不得回退。其历史日期/URL未知保留null。
+
+以下保留原文及当时状态；当前方向和已核实的后来事件以上述CR层为准。
+
+---
 
 # AGENTS.md
 

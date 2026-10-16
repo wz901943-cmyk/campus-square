@@ -1,0 +1,31 @@
+{
+  "schema": "cr-app-001-authorization-v1",
+  "recorded_on": "2026-10-16",
+  "source": "current_user_instruction",
+  "actor": "current_user",
+  "platform_direction_quote": "最新用户决定：校园信息广场 V1.0 的目标客户端改为 Flutter + Dart，支持 Android 与 iOS；尽量保留 FastAPI、Vue 3 管理后台、既定产品功能、七大分类、五栏导航、奶油手绘 UI、黄色卫衣白兔和 M0–M6 工程治理流程。这是用户确认的平台方向，不代表上线合规已验证。",
+  "m0_02_quote": "用户此前已在对话中表达对 M0-02 候选范围全部同意，须核对并记录审批证据与仓库实际状态，不得自行推断已合并或已人工验收。",
+  "scope": "impact assessment, risks, document recommendations, isolated branch and PR, real documentation/source/knowledge checks",
+  "platform_direction_status": "approved",
+  "m0_02_scope_status": "approved",
+  "m0_02_human_acceptance_status": "not_reviewed",
+  "assessment_human_acceptance_status": "not_reviewed",
+  "approved_at": null,
+  "evidence_url": null,
+  "human_reviewer": null,
+  "human_accepted_at": null,
+  "not_authorized": [
+    "business code",
+    "Flutter project",
+    "existing PR merge",
+    "main changes",
+    "downstream stage start",
+    "deployment"
+  ],
+  "pr5_input": {
+    "commit": "a6f191f6d7f752a6fdca531bd63e4c36f305d6fd",
+    "git_blob_sha": "07fb24e62832cbd4d122cfc3e0efacc6476a2116",
+    "url": "https://github.com/wz901943-cmyk/campus-square/blob/a6f191f6d7f752a6fdca531bd63e4c36f305d6fd/docs/reviews/M0-02/evidence/scope_approval_record.json",
+    "original_chat_independently_accessed": false
+  }
+}
