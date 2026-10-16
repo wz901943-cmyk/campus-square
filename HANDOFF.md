@@ -1,3 +1,13 @@
+# 最新交接：M0-02 已获用户最终人工验收（2026-10-16）
+
+- 当前`human_acceptance_status=accepted`，是用户在当前ChatGPT会话明确确认的结果。[验收事件](docs/reviews/M0-02/HUMAN_ACCEPTANCE_20261016.md) · [结构化记录](docs/reviews/M0-02/evidence/human_acceptance_20261016.json) · [PR #5会话证据](https://github.com/wz901943-cmyk/campus-square/pull/5#issuecomment-6215375249)。此评论是ChatGPT依据用户原话登记，不冒充GitHub原生Review；用户原消息精确时刻/永久URL未知。
+- 35条子需求、SC-01～06、14项候选的11P1/3P2、原100项D及历史Word不变；原14/14文档检查、22/22负例仍是以前运行的记录，新批准状态不是新的业务或设备测试。
+- 仅在既有分支`docs/m0-02-v1-scope-closure`登记；[PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5)继续Draft未合并。**禁止未经用户另行授权合并PR #5、修改main、启动M0-03/后续任务或部署。** Flutter CR-APP-001 PR #6保持独立待审批；新的平台特定决定不可通过此次人验偷换。
+
+---
+
+以下为人工验收前的活动/历史状态快照，以上方新增记录为当前依据。
+
 # M0-02 当前交接：六组产品范围已批准，任务仍待人工验收
 
 2026-10-16登记；仓库wz901943-cmyk/campus-square；既有分支 `docs/m0-02-v1-scope-closure` / [Draft PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5)。启动main `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`，本轮起点 `06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df`，最终HEAD以实时PR/Git为准。
