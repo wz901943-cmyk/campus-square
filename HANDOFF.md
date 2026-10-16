@@ -1,3 +1,11 @@
+# APP-DEC-07｜HarmonyOS 后续适配决策补充（2026-10-17 登记）
+
+项目负责人于 2026-10-16 正式确认：**Flutter 是 V1.0 的主客户端技术，首期开发 Android + iOS；HarmonyOS 作为第三客户端，纳入后续适配目标，但当前不启动 HarmonyOS 开发。** HarmonyOS 不属于当前 Android/iOS 首期实施范围；后续启动须另建实施任务、技术评估、测试和人工验收。[APP-DEC-07 登记](docs/reviews/CR-APP-001/HARMONYOS_DECISION.md)；批准来源为本次用户明确指令，精确时刻/原消息永久链接未知留空。
+
+本次仅登记与文档同步，不重做下方已完成的 reconcile，不修改 D001–D100 或 Android/iOS 迁移结论。APP-DEC-01～06 仍全部 pending_user_approval；本决策不授予任何客户端开发、M0-03、PR #6 合并或人工验收权限。下方整合记录按其原时点保留；本补充只追加平台规划及客户端无关的架构约束。
+
+接手先读 APP-DEC-07 及[本次验证报告](docs/reviews/CR-APP-001/HARMONYOS_VALIDATION.md)。APP-DEC-07 的规划批准与 PR/交付人验分开：人工验收 not_reviewed，评审人/时刻/证据 null；PR #6 仍 Open / Draft / 未合并。后续 HarmonyOS 需独立实施任务、技术评估、测试及人工验收；当前不要配置工具链或创建工程。完成此次登记即停。
+
 # CR-APP-001-RECONCILE｜当前整合状态
 
 本轮仅将最新main通过普通Git Merge整合到既有PR #6分支并复验。核验main：`428dd210df0db06ce7f272b3194b8dfb66925d88`；PR #6起点：`09f32148f396d763fb0762848127c94164709c23`。当前事实以本节及[整合记录](docs/reviews/CR-APP-001/RECONCILE_REPORT.md)为准。

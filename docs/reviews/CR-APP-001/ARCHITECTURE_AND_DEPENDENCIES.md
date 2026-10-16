@@ -1,3 +1,27 @@
+# APP-DEC-07｜当前平台矩阵与客户端无关架构
+
+批准来源：项目负责人本次正式确认（2026-10-16），[完整决策登记](HARMONYOS_DECISION.md)；登记日期 2026-10-17。Flutter 是 V1.0 主客户端技术；首期 Android + iOS 的既有迁移结论不变。
+
+| 平台 | 当前规划 | 当前实施边界 |
+|---|---|---|
+| Android | V1.0 首期开发，Flutter + Dart | 仍按既有 CR 结论和后续任务授权实施；本轮无开发 |
+| iOS | V1.0 首期开发，Flutter + Dart | 仍按既有 CR 结论和后续任务授权实施；本轮无开发 |
+| HarmonyOS | V1.0 后续第三客户端适配目标 | 当前不启动，不属于 Android/iOS 首期实施范围 |
+
+```mermaid
+flowchart LR
+  Android[Android 首期 Flutter] --> Contract[统一后端 API / 核心业务规则 / 数据模型]
+  iOS[iOS 首期 Flutter] --> Contract
+  HarmonyOS[HarmonyOS 后续适配 当前不开发] -.-> Contract
+```
+
+- 后端 API、核心业务规则和数据模型保持客户端无关；认证、权限、帖子、评论、私信等业务合同继续统一，沿用既定服务端鉴权、匿名隔离与数据保护规则。
+- 文件、消息、推送等能力保持明确、可替换的适配边界，不设计成只能服务 Flutter 的不可替换结构；平台能力及供应商不能成为唯一业务事实或核心模型。具体技术选型仍按原 APP-DEC 和相应任务评审，不在此提前选定。
+- 这是未来架构约束；不为 HarmonyOS 提前增加当前实现范围，不创建抽象框架、插件、工程、接口实现或新数据字段，不选择 HarmonyOS 的框架/工具链/SDK。
+- 后续真正启动 HarmonyOS 适配时，须另行建立实施任务、技术评估、测试及人工验收。本决策不修改 D001–D100，不重评 Android/iOS 迁移结论，不改变现有风险和人工门禁。
+
+下方候选拓扑和迁移评估属于已完成的 Android/iOS 首期评估，保留原文；其中 APP 不隐含 HarmonyOS 已获实施授权。
+
 # 当前整合说明：CR-APP-001-RECONCILE
 
 **当前M0-02 accepted / PR #5 merged，SC-01～SC-06 approved，35条稳定子REQ，原14候选11 P1、3 P2、0 pending。** 已确认Flutter + Dart / Android + iOS方向；FastAPI、Vue 3及既定业务/UI保留。APP-DEC-01～06仍pending_user_approval，尤其小程序码替代未批准。CR评估自身人工验收仍not_reviewed，PR #6仍Open/Draft/未合并。

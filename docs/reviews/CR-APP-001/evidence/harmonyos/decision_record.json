@@ -1,0 +1,116 @@
+{
+  "record_id": "APP-DEC-07",
+  "task_id": "CR-APP-001",
+  "stage": "M0",
+  "priority": "unchanged",
+  "scope": "HarmonyOS future third-client architecture planning and documentation only",
+  "repository_url": "https://github.com/wz901943-cmyk/campus-square",
+  "branch": "docs/cr-app-001-flutter-impact",
+  "baseline_commit": "e69aa991fbd5d55562c3781dd1146536804caae3",
+  "checked_out_head": "e69aa991fbd5d55562c3781dd1146536804caae3",
+  "change_commit": null,
+  "working_tree_has_uncommitted_changes": true,
+  "pr_url": "https://github.com/wz901943-cmyk/campus-square/pull/6",
+  "approval_status": "approved",
+  "approval_target": "platform_architecture_plan_only",
+  "approved_by": "project_owner_current_user",
+  "approval_date": "2026-10-16",
+  "approved_at": null,
+  "approval_evidence": {
+    "source_type": "current_user_explicit_instruction",
+    "source_role": "project_owner",
+    "source_message_permalink": null,
+    "verbatim": "Flutter 是 V1.0 的主客户端技术，首期开发 Android + iOS；HarmonyOS 作为第三客户端，纳入后续适配目标，但当前不启动 HarmonyOS 开发。"
+  },
+  "recorded_by": "Codex, recording the project owner decision; not the approver",
+  "recorded_on": "2026-10-17",
+  "recorded_at": "2026-10-16T16:30:59.467221+00:00",
+  "requirement_ids": [
+    "D062",
+    "D068",
+    "D087"
+  ],
+  "requirement_reference_scope": "architecture context only; frozen requirements unchanged",
+  "platform_plan": {
+    "primary_client_technology": "Flutter + Dart",
+    "initial_clients": [
+      "Android",
+      "iOS"
+    ],
+    "future_third_client": "HarmonyOS",
+    "harmonyos_current_development": "not_started",
+    "harmonyos_in_initial_implementation_scope": false,
+    "harmonyos_implementation_technology": null
+  },
+  "architecture_constraints": [
+    "client-independent backend API",
+    "client-independent core business rules",
+    "client-independent data model",
+    "unified authentication, authorization, posts, comments, private messaging contracts",
+    "replaceable file, message and push capabilities; no Flutter-only business coupling",
+    "no advance implementation for HarmonyOS"
+  ],
+  "future_start_gates": [
+    "separate implementation task",
+    "technical evaluation",
+    "tests",
+    "human acceptance"
+  ],
+  "unchanged": {
+    "D001_D100": true,
+    "Android_iOS_migration_conclusions": true,
+    "reconcile_historical_evidence": true,
+    "APP_DEC_01_06_pending": true,
+    "SC_01_06_and_35_REQ": true,
+    "priorities_and_milestones": true
+  },
+  "excluded_scope": [
+    "HarmonyOS project or ArkTS/ArkUI code",
+    "DevEco Studio or HarmonyOS SDK setup",
+    "M0-03 or later tasks",
+    "new CR or PR",
+    "PR6 merge or ready transition",
+    "human acceptance approval"
+  ],
+  "documentation_status": "completed",
+  "implementation_status": "not_applicable",
+  "validation_status": "passed",
+  "validation_results": [
+    {
+      "scope": "24 documentation/provenance groups",
+      "result": "passed",
+      "evidence": "docs/reviews/CR-APP-001/evidence/harmonyos/validation_results.json"
+    }
+  ],
+  "human_acceptance_status": "not_reviewed",
+  "human_reviewer": null,
+  "human_accepted_at": null,
+  "human_acceptance_evidence": null,
+  "deployment_status": "not_run",
+  "business_tests": "not_run",
+  "device_tests": "not_run",
+  "harmonyos_development_started": false,
+  "M0_03_started": false,
+  "PR6_state": "open",
+  "PR6_draft": true,
+  "PR6_merged": false,
+  "risk_ids": [
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "B06",
+    "B07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14"
+  ],
+  "blocked_scope": "Existing implementation and release gates remain unchanged",
+  "next_steps": "Stop after registration and document validation; wait for project-owner review",
+  "validation_note": "Initial 24/24 groups actually passed; final prepublication rerun recorded separately. No business, device or human acceptance."
+}

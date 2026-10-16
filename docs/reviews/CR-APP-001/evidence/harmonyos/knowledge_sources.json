@@ -1,0 +1,100 @@
+{
+  "record_id": "APP-DEC-07",
+  "baseline_commit": "e69aa991fbd5d55562c3781dd1146536804caae3",
+  "checked_at_utc": "2026-10-16T16:32:23.067758+00:00",
+  "sources": [
+    {
+      "path": "PROJECT_CONTEXT.md",
+      "raw_sha256": "158d3654554215e150f75c392e56d9444e6762ddb3fcda161a05d93dbcf84187",
+      "normalized_utf8_sha256": "90eb8a4408532126c16108e4941b5842cb82b3d45b7b3802646b61efd9d5d7af"
+    },
+    {
+      "path": "DECISION_LOG.md",
+      "raw_sha256": "ddf284141cb32b230293043fd78b88e0d794a91e7bb77b2b2d1621a5408e2e1a",
+      "normalized_utf8_sha256": "095fe25e9909c62f3279dfdc7b8d9d609e9ff75638130eb5a7ab2707466b974a"
+    },
+    {
+      "path": "PROJECT_PROGRESS.md",
+      "raw_sha256": "8d112d48b0964e8f3dce191b3bb453342d3633bedc4d81f0cf5b124257286853",
+      "normalized_utf8_sha256": "8b0cadab9ae3d0676a21723a07034b253d6eef6606e1a476069bd45dab46cf7d"
+    },
+    {
+      "path": "HANDOFF.md",
+      "raw_sha256": "ca9efc9790ec944a93dd1646067d6bf4917d6db57a50f09a8d8d309f7972060c",
+      "normalized_utf8_sha256": "e319bf1e9f9c42f0296b54ef2904c6ac86490144cda5e7de79d128d37a6d319d"
+    },
+    {
+      "path": "SYNC_POLICY.md",
+      "raw_sha256": "7ceb0fcf346fb606829ad01522b3c04ca28212f115ee4a95c770dc6687169097",
+      "normalized_utf8_sha256": "f2912d88c52b2b5a6ccf26253d2bdacad9e1acd64bb03de1452892ac004cde17"
+    },
+    {
+      "path": "AGENTS.md",
+      "raw_sha256": "ad599d06cc1923c6d59e1d8b0f6d4cd1bd2515e22c3f550ab9febf62f5ba8c5b",
+      "normalized_utf8_sha256": "a8ffb8464a10236a33d64a177209e3dc9dbf5e7c41df7647a26ca56498eeb002"
+    },
+    {
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "normalized_utf8_sha256": "620d3abb153b826ee6ebea184a74681d9af88a27976c4de629f7228ffee11528"
+    },
+    {
+      "path": "docs/requirements/PRIORITY_SCOPE.md",
+      "raw_sha256": "73bb42d23dc121ee0e3ca8d21eb793f41af0a1bab703e0ed8a477fb5d0ad5268",
+      "normalized_utf8_sha256": "adee5eaaf2449a889a48991155779a63aca81c1805a4cb3d849c30abb7c12a19"
+    },
+    {
+      "path": "docs/PRD.md",
+      "raw_sha256": "7669fbce509d918389ba180e1c2886b78b14f26a876c2dd42a719b417c4fba7c",
+      "normalized_utf8_sha256": "27ca9705119e30bee6c3eba49468662941bb5b43e563cc5116e90473d973de94"
+    },
+    {
+      "path": "docs/TECHNICAL_ARCHITECTURE.md",
+      "raw_sha256": "18ab47e20ea60a1b997a522d604385d0a5b810ae01ab9f690f2474f30ef039cd",
+      "normalized_utf8_sha256": "f6d1a4a0580e86fd482924c74822f4bdcea1e573e1b4747b820f888ba28e18e9"
+    },
+    {
+      "path": "docs/DATABASE_DESIGN.md",
+      "raw_sha256": "0e509b9c9b9815ac7c7fa8ec0099002729500f44a7b53ef3b17afc2f3679b972",
+      "normalized_utf8_sha256": "177e613997fd342eea8a2cfbd1862f8c8c6063126e05fbe917c4c233e72d1982"
+    },
+    {
+      "path": "docs/ENGINEERING_STANDARDS.md",
+      "raw_sha256": "0c75aea40d4b74e7dd5e2b0376c0d743587dfdb65f6a19ffa5beb8697a7b2c15",
+      "normalized_utf8_sha256": "61d60aaeadf34877863d6e60526c859539a8e392f537e44dfbd2bccde877c03b"
+    },
+    {
+      "path": "docs/CODEX_DEVELOPMENT_PLAN.md",
+      "raw_sha256": "5c45cf9986fe2e97d0f9bf2d534961d76b3631e69fa1f311762a13d00bed30a4",
+      "normalized_utf8_sha256": "c0edb92d58a1128c3c6b24ed143bbcf7b7f03f543830506b617940271ed40ac2"
+    },
+    {
+      "path": "docs/design/UI_DESIGN_SYSTEM.md",
+      "raw_sha256": "7639471181b0b5ef3436b91ea5f25505c0eab45dbe3bf2ea746814500d1dfb9a",
+      "normalized_utf8_sha256": "7639471181b0b5ef3436b91ea5f25505c0eab45dbe3bf2ea746814500d1dfb9a"
+    },
+    {
+      "path": "docs/design/UI_AND_INTERACTION.md",
+      "raw_sha256": "b2a86f02754a9bf9810145fe3d8794c850bf05444ef3e0a5651c1a33cce84384",
+      "normalized_utf8_sha256": "fa83c8bfe13ae94495f59e511aaba20088995715b1260408fab2e62d216d5c3c"
+    },
+    {
+      "path": "docs/design/PUBLISH_FORM_COMMON_SPEC.md",
+      "raw_sha256": "bcd64ae7ff9231869d65118f5902b3758f562c1bb32ee25aaada294f5fa4af36",
+      "normalized_utf8_sha256": "bcd64ae7ff9231869d65118f5902b3758f562c1bb32ee25aaada294f5fa4af36"
+    },
+    {
+      "path": "docs/testing/TEST_PLAN.md",
+      "raw_sha256": "ec770f329671881a660fda55f50d3b19f0337707a4eb05832a3f1f0b046d59be",
+      "normalized_utf8_sha256": "9918e3c46b2700c7d0f95bc5cc7e21b5599959f7d511e8a02433f13e74ed274c"
+    },
+    {
+      "path": "docs/decisions/CHANGE_CONTROL.md",
+      "raw_sha256": "2b6d461f076f607d563590357024ef0c783ca516b099baff9a286885b22bf704",
+      "normalized_utf8_sha256": "e63a525ce04fecf66a9725997d0abca7b6f0c75f368fc382aafb7121ecd5221b"
+    }
+  ],
+  "count": 18,
+  "historical_reconcile_index_retained": "docs/reviews/CR-APP-001/evidence/reconcile/knowledge_sources.json",
+  "note": "Current snapshot source hashes; old reconciliation index remains historical and byte-identical"
+}

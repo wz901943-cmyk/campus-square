@@ -1,3 +1,9 @@
+# APP-DEC-07｜本次平台规划补充（2026-10-17 登记）
+
+项目负责人于 2026-10-16 正式确认 **Flutter 为 V1.0 Android + iOS 首期主客户端技术；HarmonyOS 为后续第三客户端适配目标，当前不开发且不属于首期实施范围**。后续启动须另建实施任务、技术评估、测试及人工验收。本次不改变 Android/iOS 既有迁移结论、D001–D100、P/M 或 APP-DEC-01～06 的 pending_user_approval；不启动 M0-03、不合并 PR #6、不进行人工验收。
+
+正式记录见 [APP-DEC-07](HARMONYOS_DECISION.md)、[批准来源](evidence/harmonyos/decision_record.json)与[本次验证](HARMONYOS_VALIDATION.md)。本次仅追加登记；下方 reconcile 和初始 Android/iOS 评估按原时点保留，不重新执行或改写。
+
 # 当前整合说明：CR-APP-001-RECONCILE
 
 **当前M0-02 accepted / PR #5 merged，SC-01～SC-06 approved，35条稳定子REQ，原14候选11 P1、3 P2、0 pending。** 已确认Flutter + Dart / Android + iOS方向；FastAPI、Vue 3及既定业务/UI保留。APP-DEC-01～06仍pending_user_approval，尤其小程序码替代未批准。CR评估自身人工验收仍not_reviewed，PR #6仍Open/Draft/未合并。

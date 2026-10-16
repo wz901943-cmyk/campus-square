@@ -1,18 +1,18 @@
 # 校园信息广场 · ChatGPT × Codex 知识快照 V1.0
 
-- 生成时间（UTC）：2026-10-16T16:08:28+00:00
-- Git HEAD：09f32148f396d763fb0762848127c94164709c23
+- 生成时间（UTC）：2026-10-16T16:32:20+00:00
+- Git HEAD：e69aa991fbd5d55562c3781dd1146536804caae3
 - 设计基线：D100，V1.0 冻结、受控变更，M0–M6 阶段交付
 - 注意：这是静态快照；不自动更新 ChatGPT 项目附件，不证明最新 GitHub 仓库状态或业务测试
 
 ## 知识源索引
 
-- PROJECT_CONTEXT.md SHA256 前16位: 7b37b8af2f2ae56c
-- DECISION_LOG.md SHA256 前16位: 3e8b877bf6401ee6
-- PROJECT_PROGRESS.md SHA256 前16位: e854ba2684740146
-- HANDOFF.md SHA256 前16位: 3d6843946572c4fd
-- SYNC_POLICY.md SHA256 前16位: ca666914327c73db
-- AGENTS.md SHA256 前16位: 1914a58788b81295
+- PROJECT_CONTEXT.md SHA256 前16位: 90eb8a4408532126
+- DECISION_LOG.md SHA256 前16位: 095fe25e9909c62f
+- PROJECT_PROGRESS.md SHA256 前16位: 8b0cadab9ae3d067
+- HANDOFF.md SHA256 前16位: e319bf1e9f9c42f0
+- SYNC_POLICY.md SHA256 前16位: f2912d88c52b2b5a
+- AGENTS.md SHA256 前16位: a8ffb8464a10236a
 - docs/requirements/DECISION_MATRIX.md SHA256 前16位: 620d3abb153b826e
 - docs/requirements/PRIORITY_SCOPE.md SHA256 前16位: adee5eaaf2449a88
 - docs/PRD.md SHA256 前16位: 27ca9705119e30be
@@ -29,6 +29,12 @@
 ---
 
 ## 来源：PROJECT_CONTEXT.md
+
+# APP-DEC-07｜HarmonyOS 后续适配决策补充（2026-10-17 登记）
+
+项目负责人于 2026-10-16 正式确认：**Flutter 是 V1.0 的主客户端技术，首期开发 Android + iOS；HarmonyOS 作为第三客户端，纳入后续适配目标，但当前不启动 HarmonyOS 开发。** HarmonyOS 不属于当前 Android/iOS 首期实施范围；后续启动须另建实施任务、技术评估、测试和人工验收。[APP-DEC-07 登记](docs/reviews/CR-APP-001/HARMONYOS_DECISION.md)；批准来源为本次用户明确指令，精确时刻/原消息永久链接未知留空。
+
+本次仅登记与文档同步，不重做下方已完成的 reconcile，不修改 D001–D100 或 Android/iOS 迁移结论。APP-DEC-01～06 仍全部 pending_user_approval；本决策不授予任何客户端开发、M0-03、PR #6 合并或人工验收权限。下方整合记录按其原时点保留；本补充只追加平台规划及客户端无关的架构约束。
 
 # CR-APP-001-RECONCILE｜当前整合状态
 
@@ -100,6 +106,20 @@ GitHub 仓库经审批合并后的代码、文档与实际测试为权威事实�
 ---
 
 ## 来源：DECISION_LOG.md
+
+# APP-DEC-07｜HarmonyOS 后续适配决策补充（2026-10-17 登记）
+
+项目负责人于 2026-10-16 正式确认：**Flutter 是 V1.0 的主客户端技术，首期开发 Android + iOS；HarmonyOS 作为第三客户端，纳入后续适配目标，但当前不启动 HarmonyOS 开发。** HarmonyOS 不属于当前 Android/iOS 首期实施范围；后续启动须另建实施任务、技术评估、测试和人工验收。[APP-DEC-07 登记](docs/reviews/CR-APP-001/HARMONYOS_DECISION.md)；批准来源为本次用户明确指令，精确时刻/原消息永久链接未知留空。
+
+本次仅登记与文档同步，不重做下方已完成的 reconcile，不修改 D001–D100 或 Android/iOS 迁移结论。APP-DEC-01～06 仍全部 pending_user_approval；本决策不授予任何客户端开发、M0-03、PR #6 合并或人工验收权限。下方整合记录按其原时点保留；本补充只追加平台规划及客户端无关的架构约束。
+
+## 本次新决定的治理登记
+
+- 编号：**APP-DEC-07**；延续当前 CR 的 APP-DEC-01～06 顺序，既有六项不改、不批准；不新建 CR/PR。
+- 原状态 / 新状态：已确认 Flutter + Dart / Android + iOS；现追加 HarmonyOS 为 V1.0 后续第三客户端适配目标，当前不开发。架构规划 approval_status=approved，批准对象仅为该规划；不是待再次批准的实施选型。
+- 批准主体/来源：项目负责人（current_user）本次正式确认，确认日期 2026-10-16；登记日期 2026-10-17（Asia/Shanghai），精确时刻及原消息独立永久 URL 均 null。原话及机器记录见上述登记与其来源记录。
+- 影响：统一后端 API、核心业务规则与数据模型；认证、权限、帖子、评论、私信合同继续统一；文件、消息、推送保持可替换适配边界，不为 HarmonyOS 扩大当前实现。D062/D068/D087 仅关联架构背景，D001–D100 原文/选择、35 子 REQ、P/M、Android/iOS 既有结论均不变。
+- 关联：现有 CR-APP-001 / [Draft PR #6](https://github.com/wz901943-cmyk/campus-square/pull/6)；实施、构建、设备测试和部署均未执行。交付人工验收仍 not_reviewed，评审人/时刻/证据 null；真实文档检查另见本次登记，不沿用旧 27/27 作为本次结果。
 
 # CR-APP-001-RECONCILE｜当前整合状态
 
@@ -180,6 +200,14 @@ GitHub 仓库经审批合并后的代码、文档与实际测试为权威事实�
 ---
 
 ## 来源：PROJECT_PROGRESS.md
+
+# APP-DEC-07｜HarmonyOS 后续适配决策补充（2026-10-17 登记）
+
+项目负责人于 2026-10-16 正式确认：**Flutter 是 V1.0 的主客户端技术，首期开发 Android + iOS；HarmonyOS 作为第三客户端，纳入后续适配目标，但当前不启动 HarmonyOS 开发。** HarmonyOS 不属于当前 Android/iOS 首期实施范围；后续启动须另建实施任务、技术评估、测试和人工验收。[APP-DEC-07 登记](docs/reviews/CR-APP-001/HARMONYOS_DECISION.md)；批准来源为本次用户明确指令，精确时刻/原消息永久链接未知留空。
+
+本次仅登记与文档同步，不重做下方已完成的 reconcile，不修改 D001–D100 或 Android/iOS 迁移结论。APP-DEC-01～06 仍全部 pending_user_approval；本决策不授予任何客户端开发、M0-03、PR #6 合并或人工验收权限。下方整合记录按其原时点保留；本补充只追加平台规划及客户端无关的架构约束。
+
+本次文档交付对象为 APP-DEC-07 决策登记及必要同步；未启动客户端实施。检查结果与完整改动清单见[本次验证报告](docs/reviews/CR-APP-001/HARMONYOS_VALIDATION.md)，历史 reconcile 验证结果不冒充本次结果。完成后停止，等待项目负责人人工审查。
 
 # CR-APP-001-RECONCILE｜当前整合状态
 
@@ -394,6 +422,14 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 
 ## 来源：HANDOFF.md
 
+# APP-DEC-07｜HarmonyOS 后续适配决策补充（2026-10-17 登记）
+
+项目负责人于 2026-10-16 正式确认：**Flutter 是 V1.0 的主客户端技术，首期开发 Android + iOS；HarmonyOS 作为第三客户端，纳入后续适配目标，但当前不启动 HarmonyOS 开发。** HarmonyOS 不属于当前 Android/iOS 首期实施范围；后续启动须另建实施任务、技术评估、测试和人工验收。[APP-DEC-07 登记](docs/reviews/CR-APP-001/HARMONYOS_DECISION.md)；批准来源为本次用户明确指令，精确时刻/原消息永久链接未知留空。
+
+本次仅登记与文档同步，不重做下方已完成的 reconcile，不修改 D001–D100 或 Android/iOS 迁移结论。APP-DEC-01～06 仍全部 pending_user_approval；本决策不授予任何客户端开发、M0-03、PR #6 合并或人工验收权限。下方整合记录按其原时点保留；本补充只追加平台规划及客户端无关的架构约束。
+
+接手先读 APP-DEC-07 及[本次验证报告](docs/reviews/CR-APP-001/HARMONYOS_VALIDATION.md)。APP-DEC-07 的规划批准与 PR/交付人验分开：人工验收 not_reviewed，评审人/时刻/证据 null；PR #6 仍 Open / Draft / 未合并。后续 HarmonyOS 需独立实施任务、技术评估、测试及人工验收；当前不要配置工具链或创建工程。完成此次登记即停。
+
 # CR-APP-001-RECONCILE｜当前整合状态
 
 本轮仅将最新main通过普通Git Merge整合到既有PR #6分支并复验。核验main：`428dd210df0db06ce7f272b3194b8dfb66925d88`；PR #6起点：`09f32148f396d763fb0762848127c94164709c23`。当前事实以本节及[整合记录](docs/reviews/CR-APP-001/RECONCILE_REPORT.md)为准。
@@ -531,6 +567,12 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 
 ## 来源：SYNC_POLICY.md
 
+# APP-DEC-07｜HarmonyOS 后续适配决策补充（2026-10-17 登记）
+
+项目负责人于 2026-10-16 正式确认：**Flutter 是 V1.0 的主客户端技术，首期开发 Android + iOS；HarmonyOS 作为第三客户端，纳入后续适配目标，但当前不启动 HarmonyOS 开发。** HarmonyOS 不属于当前 Android/iOS 首期实施范围；后续启动须另建实施任务、技术评估、测试和人工验收。[APP-DEC-07 登记](docs/reviews/CR-APP-001/HARMONYOS_DECISION.md)；批准来源为本次用户明确指令，精确时刻/原消息永久链接未知留空。
+
+本次仅登记与文档同步，不重做下方已完成的 reconcile，不修改 D001–D100 或 Android/iOS 迁移结论。APP-DEC-01～06 仍全部 pending_user_approval；本决策不授予任何客户端开发、M0-03、PR #6 合并或人工验收权限。下方整合记录按其原时点保留；本补充只追加平台规划及客户端无关的架构约束。
+
 # CR-APP-001-RECONCILE｜当前整合状态
 
 本轮仅将最新main通过普通Git Merge整合到既有PR #6分支并复验。核验main：`428dd210df0db06ce7f272b3194b8dfb66925d88`；PR #6起点：`09f32148f396d763fb0762848127c94164709c23`。当前事实以本节及[整合记录](docs/reviews/CR-APP-001/RECONCILE_REPORT.md)为准。
@@ -593,6 +635,12 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：AGENTS.md
+
+# APP-DEC-07｜HarmonyOS 后续适配决策补充（2026-10-17 登记）
+
+项目负责人于 2026-10-16 正式确认：**Flutter 是 V1.0 的主客户端技术，首期开发 Android + iOS；HarmonyOS 作为第三客户端，纳入后续适配目标，但当前不启动 HarmonyOS 开发。** HarmonyOS 不属于当前 Android/iOS 首期实施范围；后续启动须另建实施任务、技术评估、测试和人工验收。[APP-DEC-07 登记](docs/reviews/CR-APP-001/HARMONYOS_DECISION.md)；批准来源为本次用户明确指令，精确时刻/原消息永久链接未知留空。
+
+本次仅登记与文档同步，不重做下方已完成的 reconcile，不修改 D001–D100 或 Android/iOS 迁移结论。APP-DEC-01～06 仍全部 pending_user_approval；本决策不授予任何客户端开发、M0-03、PR #6 合并或人工验收权限。下方整合记录按其原时点保留；本补充只追加平台规划及客户端无关的架构约束。
 
 # CR-APP-001-RECONCILE｜当前整合状态
 
