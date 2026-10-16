@@ -1,3 +1,13 @@
+# 2026-10-16 — M0-02 最终人工验收登记
+
+- 依据用户在当前ChatGPT会话明确确认的原话，将M0-02最终`human_acceptance_status`登记为`accepted`：[验收登记](docs/reviews/M0-02/HUMAN_ACCEPTANCE_20261016.md)、[PR #5评论](https://github.com/wz901943-cmyk/campus-square/pull/5#issuecomment-6215375249)。原消息确切时间/永久URL未知，评论非GitHub原生Approve Review。
+- 35子REQ、SC-01～06和14候选范围、原100D、历史验证与失败保留；用户验收不冒称本次重跑14/14文档、22/22负例或业务/真机/Flutter测试。
+- PR #5保持Draft、未合并，不授权修改main、合并PR #6或启动M0-03及其后续，更不授权部署与上线。
+
+---
+
+以下为人工验收前的活动/历史状态快照，以上方新增记录为当前依据。
+
 # 资料变更记录
 
 ## 2026-10-16 — M0-02 SC-01～SC-06正式批准登记
