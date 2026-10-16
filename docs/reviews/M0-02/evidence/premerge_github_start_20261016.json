@@ -1,0 +1,130 @@
+{
+  "task_id": "M0-02-PREMERGE-VERIFY",
+  "observed_at_utc": "2026-10-16 13:10:49 UTC",
+  "repository": "wz901943-cmyk/campus-square",
+  "pr5": {
+    "url": "https://github.com/wz901943-cmyk/campus-square/pull/5",
+    "number": 5,
+    "state": "open",
+    "merged": false,
+    "mergeable": true,
+    "draft": true,
+    "title": "docs(M0-02): 六组子范围批准与人工验收登记（Draft，待合并）",
+    "base": "main",
+    "base_sha": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+    "head": "docs/m0-02-v1-scope-closure",
+    "head_sha": "deedf8c99bb943a0c80f9933ca85d4249c6ed307",
+    "updated_at": "2026-10-16T12:33:05Z",
+    "merged_at": null,
+    "commits": 17,
+    "changed_files": 58
+  },
+  "pr6": {
+    "url": "https://github.com/wz901943-cmyk/campus-square/pull/6",
+    "number": 6,
+    "state": "open",
+    "merged": false,
+    "mergeable": true,
+    "draft": true,
+    "title": "docs(CR-APP-001): Flutter Android/iOS迁移影响评估（待人工审查）",
+    "base": "main",
+    "base_sha": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+    "head": "docs/cr-app-001-flutter-impact",
+    "head_sha": "09f32148f396d763fb0762848127c94164709c23",
+    "updated_at": "2026-10-16T11:57:52Z",
+    "merged_at": null,
+    "commits": 2,
+    "changed_files": 37
+  },
+  "main_ref": {
+    "ref": "refs/heads/main",
+    "node_id": "REF_kwDOVKRE969yZWZzL2hlYWRzL21haW4",
+    "url": "https://api.github.com/repos/wz901943-cmyk/campus-square/git/refs/heads/main",
+    "object": {
+      "sha": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "type": "commit",
+      "url": "https://api.github.com/repos/wz901943-cmyk/campus-square/git/commits/9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+    }
+  },
+  "acceptance_comment": [
+    {
+      "id": 6215375249,
+      "url": "https://github.com/wz901943-cmyk/campus-square/pull/5#issuecomment-6215375249",
+      "body": "### M0-02 最终人工验收确认（2026-10-16，ChatGPT 对话来源登记）\n\n用户在本次 ChatGPT 会话明确表示：\n\n> 我确认 M0-02 最终人工验收通过。请按既定工程规范处理验收登记，暂不要合并 PR #5，也不要启动后续任务。\n\n登记范围：**M0-02 文档/子需求闭合、SC-01～SC-06 已批准方案的落盘及本任务适用文档验证**。这不是业务实现、真实平台、Flutter迁移、M0整体或发布验收。原产品范围 SC-01～SC-06 approved（14项候选现11 P1、3 P2）；历史失败、保留风险和未执行事项保持原样。\n\n**明确限制：此评论只记录 ChatGPT 会话中的用户批准，不冒充 GitHub 原生 Approve Review；不授予 PR #5 合并、main 修改、M0-03/其他后续任务启动、业务开发或上线的授权。** 原确认的精确发生时刻及永久聊天URL未取得，不补造。PR继续保持 Draft/未合并，等待独立的合并指令。\n\n记录人：ChatGPT，依据用户本次明确指令；相应文件与当前状态登记将在本 PR 分支受控追加。",
+      "created_at": "2026-10-16T12:20:41Z",
+      "updated_at": "2026-10-16T12:20:41Z",
+      "author": "wz901943-cmyk",
+      "review": null
+    }
+  ],
+  "transport": {
+    "cli_fetch_exit_code": 128,
+    "github_api_fetch_succeeded": true,
+    "exact_commits_imported": 10,
+    "recursive_tree_responses_verified": 10,
+    "missing_blobs_verified": 10,
+    "source_local_head": "a6f191f6d7f752a6fdca531bd63e4c36f305d6fd",
+    "synchronized_head": "deedf8c99bb943a0c80f9933ca85d4249c6ed307",
+    "synchronized_tree": "6f420abb49fbdd56157f1e6520674d110431de01",
+    "local_update": "fast-forward with clean worktree, preserving all remote ancestors"
+  },
+  "repair_commit": {
+    "sha": "532067612c5c586c22baa0e22efafe7d367d74e2",
+    "node_id": "C_kwDOVKRE99oAKDUzMjA2NzYxMmM1YzU4NmMyMmJhYTBlMjJlZmFmZTdkMzY3ZDc0ZTI",
+    "url": "https://api.github.com/repos/wz901943-cmyk/campus-square/git/commits/532067612c5c586c22baa0e22efafe7d367d74e2",
+    "html_url": "https://github.com/wz901943-cmyk/campus-square/commit/532067612c5c586c22baa0e22efafe7d367d74e2",
+    "author": {
+      "name": "wza",
+      "email": "wz901943@gmail.com",
+      "date": "2026-10-16T13:08:04Z"
+    },
+    "committer": {
+      "name": "wza",
+      "email": "wz901943@gmail.com",
+      "date": "2026-10-16T13:08:04Z"
+    },
+    "tree": {
+      "sha": "c479b5754cbfcbc6006eb49e8313a4a705b0b54a",
+      "url": "https://api.github.com/repos/wz901943-cmyk/campus-square/git/trees/c479b5754cbfcbc6006eb49e8313a4a705b0b54a"
+    },
+    "message": "docs(M0-02-PREMERGE-VERIFY): regenerate knowledge snapshot with existing Windows generator\n\nAuthorized by user task steps 5 and 7: necessary current-branch repair and evidence delivery to existing PR #5 / docs/m0-02-v1-scope-closure only. Snapshot contains the same 18 repository source bodies; only generator metadata and platform newline serialization change. No main update, merge, or downstream authorization.",
+    "parents": [
+      {
+        "sha": "deedf8c99bb943a0c80f9933ca85d4249c6ed307",
+        "url": "https://api.github.com/repos/wz901943-cmyk/campus-square/git/commits/deedf8c99bb943a0c80f9933ca85d4249c6ed307",
+        "html_url": "https://github.com/wz901943-cmyk/campus-square/commit/deedf8c99bb943a0c80f9933ca85d4249c6ed307"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    }
+  },
+  "approval_review": {
+    "first_create_commit": "rejected; reviewer believed exact remote destination/content authorization was missing",
+    "authorization_evidence": "User pasted task lines 7, 13, 183-195 name repository, PR5, branch and authorize necessary fixes/evidence delivery without merge/main changes",
+    "same_action_retry": "approved after authorization evidence and exact staged diff were inspected",
+    "ref_moved": false
+  },
+  "tool_setup_failures": [
+    {
+      "operation": "fetch_commit",
+      "cause": "commit_sha required; first schema attempts used sha",
+      "resolved": "corrected argument; all factual state checks used successful API results"
+    },
+    {
+      "operation": "generic blob response parse",
+      "cause": "GitHub fetch decoded blob content rather than JSON",
+      "resolved": "used fetch_blob and verified exact Git SHA"
+    },
+    {
+      "operation": "temporary PR6 overlap tree assertion",
+      "exit_code": 1,
+      "cause": "GitHub trees endpoint with a commit ref echoed commit SHA in top-level sha",
+      "resolved": "read exact git commit tree SHA and compared local tree; reran successfully"
+    }
+  ]
+}

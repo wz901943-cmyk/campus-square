@@ -1,7 +1,7 @@
 # 校园信息广场 · ChatGPT × Codex 知识快照 V1.0
 
-- 生成时间（UTC）：2026-10-16T13:05:33+00:00
-- Git HEAD：deedf8c99bb943a0c80f9933ca85d4249c6ed307
+- 生成时间（UTC）：2026-10-16T13:12:27+00:00
+- Git HEAD：532067612c5c586c22baa0e22efafe7d367d74e2
 - 设计基线：D100，V1.0 冻结、受控变更，M0–M6 阶段交付
 - 注意：这是静态快照；不自动更新 ChatGPT 项目附件，不证明最新 GitHub 仓库状态或业务测试
 
@@ -9,8 +9,8 @@
 
 - PROJECT_CONTEXT.md SHA256 前16位: 7dbd2e7a13ded4d6
 - DECISION_LOG.md SHA256 前16位: 8fb94cd7a554e717
-- PROJECT_PROGRESS.md SHA256 前16位: c943ee9a24654283
-- HANDOFF.md SHA256 前16位: 74ef5e51c3a60741
+- PROJECT_PROGRESS.md SHA256 前16位: 12f28fc7c89fe5c4
+- HANDOFF.md SHA256 前16位: 81d9a764864f15d4
 - SYNC_POLICY.md SHA256 前16位: 164670eca141613e
 - AGENTS.md SHA256 前16位: e3f3da61a09bdcdd
 - docs/requirements/DECISION_MATRIX.md SHA256 前16位: 620d3abb153b826e
@@ -126,6 +126,18 @@ GitHub 仓库经审批合并后的代码、文档与实际测试为权威事实�
 ---
 
 ## 来源：PROJECT_PROGRESS.md
+
+# M0-02 合并前最终复验（2026-10-16）
+
+- 任务 `M0-02-PREMERGE-VERIFY`：最新远端起点 `deedf8c99bb943a0c80f9933ca85d4249c6ed307`，main `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`；仅复验、派生知识包必要修复及既有PR #5证据交付。
+- 本次重新运行已取得14/14组适用文档检查、22/22组隔离文档负例和18/18知识源正文/索引一致，另9组当前任务验收门禁负例通过；初测/换行修复中间失败与旧M0-01实际exit1单独保留。最终准备文件再次完整检查，见[本次复验报告](docs/reviews/M0-02/PREMERGE_VERIFY_20261016.md)，实际命令/退出码见其新证据。
+- 当前任务human_acceptance=accepted、六组产品scope=approved；原14候选11P1/3P2/0pending、35ID/来源及业务not_started/not_run不变。历史scope_approval_record中的not_reviewed按原事件保留；pr_merge_authorization与next_task_authorization仍null。
+- 现有Windows生成器恢复知识快照CRLF序列化，修复LF快照导致原有四行Markdown换行空格被当新增空白的问题；原18源正文、生成器、检查脚本、原件、旧证据均不改写。必要修复提交 `532067612c5c586c22baa0e22efafe7d367d74e2`；最终证据提交以PR实时HEAD为准。
+- PR #5继续Draft/未合并，结论ready_for_merge_review仅供用户决定是否合并。PR #6五份共享管理文件均有临时文本合并探针冲突，未改其分支；客户端方向及APP-DEC-02仍走独立受控处理。M0整体/业务/平台/上线未通过，本轮停止，不合并、不启动M0-03及后续。
+
+---
+
+以下为复验前各时点记录，旧未重跑/待验收状态不覆盖上方当前复验与已有用户验收。
 
 # 当前状态：M0-02 最终人工验收通过（2026-10-16）
 
@@ -282,6 +294,18 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：HANDOFF.md
+
+# M0-02 合并前最终复验（2026-10-16）
+
+- 任务 `M0-02-PREMERGE-VERIFY`：最新远端起点 `deedf8c99bb943a0c80f9933ca85d4249c6ed307`，main `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`；仅复验、派生知识包必要修复及既有PR #5证据交付。
+- 本次重新运行已取得14/14组适用文档检查、22/22组隔离文档负例和18/18知识源正文/索引一致，另9组当前任务验收门禁负例通过；初测/换行修复中间失败与旧M0-01实际exit1单独保留。最终准备文件再次完整检查，见[本次复验报告](docs/reviews/M0-02/PREMERGE_VERIFY_20261016.md)，实际命令/退出码见其新证据。
+- 当前任务human_acceptance=accepted、六组产品scope=approved；原14候选11P1/3P2/0pending、35ID/来源及业务not_started/not_run不变。历史scope_approval_record中的not_reviewed按原事件保留；pr_merge_authorization与next_task_authorization仍null。
+- 现有Windows生成器恢复知识快照CRLF序列化，修复LF快照导致原有四行Markdown换行空格被当新增空白的问题；原18源正文、生成器、检查脚本、原件、旧证据均不改写。必要修复提交 `532067612c5c586c22baa0e22efafe7d367d74e2`；最终证据提交以PR实时HEAD为准。
+- PR #5继续Draft/未合并，结论ready_for_merge_review仅供用户决定是否合并。PR #6五份共享管理文件均有临时文本合并探针冲突，未改其分支；客户端方向及APP-DEC-02仍走独立受控处理。M0整体/业务/平台/上线未通过，本轮停止，不合并、不启动M0-03及后续。
+
+---
+
+以下为复验前各时点记录，旧未重跑/待验收状态不覆盖上方当前复验与已有用户验收。
 
 # 最新交接：M0-02 已获用户最终人工验收（2026-10-16）
 
