@@ -1,7 +1,7 @@
 # 校园信息广场 · ChatGPT × Codex 知识快照 V1.0
 
-- 生成时间（UTC）：2026-10-16T10:53:21+00:00
-- Git HEAD：06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df
+- 生成时间（UTC）：2026-10-16T12:31:57+00:00
+- Git HEAD：d61589f6578938d820870113f298a201b607e3fb
 - 设计基线：D100，V1.0 冻结、受控变更，M0–M6 阶段交付
 - 注意：这是静态快照；不自动更新 ChatGPT 项目附件，不证明最新 GitHub 仓库状态或业务测试
 
@@ -9,8 +9,8 @@
 
 - PROJECT_CONTEXT.md SHA256 前16位: 7dbd2e7a13ded4d6
 - DECISION_LOG.md SHA256 前16位: 8fb94cd7a554e717
-- PROJECT_PROGRESS.md SHA256 前16位: 2dbf3c8535732f70
-- HANDOFF.md SHA256 前16位: 2d6f1578781552c7
+- PROJECT_PROGRESS.md SHA256 前16位: c943ee9a24654283
+- HANDOFF.md SHA256 前16位: 74ef5e51c3a60741
 - SYNC_POLICY.md SHA256 前16位: 164670eca141613e
 - AGENTS.md SHA256 前16位: e3f3da61a09bdcdd
 - docs/requirements/DECISION_MATRIX.md SHA256 前16位: 620d3abb153b826e
@@ -126,6 +126,16 @@ GitHub 仓库经审批合并后的代码、文档与实际测试为权威事实�
 ---
 
 ## 来源：PROJECT_PROGRESS.md
+
+# 当前状态：M0-02 最终人工验收通过（2026-10-16）
+
+- 用户已在当前ChatGPT对话明确确认M0-02最终人工验收通过：[人工验收登记](docs/reviews/M0-02/HUMAN_ACCEPTANCE_20261016.md)、[GitHub PR #5批准记录](https://github.com/wz901943-cmyk/campus-square/pull/5#issuecomment-6215375249)；任务当前`human_acceptance_status=accepted`。SC-01～06原产品范围批准及35条子REQ保持不变（原14候选11P1/3P2）。
+- [PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5) 仍为Draft/open/未合并；main在登记前核验为`9d58836f5fc08e9040b6cb9fa86cccec72de55bc`。合并授权仍为空，不启动M0-03及后续任务。独立Flutter迁移评估PR #6仍待单独审查和合并决定。
+- 原14/14适用文档检查和22/22负例为验收**之前**记录的真实结果；本次仅登记用户批准，未在Codex原Windows工作区重跑完整Python检查，未执行业务六层测试、构建、真机、数据库迁移或部署。历史报告的`not_reviewed`与失败记录按其时点保留；当前状态以上述批准证据为准。M0整体未验收。
+
+---
+
+以下为人工验收前的活动/历史状态快照，以上方新增记录为当前依据。
 
 # PROJECT_PROGRESS.md
 
@@ -272,6 +282,16 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：HANDOFF.md
+
+# 最新交接：M0-02 已获用户最终人工验收（2026-10-16）
+
+- 当前`human_acceptance_status=accepted`，是用户在当前ChatGPT会话明确确认的结果。[验收事件](docs/reviews/M0-02/HUMAN_ACCEPTANCE_20261016.md) · [结构化记录](docs/reviews/M0-02/evidence/human_acceptance_20261016.json) · [PR #5会话证据](https://github.com/wz901943-cmyk/campus-square/pull/5#issuecomment-6215375249)。此评论是ChatGPT依据用户原话登记，不冒充GitHub原生Review；用户原消息精确时刻/永久URL未知。
+- 35条子需求、SC-01～06、14项候选的11P1/3P2、原100项D及历史Word不变；原14/14文档检查、22/22负例仍是以前运行的记录，新批准状态不是新的业务或设备测试。
+- 仅在既有分支`docs/m0-02-v1-scope-closure`登记；[PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5)继续Draft未合并。**禁止未经用户另行授权合并PR #5、修改main、启动M0-03/后续任务或部署。** Flutter CR-APP-001 PR #6保持独立待审批；新的平台特定决定不可通过此次人验偷换。
+
+---
+
+以下为人工验收前的活动/历史状态快照，以上方新增记录为当前依据。
 
 # M0-02 当前交接：六组产品范围已批准，任务仍待人工验收
 
