@@ -1,0 +1,242 @@
+{
+  "schema": "m0-02-scope-approval-review-v1",
+  "review_kind": "Independent AI semantic findings followed by root repair recheck; no human acceptance",
+  "initial_independent_reviewer": "/root/semantic_review",
+  "initial_finding": {
+    "problem": "Current task_record reused older approval_recorded_at as though current event; stale candidate/date wording",
+    "reported_initial_probe_exit_code": 1,
+    "provenance": "Independent agent collaboration messages; original full command/precise execution time not independently captured in root log, not fabricated",
+    "repair": "Use actual new source recorded_at; original approval_date null; approved P2 wording; recording time explicitly distinguished from approval occurrence"
+  },
+  "root_recheck": {
+    "command": [
+      "D:\\python\\python.exe",
+      "-X",
+      "utf8",
+      "D:/suyin/m0-02-approval-tools/review_probe.py"
+    ],
+    "cwd": "D:\\suyin\\m0-02-scope-closure",
+    "started_at_utc": "2026-10-16T10:55:24.462557+00:00",
+    "finished_at_utc": "2026-10-16T10:55:30.490554+00:00",
+    "expected": "All current source/scope/history/acceptance checks pass after metadata repair",
+    "exit_code": 0,
+    "environment": {
+      "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+      "platform": "Windows-11-10.0.26200-SP0"
+    },
+    "checks": [
+      {
+        "check": "35 stable identities, parents and original P preserved",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "check": "14 formerly pending now approved; 11P1 and 3P2",
+        "passed": true,
+        "actual": [
+          "REQ-D014-02",
+          "REQ-D014-03",
+          "REQ-D014-04",
+          "REQ-D014-05",
+          "REQ-D014-07",
+          "REQ-D017-05",
+          "REQ-D024-01",
+          "REQ-D024-02",
+          "REQ-D024-03",
+          "REQ-D024-04",
+          "REQ-D024-06",
+          "REQ-D024-07",
+          "REQ-D035-01",
+          "REQ-D058-02"
+        ]
+      },
+      {
+        "check": "6 exact approved decision IDs",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "check": "scope source roles and unknown original times/URLs",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "check": "task current recording timestamp tied to actual new source",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "check": "task human acceptance and merge/downstream authorization remain absent",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "check": "SC06 exact score/positive/denominator/zero/valid-once/privacy",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "check": "SC01 eligibility does not rewrite ordinary completion",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "check": "SC02 eight capabilities and P2 retained",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "check": "SC03 all required file/reliability obligations",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "check": "SC04 actual approved sharing stages",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "check": "SC05 feedback stages and sensitive protections",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "check": "4 authorized document layers append without changing historical bytes",
+        "passed": true,
+        "actual": [
+          {
+            "path": "DECISION_LOG.md",
+            "old_sha256": "80a787b9e7bcf995e605af2472436aaae5af351adb81606a6365b00c21139aa7",
+            "prefix_preserved": true,
+            "appended_bytes": 2499
+          },
+          {
+            "path": "docs/PRD.md",
+            "old_sha256": "6072594bacb369b72117beb6f71d55649e90c5c17937fc62e5a722052df2ebef",
+            "prefix_preserved": true,
+            "appended_bytes": 3934
+          },
+          {
+            "path": "docs/requirements/PRIORITY_SCOPE.md",
+            "old_sha256": "bd6976d517fc816dea22bcf03290654c70bbd56221e3da1b79c0ed204c6c7b74",
+            "prefix_preserved": true,
+            "appended_bytes": 2237
+          },
+          {
+            "path": "docs/decisions/CHANGE_CONTROL.md",
+            "old_sha256": "991b05a45b23ee2b8d645610395c726f117257759098ac83c46f6d5a1ca797ed",
+            "prefix_preserved": true,
+            "appended_bytes": 899
+          }
+        ]
+      },
+      {
+        "check": "protected product/Word/history/evidence bytes preserved",
+        "passed": true,
+        "actual": {
+          "file_count": 55,
+          "paths": [
+            "docs/original_word/01_正式PRD_V1.0.docx",
+            "docs/original_word/02_技术架构_V1.0.docx",
+            "docs/original_word/03_数据库设计_V1.0.docx",
+            "docs/original_word/04_工程规范_V1.0.docx",
+            "docs/original_word/05_Codex分阶段开发方案_V1.0.docx",
+            "docs/original_word/README.md",
+            "docs/requirements/DECISION_MATRIX.md",
+            "docs/requirements/SOURCE_EVIDENCE.md",
+            "docs/reviews/M0-00/REVIEW_REPORT.md",
+            "docs/reviews/M0-00/RISK_REGISTER.md",
+            "docs/reviews/M0-00/TASK_EXECUTION_ORDER.md",
+            "docs/reviews/M0-00/evidence/input_CHANGELOG.md",
+            "docs/reviews/M0-00/evidence/input_PROJECT_PROGRESS.md",
+            "docs/reviews/M0-00/evidence/input_snapshot.json",
+            "docs/reviews/M0-00/evidence/output_manifest_sha256.txt",
+            "docs/reviews/M0-00/evidence/verification_results.json",
+            "docs/reviews/M0-01/BASELINE_SOURCE_REGISTER.md",
+            "docs/reviews/M0-01/CONFLICT_REGISTER.md",
+            "docs/reviews/M0-01/REQUIREMENT_TRACEABILITY.md",
+            "docs/reviews/M0-01/STATUS_RECORD_RULES.md",
+            "docs/reviews/M0-01/VALIDATION_REPORT.md",
+            "docs/reviews/M0-01/evidence/approval_record.json",
+            "docs/reviews/M0-01/evidence/baseline_context.json",
+            "docs/reviews/M0-01/evidence/baseline_sources.json",
+            "docs/reviews/M0-01/evidence/checkout_byte_fidelity.json",
+            "docs/reviews/M0-01/evidence/command_runs.json",
+            "docs/reviews/M0-01/evidence/conflicts.json",
+            "docs/reviews/M0-01/evidence/historical_integrity.json",
+            "docs/reviews/M0-01/evidence/independent_document_review.json",
+            "docs/reviews/M0-01/evidence/negative_probes.json",
+            "docs/reviews/M0-01/evidence/pr_handoff.json",
+            "docs/reviews/M0-01/evidence/preflight_checks.json",
+            "docs/reviews/M0-01/evidence/requirement_traceability.json",
+            "docs/reviews/M0-01/evidence/source_comparison.json",
+            "docs/reviews/M0-01/evidence/task_record.json",
+            "docs/reviews/M0-01/evidence/validation_attempt_01.json",
+            "docs/reviews/M0-01/evidence/validation_results.json",
+            "docs/reviews/M0-01/evidence/word_markdown_mapping.json",
+            "docs/reviews/M0-02/evidence/command_runs.json",
+            "docs/reviews/M0-02/evidence/command_runs_validation.json",
+            "docs/reviews/M0-02/evidence/final_diff_review.json",
+            "docs/reviews/M0-02/evidence/git_transport.json",
+            "docs/reviews/M0-02/evidence/independent_review.json",
+            "docs/reviews/M0-02/evidence/legacy_before_first_output_exists.json",
+            "docs/reviews/M0-02/evidence/legacy_command_run.json",
+            "docs/reviews/M0-02/evidence/legacy_validation.json",
+            "docs/reviews/M0-02/evidence/legacy_validation_final.json",
+            "docs/reviews/M0-02/evidence/negative_probes.json",
+            "docs/reviews/M0-02/evidence/negative_probes_initial.json",
+            "docs/reviews/M0-02/evidence/other_workspaces_after.json",
+            "docs/reviews/M0-02/evidence/other_workspaces_before.json",
+            "docs/reviews/M0-02/evidence/validation_after_probe_fix.json",
+            "docs/reviews/M0-02/evidence/validation_before_first_output_exists.json",
+            "docs/reviews/M0-02/evidence/validation_initial.json",
+            "docs/reviews/M0-02/evidence/validation_results.json"
+          ]
+        }
+      },
+      {
+        "check": "all business and task acceptance remain unperformed",
+        "passed": true,
+        "actual": null
+      }
+    ]
+  },
+  "status": "passed",
+  "human_acceptance_status": "not_reviewed",
+  "scope_approval_status": "approved",
+  "no_downstream_authorization": true,
+  "residual_scope": "D045/unread reminders/feedback screenshot originals preserved, no new deletion or classification",
+  "limitations": [
+    "No business rating, message or platform tests",
+    "Independent AI semantic review and root structural recheck are not user final acceptance",
+    "Future workflow, file lifecycle and platform evidence still required"
+  ],
+  "input_sha256": {
+    "docs/reviews/M0-02/evidence/scope_approval_record.json": "897d54d50baf197b57433776bf875d6a2b0f92f4eec27195c2facade01f583f4",
+    "docs/reviews/M0-02/evidence/scope_decisions.json": "b3ca531f72875a7059650e7ee14425fdcc610317292c4eaddb57435bfc7c19e7",
+    "docs/reviews/M0-02/evidence/subrequirements.json": "4d9086a962d9cc95bdf9af5fb35b7035e5427427e43bb89556e2aa3037fdfb30",
+    "docs/reviews/M0-02/evidence/task_record.json": "2729672a6a966f5435abc0f88c3ca31d8f65fd3b90926bb943a67a44999ced8f",
+    "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821"
+  },
+  "independent_completion_audit": {
+    "agent": "/root/approval_completion_audit",
+    "reported_result": "No new blocker, unauthorized scope expansion, or scope/human/business-status confusion; four read-only document checks passed",
+    "reported_checks": [
+      "check_scope",
+      "check_requirements",
+      "check_gates",
+      "check_approved_scope"
+    ],
+    "protected_old_evidence_count": 17,
+    "append_only_document_count": 4,
+    "scope_candidates": {
+      "approved": 14,
+      "P1": 11,
+      "P2": 3,
+      "pending": 0
+    },
+    "original_command_details": "Agent reported read-only python -B calls; full command text and exact execution time not independently captured here, not fabricated",
+    "recorded_at_utc": "2026-10-16T10:58:04.418472+00:00",
+    "limitation": "Actual final complete validation and publication still performed by root; this is not human acceptance"
+  }
+}

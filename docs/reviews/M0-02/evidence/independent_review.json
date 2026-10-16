@@ -1,0 +1,1865 @@
+{
+  "schema": "m0-02-independent-semantic-review-v1",
+  "reviewed_on": "2026-10-16",
+  "review_kind": "independent_ai_document_semantic_review",
+  "reviewer": {
+    "kind": "ai_subagent",
+    "agent_path": "/root/semantic_review",
+    "human": false
+  },
+  "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+  "initial_review_head": "a7c69f9cc56c6b6442c4fd31b584a5ed43a22c4d",
+  "branch": "docs/m0-02-v1-scope-closure",
+  "review_method": "独立逐条阅读源证据、原矩阵、M0-00任务与审查、M0-01冲突及M0-02全部交付物；先经GitHub连接读取，随后本地按序复核五根文档。仅自动解析和ID/计数辅助，结论不替代用户产品决定或人工验收。",
+  "reviewed_inputs": [
+    {
+      "path": "docs/requirements/SOURCE_EVIDENCE.md",
+      "initial_git_blob_sha": "481b190ff56694b3802d424c569f1a89c43ef4f2"
+    },
+    {
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "initial_git_blob_sha": "f1522956d1281733d96f37ce745e7112f7df9521"
+    },
+    {
+      "path": "docs/reviews/M0-00/REVIEW_REPORT.md",
+      "initial_git_blob_sha": "bd023fdd05812dfbe7a2fc2a98d92a9b66fdcbf0"
+    },
+    {
+      "path": "docs/reviews/M0-00/TASK_EXECUTION_ORDER.md",
+      "initial_git_blob_sha": "03ee9915d3b0290b1f82f525a1f8ab6e6b4487c8"
+    },
+    {
+      "path": "docs/reviews/M0-01/CONFLICT_REGISTER.md",
+      "initial_git_blob_sha": "93ed92e30c17442be939d7e4a5bb584474c1eac2"
+    },
+    {
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "initial_git_blob_sha": "e94e33115d734034dbf65035527a419444721221"
+    },
+    {
+      "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "initial_git_blob_sha": "4fec44a5574ddf3ec63d5c59e302215610a744c2"
+    }
+  ],
+  "environment": {
+    "os": "Windows",
+    "shell": "PowerShell",
+    "powershell_version": "7.6.5",
+    "git_version": "2.55.0.windows.5",
+    "workspace": "D:\\suyin\\m0-02-scope-closure"
+  },
+  "counts": {
+    "subrequirements": 35,
+    "unique_parent_d": 11,
+    "candidates_pending": 14,
+    "baseline_mappings": 21,
+    "comment_subrequirements": 8,
+    "sharing_subrequirements": 3
+  },
+  "candidate_ids": [
+    "REQ-D014-02",
+    "REQ-D014-03",
+    "REQ-D014-04",
+    "REQ-D014-05",
+    "REQ-D014-07",
+    "REQ-D017-05",
+    "REQ-D024-01",
+    "REQ-D024-02",
+    "REQ-D024-03",
+    "REQ-D024-04",
+    "REQ-D024-06",
+    "REQ-D024-07",
+    "REQ-D035-01",
+    "REQ-D058-02"
+  ],
+  "product_priority_changes_approved": false,
+  "human_acceptance_status": "not_reviewed",
+  "human_reviewer": null,
+  "human_accepted_at": null,
+  "human_acceptance_evidence": null,
+  "business_tests_run": false,
+  "findings": [
+    {
+      "id": "IR-01",
+      "severity": "high",
+      "requirements": [
+        "REQ-D014-01",
+        "REQ-D014-02"
+      ],
+      "problem": "参与事实和“不允许单方申请/接单”没有正面锁定双方确认同一完成事实；单一confirmed_at可能被误当评价资格。",
+      "source": [
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "lines": "554-572"
+        },
+        {
+          "path": "docs/reviews/M0-00/REVIEW_REPORT.md",
+          "lines": "97-105"
+        }
+      ],
+      "proposed_fix": "两处验收均明确双方对同一互助/交易记录分别确认完成；单方申请、接单、发布者确认响应、单一confirmed_at均不自动产生评价资格。",
+      "fix_status": "document_correction_verified",
+      "recheck_status": "independent_document_recheck_passed",
+      "risk_closed": false,
+      "product_decision_closed": false,
+      "recheck_evidence": [
+        {
+          "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+          "line": 17,
+          "requirement_id": "REQ-D014-01",
+          "observed_acceptance": "每个完成事实保留参与双方/对应响应/行为人/版本；用于产生评价资格的完成事实须由双方分别确认同一互助/交易记录已完成；普通帖子标记完成仍遵守D007/D013，不据此自动授予评价资格；单方confirmed_at、发布者确认申请或接单均不证明双方完成；未双方确认完成不形成评价资格",
+          "stage_approval_status": "planning_only_not_product_approval"
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+          "line": 118,
+          "requirement_id": "REQ-D014-02",
+          "observed_acceptance": "只有双方分别确认完成的互助/交易记录才允许参与双方互评；单方申请、接单或单一confirmed_at不得推断评价资格；重复及越权拒绝",
+          "stage_approval_status": "planning_only_not_product_approval"
+        }
+      ]
+    },
+    {
+      "id": "IR-02",
+      "severity": "high",
+      "requirements": [
+        "REQ-D014-07"
+      ],
+      "problem": "标题含“装饰/排名”，原D014未定义排名，M0-00明确禁止自造信用分、权重、排名；候选标签也不能补造来源。",
+      "source": [
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "lines": "554-556"
+        },
+        {
+          "path": "docs/reviews/M0-00/REVIEW_REPORT.md",
+          "lines": "109-110"
+        }
+      ],
+      "proposed_fix": "标题恢复增强信用档案展示的原有候选范围；任何未定义装饰、信用算法或排名另走受控批准，不自动归入现有P2承诺。",
+      "fix_status": "document_correction_verified",
+      "recheck_status": "independent_document_recheck_passed",
+      "risk_closed": false,
+      "product_decision_closed": false,
+      "recheck_evidence": [
+        {
+          "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+          "line": 621,
+          "requirement_id": "REQ-D014-07",
+          "observed_acceptance": "仅保留增强信用展示候选占位；具体项未定，不将装饰/排名视为原D014已选能力，不自造信用分、复杂权重或排行榜",
+          "stage_approval_status": "planning_only_not_product_approval"
+        }
+      ]
+    },
+    {
+      "id": "IR-03",
+      "severity": "high",
+      "requirements": [
+        "REQ-D017-06"
+      ],
+      "problem": "基线条目标题无条件包含图片，而REQ-D017-05图片范围仍pending，可能绕过候选门禁。",
+      "source": [
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "lines": "715-745"
+        },
+        {
+          "path": "docs/requirements/PRIORITY_SCOPE.md",
+          "lines": "9-11"
+        }
+      ],
+      "proposed_fix": "可靠性适用于已批准的消息类型；图片只有REQ-D017-05获得首版批准后纳入对应实现，基础文本可靠性和隐私不延期。",
+      "fix_status": "document_correction_verified",
+      "recheck_status": "independent_document_recheck_passed",
+      "risk_closed": false,
+      "product_decision_closed": false,
+      "recheck_evidence": [
+        {
+          "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+          "line": 1341,
+          "requirement_id": "REQ-D017-06",
+          "observed_acceptance": "文本必须可靠保存和补拉；ACK丢失/重复请求不形成重复消息，不得声称对方已读；图片只有REQ-D017-05获批后适用同等可靠性，本文不批准图片首版归属",
+          "stage_approval_status": "planning_only_not_product_approval"
+        }
+      ]
+    },
+    {
+      "id": "IR-04",
+      "severity": "medium",
+      "requirements": [
+        "REQ-D024-07"
+      ],
+      "problem": "标题允许授权管理员删除评论，验收“不能删他人内容”没有限定主体，与标题产生歧义。",
+      "source": [
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "lines": "1040-1042"
+        },
+        {
+          "path": "docs/reviews/M0-00/REVIEW_REPORT.md",
+          "lines": "123-124"
+        }
+      ],
+      "proposed_fix": "普通用户仅能删除本人评论；管理员仅按任务及对象授权处理，保留理由、行为人、时间等审计，子回复与留存规则仍待政策明确。",
+      "fix_status": "document_correction_verified",
+      "recheck_status": "independent_document_recheck_passed",
+      "risk_closed": false,
+      "product_decision_closed": false,
+      "recheck_evidence": [
+        {
+          "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+          "line": 2539,
+          "requirement_id": "REQ-D024-07",
+          "observed_acceptance": "普通用户仅能删除本人评论，不能删除他人内容；管理员仅按对象/任务授权删除并记录审计；有子回复处理及审核留存策略",
+          "stage_approval_status": "planning_only_not_product_approval"
+        }
+      ]
+    },
+    {
+      "id": "IR-05",
+      "severity": "high",
+      "requirements": [
+        "REQ-D058-01",
+        "REQ-D058-02"
+      ],
+      "problem": "反馈验收没有明确源文中安全漏洞等敏感反馈不公开的要求。",
+      "source": [
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "lines": "2643-2648"
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "lines": "3830-3874"
+        }
+      ],
+      "proposed_fix": "敏感反馈只限本人及按任务授权的处理者可见，不进入公开建议广场或公开日志；普通管理员无无限敏感读取权限。",
+      "fix_status": "document_correction_verified",
+      "recheck_status": "independent_document_recheck_passed",
+      "risk_closed": false,
+      "product_decision_closed": false,
+      "recheck_evidence": [
+        {
+          "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+          "line": 2887,
+          "requirement_id": "REQ-D058-01",
+          "observed_acceptance": "认证用户可提交，服务端校验，保存成功后可查询本人反馈状态；个人信息、安全漏洞等敏感反馈不公开，仅本人及按任务授权处理人员可见，不进入公开建议广场或公开日志",
+          "stage_approval_status": "pending"
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+          "line": 2988,
+          "requirement_id": "REQ-D058-02",
+          "observed_acceptance": "管理员仅按任务授权受理/分类/回复并审计；普通用户无后台越权；个人信息、安全漏洞等敏感反馈不公开，仅本人及按任务授权处理人员可见",
+          "stage_approval_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "IR-06",
+      "severity": "high",
+      "requirements": [
+        "REQ-D020-01",
+        "REQ-D020-02",
+        "REQ-D020-03",
+        "REQ-D058-01",
+        "REQ-D058-02",
+        "REQ-D058-03"
+      ],
+      "problem": "baseline标识能力/P原则有源，却可能把尚待SC-04/05确认的阶段与依赖写成已经批准；D020原矩阵M2/M6与既有任务M3的F07仍存在。",
+      "source": [
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "lines": "30-30"
+        },
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "lines": "68-68"
+        },
+        {
+          "path": "docs/reviews/M0-00/REVIEW_REPORT.md",
+          "lines": "141-143"
+        }
+      ],
+      "proposed_fix": "将阶段/依赖单列为规划而非产品批准；D020相关条目标SC-04 pending，D058相关条目标SC-05 pending，保留原阶段冲突与候选方案，未经用户决定不改正式承诺。",
+      "fix_status": "document_correction_verified",
+      "recheck_status": "independent_document_recheck_passed",
+      "risk_closed": false,
+      "product_decision_closed": false,
+      "recheck_evidence": [
+        {
+          "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+          "line": 1465,
+          "requirement_id": "REQ-D020-01",
+          "observed_acceptance": "分享卡片不输出匿名作者身份；审核/删除/过期内容不能绕开详情权限",
+          "stage_approval_status": "pending"
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+          "line": 1574,
+          "requirement_id": "REQ-D020-02",
+          "observed_acceptance": "小程序码映射公开可访问资源，不包含私密令牌；联调未完成不得标已测试",
+          "stage_approval_status": "pending"
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+          "line": 1684,
+          "requirement_id": "REQ-D020-03",
+          "observed_acceptance": "海报不泄漏匿名真实身份、敏感位置信息或认证材料；截图核验",
+          "stage_approval_status": "pending"
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+          "line": 2887,
+          "requirement_id": "REQ-D058-01",
+          "observed_acceptance": "认证用户可提交，服务端校验，保存成功后可查询本人反馈状态；个人信息、安全漏洞等敏感反馈不公开，仅本人及按任务授权处理人员可见，不进入公开建议广场或公开日志",
+          "stage_approval_status": "pending"
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+          "line": 2988,
+          "requirement_id": "REQ-D058-02",
+          "observed_acceptance": "管理员仅按任务授权受理/分类/回复并审计；普通用户无后台越权；个人信息、安全漏洞等敏感反馈不公开，仅本人及按任务授权处理人员可见",
+          "stage_approval_status": "pending"
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+          "line": 3089,
+          "requirement_id": "REQ-D058-03",
+          "observed_acceptance": "试运行时能记录处理结果；开发阶段按SC-05明确批准；M6运营过程不能替代基础反馈实际开发证据",
+          "stage_approval_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "IR-07",
+      "severity": "medium",
+      "requirements": [
+        "REQ-D014-06",
+        "REQ-D017-02",
+        "REQ-D017-05",
+        "REQ-D017-06",
+        "REQ-D024-02",
+        "REQ-D024-04",
+        "REQ-D045-01",
+        "REQ-D011-01",
+        "REQ-D100-01"
+      ],
+      "problem": "父D段落不足以独自证明ACK/补拉/幂等、EXIF/扫描、默认点赞隐私、管理员任务权限及阶段人工验收等跨功能工程细化。",
+      "source": [
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "lines": "1931-1981"
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "lines": "3692-3874"
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "lines": "4012-4057"
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "lines": "4565-4618"
+        },
+        {
+          "path": "docs/reviews/M0-00/TASK_EXECUTION_ORDER.md",
+          "lines": "72-79"
+        }
+      ],
+      "proposed_fix": "补充D043/D081/D082/D084/D088/D099及已验收任务拆分的交叉来源；明确这是已有工程安全与质量底线的适用细化，不新增产品功能或优先级。",
+      "fix_status": "document_correction_verified",
+      "recheck_status": "independent_document_recheck_passed",
+      "risk_closed": false,
+      "product_decision_closed": false,
+      "recheck_evidence": [
+        {
+          "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+          "line": 522,
+          "requirement_id": "REQ-D014-06",
+          "observed_acceptance": "作者真实关联、时间、标签、聚合变化及日志/导出均不能泄漏匿名身份",
+          "stage_approval_status": "planning_only_not_product_approval"
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+          "line": 845,
+          "requirement_id": "REQ-D017-02",
+          "observed_acceptance": "成功状态区分本地等待/服务端接收；断线后可补拉，重复消息幂等",
+          "stage_approval_status": "planning_only_not_product_approval"
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+          "line": 1217,
+          "requirement_id": "REQ-D017-05",
+          "observed_acceptance": "图片只向授权会话成员开放；扫描不通过不得送达；撤销与过期策略可测试",
+          "stage_approval_status": "planning_only_not_product_approval"
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+          "line": 1341,
+          "requirement_id": "REQ-D017-06",
+          "observed_acceptance": "文本必须可靠保存和补拉；ACK丢失/重复请求不形成重复消息，不得声称对方已读；图片只有REQ-D017-05获批后适用同等可靠性，本文不批准图片首版归属",
+          "stage_approval_status": "planning_only_not_product_approval"
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+          "line": 1918,
+          "requirement_id": "REQ-D024-02",
+          "observed_acceptance": "同用户-评论组合去重；计数可靠且不显示默认隐藏的点赞轨迹",
+          "stage_approval_status": "planning_only_not_product_approval"
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+          "line": 2167,
+          "requirement_id": "REQ-D024-04",
+          "observed_acceptance": "如果首版选择P1，必须增加权限/审核/删除/异常测试，否则保持候选P2",
+          "stage_approval_status": "planning_only_not_product_approval"
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+          "line": 3289,
+          "requirement_id": "REQ-D045-01",
+          "observed_acceptance": "持续保存、幂等、补拉和隐私保护为首版底线",
+          "stage_approval_status": "planning_only_not_product_approval"
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+          "line": 3481,
+          "requirement_id": "REQ-D011-01",
+          "observed_acceptance": "主页、关注、评论、评价、分享、通知、私信、日志均验证匿名隔离",
+          "stage_approval_status": "planning_only_not_product_approval"
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+          "line": 3700,
+          "requirement_id": "REQ-D100-01",
+          "observed_acceptance": "PR合并、结构验证与M0-02人工验收分别记录",
+          "stage_approval_status": "planning_only_not_product_approval"
+        }
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "id": "REQ-D014-01",
+      "parent_d": "D014",
+      "initial_title": "互助/交易完成事实可追踪",
+      "proposed_priority": "P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "candidate": false,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "541-599"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "24"
+      },
+      "semantic_assessment": "完成事实可追溯有D014及D013方向依据；已明确只有用于产生评价资格的记录须双方分别确认完成，普通帖子D007/D013完成标记规则保留，单一confirmed_at不授予评价资格。",
+      "finding_ids": [
+        "IR-01"
+      ],
+      "decision_ids": [
+        "SC-01"
+      ],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_after_document_correction",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "完成事实可追溯有D014及D013来源；资格生成须明确双方对同一完成事实的确认，不能仅凭参与记录或单一完成字段。",
+      "reviewed_title": "互助/交易完成事实可追踪",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D084"
+      ]
+    },
+    {
+      "id": "REQ-D014-02",
+      "parent_d": "D014",
+      "initial_title": "有效双向评价资格",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "candidate": true,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "541-599"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "24"
+      },
+      "semantic_assessment": "已明确双方分别确认同一完成记录是评价资格必要条件；单方申请、接单、发布者确认响应或单一confirmed_at不替代该条件，P1候选仍pending。",
+      "finding_ids": [
+        "IR-01"
+      ],
+      "decision_ids": [
+        "SC-01"
+      ],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_after_document_correction",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "评价资格方向有源；须把双方确认完成写为必要条件，单方申请/接单/发布者确认响应都不能替代。",
+      "reviewed_title": "有效双向评价资格",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D084"
+      ]
+    },
+    {
+      "id": "REQ-D014-03",
+      "parent_d": "D014",
+      "initial_title": "提交与查看最小评价",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "candidate": true,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "541-599"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "24"
+      },
+      "semantic_assessment": "提交与查看评价由D014支持；首版最小集、撤销规则和展示方式仍是待批候选。",
+      "finding_ids": [],
+      "decision_ids": [
+        "SC-01"
+      ],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_scope_approval_separate",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "提交与查看评价由D014支持；首版最小集、撤销规则和展示方式仍是待批候选。",
+      "reviewed_title": "提交与查看最小评价",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D084"
+      ]
+    },
+    {
+      "id": "REQ-D014-04",
+      "parent_d": "D014",
+      "initial_title": "已完成次数与基础评价记录",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "candidate": true,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "541-599"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "24"
+      },
+      "semantic_assessment": "真实完成次数和评价记录直接有源；统计有效性、匿名关联保护必要，首版纳入待批。",
+      "finding_ids": [],
+      "decision_ids": [
+        "SC-01"
+      ],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_scope_approval_separate",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "真实完成次数和评价记录直接有源；统计有效性、匿名关联保护必要，首版纳入待批。",
+      "reviewed_title": "已完成次数与基础评价记录",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D084"
+      ]
+    },
+    {
+      "id": "REQ-D014-05",
+      "parent_d": "D014",
+      "initial_title": "好评率定义及显示",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "candidate": true,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "541-599"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "24"
+      },
+      "semantic_assessment": "好评率有源但公式/尺度/分母未定义；不得生成数字或默认100%，待SC-06及首版范围确认。",
+      "finding_ids": [],
+      "decision_ids": [
+        "SC-01",
+        "SC-06"
+      ],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_scope_approval_separate",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "好评率有源但公式/尺度/分母未定义；不得生成数字或默认100%，待SC-06及首版范围确认。",
+      "reviewed_title": "好评率定义及显示",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D084"
+      ]
+    },
+    {
+      "id": "REQ-D014-06",
+      "parent_d": "D014",
+      "initial_title": "评价匿名隔离与聚合安全",
+      "proposed_priority": "P0",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "candidate": false,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "541-599"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "24"
+      },
+      "semantic_assessment": "匿名评价源文明确；已补D011/D043/D084交叉来源，主页、时间、聚合、日志和导出为既有保护适用面。",
+      "finding_ids": [
+        "IR-07"
+      ],
+      "decision_ids": [
+        "SC-01"
+      ],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_after_document_correction",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "源文明确匿名评价不暴露身份；主页、时间、聚合、日志与导出是该保护的工程适用面。",
+      "reviewed_title": "评价匿名隔离与聚合安全",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D084"
+      ]
+    },
+    {
+      "id": "REQ-D014-07",
+      "parent_d": "D014",
+      "initial_title": "增强信用档案装饰/排名",
+      "proposed_priority": "P2",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "candidate": true,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "541-599"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "24"
+      },
+      "semantic_assessment": "标题已恢复增强信用档案展示候选占位；装饰/排名不是原D014已选能力，不据候选补造算法或排行榜，P2候选仍pending。",
+      "finding_ids": [
+        "IR-02"
+      ],
+      "decision_ids": [
+        "SC-01"
+      ],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_after_document_correction",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "增强信用档案展示可作P2候选；装饰/排名没有原D014定义，需删去无源标题承诺并保留后续批准门禁。",
+      "reviewed_title": "增强信用档案展示（具体增强项待批准）",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D084"
+      ]
+    },
+    {
+      "id": "REQ-D017-01",
+      "parent_d": "D017",
+      "initial_title": "陌生人消息请求与接收设置",
+      "proposed_priority": "P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "candidate": false,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "702-745"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "27"
+      },
+      "semantic_assessment": "陌生人请求、接收设置、拉黑直接有源；具体请求前可发送内容和限额留给后续权限合同。",
+      "finding_ids": [],
+      "decision_ids": [
+        "SC-03"
+      ],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_scope_approval_separate",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "陌生人请求、接收设置、拉黑直接有源；具体请求前可发送内容和限额留给后续权限合同。",
+      "reviewed_title": "陌生人消息请求与接收设置",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D045",
+        "D081",
+        "D084",
+        "D088"
+      ]
+    },
+    {
+      "id": "REQ-D017-02",
+      "parent_d": "D017",
+      "initial_title": "基础文本私信和持久化",
+      "proposed_priority": "P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "candidate": false,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "702-745"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "27"
+      },
+      "semantic_assessment": "文本和持久化有源，已补D045/D088及既有权限安全来源支撑ACK/幂等/补拉细化，服务端接收不冒充对方已读。",
+      "finding_ids": [
+        "IR-07"
+      ],
+      "decision_ids": [
+        "SC-03"
+      ],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_after_document_correction",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "文本聊天与保存有D017/D045支持；ACK、幂等、补拉需共同引用可靠性工程依据。",
+      "reviewed_title": "基础文本私信和持久化",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D045",
+        "D081",
+        "D084",
+        "D088"
+      ]
+    },
+    {
+      "id": "REQ-D017-03",
+      "parent_d": "D017",
+      "initial_title": "匿名帖专属会话隔离",
+      "proposed_priority": "P0",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "candidate": false,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "702-745"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "27"
+      },
+      "semantic_assessment": "匿名帖专属会话和真实身份隔离在源文明确；不能因图片候选待批而延后保护。",
+      "finding_ids": [],
+      "decision_ids": [
+        "SC-03"
+      ],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_scope_approval_separate",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "匿名帖专属会话和真实身份隔离在源文明确；不能因图片候选待批而延后保护。",
+      "reviewed_title": "匿名帖专属会话隔离",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D045",
+        "D081",
+        "D084",
+        "D088"
+      ]
+    },
+    {
+      "id": "REQ-D017-04",
+      "parent_d": "D017",
+      "initial_title": "聊天拉黑举报与联系隐私",
+      "proposed_priority": "P0/P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "candidate": false,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "702-745"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "27"
+      },
+      "semantic_assessment": "拉黑、举报、接收隐私有源；拒绝非会话成员和必要处理审计属于既有权限底线。",
+      "finding_ids": [],
+      "decision_ids": [
+        "SC-03"
+      ],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_scope_approval_separate",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "拉黑、举报、接收隐私有源；拒绝非会话成员和必要处理审计属于既有权限底线。",
+      "reviewed_title": "聊天拉黑举报与联系隐私",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D045",
+        "D081",
+        "D084",
+        "D088"
+      ]
+    },
+    {
+      "id": "REQ-D017-05",
+      "parent_d": "D017",
+      "initial_title": "私信图片发送/接收",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "candidate": true,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "702-745"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "27"
+      },
+      "semantic_assessment": "图片直接存在于原选择，P1候选仍pending；已补D081等来源支撑文件分权、扫描与元数据清理。",
+      "finding_ids": [
+        "IR-07"
+      ],
+      "decision_ids": [
+        "SC-03"
+      ],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_after_document_correction",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "图片聊天直接存在于原选择；P1安排仍待批，文件分权/扫描/元数据处理须引用D081等底线。",
+      "reviewed_title": "私信图片发送/接收",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D045",
+        "D081",
+        "D084",
+        "D088"
+      ]
+    },
+    {
+      "id": "REQ-D017-06",
+      "parent_d": "D017",
+      "initial_title": "图片与文本离线可靠投递",
+      "proposed_priority": "P0/P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "candidate": false,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "702-745"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "27"
+      },
+      "semantic_assessment": "已改为已纳入范围消息的可靠投递；文本底线保留，图片只有REQ-D017-05获批后适用，不能绕过图片候选门禁。",
+      "finding_ids": [
+        "IR-03",
+        "IR-07"
+      ],
+      "decision_ids": [
+        "SC-03"
+      ],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_after_document_correction",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "可靠性是基础聊天底线；图片适用必须条件化为REQ-D017-05获批，不能通过baseline标签绕过图片范围批准。",
+      "reviewed_title": "已纳入范围消息的离线可靠投递",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D045",
+        "D081",
+        "D084",
+        "D088"
+      ]
+    },
+    {
+      "id": "REQ-D020-01",
+      "parent_d": "D020",
+      "initial_title": "帖子分享卡片",
+      "proposed_priority": "P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "candidate": false,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "842-886"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "30"
+      },
+      "semantic_assessment": "分享卡片原P1保留；阶段标pending并关联SC-04，M2/M6与原任务M3差异仍开放，匿名与资源可见性验收保留。",
+      "finding_ids": [
+        "IR-06"
+      ],
+      "decision_ids": [
+        "SC-04"
+      ],
+      "stage_review_status": "pending",
+      "review_result": "source_supported_after_document_correction",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "分享卡片是三产物之一，P1有矩阵依据；平台入口、内容可见性和匿名保护分别验收，阶段仍待SC-04。",
+      "reviewed_title": "帖子分享卡片",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D094",
+        "D095"
+      ]
+    },
+    {
+      "id": "REQ-D020-02",
+      "parent_d": "D020",
+      "initial_title": "小程序码生成与访问",
+      "proposed_priority": "P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "candidate": false,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "842-886"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "30"
+      },
+      "semantic_assessment": "小程序码原P1保留；平台真实资格未知，未报已测试；阶段标pending并关联SC-04，不因阻断删除原需求。",
+      "finding_ids": [
+        "IR-06"
+      ],
+      "decision_ids": [
+        "SC-04"
+      ],
+      "stage_review_status": "pending",
+      "review_result": "source_supported_after_document_correction",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "小程序码是三产物之一；真实接口资格待核验，平台未知不能报已测试或删需求，阶段仍待SC-04。",
+      "reviewed_title": "小程序码生成与访问",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D094",
+        "D095"
+      ]
+    },
+    {
+      "id": "REQ-D020-03",
+      "parent_d": "D020",
+      "initial_title": "分享海报及下载",
+      "proposed_priority": "P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "candidate": false,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "842-886"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "30"
+      },
+      "semantic_assessment": "分享海报/保存原P1保留；阶段标pending并关联SC-04，素材许可和匿名敏感信息检查保留。",
+      "finding_ids": [
+        "IR-06"
+      ],
+      "decision_ids": [
+        "SC-04"
+      ],
+      "stage_review_status": "pending",
+      "review_result": "source_supported_after_document_correction",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "分享海报和保存直接有源；素材许可、匿名和敏感信息检查必要，阶段仍待SC-04。",
+      "reviewed_title": "分享海报及下载",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D094",
+        "D095"
+      ]
+    },
+    {
+      "id": "REQ-D024-01",
+      "parent_d": "D024",
+      "initial_title": "楼中楼文本评论/回复",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "candidate": true,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "1027-1070"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "34"
+      },
+      "semantic_assessment": "楼中楼属于源文八项；P1具体层级、分页及权限待批/后续合同，不自动实现。",
+      "finding_ids": [],
+      "decision_ids": [
+        "SC-02"
+      ],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_scope_approval_separate",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "楼中楼属于源文八项；P1具体层级、分页及权限待批/后续合同，不自动实现。",
+      "reviewed_title": "楼中楼文本评论/回复",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D046",
+        "D081",
+        "D084",
+        "D088"
+      ]
+    },
+    {
+      "id": "REQ-D024-02",
+      "parent_d": "D024",
+      "initial_title": "评论点赞与取消",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "candidate": true,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "1027-1070"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "34"
+      },
+      "semantic_assessment": "点赞有源，取消/幂等为候选行为细化；已补D043默认隐私与D088可靠性依据，P1候选仍pending。",
+      "finding_ids": [
+        "IR-07"
+      ],
+      "decision_ids": [
+        "SC-02"
+      ],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_after_document_correction",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "评论点赞属于源文八项；取消和幂等属必要行为细化，默认私密点赞轨迹由D043保护。",
+      "reviewed_title": "评论点赞与取消",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D046",
+        "D081",
+        "D084",
+        "D088"
+      ]
+    },
+    {
+      "id": "REQ-D024-03",
+      "parent_d": "D024",
+      "initial_title": "@用户提及",
+      "proposed_priority": "P2",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "candidate": true,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "1027-1070"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "34"
+      },
+      "semantic_assessment": "@属于源文八项；候选P2只表示待批准分期，保留原能力并禁止通过提及定位匿名作者。",
+      "finding_ids": [],
+      "decision_ids": [
+        "SC-02"
+      ],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_scope_approval_separate",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "@属于源文八项；候选P2只表示待批准分期，保留原能力并禁止通过提及定位匿名作者。",
+      "reviewed_title": "@用户提及",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D046",
+        "D081",
+        "D084",
+        "D088"
+      ]
+    },
+    {
+      "id": "REQ-D024-04",
+      "parent_d": "D024",
+      "initial_title": "图片评论",
+      "proposed_priority": "P2",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "candidate": true,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "1027-1070"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "34"
+      },
+      "semantic_assessment": "图片评论及安全审核有源，已补D081等文件安全来源；P2候选仍pending，未正式降低原能力优先级。",
+      "finding_ids": [
+        "IR-07"
+      ],
+      "decision_ids": [
+        "SC-02"
+      ],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_after_document_correction",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "图片评论属于源文八项，源文同时要求审核；候选P2不得解释为删除，若纳P1则安全前置完整适用。",
+      "reviewed_title": "图片评论",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D046",
+        "D081",
+        "D084",
+        "D088"
+      ]
+    },
+    {
+      "id": "REQ-D024-05",
+      "parent_d": "D024",
+      "initial_title": "评论作者及匿名作者标识",
+      "proposed_priority": "P0/P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "candidate": false,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "1027-1070"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "34"
+      },
+      "semantic_assessment": "作者标识为源文八项之一，匿名作者标识在1070明确；既有安全底线不能待范围批准才生效。",
+      "finding_ids": [],
+      "decision_ids": [
+        "SC-02"
+      ],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_scope_approval_separate",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "作者标识为源文八项之一，匿名作者标识在1070明确；既有安全底线不能待范围批准才生效。",
+      "reviewed_title": "评论作者及匿名作者标识",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D046",
+        "D081",
+        "D084",
+        "D088"
+      ]
+    },
+    {
+      "id": "REQ-D024-06",
+      "parent_d": "D024",
+      "initial_title": "评论排序与稳定分页",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "candidate": true,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "1027-1070"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "34"
+      },
+      "semantic_assessment": "排序属于源文八项；单一稳定排序为候选最小方案，未定义热度/算法或多排序承诺。",
+      "finding_ids": [],
+      "decision_ids": [
+        "SC-02"
+      ],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_scope_approval_separate",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "排序属于源文八项；单一稳定排序为候选最小方案，未定义热度/算法或多排序承诺。",
+      "reviewed_title": "评论排序与稳定分页",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D046",
+        "D081",
+        "D084",
+        "D088"
+      ]
+    },
+    {
+      "id": "REQ-D024-07",
+      "parent_d": "D024",
+      "initial_title": "本人/授权管理员删除评论",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "candidate": true,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "1027-1070"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "34"
+      },
+      "semantic_assessment": "删除有源；已明确普通用户仅能删本人、管理员按对象/任务授权并审计，子回复和留存仍待政策，P1候选仍pending。",
+      "finding_ids": [
+        "IR-04"
+      ],
+      "decision_ids": [
+        "SC-02"
+      ],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_after_document_correction",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "删除属于源文八项；原验收“不能删他人”需限定普通用户，授权管理员依任务/对象权限且审计。",
+      "reviewed_title": "本人/授权管理员删除评论",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D046",
+        "D081",
+        "D084",
+        "D088"
+      ]
+    },
+    {
+      "id": "REQ-D024-08",
+      "parent_d": "D024",
+      "initial_title": "评论举报及必要内容审核",
+      "proposed_priority": "P0/P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "candidate": false,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "1027-1070"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "34"
+      },
+      "semantic_assessment": "举报属于源文八项，必要审核为P0；文字和获批图片均不得在未通过审核时公开。",
+      "finding_ids": [],
+      "decision_ids": [
+        "SC-02"
+      ],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_scope_approval_separate",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "举报属于源文八项，必要审核为P0；文字和获批图片均不得在未通过审核时公开。",
+      "reviewed_title": "评论举报及必要内容审核",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D046",
+        "D081",
+        "D084",
+        "D088"
+      ]
+    },
+    {
+      "id": "REQ-D035-01",
+      "parent_d": "D035",
+      "initial_title": "我的页面评价入口与真实功能一致",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "candidate": true,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "1560-1620"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "45"
+      },
+      "semantic_assessment": "我的页面评价入口直接有源；具体入口行为依赖D014获批范围，不能以假页面替代或自动删原决定。",
+      "finding_ids": [],
+      "decision_ids": [
+        "SC-01"
+      ],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_scope_approval_separate",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "我的页面评价入口直接有源；具体入口行为依赖D014获批范围，不能以假页面替代或自动删原决定。",
+      "reviewed_title": "我的页面评价入口与真实功能一致",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D014",
+        "D011",
+        "D043"
+      ]
+    },
+    {
+      "id": "REQ-D058-01",
+      "parent_d": "D058",
+      "initial_title": "基础意见反馈提交",
+      "proposed_priority": "P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "candidate": false,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "2615-2663"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "68"
+      },
+      "semantic_assessment": "已明确个人信息/安全漏洞等敏感反馈不公开，仅本人和任务授权者可见且不进公开广场/日志；阶段SC-05仍pending。",
+      "finding_ids": [
+        "IR-05",
+        "IR-06"
+      ],
+      "decision_ids": [
+        "SC-05"
+      ],
+      "stage_review_status": "pending",
+      "review_result": "source_supported_after_document_correction",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "基础反馈、建议、处理状态有源；M4/M6需标阶段候选，敏感漏洞反馈不公开须明确写入验收。",
+      "reviewed_title": "基础意见反馈提交",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D081",
+        "D082",
+        "D084"
+      ]
+    },
+    {
+      "id": "REQ-D058-02",
+      "parent_d": "D058",
+      "initial_title": "后台反馈受理及回复",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "candidate": true,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "2615-2663"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "68"
+      },
+      "semantic_assessment": "后台受理回复有源，已明确任务授权及敏感反馈限制；首版P1和阶段SC-05均仍pending。",
+      "finding_ids": [
+        "IR-05",
+        "IR-06"
+      ],
+      "decision_ids": [
+        "SC-05"
+      ],
+      "stage_review_status": "pending",
+      "review_result": "source_supported_after_document_correction",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "后台处理/回复有源；首版最小管理集待批，敏感反馈只限本人和任务授权处理者，阶段仍待SC-05。",
+      "reviewed_title": "后台反馈受理及回复",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D081",
+        "D082",
+        "D084"
+      ]
+    },
+    {
+      "id": "REQ-D058-03",
+      "parent_d": "D058",
+      "initial_title": "试运营反馈整理与跟进",
+      "proposed_priority": "P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "candidate": false,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "2615-2663"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "68"
+      },
+      "semantic_assessment": "试运营整理跟进有源；M4已改为SC-05待批建议，M6运营不能替代开发证据，不再把建议阶段写成已批准前置。",
+      "finding_ids": [
+        "IR-06"
+      ],
+      "decision_ids": [
+        "SC-05"
+      ],
+      "stage_review_status": "pending",
+      "review_result": "source_supported_after_document_correction",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "试运行整理跟进是基础反馈的运营环节；不能把M4建议依赖写为已批准承诺，也不能用运营替代开发证据。",
+      "reviewed_title": "试运营反馈整理与跟进",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D081",
+        "D082",
+        "D084"
+      ]
+    },
+    {
+      "id": "REQ-D058-04",
+      "parent_d": "D058",
+      "initial_title": "公开建议广场与投票",
+      "proposed_priority": "P2",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "candidate": false,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "2615-2663"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "68"
+      },
+      "semantic_assessment": "公开建议广场/投票直接有源，D059明确后续增强，P2有基线支持且不计首版。",
+      "finding_ids": [],
+      "decision_ids": [
+        "SC-05"
+      ],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_scope_approval_separate",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "公开建议广场/投票直接有源，D059明确后续增强，P2有基线支持且不计首版。",
+      "reviewed_title": "公开建议广场与投票",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D081",
+        "D082",
+        "D084"
+      ]
+    },
+    {
+      "id": "REQ-D045-01",
+      "parent_d": "D045",
+      "initial_title": "基本消息可靠保存",
+      "proposed_priority": "P0/P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "candidate": false,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "2031-2078"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "55"
+      },
+      "semantic_assessment": "基本保存和隐私有源，已补D017/D043/D088交叉来源支撑可靠性细化，不等于批准增强已读。",
+      "finding_ids": [
+        "IR-07"
+      ],
+      "decision_ids": [],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_after_document_correction",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "聊天记录保存和隐私有源；幂等/补拉/ACK由基础可靠性工程依据支撑，不等于增强已读功能。",
+      "reviewed_title": "基本消息可靠保存",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D017",
+        "D043",
+        "D088"
+      ]
+    },
+    {
+      "id": "REQ-D045-02",
+      "parent_d": "D045",
+      "initial_title": "已读/引用/置顶/免打扰/自动消失",
+      "proposed_priority": "P2",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "candidate": false,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "2031-2078"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "55"
+      },
+      "semantic_assessment": "已读、引用、置顶、免打扰、自动消失五项有源，增强聊天P2有D059支持；未列出的继承项不得视为取消。",
+      "finding_ids": [],
+      "decision_ids": [],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_scope_approval_separate",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "已读、引用、置顶、免打扰、自动消失五项有源，增强聊天P2有D059支持；未列出的继承项不得视为取消。",
+      "reviewed_title": "已读/引用/置顶/免打扰/自动消失",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D017",
+        "D043",
+        "D088"
+      ]
+    },
+    {
+      "id": "REQ-D011-01",
+      "parent_d": "D011",
+      "initial_title": "所有分类匿名发布的跨功能隐私",
+      "proposed_priority": "P0",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "candidate": false,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "389-431"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "21"
+      },
+      "semantic_assessment": "全分类匿名和匿名私信有源，已补D017/D043/D084交叉保护来源；跨功能适用面不新增匿名产品功能。",
+      "finding_ids": [
+        "IR-07"
+      ],
+      "decision_ids": [],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_after_document_correction",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "全分类匿名及匿名私信有源；跨主页、评论、分享、评价等适用面须共同引用权限/数据底线。",
+      "reviewed_title": "所有分类匿名发布的跨功能隐私",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D100",
+        "D017",
+        "D043",
+        "D084"
+      ]
+    },
+    {
+      "id": "REQ-D059-01",
+      "parent_d": "D059",
+      "initial_title": "完整核心版分期界限",
+      "proposed_priority": "P0/P1/P2",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "candidate": false,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "2667-2710"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "69"
+      },
+      "semantic_assessment": "完整核心版与后续增强有源；35条为本轮范围拆解而非全项目功能分母，候选不能算获批。",
+      "finding_ids": [],
+      "decision_ids": [],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_scope_approval_separate",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "完整核心版与后续增强有源；35条为本轮范围拆解而非全项目功能分母，候选不能算获批。",
+      "reviewed_title": "完整核心版分期界限",
+      "supporting_decision_ids": [
+        "D098",
+        "D100"
+      ]
+    },
+    {
+      "id": "REQ-D098-01",
+      "parent_d": "D098",
+      "initial_title": "P0/P1/P2冻结与变更门禁",
+      "proposed_priority": "P0",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "candidate": false,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "4506-4561"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "108"
+      },
+      "semantic_assessment": "P0/P1/P2与核心变更门禁有源；不将P0保护、候选P1/2或报告验收相互替代。",
+      "finding_ids": [],
+      "decision_ids": [],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_scope_approval_separate",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "P0/P1/P2与核心变更门禁有源；不将P0保护、候选P1/2或报告验收相互替代。",
+      "reviewed_title": "P0/P1/P2冻结与变更门禁",
+      "supporting_decision_ids": [
+        "D059",
+        "D100"
+      ]
+    },
+    {
+      "id": "REQ-D100-01",
+      "parent_d": "D100",
+      "initial_title": "人工审批及阶段退出条件",
+      "proposed_priority": "P0",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "candidate": false,
+      "source_parent_match": true,
+      "source": {
+        "path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "lines": "4619-4639"
+      },
+      "matrix_source": {
+        "path": "docs/requirements/DECISION_MATRIX.md",
+        "lines": "110"
+      },
+      "semantic_assessment": "受控变更有源，已补D099及审批相关来源支撑阶段人工验收，AI文档复核不代替用户验收。",
+      "finding_ids": [
+        "IR-07"
+      ],
+      "decision_ids": [],
+      "stage_review_status": "planning_only_not_product_approval",
+      "review_result": "source_supported_after_document_correction",
+      "recheck_status": "independent_document_recheck_passed",
+      "initial_semantic_assessment": "受控变更与分阶段交付有源；阶段人工验收另受D099支撑，PR合并/AI复核均不能代替用户验收。",
+      "reviewed_title": "人工审批及阶段退出条件",
+      "supporting_decision_ids": [
+        "D059",
+        "D098",
+        "D069",
+        "D072",
+        "D092",
+        "D093",
+        "D099"
+      ]
+    }
+  ],
+  "residual_source_items": [
+    {
+      "id": "RV-01",
+      "parent_d": "D017",
+      "source_lines": "730-735",
+      "item": "未读消息提醒",
+      "disposition": "源文保留，可交叉追踪D009/D034；未读游标不等于对方已读。未在35条单列不表示取消或新增批准。"
+    },
+    {
+      "id": "RV-02",
+      "parent_d": "D045",
+      "source_lines": "2059-2068",
+      "item": "消息撤回/删除、聊天记录搜索、聊天图片预览",
+      "disposition": "原D及静态来源保留；当前35条未完整拆解这些继承子项，不据缺项推断首版或P2已批准，受影响实现须先确认范围；图片预览与待批图片能力联动。"
+    },
+    {
+      "id": "RV-03",
+      "parent_d": "D058",
+      "source_lines": "2643-2648",
+      "item": "Bug反馈可附截图、功能建议、处理状态与管理员回复、敏感反馈不公开",
+      "disposition": "基础反馈类别与原文保留；截图附件边界及开发阶段待确认，不自行增加首版文件承诺；敏感不公开是既有保护底线。"
+    }
+  ],
+  "overall_result": "semantic_review_completed_document_corrections_verified_product_scope_pending",
+  "fix_recheck_status": "independent_document_recheck_passed",
+  "limitations": [
+    "这是文档来源语义复核，不是业务六层测试、功能测试、微信平台联调或人工产品验收。",
+    "35条为本轮焦点范围，不是D001-D100所有子功能或完整首版分母。",
+    "14条仍须逐项批准，D020/D058阶段确认单独记录；没有批准不宣布首版范围闭合。",
+    "历史原件/基线哈希、链接、知识包18索引、敏感信息和隔离负例由主执行流程独立记录，本文件不冒称已执行这些检查。"
+  ],
+  "recheck": {
+    "checked_at_utc": "2026-10-16 03:06:47 UTC",
+    "reviewed_working_tree_based_on_head": "a7c69f9cc56c6b6442c4fd31b584a5ed43a22c4d",
+    "content_addressed_files": [
+      {
+        "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+        "sha256": "866c33708b638b918e4e8d4e79faa0a7b6360c4a367f904430ed1ec4f4b1ee4a"
+      },
+      {
+        "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+        "sha256": "210107f2c620cbef4c4a88cf0dcc6ecad94829297e8bcb979019c1fde07d4c64"
+      },
+      {
+        "path": "docs/reviews/M0-02/SCOPE_DECISION_REGISTER.md",
+        "sha256": "c022de93ed858079d49452589abe97515bdc41a16be98fb6d107236743e06fcd"
+      },
+      {
+        "path": "docs/reviews/M0-02/IMPACT_ANALYSIS.md",
+        "sha256": "203f35e4f6aeaf4e7e9e991b1a87dd1481b69a66cc0d807c80214b8522cbd6ad"
+      }
+    ],
+    "commands": [
+      {
+        "command": "python -X utf8 -c \"import json,pathlib; p=pathlib.Path('docs/reviews/M0-02/evidence/subrequirements.json'); d=json.loads(p.read_text(encoding='utf-8')); ls=p.read_text(encoding='utf-8').splitlines(); print(json.dumps([{'id':r['id'],'title':r['title'],'acceptance_criteria':r['acceptance_criteria'],'stage_approval_status':r['stage_approval_status'],'scope_decision_ids':r['scope_decision_ids'],'supporting_decision_ids':[s['decision_id'] for s in r['supporting_sources']],'id_line':next(i+1 for i,l in enumerate(ls) if '\\\"id\\\": \\\"'+r['id']+'\\\"' in l)} for r in d['requirements']],ensure_ascii=False))\"",
+        "expected": "JSON snapshot of 35 corrected rows and source line positions",
+        "actual": "Python SyntaxError: unterminated string literal (detected at line 1); PowerShell/native argument quoting broke the -c source string",
+        "exit_code": 1,
+        "fix": "Use a PowerShell literal here-string piped to Python stdin, then rerun."
+      },
+      {
+        "command": "@'\nimport json,pathlib\np=pathlib.Path('docs/reviews/M0-02/evidence/subrequirements.json')\nd=json.loads(p.read_text(encoding='utf-8'))\nls=p.read_text(encoding='utf-8').splitlines()\nrows=[]\nfor r in d['requirements']:\n    x={k:r[k] for k in ['id','title','acceptance_criteria','stage_approval_status','scope_decision_ids']}\n    x['supporting_decision_ids']=[s['decision_id'] for s in r['supporting_sources']]\n    x['id_line']=next(i+1 for i,l in enumerate(ls) if '\"id\": \"'+r['id']+'\"' in l)\n    rows.append(x)\nprint(json.dumps(rows,ensure_ascii=False))\n\n'@ | python -X utf8 -",
+        "expected": "JSON snapshot of 35 corrected rows and source line positions",
+        "actual": "JSON parsed; 35 corrected rows read",
+        "exit_code": 0
+      },
+      {
+        "command": "@'\nimport json, pathlib, re, hashlib\nroot = pathlib.Path('.')\ndata = json.loads((root/'docs/reviews/M0-02/evidence/subrequirements.json').read_text(encoding='utf-8'))\nsource = (root/'docs/requirements/SOURCE_EVIDENCE.md').read_text(encoding='utf-8').splitlines()\nmatrix = (root/'docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md').read_text(encoding='utf-8')\nrows = data['requirements']\nexpected_pending = [\"REQ-D014-02\",\"REQ-D014-03\",\"REQ-D014-04\",\"REQ-D014-05\",\"REQ-D014-07\",\"REQ-D017-05\",\"REQ-D024-01\",\"REQ-D024-02\",\"REQ-D024-03\",\"REQ-D024-04\",\"REQ-D024-06\",\"REQ-D024-07\",\"REQ-D035-01\",\"REQ-D058-02\"]\nexpected_priorities = {\"REQ-D014-01\":\"P1\",\"REQ-D014-02\":\"P1\",\"REQ-D014-03\":\"P1\",\"REQ-D014-04\":\"P1\",\"REQ-D014-05\":\"P1\",\"REQ-D014-06\":\"P0\",\"REQ-D014-07\":\"P2\",\"REQ-D017-01\":\"P1\",\"REQ-D017-02\":\"P1\",\"REQ-D017-03\":\"P0\",\"REQ-D017-04\":\"P0/P1\",\"REQ-D017-05\":\"P1\",\"REQ-D017-06\":\"P0/P1\",\"REQ-D020-01\":\"P1\",\"REQ-D020-02\":\"P1\",\"REQ-D020-03\":\"P1\",\"REQ-D024-01\":\"P1\",\"REQ-D024-02\":\"P1\",\"REQ-D024-03\":\"P2\",\"REQ-D024-04\":\"P2\",\"REQ-D024-05\":\"P0/P1\",\"REQ-D024-06\":\"P1\",\"REQ-D024-07\":\"P1\",\"REQ-D024-08\":\"P0/P1\",\"REQ-D035-01\":\"P1\",\"REQ-D058-01\":\"P1\",\"REQ-D058-02\":\"P1\",\"REQ-D058-03\":\"P1\",\"REQ-D058-04\":\"P2\",\"REQ-D045-01\":\"P0/P1\",\"REQ-D045-02\":\"P2\",\"REQ-D011-01\":\"P0\",\"REQ-D059-01\":\"P0/P1/P2\",\"REQ-D098-01\":\"P0\",\"REQ-D100-01\":\"P0\"}\nassert len(rows) == 35 and len({r['id'] for r in rows}) == 35\nassert sorted(r['id'] for r in rows if r['priority_approval_status']=='pending') == sorted(expected_pending)\nassert {r['id']:r['proposed_priority'] for r in rows} == expected_priorities\nassert data['product_priority_changes_approved'] is False\nfor r in rows:\n    a,b = map(int,r['source']['evidence_line_range'].split('-'))\n    assert source[a-1].startswith('## '+r['parent_d']+' ')\n    block = '\\n'.join(source[a-1:b])\n    assert all(x in block for x in r['source']['message_ids'].values())\n    assert '| '+r['id']+' |' in matrix\n    assert r['scope_approver'] is None and r['scope_approved_at'] is None and r['scope_approval_evidence'] is None\n    assert r['implementation_status']=='not_started' and r['business_validation_status']=='not_run' and r['human_acceptance_status']=='not_reviewed'\n    for s in r['supporting_sources']:\n        assert source[s['start_line']-1].startswith('## '+s['decision_id']+' ')\nbyid={r['id']:r for r in rows}\nassert '用于产生评价资格' in byid['REQ-D014-01']['acceptance_criteria']\nassert '双方分别确认' in byid['REQ-D014-02']['acceptance_criteria']\nassert '排名' not in byid['REQ-D014-07']['title']\nassert 'REQ-D017-05获批后' in byid['REQ-D017-06']['acceptance_criteria']\nassert '普通用户仅能删除本人' in byid['REQ-D024-07']['acceptance_criteria']\nassert all('敏感反馈不公开' in byid[i]['acceptance_criteria'] for i in ['REQ-D058-01','REQ-D058-02'])\nassert all(byid[i]['stage_approval_status']=='pending' for i in ['REQ-D020-01','REQ-D020-02','REQ-D020-03','REQ-D058-01','REQ-D058-02','REQ-D058-03'])\nprint(json.dumps({'result':'passed_document_assertions_only','rows':len(rows),'pending':len(expected_pending),'unmodified_priority_assignments':len(expected_priorities),'source_message_and_supporting_header_checks':'passed','fix_assertions':'IR-01_to_IR-07_supported_by_manual_recheck','files':[{'path':p,'sha256':hashlib.sha256((root/p).read_bytes()).hexdigest()} for p in ['docs/reviews/M0-02/evidence/subrequirements.json','docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md']]},ensure_ascii=False))\n\n'@ | python -X utf8 -",
+        "expected": "All 35 parent/source/message mappings, unchanged priorities, 14 candidate set, empty approvals and selected correction assertions pass",
+        "actual": {
+          "result": "passed_document_assertions_only",
+          "rows": 35,
+          "pending": 14,
+          "unmodified_priority_assignments": 35,
+          "source_message_and_supporting_header_checks": "passed",
+          "fix_assertions": "IR-01_to_IR-07_supported_by_manual_recheck",
+          "files": [
+            {
+              "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+              "sha256": "866c33708b638b918e4e8d4e79faa0a7b6360c4a367f904430ed1ec4f4b1ee4a"
+            },
+            {
+              "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+              "sha256": "210107f2c620cbef4c4a88cf0dcc6ecad94829297e8bcb979019c1fde07d4c64"
+            }
+          ]
+        },
+        "exit_code": 0
+      }
+    ],
+    "conclusion": "IR-01至IR-07的文档缺口已修复并独立回读；相关产品范围/阶段/安全设计/外部验证风险不由此关闭。"
+  }
+}

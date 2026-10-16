@@ -1,0 +1,387 @@
+{
+  "recorded_at_utc": "2026-10-16T03:06:45.609Z",
+  "api_operations": [
+    {
+      "tool": "github_get_pr_info",
+      "repository_full_name": "wz901943-cmyk/campus-square",
+      "pr_number": 5,
+      "result": {
+        "url": "https://github.com/wz901943-cmyk/campus-square/pull/5",
+        "number": 5,
+        "state": "open",
+        "merged": false,
+        "mergeable": true,
+        "draft": true,
+        "body": "## M0-02 首版子范围闭合——候选登记（尚未闭合）\n基线 main `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`；分支实际HEAD `07a2c21e02dab765a5ec32b7373876cdaabb26c8`。\n本轮用户在 2026-10-16 当前聊天明确授权 **启动M0-02**，不等于批准产品P1/P2取舍、PR合并或M0-03。\n\n### 交付\n- 新增35条具有父D与来源的子REQ，其中14条候选需要人工决定\n- 覆盖D014评价、D017私信、D020三种分享物料、D024评论八项、D035评价入口、D058反馈及D045可靠性关联\n- 范围候选决策SC-01～SC-06、影响分析、验收条件、远端预检/限制和 Codex 续验交接\n- 活动进度/交接/变更日志增加**后续状态补记**，不重写M0-00/M0-01历史证据\n\n### 真实检查\n- GitHub main/PR #4真实回读并确认已合并\n- 本分支来源及9份文件远端回读、35条JSON唯一性/矩阵映射、D024八项、D020三项、未批准状态等断言通过\n- 更正D045在SOURCE_EVIDENCE中的来源行范围并复核\n- 具体报告：`docs/reviews/M0-02/VALIDATION_REPORT.md`\n\n### 尚未运行的必须检查/当前阻断\n- **没有在本轮运行 Codex本地Python/Git、知识包生成及18项源索引校验、完整链接/哈希/秘密扫描**；完整文档验证未通过验收门禁\n- 产品候选P取舍须用户逐项决定，尤其SC-01～SC-06；不修改已冻结DECISION_MATRIX/PRD/DECISION_LOG\n- M0-02人工验收：not_reviewed；业务实现/测试：not_started/not_run；部署：not_run\n\n**Draft PR；请勿合并。** 后续在同一M0-02分支由Codex执行`docs/reviews/M0-02/CODEX_HANDOFF.md`的真实本地验证并保留证据，人工范围批准另行登记。",
+        "title": "docs(M0-02): 首版子范围候选矩阵与人工决策门禁",
+        "base": "main",
+        "base_sha": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "head": "docs/m0-02-v1-scope-closure",
+        "head_sha": "a7c69f9cc56c6b6442c4fd31b584a5ed43a22c4d",
+        "head_repo_id": 1420051703,
+        "head_repo_full_name": "wz901943-cmyk/campus-square",
+        "merge_commit_sha": "6da7789902e454c4cbdd2a699b72410085bc95f3",
+        "user": {
+          "login": "wz901943-cmyk",
+          "name": "wz901943-cmyk",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/336780111?v=4",
+          "id": 336780111
+        },
+        "requested_reviewers": null,
+        "requested_team_reviewers": null,
+        "diff": null,
+        "comments": null,
+        "created_at": "2026-10-16T02:39:41Z",
+        "updated_at": "2026-10-16T02:40:30Z",
+        "closed_at": null,
+        "merged_at": null,
+        "commits": 5,
+        "changed_files": 10,
+        "additions": 1297,
+        "deletions": 1,
+        "display_url": "https://github.com/wz901943-cmyk/campus-square/pull/5",
+        "display_title": "docs(M0-02): 首版子范围候选矩阵与人工决策门禁"
+      }
+    },
+    {
+      "tool": "github_fetch",
+      "url": "https://api.github.com/repos/wz901943-cmyk/campus-square/git/refs/heads/main",
+      "result": {
+        "ref": "refs/heads/main",
+        "node_id": "REF_kwDOVKRE969yZWZzL2hlYWRzL21haW4",
+        "url": "https://api.github.com/repos/wz901943-cmyk/campus-square/git/refs/heads/main",
+        "object": {
+          "sha": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+          "type": "commit",
+          "url": "https://api.github.com/repos/wz901943-cmyk/campus-square/git/commits/9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+        }
+      }
+    }
+  ],
+  "transport": "Git ls-remote failed (recorded separately, exit 128); existing local clone read-only cloned with --no-hardlinks --no-checkout; missing objects fetched through connected GitHub tools. Exact raw blob/tree/commit IDs checked locally before checkout; no synthetic baseline commit.",
+  "imported_blobs": [
+    {
+      "path": "CHANGELOG.md",
+      "sha": "4383a8dd4634babeb926bbfea921cbfb92c874a0"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha": "cec0407fad6d3e455af8fd69d38b708a3cd812fb"
+    },
+    {
+      "path": "PROJECT_PROGRESS.md",
+      "sha": "cb698135466c5e18c50abc4751459b91c90c260f"
+    },
+    {
+      "path": "docs/reviews/M0-02/ACCEPTANCE_MATRIX.md",
+      "sha": "6ab48c5065ba807ca908db772f065c78efb6b5e8"
+    },
+    {
+      "path": "docs/reviews/M0-02/CODEX_HANDOFF.md",
+      "sha": "7781132c06ff71dd9a57470caccfc25858c6aba0"
+    },
+    {
+      "path": "docs/reviews/M0-02/IMPACT_ANALYSIS.md",
+      "sha": "e28a885fceb8c78ec61538ff90466dd09e9846dc"
+    },
+    {
+      "path": "docs/reviews/M0-02/SCOPE_DECISION_REGISTER.md",
+      "sha": "c018e03251cf435733dd19c6c973dea20159d534"
+    },
+    {
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "sha": "e94e33115d734034dbf65035527a419444721221"
+    },
+    {
+      "path": "docs/reviews/M0-02/VALIDATION_REPORT.md",
+      "sha": "f1076b039e525d100bd132d0eec65520188432ca"
+    },
+    {
+      "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "sha": "4fec44a5574ddf3ec63d5c59e302215610a744c2"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha": "6692040d423acd9c9b3e130bde674b07b9db1c9a"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha": "e3f5817ddc91c30df26044748ae17b7b04850f4d"
+    },
+    {
+      "path": "PROJECT_PROGRESS.md",
+      "sha": "f3af2876cee69535dfe29c4301a38d9f7a26ef18"
+    },
+    {
+      "path": "docs/reviews/M0-02/VALIDATION_REPORT.md",
+      "sha": "47ff99cd605c70b3aa8763b59026693d384841e7"
+    },
+    {
+      "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "sha": "c76a8313a40f1adfdd7da9003a4a76daa0ffa71e"
+    }
+  ],
+  "imported_commits": [
+    {
+      "sha": "a7c69f9cc56c6b6442c4fd31b584a5ed43a22c4d",
+      "tree_sha": "9929472b2a117cfdbefbe0ca98c3dd71cec8b4f0",
+      "parent_shas": [
+        "07a2c21e02dab765a5ec32b7373876cdaabb26c8"
+      ],
+      "url": "https://api.github.com/repos/wz901943-cmyk/campus-square/git/commits/a7c69f9cc56c6b6442c4fd31b584a5ed43a22c4d"
+    },
+    {
+      "sha": "07a2c21e02dab765a5ec32b7373876cdaabb26c8",
+      "tree_sha": "203c7d137de764ae36a17735a1d62f749a6c0cc1",
+      "parent_shas": [
+        "8dafcfec5f8d57e7b4e3aec36aac00d797f82d8d"
+      ],
+      "url": "https://api.github.com/repos/wz901943-cmyk/campus-square/git/commits/07a2c21e02dab765a5ec32b7373876cdaabb26c8"
+    },
+    {
+      "sha": "8dafcfec5f8d57e7b4e3aec36aac00d797f82d8d",
+      "tree_sha": "549db18b29b59ce31d136c9ffd22b08ea890a0b0",
+      "parent_shas": [
+        "4a42880d65b75079050989fec2dd8baa52275fe2"
+      ],
+      "url": "https://api.github.com/repos/wz901943-cmyk/campus-square/git/commits/8dafcfec5f8d57e7b4e3aec36aac00d797f82d8d"
+    },
+    {
+      "sha": "4a42880d65b75079050989fec2dd8baa52275fe2",
+      "tree_sha": "99df9157cae36e9c2432a3de9295a441deec4cbf",
+      "parent_shas": [
+        "ea33a1c0bac692e8e211539b30b23ae98cb62abf"
+      ],
+      "url": "https://api.github.com/repos/wz901943-cmyk/campus-square/git/commits/4a42880d65b75079050989fec2dd8baa52275fe2"
+    },
+    {
+      "sha": "ea33a1c0bac692e8e211539b30b23ae98cb62abf",
+      "tree_sha": "70d6edb8bc8abf9e1b6b1b2c86b275ab19c6984c",
+      "parent_shas": [
+        "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      ],
+      "url": "https://api.github.com/repos/wz901943-cmyk/campus-square/git/commits/ea33a1c0bac692e8e211539b30b23ae98cb62abf"
+    },
+    {
+      "sha": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "tree_sha": "26eea617bdb3443e13574cc7341861c636dd1af3",
+      "parent_shas": [
+        "ddd80c01f4442d820593e961e6999f77894e0aad",
+        "c62def1bfa3317fc3b7e14251e7d9647956d0661"
+      ],
+      "url": "https://api.github.com/repos/wz901943-cmyk/campus-square/git/commits/9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+    }
+  ],
+  "initial_checkout": {
+    "head": "a7c69f9cc56c6b6442c4fd31b584a5ed43a22c4d",
+    "branch": "docs/m0-02-v1-scope-closure",
+    "status": "clean",
+    "observation": "Actual git checkout/status output before authorized document repair; command tool chunk 911749"
+  },
+  "limitations": [
+    "No direct Git fetch/push authentication; remote reads/writes use connected GitHub API.",
+    "Static snapshot generation HEAD is checkout baseline, not final delivered commit.",
+    "API operations have no OS exit code; isError=false was read; local Git/Python command exit codes logged separately."
+  ],
+  "local_object_recheck": {
+    "checked_at_utc": "2026-10-16T03:09:11.951109+00:00",
+    "command_template": [
+      "git",
+      "cat-file",
+      "<type>",
+      "<sha>"
+    ],
+    "method": "SHA1(type + space + byte_length + NUL + raw_object_bytes)",
+    "checks": [
+      {
+        "type": "blob",
+        "expected_sha": "4383a8dd4634babeb926bbfea921cbfb92c874a0",
+        "actual_sha": "4383a8dd4634babeb926bbfea921cbfb92c874a0",
+        "cat_file_exit_code": 0,
+        "matched": true
+      },
+      {
+        "type": "blob",
+        "expected_sha": "cec0407fad6d3e455af8fd69d38b708a3cd812fb",
+        "actual_sha": "cec0407fad6d3e455af8fd69d38b708a3cd812fb",
+        "cat_file_exit_code": 0,
+        "matched": true
+      },
+      {
+        "type": "blob",
+        "expected_sha": "cb698135466c5e18c50abc4751459b91c90c260f",
+        "actual_sha": "cb698135466c5e18c50abc4751459b91c90c260f",
+        "cat_file_exit_code": 0,
+        "matched": true
+      },
+      {
+        "type": "blob",
+        "expected_sha": "6ab48c5065ba807ca908db772f065c78efb6b5e8",
+        "actual_sha": "6ab48c5065ba807ca908db772f065c78efb6b5e8",
+        "cat_file_exit_code": 0,
+        "matched": true
+      },
+      {
+        "type": "blob",
+        "expected_sha": "7781132c06ff71dd9a57470caccfc25858c6aba0",
+        "actual_sha": "7781132c06ff71dd9a57470caccfc25858c6aba0",
+        "cat_file_exit_code": 0,
+        "matched": true
+      },
+      {
+        "type": "blob",
+        "expected_sha": "e28a885fceb8c78ec61538ff90466dd09e9846dc",
+        "actual_sha": "e28a885fceb8c78ec61538ff90466dd09e9846dc",
+        "cat_file_exit_code": 0,
+        "matched": true
+      },
+      {
+        "type": "blob",
+        "expected_sha": "c018e03251cf435733dd19c6c973dea20159d534",
+        "actual_sha": "c018e03251cf435733dd19c6c973dea20159d534",
+        "cat_file_exit_code": 0,
+        "matched": true
+      },
+      {
+        "type": "blob",
+        "expected_sha": "e94e33115d734034dbf65035527a419444721221",
+        "actual_sha": "e94e33115d734034dbf65035527a419444721221",
+        "cat_file_exit_code": 0,
+        "matched": true
+      },
+      {
+        "type": "blob",
+        "expected_sha": "f1076b039e525d100bd132d0eec65520188432ca",
+        "actual_sha": "f1076b039e525d100bd132d0eec65520188432ca",
+        "cat_file_exit_code": 0,
+        "matched": true
+      },
+      {
+        "type": "blob",
+        "expected_sha": "4fec44a5574ddf3ec63d5c59e302215610a744c2",
+        "actual_sha": "4fec44a5574ddf3ec63d5c59e302215610a744c2",
+        "cat_file_exit_code": 0,
+        "matched": true
+      },
+      {
+        "type": "blob",
+        "expected_sha": "6692040d423acd9c9b3e130bde674b07b9db1c9a",
+        "actual_sha": "6692040d423acd9c9b3e130bde674b07b9db1c9a",
+        "cat_file_exit_code": 0,
+        "matched": true
+      },
+      {
+        "type": "blob",
+        "expected_sha": "e3f5817ddc91c30df26044748ae17b7b04850f4d",
+        "actual_sha": "e3f5817ddc91c30df26044748ae17b7b04850f4d",
+        "cat_file_exit_code": 0,
+        "matched": true
+      },
+      {
+        "type": "blob",
+        "expected_sha": "f3af2876cee69535dfe29c4301a38d9f7a26ef18",
+        "actual_sha": "f3af2876cee69535dfe29c4301a38d9f7a26ef18",
+        "cat_file_exit_code": 0,
+        "matched": true
+      },
+      {
+        "type": "blob",
+        "expected_sha": "47ff99cd605c70b3aa8763b59026693d384841e7",
+        "actual_sha": "47ff99cd605c70b3aa8763b59026693d384841e7",
+        "cat_file_exit_code": 0,
+        "matched": true
+      },
+      {
+        "type": "blob",
+        "expected_sha": "c76a8313a40f1adfdd7da9003a4a76daa0ffa71e",
+        "actual_sha": "c76a8313a40f1adfdd7da9003a4a76daa0ffa71e",
+        "cat_file_exit_code": 0,
+        "matched": true
+      },
+      {
+        "type": "commit",
+        "expected_sha": "a7c69f9cc56c6b6442c4fd31b584a5ed43a22c4d",
+        "actual_sha": "a7c69f9cc56c6b6442c4fd31b584a5ed43a22c4d",
+        "cat_file_exit_code": 0,
+        "matched": true
+      },
+      {
+        "type": "commit",
+        "expected_sha": "07a2c21e02dab765a5ec32b7373876cdaabb26c8",
+        "actual_sha": "07a2c21e02dab765a5ec32b7373876cdaabb26c8",
+        "cat_file_exit_code": 0,
+        "matched": true
+      },
+      {
+        "type": "commit",
+        "expected_sha": "8dafcfec5f8d57e7b4e3aec36aac00d797f82d8d",
+        "actual_sha": "8dafcfec5f8d57e7b4e3aec36aac00d797f82d8d",
+        "cat_file_exit_code": 0,
+        "matched": true
+      },
+      {
+        "type": "commit",
+        "expected_sha": "4a42880d65b75079050989fec2dd8baa52275fe2",
+        "actual_sha": "4a42880d65b75079050989fec2dd8baa52275fe2",
+        "cat_file_exit_code": 0,
+        "matched": true
+      },
+      {
+        "type": "commit",
+        "expected_sha": "ea33a1c0bac692e8e211539b30b23ae98cb62abf",
+        "actual_sha": "ea33a1c0bac692e8e211539b30b23ae98cb62abf",
+        "cat_file_exit_code": 0,
+        "matched": true
+      },
+      {
+        "type": "commit",
+        "expected_sha": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "actual_sha": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "cat_file_exit_code": 0,
+        "matched": true
+      }
+    ],
+    "passed": true
+  },
+  "counts": {
+    "missing_blobs_imported_and_verified": 15,
+    "commits_imported_and_verified": 6
+  },
+  "setup_attempts": [
+    {
+      "command": [
+        "python",
+        "D:/suyin/m0-02-transport/import_objects.py"
+      ],
+      "exit_code": 1,
+      "failure": "Windows default GBK decoding rejected UTF-8 API JSON",
+      "repair": "Use python -X utf8 consistently",
+      "recheck_exit_code": 0
+    },
+    {
+      "command": [
+        "python",
+        "-X",
+        "utf8",
+        "D:/suyin/m0-02-transport/finish_import.py"
+      ],
+      "exit_code": 1,
+      "failure": "Initial unsigned commit header candidate did not match original SHA; rejected before checkout",
+      "repair": "Include actual original encoding/timezone header candidates; verify exact SHA before put",
+      "recheck": "All five existing M0-02 commit IDs verified, git fsck full exit0"
+    },
+    {
+      "command": [
+        "python",
+        "-X",
+        "utf8",
+        "D:/suyin/m0-02-transport/finish_import.py"
+      ],
+      "exit_code": 1,
+      "failure": "Signed main commit reconstruction missing final signature continuation line; SHA mismatch rejected",
+      "repair": "Preserve signature trailing newline/space continuation exactly from GitHub verification payload",
+      "recheck": "Exact main 9d58836f5fc08e9040b6cb9fa86cccec72de55bc verified and imported; git fsck full exit0"
+    }
+  ]
+}

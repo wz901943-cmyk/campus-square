@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "task_id": "M0-02",
+  "scope": "Record user-approved SC-01 through SC-06 without overwriting historical evidence",
+  "environment": {
+    "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+    "executable": "D:\\python\\python.exe",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "git": "git version 2.55.0.windows.5"
+  },
+  "runs": [
+    {
+      "command": [
+        "D:\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-c",
+        "import subprocess,sys;from pathlib import Path; root=Path.cwd(); src=root/'scripts/check_m0_02.py';sys.path.insert(0,str(src.parent)); raw=subprocess.run(['git','show','06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df:scripts/check_m0_02.py'],capture_output=True,check=True).stdout;sys.argv=['scripts/check_m0_02.py','--source-root',r'D:\\suyin\\campus_square_v1','--output','docs/reviews/M0-02/evidence/scope_approval_initial_legacy_assumptions.json','--negative-output','docs/reviews/M0-02/evidence/scope_approval_initial_legacy_negatives.json'];exec(compile(raw,str(src),'exec'),{'__name__':'__main__','__file__':str(src)})"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T04:37:36.565150+00:00",
+      "finished_at_utc": "2026-10-16T04:37:43.175473+00:00",
+      "expected": "exit 1: historical pre-approval checker insists on 14 pending candidates, null scope approval and pending six gates; current user approval legitimately supersedes these assumptions. Run original Git blob in memory with original __file__/ROOT and new output paths.",
+      "exit_code": 1,
+      "stdout": "{\"status\": \"failed\", \"checks\": 13, \"failed_checks\": [\"35_subREQ_exact_sources_priorities_risks_dependencies_and_matrix\", \"all_repository_Markdown_links_and_anchors\"], \"output\": \"D:\\\\suyin\\\\m0-02-scope-closure\\\\docs\\\\reviews\\\\M0-02\\\\evidence\\\\scope_approval_initial_legacy_assumptions.json\"}\n",
+      "stderr": "",
+      "historical_script_commit": "06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df",
+      "historical_outputs_overwritten": false
+    },
+    {
+      "command": [
+        "D:\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/check_m0_02.py",
+        "--source-root",
+        "D:\\suyin\\campus_square_v1",
+        "--run-legacy",
+        "--output",
+        "docs/reviews/M0-02/evidence/scope_approval_validation_initial.json",
+        "--negative-output",
+        "docs/reviews/M0-02/evidence/scope_approval_negative_initial.json"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T04:39:44.969913+00:00",
+      "finished_at_utc": "2026-10-16T04:39:55.459016+00:00",
+      "expected": "Initial approval-aware run: all 14 checks should pass after root finishes active documents and pack; preserve real missing/stale-document failures during that update. Legacy checker must retain its genuine task-specific rejection.",
+      "exit_code": 1,
+      "stdout": "{\"status\": \"failed\", \"checks\": 14, \"failed_checks\": [\"product_scope_task_authorization_and_human_gates_separate\", \"18_knowledge_index_body_hashes\"], \"output\": \"D:\\\\suyin\\\\m0-02-scope-closure\\\\docs\\\\reviews\\\\M0-02\\\\evidence\\\\scope_approval_validation_initial.json\"}\n",
+      "stderr": "",
+      "repair": "Checker now verifies exact formerly-candidate approval, six structured user-approved policies, append-only approved layers and immutable historical evidence; no implementation or human acceptance is approved by this check."
+    },
+    {
+      "command": [
+        "D:\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/check_m0_02.py",
+        "--source-root",
+        "D:\\suyin\\campus_square_v1"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T04:43:30.387868+00:00",
+      "finished_at_utc": "2026-10-16T04:43:35.503959+00:00",
+      "expected": "exit 0 after approval documents and knowledge pack are generated; preserve any first-artifact link or other real failures.",
+      "exit_code": 1,
+      "stdout": "{\"status\": \"failed\", \"checks\": 14, \"failed_checks\": [\"all_repository_Markdown_links_and_anchors\"], \"output\": \"D:\\\\suyin\\\\m0-02-scope-closure\\\\docs\\\\reviews\\\\M0-02\\\\evidence\\\\scope_approval_validation.json\"}\n",
+      "stderr": "",
+      "repair": "Replace an overstrict free-text M0-02 literal with task_id and structured approval_target checks; task merge/next-start exclusions remain null. Existing build/check scripts refreshed the approved document source bodies."
+    },
+    {
+      "command": [
+        "D:\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/check_m0_02.py",
+        "--source-root",
+        "D:\\suyin\\campus_square_v1"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T04:43:59.000025+00:00",
+      "finished_at_utc": "2026-10-16T04:44:04.041188+00:00",
+      "expected": "exit 0 for all 14 applicable approval-document checks after the real generated report now exists.",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"passed\", \"checks\": 14, \"failed_checks\": [], \"output\": \"D:\\\\suyin\\\\m0-02-scope-closure\\\\docs\\\\reviews\\\\M0-02\\\\evidence\\\\scope_approval_validation.json\"}\n",
+      "stderr": "",
+      "repair": "First default-output run checked a link to scope_approval_validation.json before generating that new report. Preserve that real failure in scope_approval_validation_before_artifact.json and rerun against the actual artifact now on disk; no source link or historical evidence was changed."
+    }
+  ]
+}

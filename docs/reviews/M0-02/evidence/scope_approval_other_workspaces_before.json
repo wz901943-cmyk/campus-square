@@ -1,0 +1,14 @@
+{
+  "D:/Projects/campus-square": {
+    "exit_code": 0,
+    "stdout": "## codex/m0-runnable-foundation\n M .gitignore\n?? apps/\n?? docs/tasks/M0_RUNNABLE_FOUNDATION.md\n?? ops/\n?? package.json\n?? scripts/check-miniprogram.cjs\n?? scripts/export_openapi.py\n?? scripts/start-api.ps1\n?? services/\n?? tests/\n"
+  },
+  "D:/suyin/m0-01-baseline-trace": {
+    "exit_code": 0,
+    "stdout": "## docs/m0-01-baseline-trace...origin/docs/m0-01-baseline-trace\n"
+  },
+  "D:/suyin/sync_runs/20261015-latest-baseline/worktree": {
+    "exit_code": 0,
+    "stdout": "## sync/latest-campus-square-v1-20261015...origin/sync/latest-campus-square-v1-20261015\n"
+  }
+}

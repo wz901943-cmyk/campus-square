@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0",
+  "task_id": "M0-02",
+  "environment": {
+    "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+    "executable": "D:\\python\\python.exe",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "git": "git version 2.55.0.windows.5"
+  },
+  "runs": [
+    {
+      "command": [
+        "D:\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/check_m0_02.py",
+        "--source-root",
+        "D:\\suyin\\campus_square_v1",
+        "--run-legacy",
+        "--output",
+        "docs/reviews/M0-02/evidence/validation_initial.json",
+        "--negative-output",
+        "docs/reviews/M0-02/evidence/negative_probes_initial.json"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T03:06:34.866279+00:00",
+      "finished_at_utc": "2026-10-16T03:06:54.392534+00:00",
+      "expected": "Initial run: expose any remaining M0-02 document gaps; unchanged legacy checker expected to reject new task branch/paths.",
+      "exit_code": 1,
+      "stdout": "{\"status\": \"failed\", \"checks\": 13, \"failed_checks\": [\"18_knowledge_index_body_hashes\", \"isolated_document_validator_negative_controls\"], \"output\": \"D:\\\\suyin\\\\m0-02-scope-closure\\\\docs\\\\reviews\\\\M0-02\\\\evidence\\\\validation_initial.json\"}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "D:\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/check_m0_02.py",
+        "--source-root",
+        "D:\\suyin\\campus_square_v1",
+        "--output",
+        "docs/reviews/M0-02/evidence/validation_after_probe_fix.json",
+        "--negative-output",
+        "docs/reviews/M0-02/evidence/negative_probes.json"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T03:08:16.107131+00:00",
+      "finished_at_utc": "2026-10-16T03:08:23.738948+00:00",
+      "expected": "Negative source-span probe must reject a dynamically extended interval; knowledge pack may remain stale pending its planned rebuild.",
+      "exit_code": 1,
+      "stdout": "{\"status\": \"failed\", \"checks\": 13, \"failed_checks\": [\"18_knowledge_index_body_hashes\"], \"output\": \"D:\\\\suyin\\\\m0-02-scope-closure\\\\docs\\\\reviews\\\\M0-02\\\\evidence\\\\validation_after_probe_fix.json\"}\n",
+      "stderr": "",
+      "repair": "Replace the accidentally valid fixed negative interval with true original end+5; also compare source/risk/SC/stage table and preserve original proposed priorities."
+    },
+    {
+      "command": [
+        "D:\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/check_m0_01.py",
+        "--source-root",
+        "D:\\suyin\\campus_square_v1",
+        "--output",
+        "docs/reviews/M0-02/evidence/legacy_validation_final.json"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T03:11:27.098255+00:00",
+      "finished_at_utc": "2026-10-16T03:11:33.577701+00:00",
+      "expected": "exit 1 only for historical M0-01 branch/allowlist mismatch; refreshed knowledge pack must pass",
+      "exit_code": 1,
+      "stdout": "{\"status\": \"failed\", \"check_count\": 11, \"failed_checks\": [\"working_tree_protection_allowlist_and_whitespace\", \"all_repository_markdown_links_and_anchors\"], \"output\": \"D:\\\\suyin\\\\m0-02-scope-closure\\\\docs\\\\reviews\\\\M0-02\\\\evidence\\\\legacy_validation_final.json\"}\n",
+      "stderr": "",
+      "resolution": "Knowledge pack rebuilt using existing repository script; original legacy script unchanged."
+    },
+    {
+      "command": [
+        "D:\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/check_m0_02.py",
+        "--source-root",
+        "D:\\suyin\\campus_square_v1",
+        "--output",
+        "docs/reviews/M0-02/evidence/validation_results.json"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T03:11:33.579743+00:00",
+      "finished_at_utc": "2026-10-16T03:11:43.187495+00:00",
+      "expected": "exit 0: all 13 applicable M0-02 document checks; 35 subREQ, exact 14 candidates, six pending gates and 12 isolated negative controls",
+      "exit_code": 1,
+      "stdout": "{\"status\": \"failed\", \"checks\": 13, \"failed_checks\": [\"all_repository_Markdown_links_and_anchors\"], \"output\": \"D:\\\\suyin\\\\m0-02-scope-closure\\\\docs\\\\reviews\\\\M0-02\\\\evidence\\\\validation_results.json\"}\n",
+      "stderr": "",
+      "resolution": "Knowledge pack rebuilt using existing repository script; original legacy script unchanged."
+    },
+    {
+      "command": [
+        "D:\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/check_m0_01.py",
+        "--source-root",
+        "D:\\suyin\\campus_square_v1",
+        "--output",
+        "docs/reviews/M0-02/evidence/legacy_validation_final.json"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T03:12:21.799762+00:00",
+      "finished_at_utc": "2026-10-16T03:12:28.255481+00:00",
+      "expected": "exit 1 only for historical M0-01 branch/allowlist mismatch; refreshed knowledge pack and linked report must pass",
+      "exit_code": 1,
+      "stdout": "{\"status\": \"failed\", \"check_count\": 11, \"failed_checks\": [\"working_tree_protection_allowlist_and_whitespace\"], \"output\": \"D:\\\\suyin\\\\m0-02-scope-closure\\\\docs\\\\reviews\\\\M0-02\\\\evidence\\\\legacy_validation_final.json\"}\n",
+      "stderr": "",
+      "repair": "First final check generated the new validation_results.json targeted by two document links. Preserve those genuine pre-artifact failures separately and rerun with the real generated artifact now present."
+    },
+    {
+      "command": [
+        "D:\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/check_m0_02.py",
+        "--source-root",
+        "D:\\suyin\\campus_square_v1",
+        "--output",
+        "docs/reviews/M0-02/evidence/validation_results.json"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T03:12:28.255481+00:00",
+      "finished_at_utc": "2026-10-16T03:12:34.382080+00:00",
+      "expected": "exit 0: all 13 applicable M0-02 document checks and 12 isolated negative controls",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"passed\", \"checks\": 13, \"failed_checks\": [], \"output\": \"D:\\\\suyin\\\\m0-02-scope-closure\\\\docs\\\\reviews\\\\M0-02\\\\evidence\\\\validation_results.json\"}\n",
+      "stderr": "",
+      "repair": "First final check generated the new validation_results.json targeted by two document links. Preserve those genuine pre-artifact failures separately and rerun with the real generated artifact now present."
+    },
+    {
+      "command": [
+        "D:\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/check_m0_02.py",
+        "--source-root",
+        "D:\\suyin\\campus_square_v1",
+        "--output",
+        "docs/reviews/M0-02/evidence/validation_results.json"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T03:14:46.283352+00:00",
+      "finished_at_utc": "2026-10-16T03:14:53.818513+00:00",
+      "expected": "Final post-status/post-pack/staged-content rerun: exit 0, all 13 applicable document checks and 12 isolated negative controls; user scope decisions and human acceptance stay pending.",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"passed\", \"checks\": 13, \"failed_checks\": [], \"output\": \"D:\\\\suyin\\\\m0-02-scope-closure\\\\docs\\\\reviews\\\\M0-02\\\\evidence\\\\validation_results.json\"}\n",
+      "stderr": "",
+      "resolution": "Activity statuses reflect the earlier true passing run; knowledge pack was regenerated and checked, historical management suffix bytes restored, final difference-review EOF whitespace repaired and independently rechecked before this complete rerun."
+    }
+  ]
+}

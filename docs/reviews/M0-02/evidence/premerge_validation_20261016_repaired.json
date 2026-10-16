@@ -1,0 +1,2156 @@
+{
+  "schema_version": "1.0",
+  "task_id": "M0-02",
+  "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+  "continuation_start_head": "06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df",
+  "initial_M0_02_head": "a7c69f9cc56c6b6442c4fd31b584a5ed43a22c4d",
+  "historical_M0_01_baseline": "ddd80c01f4442d820593e961e6999f77894e0aad",
+  "import_commit": "cbf7a45b7017fed9a2fc4710f812fbd2619718be",
+  "scope": "M0-02 documentation/provenance/structural validation only",
+  "status": "failed",
+  "started_at_utc": "2026-10-16T13:05:37.420349+00:00",
+  "finished_at_utc": "2026-10-16T13:05:42.612372+00:00",
+  "command": [
+    "D:\\python\\python.exe",
+    "scripts/check_m0_02.py",
+    "--source-root",
+    "D:/suyin/campus_square_v1",
+    "--output",
+    "docs/reviews/M0-02/evidence/premerge_validation_20261016_repaired.json",
+    "--negative-output",
+    "docs/reviews/M0-02/evidence/premerge_negative_probes_20261016_repaired.json"
+  ],
+  "cwd": "D:\\suyin\\m0-02-scope-closure",
+  "source_root": "D:\\suyin\\campus_square_v1",
+  "environment": {
+    "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+    "executable": "D:\\python\\python.exe",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "git": "git version 2.55.0.windows.5"
+  },
+  "expected": "Applicable document checks and the explicit final human acceptance evidence agree; merge and downstream remain unauthorized",
+  "exit_code": 1,
+  "checks": [
+    {
+      "check": "historical_100_D_source_matrix_PRD_traceability",
+      "started_at_utc": "2026-10-16T13:05:38.174068+00:00",
+      "finished_at_utc": "2026-10-16T13:05:38.211571+00:00",
+      "passed": true,
+      "errors": [],
+      "compared_decisions": 100,
+      "child_count": 0,
+      "backlog_explicit_coverage": 76,
+      "backlog_unmapped_decisions": [
+        "D001",
+        "D003",
+        "D014",
+        "D020",
+        "D021",
+        "D022",
+        "D027",
+        "D029",
+        "D030",
+        "D037",
+        "D038",
+        "D039",
+        "D040",
+        "D041",
+        "D042",
+        "D045",
+        "D055",
+        "D056",
+        "D057",
+        "D061",
+        "D072",
+        "D075",
+        "D090",
+        "D091"
+      ],
+      "no_explicit_task_reference": [
+        "D001",
+        "D003",
+        "D021",
+        "D022",
+        "D045",
+        "D055",
+        "D056",
+        "D057",
+        "D090"
+      ],
+      "limitation": "Choice/context and provenance only; no semantic or business acceptance."
+    },
+    {
+      "check": "original_34_import_34_historical_baseline_58_objects",
+      "started_at_utc": "2026-10-16T13:05:38.211571+00:00",
+      "finished_at_utc": "2026-10-16T13:05:38.286547+00:00",
+      "passed": true,
+      "errors": [],
+      "actual_source_file_count": 34,
+      "historical_comparison_count": 34,
+      "originals_matching_historical_hash": 34,
+      "exact_first_imports": 34,
+      "baseline_equal_source": 30,
+      "baseline_different_source": [
+        "AGENTS.md",
+        "CHANGELOG.md",
+        "PROJECT_PROGRESS.md",
+        "README.md"
+      ],
+      "pinned_main_tracked_files": 58
+    },
+    {
+      "check": "historical_24_inputs_9_outputs_8_unchanged_records",
+      "started_at_utc": "2026-10-16T13:05:38.286547+00:00",
+      "finished_at_utc": "2026-10-16T13:05:38.317544+00:00",
+      "passed": true,
+      "errors": [],
+      "input_copies_checked": 24,
+      "output_entries_checked_at_import": 9,
+      "historical_files_checked": 8,
+      "entries": [
+        {
+          "manifest": "docs/archive/original_upload_manifest_sha256.txt",
+          "path": "AGENTS.md",
+          "expected_sha256": "30b804831a68650768ffc490f59e91bdc52de821e03f543acfaa3aafac042629",
+          "import_matches": true,
+          "baseline_matches": false
+        },
+        {
+          "manifest": "docs/archive/original_upload_manifest_sha256.txt",
+          "path": "CHANGELOG.md",
+          "expected_sha256": "0943060da30388d14097b42bfd5e1cc3eae721b1c878698874dc277264621c49",
+          "import_matches": false,
+          "baseline_matches": false
+        },
+        {
+          "manifest": "docs/archive/original_upload_manifest_sha256.txt",
+          "path": "docs/CODEX_DEVELOPMENT_PLAN.md",
+          "expected_sha256": "5c45cf9986fe2e97d0f9bf2d534961d76b3631e69fa1f311762a13d00bed30a4",
+          "import_matches": true,
+          "baseline_matches": true
+        },
+        {
+          "manifest": "docs/archive/original_upload_manifest_sha256.txt",
+          "path": "docs/DATABASE_DESIGN.md",
+          "expected_sha256": "0e509b9c9b9815ac7c7fa8ec0099002729500f44a7b53ef3b17afc2f3679b972",
+          "import_matches": true,
+          "baseline_matches": true
+        },
+        {
+          "manifest": "docs/archive/original_upload_manifest_sha256.txt",
+          "path": "docs/decisions/CHANGE_CONTROL.md",
+          "expected_sha256": "991b05a45b23ee2b8d645610395c726f117257759098ac83c46f6d5a1ca797ed",
+          "import_matches": true,
+          "baseline_matches": true
+        },
+        {
+          "manifest": "docs/archive/original_upload_manifest_sha256.txt",
+          "path": "docs/deployment/RELEASE_CHECKLIST.md",
+          "expected_sha256": "c3b5bf1f65f341bfd61f5c27fd070a6869ca81382c8601285aedbfcfeafae54d",
+          "import_matches": true,
+          "baseline_matches": true
+        },
+        {
+          "manifest": "docs/archive/original_upload_manifest_sha256.txt",
+          "path": "docs/design/UI_AND_INTERACTION.md",
+          "expected_sha256": "b2a86f02754a9bf9810145fe3d8794c850bf05444ef3e0a5651c1a33cce84384",
+          "import_matches": true,
+          "baseline_matches": true
+        },
+        {
+          "manifest": "docs/archive/original_upload_manifest_sha256.txt",
+          "path": "docs/ENGINEERING_STANDARDS.md",
+          "expected_sha256": "0c75aea40d4b74e7dd5e2b0376c0d743587dfdb65f6a19ffa5beb8697a7b2c15",
+          "import_matches": true,
+          "baseline_matches": true
+        },
+        {
+          "manifest": "docs/archive/original_upload_manifest_sha256.txt",
+          "path": "docs/PRD.md",
+          "expected_sha256": "6072594bacb369b72117beb6f71d55649e90c5c17937fc62e5a722052df2ebef",
+          "import_matches": true,
+          "baseline_matches": true
+        },
+        {
+          "manifest": "docs/archive/original_upload_manifest_sha256.txt",
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "expected_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+          "import_matches": true,
+          "baseline_matches": true
+        },
+        {
+          "manifest": "docs/archive/original_upload_manifest_sha256.txt",
+          "path": "docs/requirements/OPEN_ITEMS.md",
+          "expected_sha256": "08d96e8ecb8b4d1efe2cd4b0019365badaf42d498fd8b7755a6ad1ea75b3fc67",
+          "import_matches": true,
+          "baseline_matches": true
+        },
+        {
+          "manifest": "docs/archive/original_upload_manifest_sha256.txt",
+          "path": "docs/requirements/PRIORITY_SCOPE.md",
+          "expected_sha256": "bd6976d517fc816dea22bcf03290654c70bbd56221e3da1b79c0ed204c6c7b74",
+          "import_matches": true,
+          "baseline_matches": true
+        },
+        {
+          "manifest": "docs/archive/original_upload_manifest_sha256.txt",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "expected_sha256": "5f101fd58ad75f4777a8dc78f21c540b4d311287594fd3d0e97621e9eb422d48",
+          "import_matches": true,
+          "baseline_matches": true
+        },
+        {
+          "manifest": "docs/archive/original_upload_manifest_sha256.txt",
+          "path": "docs/tasks/TASK_BACKLOG.md",
+          "expected_sha256": "94e5d059e345732cf260269471903f269fb0430acc89d8403cf3c68583f28dc1",
+          "import_matches": true,
+          "baseline_matches": true
+        },
+        {
+          "manifest": "docs/archive/original_upload_manifest_sha256.txt",
+          "path": "docs/tasks/TASK_TEMPLATE.md",
+          "expected_sha256": "1e93f0278e490414118874711fd4178e578a566ba3f9a687ccf5db76200ade87",
+          "import_matches": true,
+          "baseline_matches": true
+        },
+        {
+          "manifest": "docs/archive/original_upload_manifest_sha256.txt",
+          "path": "docs/TECHNICAL_ARCHITECTURE.md",
+          "expected_sha256": "18ab47e20ea60a1b997a522d604385d0a5b810ae01ab9f690f2474f30ef039cd",
+          "import_matches": true,
+          "baseline_matches": true
+        },
+        {
+          "manifest": "docs/archive/original_upload_manifest_sha256.txt",
+          "path": "docs/testing/TEST_PLAN.md",
+          "expected_sha256": "ec770f329671881a660fda55f50d3b19f0337707a4eb05832a3f1f0b046d59be",
+          "import_matches": true,
+          "baseline_matches": true
+        },
+        {
+          "manifest": "docs/archive/original_upload_manifest_sha256.txt",
+          "path": "PROJECT_PROGRESS.md",
+          "expected_sha256": "b48fee378229baeab0b9f4b8334f37262d2a4a5f2920594a180b61c545983988",
+          "import_matches": false,
+          "baseline_matches": false
+        },
+        {
+          "manifest": "docs/archive/original_upload_manifest_sha256.txt",
+          "path": "README.md",
+          "expected_sha256": "810f903aa2f75cedeee2c65070a3161f7a7810b4c0cc86d566106bfe7a827c0a",
+          "import_matches": true,
+          "baseline_matches": false
+        },
+        {
+          "manifest": "docs/archive/original_upload_manifest_sha256.txt",
+          "path": "docs/original_word/01_正式PRD_V1.0.docx",
+          "expected_sha256": "e52760d1332be4aeaabfa0ee2590150b4b83e51c7817eb00c4435cfa1c19e642",
+          "import_matches": true,
+          "baseline_matches": true
+        },
+        {
+          "manifest": "docs/archive/original_upload_manifest_sha256.txt",
+          "path": "docs/original_word/02_技术架构_V1.0.docx",
+          "expected_sha256": "46c7570d68501e318f308d6256288e75e4bfc967a2b21bf51a4ba1172994e624",
+          "import_matches": true,
+          "baseline_matches": true
+        },
+        {
+          "manifest": "docs/archive/original_upload_manifest_sha256.txt",
+          "path": "docs/original_word/03_数据库设计_V1.0.docx",
+          "expected_sha256": "54dde19ee4c24a8222c06a265e5b3406b588fcec18517188c99a24110a801bbc",
+          "import_matches": true,
+          "baseline_matches": true
+        },
+        {
+          "manifest": "docs/archive/original_upload_manifest_sha256.txt",
+          "path": "docs/original_word/04_工程规范_V1.0.docx",
+          "expected_sha256": "6fd7aedc9118b32186d53adccb3deaaca72c53e5b641f849c55015040364ed2e",
+          "import_matches": true,
+          "baseline_matches": true
+        },
+        {
+          "manifest": "docs/archive/original_upload_manifest_sha256.txt",
+          "path": "docs/original_word/05_Codex分阶段开发方案_V1.0.docx",
+          "expected_sha256": "2430257f099dbc3930ddc23c2ea23de2ad1df8085547056b82515ffe9737b086",
+          "import_matches": true,
+          "baseline_matches": true
+        },
+        {
+          "manifest": "docs/reviews/M0-00/evidence/output_manifest_sha256.txt",
+          "path": "CHANGELOG.md",
+          "expected_sha256": "d502969a70e268304b69c51eedb196c1ab2ccca7398c1719e2f81ab8a80bb152",
+          "import_matches": true,
+          "baseline_matches": false
+        },
+        {
+          "manifest": "docs/reviews/M0-00/evidence/output_manifest_sha256.txt",
+          "path": "PROJECT_PROGRESS.md",
+          "expected_sha256": "57696f9dcb3c057ff8a7146956824339a4bfa21ce0e3839004af4056d2e9a071",
+          "import_matches": true,
+          "baseline_matches": false
+        },
+        {
+          "manifest": "docs/reviews/M0-00/evidence/output_manifest_sha256.txt",
+          "path": "docs/reviews/M0-00/REVIEW_REPORT.md",
+          "expected_sha256": "0382ba035f0e72d10be8dadc48a60d96c4df4fad49b6b70cc0870803ecdfeac5",
+          "import_matches": true,
+          "baseline_matches": true
+        },
+        {
+          "manifest": "docs/reviews/M0-00/evidence/output_manifest_sha256.txt",
+          "path": "docs/reviews/M0-00/RISK_REGISTER.md",
+          "expected_sha256": "44a1c6a21232eb935dac885f8e7814ce5777a435c1ae69844f0521174a7e8155",
+          "import_matches": true,
+          "baseline_matches": true
+        },
+        {
+          "manifest": "docs/reviews/M0-00/evidence/output_manifest_sha256.txt",
+          "path": "docs/reviews/M0-00/TASK_EXECUTION_ORDER.md",
+          "expected_sha256": "ed2311349fea1847ec51b2b610d971bc0cacdfd24771beb16bcea94cf9f340c0",
+          "import_matches": true,
+          "baseline_matches": true
+        },
+        {
+          "manifest": "docs/reviews/M0-00/evidence/output_manifest_sha256.txt",
+          "path": "docs/reviews/M0-00/evidence/input_CHANGELOG.md",
+          "expected_sha256": "0943060da30388d14097b42bfd5e1cc3eae721b1c878698874dc277264621c49",
+          "import_matches": true,
+          "baseline_matches": true
+        },
+        {
+          "manifest": "docs/reviews/M0-00/evidence/output_manifest_sha256.txt",
+          "path": "docs/reviews/M0-00/evidence/input_PROJECT_PROGRESS.md",
+          "expected_sha256": "b48fee378229baeab0b9f4b8334f37262d2a4a5f2920594a180b61c545983988",
+          "import_matches": true,
+          "baseline_matches": true
+        },
+        {
+          "manifest": "docs/reviews/M0-00/evidence/output_manifest_sha256.txt",
+          "path": "docs/reviews/M0-00/evidence/input_snapshot.json",
+          "expected_sha256": "ee66f5c13d805761491739712f43f5512cfccb3a0466b8b224d8dad1a45b1b37",
+          "import_matches": true,
+          "baseline_matches": true
+        },
+        {
+          "manifest": "docs/reviews/M0-00/evidence/output_manifest_sha256.txt",
+          "path": "docs/reviews/M0-00/evidence/verification_results.json",
+          "expected_sha256": "0b775d6e776ab14f3851c207005332797d5d0281bdfd00c47beca6abf15c3d8d",
+          "import_matches": true,
+          "baseline_matches": true
+        }
+      ]
+    },
+    {
+      "check": "M0_02_main_baseline_protection_allowlist_and_whitespace",
+      "started_at_utc": "2026-10-16T13:05:38.317544+00:00",
+      "finished_at_utc": "2026-10-16T13:05:39.402007+00:00",
+      "passed": false,
+      "errors": [
+        "Git whitespace check failed: worktree"
+      ],
+      "branch": "docs/m0-02-v1-scope-closure",
+      "checked_out_head": "deedf8c99bb943a0c80f9933ca85d4249c6ed307",
+      "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "baseline_files_checked": 82,
+      "changed_existing_files": [
+        "CHANGELOG.md",
+        "CHATGPT_KNOWLEDGE_PACK.md",
+        "DECISION_LOG.md",
+        "HANDOFF.md",
+        "PROJECT_PROGRESS.md",
+        "docs/PRD.md",
+        "docs/decisions/CHANGE_CONTROL.md",
+        "docs/requirements/PRIORITY_SCOPE.md"
+      ],
+      "added_files": [
+        "docs/reviews/M0-02/ACCEPTANCE_MATRIX.md",
+        "docs/reviews/M0-02/APPROVED_TASK_MAPPING.md",
+        "docs/reviews/M0-02/CODEX_HANDOFF.md",
+        "docs/reviews/M0-02/HUMAN_ACCEPTANCE_20261016.md",
+        "docs/reviews/M0-02/IMPACT_ANALYSIS.md",
+        "docs/reviews/M0-02/INDEPENDENT_REVIEW.md",
+        "docs/reviews/M0-02/SCOPE_APPROVAL_CHANGE.md",
+        "docs/reviews/M0-02/SCOPE_APPROVAL_REVIEW.md",
+        "docs/reviews/M0-02/SCOPE_DECISION_REGISTER.md",
+        "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+        "docs/reviews/M0-02/VALIDATION_REPORT.md",
+        "docs/reviews/M0-02/evidence/command_runs.json",
+        "docs/reviews/M0-02/evidence/command_runs_validation.json",
+        "docs/reviews/M0-02/evidence/final_diff_review.json",
+        "docs/reviews/M0-02/evidence/git_transport.json",
+        "docs/reviews/M0-02/evidence/human_acceptance_20261016.json",
+        "docs/reviews/M0-02/evidence/independent_review.json",
+        "docs/reviews/M0-02/evidence/legacy_before_first_output_exists.json",
+        "docs/reviews/M0-02/evidence/legacy_command_run.json",
+        "docs/reviews/M0-02/evidence/legacy_validation.json",
+        "docs/reviews/M0-02/evidence/legacy_validation_final.json",
+        "docs/reviews/M0-02/evidence/negative_probes.json",
+        "docs/reviews/M0-02/evidence/negative_probes_initial.json",
+        "docs/reviews/M0-02/evidence/other_workspaces_after.json",
+        "docs/reviews/M0-02/evidence/other_workspaces_before.json",
+        "docs/reviews/M0-02/evidence/premerge_negative_probes_20261016.json",
+        "docs/reviews/M0-02/evidence/premerge_validation_20261016.json",
+        "docs/reviews/M0-02/evidence/scope_approval_command_runs.json",
+        "docs/reviews/M0-02/evidence/scope_approval_independent_review.json",
+        "docs/reviews/M0-02/evidence/scope_approval_initial_legacy_assumptions.json",
+        "docs/reviews/M0-02/evidence/scope_approval_initial_legacy_negatives.json",
+        "docs/reviews/M0-02/evidence/scope_approval_legacy_command_run.json",
+        "docs/reviews/M0-02/evidence/scope_approval_legacy_final.json",
+        "docs/reviews/M0-02/evidence/scope_approval_legacy_validation.json",
+        "docs/reviews/M0-02/evidence/scope_approval_negative_initial.json",
+        "docs/reviews/M0-02/evidence/scope_approval_negative_probes.json",
+        "docs/reviews/M0-02/evidence/scope_approval_operation_runs.json",
+        "docs/reviews/M0-02/evidence/scope_approval_other_workspaces_after.json",
+        "docs/reviews/M0-02/evidence/scope_approval_other_workspaces_before.json",
+        "docs/reviews/M0-02/evidence/scope_approval_record.json",
+        "docs/reviews/M0-02/evidence/scope_approval_startup.json",
+        "docs/reviews/M0-02/evidence/scope_approval_validation.json",
+        "docs/reviews/M0-02/evidence/scope_approval_validation_before_artifact.json",
+        "docs/reviews/M0-02/evidence/scope_approval_validation_initial.json",
+        "docs/reviews/M0-02/evidence/scope_decisions.json",
+        "docs/reviews/M0-02/evidence/subrequirements.json",
+        "docs/reviews/M0-02/evidence/task_record.json",
+        "docs/reviews/M0-02/evidence/validation_after_probe_fix.json",
+        "docs/reviews/M0-02/evidence/validation_before_first_output_exists.json",
+        "docs/reviews/M0-02/evidence/validation_initial.json",
+        "docs/reviews/M0-02/evidence/validation_results.json",
+        "scripts/check_m0_02.py"
+      ],
+      "deleted_files": [],
+      "protected_files": [
+        {
+          "path": ".github/ISSUE_TEMPLATE/bug.yml",
+          "baseline_git_blob": "1f704dfa692ae230ad5ee419baab124d0252f02a",
+          "baseline_sha256": "abce0fbae278b8cbdf8b11d985c25e0474313d9c6c6022f60b446861df85b0db",
+          "current_sha256": "abce0fbae278b8cbdf8b11d985c25e0474313d9c6c6022f60b446861df85b0db",
+          "unchanged": true
+        },
+        {
+          "path": ".github/ISSUE_TEMPLATE/feature.yml",
+          "baseline_git_blob": "f071f7daf119aa7299a6ffbf7c255285d679e0c7",
+          "baseline_sha256": "c6c1d1ef963b05128b3c7d7af9a0cdb237d40d33fe6d5aec4bccb232fba40eff",
+          "current_sha256": "c6c1d1ef963b05128b3c7d7af9a0cdb237d40d33fe6d5aec4bccb232fba40eff",
+          "unchanged": true
+        },
+        {
+          "path": ".github/pull_request_template.md",
+          "baseline_git_blob": "29183477550494418c2c06c14bab1172ae756788",
+          "baseline_sha256": "6a3b1db19ecc539d4c18f8ff24f19729bfb9f2212e55398f0cd83846505a5ac0",
+          "current_sha256": "6a3b1db19ecc539d4c18f8ff24f19729bfb9f2212e55398f0cd83846505a5ac0",
+          "unchanged": true
+        },
+        {
+          "path": ".gitignore",
+          "baseline_git_blob": "c7a750e5b8a46abba8da64188a76063edf391b91",
+          "baseline_sha256": "79d078a945c1cdfd42226e8b67f2c5e790bf50319693cdfd8e68d2ee8c4e35b8",
+          "current_sha256": "79d078a945c1cdfd42226e8b67f2c5e790bf50319693cdfd8e68d2ee8c4e35b8",
+          "unchanged": true
+        },
+        {
+          "path": "AGENTS.md",
+          "baseline_git_blob": "b46432d1af80061f83b3c0e3432f3801d189a92b",
+          "baseline_sha256": "eb8a8e2f82da0da8adddc3d5b2a0bb92e5dd593d82eea88353d973b6b649c772",
+          "current_sha256": "eb8a8e2f82da0da8adddc3d5b2a0bb92e5dd593d82eea88353d973b6b649c772",
+          "unchanged": true
+        },
+        {
+          "path": "CHATGPT_PROJECT_INSTRUCTIONS.md",
+          "baseline_git_blob": "478286174ebe5162aecaca372ec0850a47ee9d2d",
+          "baseline_sha256": "9e432375556b1cc36816ef723656dbd248e8dae6f2534eee424fbed448bab0e1",
+          "current_sha256": "9e432375556b1cc36816ef723656dbd248e8dae6f2534eee424fbed448bab0e1",
+          "unchanged": true
+        },
+        {
+          "path": "CR_TEMPLATE.md",
+          "baseline_git_blob": "d7a6b83b21e60a85392485e9315399c8f0056586",
+          "baseline_sha256": "a84b090a9442294a6ae337054b8950a06d625491afddc1e8bd90ebab8fa45d34",
+          "current_sha256": "a84b090a9442294a6ae337054b8950a06d625491afddc1e8bd90ebab8fa45d34",
+          "unchanged": true
+        },
+        {
+          "path": "INSTALL_GUIDE.md",
+          "baseline_git_blob": "c532a49e4f53f650d469ecd10a9ccf33fbfc04fd",
+          "baseline_sha256": "d3fea499b999262bfeb2a3d200751688c208332adbed2a6f06ef975c5040e8a6",
+          "current_sha256": "d3fea499b999262bfeb2a3d200751688c208332adbed2a6f06ef975c5040e8a6",
+          "unchanged": true
+        },
+        {
+          "path": "PROJECT_CONTEXT.md",
+          "baseline_git_blob": "31a088cda98e2dc6daeba432e25fc4208a1c668a",
+          "baseline_sha256": "7dbd2e7a13ded4d69d8dd8d9699aac71f7e3a2fcf5709f1001e01fd05248feb5",
+          "current_sha256": "7dbd2e7a13ded4d69d8dd8d9699aac71f7e3a2fcf5709f1001e01fd05248feb5",
+          "unchanged": true
+        },
+        {
+          "path": "README.md",
+          "baseline_git_blob": "fd08e67015db01ec857674829cd368f9e3ae2c5f",
+          "baseline_sha256": "fe9f25516ea192c1a43de4e9d0244ac67a9a91a142a04829e8b419717f29b7d6",
+          "current_sha256": "fe9f25516ea192c1a43de4e9d0244ac67a9a91a142a04829e8b419717f29b7d6",
+          "unchanged": true
+        },
+        {
+          "path": "SYNC_POLICY.md",
+          "baseline_git_blob": "b86e980d09eeeed0d7186f171243b4a6a3e9b5d2",
+          "baseline_sha256": "5329f4d65e5f130cc29e66b03f64f1e1539872cb5058e33686320d6761b989e1",
+          "current_sha256": "5329f4d65e5f130cc29e66b03f64f1e1539872cb5058e33686320d6761b989e1",
+          "unchanged": true
+        },
+        {
+          "path": "docs/CODEX_DEVELOPMENT_PLAN.md",
+          "baseline_git_blob": "385813f664d2f0f2fe05c29dc95ac8edfbea0402",
+          "baseline_sha256": "5c45cf9986fe2e97d0f9bf2d534961d76b3631e69fa1f311762a13d00bed30a4",
+          "current_sha256": "5c45cf9986fe2e97d0f9bf2d534961d76b3631e69fa1f311762a13d00bed30a4",
+          "unchanged": true
+        },
+        {
+          "path": "docs/DATABASE_DESIGN.md",
+          "baseline_git_blob": "93c35833e3a272c25df84b9ebc4ce942d8eaf439",
+          "baseline_sha256": "0e509b9c9b9815ac7c7fa8ec0099002729500f44a7b53ef3b17afc2f3679b972",
+          "current_sha256": "0e509b9c9b9815ac7c7fa8ec0099002729500f44a7b53ef3b17afc2f3679b972",
+          "unchanged": true
+        },
+        {
+          "path": "docs/ENGINEERING_STANDARDS.md",
+          "baseline_git_blob": "3a81aa57d7f7e6766cd7d1e5b5f21a0e47e8c0a7",
+          "baseline_sha256": "0c75aea40d4b74e7dd5e2b0376c0d743587dfdb65f6a19ffa5beb8697a7b2c15",
+          "current_sha256": "0c75aea40d4b74e7dd5e2b0376c0d743587dfdb65f6a19ffa5beb8697a7b2c15",
+          "unchanged": true
+        },
+        {
+          "path": "docs/TECHNICAL_ARCHITECTURE.md",
+          "baseline_git_blob": "e11a4e18969cb0becaf23923b0ae1fe217246267",
+          "baseline_sha256": "18ab47e20ea60a1b997a522d604385d0a5b810ae01ab9f690f2474f30ef039cd",
+          "current_sha256": "18ab47e20ea60a1b997a522d604385d0a5b810ae01ab9f690f2474f30ef039cd",
+          "unchanged": true
+        },
+        {
+          "path": "docs/archive/README.md",
+          "baseline_git_blob": "caeee7e10d570f52081c81fb004d5580ffaa03c0",
+          "baseline_sha256": "471af05e28bf6b5da39b9ed1205b59c05d82f7f302e5a8acc294bf58e10a062c",
+          "current_sha256": "471af05e28bf6b5da39b9ed1205b59c05d82f7f302e5a8acc294bf58e10a062c",
+          "unchanged": true
+        },
+        {
+          "path": "docs/archive/latest_local_source_manifest_sha256.txt",
+          "baseline_git_blob": "78d0cb254a5a9b77b94208b7797af1673e2e6c36",
+          "baseline_sha256": "830977bcc25b6d78c851cd1eb7cda0249fed9d0f0e0e821a093acf4494bbc2ea",
+          "current_sha256": "830977bcc25b6d78c851cd1eb7cda0249fed9d0f0e0e821a093acf4494bbc2ea",
+          "unchanged": true
+        },
+        {
+          "path": "docs/archive/original_upload_manifest_sha256.txt",
+          "baseline_git_blob": "78d0cb254a5a9b77b94208b7797af1673e2e6c36",
+          "baseline_sha256": "830977bcc25b6d78c851cd1eb7cda0249fed9d0f0e0e821a093acf4494bbc2ea",
+          "current_sha256": "830977bcc25b6d78c851cd1eb7cda0249fed9d0f0e0e821a093acf4494bbc2ea",
+          "unchanged": true
+        },
+        {
+          "path": "docs/deployment/RELEASE_CHECKLIST.md",
+          "baseline_git_blob": "0b4ca385762c660d1132ff5e4f30992ba822b459",
+          "baseline_sha256": "c3b5bf1f65f341bfd61f5c27fd070a6869ca81382c8601285aedbfcfeafae54d",
+          "current_sha256": "c3b5bf1f65f341bfd61f5c27fd070a6869ca81382c8601285aedbfcfeafae54d",
+          "unchanged": true
+        },
+        {
+          "path": "docs/design/PUBLISH_FORM_COMMON_SPEC.md",
+          "baseline_git_blob": "c17d65d5d20abb8af21588ffa121819175feb6b9",
+          "baseline_sha256": "bcd64ae7ff9231869d65118f5902b3758f562c1bb32ee25aaada294f5fa4af36",
+          "current_sha256": "bcd64ae7ff9231869d65118f5902b3758f562c1bb32ee25aaada294f5fa4af36",
+          "unchanged": true
+        },
+        {
+          "path": "docs/design/UI_AND_INTERACTION.md",
+          "baseline_git_blob": "741b7973df31311b808dc453fd59fb0366ef16cd",
+          "baseline_sha256": "b2a86f02754a9bf9810145fe3d8794c850bf05444ef3e0a5651c1a33cce84384",
+          "current_sha256": "b2a86f02754a9bf9810145fe3d8794c850bf05444ef3e0a5651c1a33cce84384",
+          "unchanged": true
+        },
+        {
+          "path": "docs/design/UI_DESIGN_SYSTEM.md",
+          "baseline_git_blob": "6a2006c40f5a71e1354571a24098f2bacc12b290",
+          "baseline_sha256": "7639471181b0b5ef3436b91ea5f25505c0eab45dbe3bf2ea746814500d1dfb9a",
+          "current_sha256": "7639471181b0b5ef3436b91ea5f25505c0eab45dbe3bf2ea746814500d1dfb9a",
+          "unchanged": true
+        },
+        {
+          "path": "docs/original_word/01_正式PRD_V1.0.docx",
+          "baseline_git_blob": "03c30f7ea00aef52fe62b6c1e42a4bda190d51d4",
+          "baseline_sha256": "e52760d1332be4aeaabfa0ee2590150b4b83e51c7817eb00c4435cfa1c19e642",
+          "current_sha256": "e52760d1332be4aeaabfa0ee2590150b4b83e51c7817eb00c4435cfa1c19e642",
+          "unchanged": true
+        },
+        {
+          "path": "docs/original_word/02_技术架构_V1.0.docx",
+          "baseline_git_blob": "40730c5883417abe6581330ff520f09db82f3ba2",
+          "baseline_sha256": "46c7570d68501e318f308d6256288e75e4bfc967a2b21bf51a4ba1172994e624",
+          "current_sha256": "46c7570d68501e318f308d6256288e75e4bfc967a2b21bf51a4ba1172994e624",
+          "unchanged": true
+        },
+        {
+          "path": "docs/original_word/03_数据库设计_V1.0.docx",
+          "baseline_git_blob": "413b5774b80a8900e77954ebb3fbe8be08c81f2d",
+          "baseline_sha256": "54dde19ee4c24a8222c06a265e5b3406b588fcec18517188c99a24110a801bbc",
+          "current_sha256": "54dde19ee4c24a8222c06a265e5b3406b588fcec18517188c99a24110a801bbc",
+          "unchanged": true
+        },
+        {
+          "path": "docs/original_word/04_工程规范_V1.0.docx",
+          "baseline_git_blob": "504759ec21d03959af22592c5729442c69641c80",
+          "baseline_sha256": "6fd7aedc9118b32186d53adccb3deaaca72c53e5b641f849c55015040364ed2e",
+          "current_sha256": "6fd7aedc9118b32186d53adccb3deaaca72c53e5b641f849c55015040364ed2e",
+          "unchanged": true
+        },
+        {
+          "path": "docs/original_word/05_Codex分阶段开发方案_V1.0.docx",
+          "baseline_git_blob": "07f0664566d46282adedef2d21cac25019d50d39",
+          "baseline_sha256": "2430257f099dbc3930ddc23c2ea23de2ad1df8085547056b82515ffe9737b086",
+          "current_sha256": "2430257f099dbc3930ddc23c2ea23de2ad1df8085547056b82515ffe9737b086",
+          "unchanged": true
+        },
+        {
+          "path": "docs/original_word/README.md",
+          "baseline_git_blob": "8fa49579beac641e5d3a76ab4adc1de17b2cc8f1",
+          "baseline_sha256": "a2822c7352f80265afa17e29a7cafb2784ce4cdb860c569d24b61d429292af72",
+          "current_sha256": "a2822c7352f80265afa17e29a7cafb2784ce4cdb860c569d24b61d429292af72",
+          "unchanged": true
+        },
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "baseline_git_blob": "f1522956d1281733d96f37ce745e7112f7df9521",
+          "baseline_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+          "current_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+          "unchanged": true
+        },
+        {
+          "path": "docs/requirements/OPEN_ITEMS.md",
+          "baseline_git_blob": "cfed049065e5ff407e4886bb5d3739f765702b11",
+          "baseline_sha256": "08d96e8ecb8b4d1efe2cd4b0019365badaf42d498fd8b7755a6ad1ea75b3fc67",
+          "current_sha256": "08d96e8ecb8b4d1efe2cd4b0019365badaf42d498fd8b7755a6ad1ea75b3fc67",
+          "unchanged": true
+        },
+        {
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "baseline_git_blob": "481b190ff56694b3802d424c569f1a89c43ef4f2",
+          "baseline_sha256": "5f101fd58ad75f4777a8dc78f21c540b4d311287594fd3d0e97621e9eb422d48",
+          "current_sha256": "5f101fd58ad75f4777a8dc78f21c540b4d311287594fd3d0e97621e9eb422d48",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-00/REVIEW_REPORT.md",
+          "baseline_git_blob": "bd023fdd05812dfbe7a2fc2a98d92a9b66fdcbf0",
+          "baseline_sha256": "0382ba035f0e72d10be8dadc48a60d96c4df4fad49b6b70cc0870803ecdfeac5",
+          "current_sha256": "0382ba035f0e72d10be8dadc48a60d96c4df4fad49b6b70cc0870803ecdfeac5",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-00/RISK_REGISTER.md",
+          "baseline_git_blob": "847b507b4b5ee60fbf311ec8372199f990de778f",
+          "baseline_sha256": "44a1c6a21232eb935dac885f8e7814ce5777a435c1ae69844f0521174a7e8155",
+          "current_sha256": "44a1c6a21232eb935dac885f8e7814ce5777a435c1ae69844f0521174a7e8155",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-00/TASK_EXECUTION_ORDER.md",
+          "baseline_git_blob": "03ee9915d3b0290b1f82f525a1f8ab6e6b4487c8",
+          "baseline_sha256": "ed2311349fea1847ec51b2b610d971bc0cacdfd24771beb16bcea94cf9f340c0",
+          "current_sha256": "ed2311349fea1847ec51b2b610d971bc0cacdfd24771beb16bcea94cf9f340c0",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-00/evidence/input_CHANGELOG.md",
+          "baseline_git_blob": "b97bf5f259acbf108f684ceafcc2f60236fc9c9e",
+          "baseline_sha256": "0943060da30388d14097b42bfd5e1cc3eae721b1c878698874dc277264621c49",
+          "current_sha256": "0943060da30388d14097b42bfd5e1cc3eae721b1c878698874dc277264621c49",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-00/evidence/input_PROJECT_PROGRESS.md",
+          "baseline_git_blob": "e8d807847f088898063d554b0676220b2767da7b",
+          "baseline_sha256": "b48fee378229baeab0b9f4b8334f37262d2a4a5f2920594a180b61c545983988",
+          "current_sha256": "b48fee378229baeab0b9f4b8334f37262d2a4a5f2920594a180b61c545983988",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-00/evidence/input_snapshot.json",
+          "baseline_git_blob": "df66dff3c11462fd91400dcf811013b0f54fc29f",
+          "baseline_sha256": "ee66f5c13d805761491739712f43f5512cfccb3a0466b8b224d8dad1a45b1b37",
+          "current_sha256": "ee66f5c13d805761491739712f43f5512cfccb3a0466b8b224d8dad1a45b1b37",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-00/evidence/output_manifest_sha256.txt",
+          "baseline_git_blob": "6ae4db6c97d1a663544fce316aa68071a4d309cb",
+          "baseline_sha256": "fd65ac33ef4e3b0ad9b6a9eb950ed8fe9813ca0f0e11e87d84065769aaf3074c",
+          "current_sha256": "fd65ac33ef4e3b0ad9b6a9eb950ed8fe9813ca0f0e11e87d84065769aaf3074c",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-00/evidence/verification_results.json",
+          "baseline_git_blob": "ebecd1a5e601924f6ea0b33da29723c54a0e0c45",
+          "baseline_sha256": "0b775d6e776ab14f3851c207005332797d5d0281bdfd00c47beca6abf15c3d8d",
+          "current_sha256": "0b775d6e776ab14f3851c207005332797d5d0281bdfd00c47beca6abf15c3d8d",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-01/BASELINE_SOURCE_REGISTER.md",
+          "baseline_git_blob": "a4b554c4ba483daf785c13621f8c85702a75f481",
+          "baseline_sha256": "beb74815085a02f96a402bf972c2284a27214840001d6010ec350d00f430906e",
+          "current_sha256": "beb74815085a02f96a402bf972c2284a27214840001d6010ec350d00f430906e",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-01/CONFLICT_REGISTER.md",
+          "baseline_git_blob": "93ed92e30c17442be939d7e4a5bb584474c1eac2",
+          "baseline_sha256": "0489eb485d3aaffc0793a0cd4dc8492e02d442c15402dea9954ca853032b2fb5",
+          "current_sha256": "0489eb485d3aaffc0793a0cd4dc8492e02d442c15402dea9954ca853032b2fb5",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-01/REQUIREMENT_TRACEABILITY.md",
+          "baseline_git_blob": "f236f09a8a78b112926c7851a3a6bb09ae19bf9e",
+          "baseline_sha256": "696344dc73356fd7910ecfca1c875754941fb5ddcf6a30122d47cb8deef2261a",
+          "current_sha256": "696344dc73356fd7910ecfca1c875754941fb5ddcf6a30122d47cb8deef2261a",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-01/STATUS_RECORD_RULES.md",
+          "baseline_git_blob": "9b81c6038e21dfc876dd291f43902d05c5f5c074",
+          "baseline_sha256": "0ad8bc2d277f6fd9ec51110778be956f0fa04e28d0b6c0e04cc8beff376283cb",
+          "current_sha256": "0ad8bc2d277f6fd9ec51110778be956f0fa04e28d0b6c0e04cc8beff376283cb",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-01/VALIDATION_REPORT.md",
+          "baseline_git_blob": "a0fd8d77bdfc370459012e3d88a9c6d14b1705d8",
+          "baseline_sha256": "7f8946c1ee0064167e2b7281b032c73101f36d00a99b9965288bb5a60b041d12",
+          "current_sha256": "7f8946c1ee0064167e2b7281b032c73101f36d00a99b9965288bb5a60b041d12",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-01/evidence/approval_record.json",
+          "baseline_git_blob": "4318f1e17152510325f53a15f5b5b27b598b75b1",
+          "baseline_sha256": "4f5bf1ead1d4070bf399ca7ed39c63ec32d490d90356da5e027967654156ce8d",
+          "current_sha256": "4f5bf1ead1d4070bf399ca7ed39c63ec32d490d90356da5e027967654156ce8d",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-01/evidence/baseline_context.json",
+          "baseline_git_blob": "290ad5da06f518cb0ad6c50efca3081c618c2e7f",
+          "baseline_sha256": "57b31b13e58d824de305a1bdec1b1409fde5bddf721d877f5948fe066e7a4763",
+          "current_sha256": "57b31b13e58d824de305a1bdec1b1409fde5bddf721d877f5948fe066e7a4763",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-01/evidence/baseline_sources.json",
+          "baseline_git_blob": "7f28b69b85b0f42280f7a968d686fcee5fd6e44f",
+          "baseline_sha256": "40dcc103cb44f30fba799aa03402c69412ebccccaa0f2f457e9a0bb445bc80c0",
+          "current_sha256": "40dcc103cb44f30fba799aa03402c69412ebccccaa0f2f457e9a0bb445bc80c0",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-01/evidence/checkout_byte_fidelity.json",
+          "baseline_git_blob": "34ec112bcd5180eb3de6693b9f665cba0880cc77",
+          "baseline_sha256": "a177114ff6a462ebc1739b6fd924e7dc82aa56c049ea3fd91e8c21dce1a9a869",
+          "current_sha256": "a177114ff6a462ebc1739b6fd924e7dc82aa56c049ea3fd91e8c21dce1a9a869",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-01/evidence/command_runs.json",
+          "baseline_git_blob": "0d567fcfa8f705f9d6e275088a7b96f943729cbe",
+          "baseline_sha256": "009b75d088ad2d347ecb09d6480b274aec2db5cf53a9620eb02c6c41d8e06eaa",
+          "current_sha256": "009b75d088ad2d347ecb09d6480b274aec2db5cf53a9620eb02c6c41d8e06eaa",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-01/evidence/conflicts.json",
+          "baseline_git_blob": "cda45d2438eff51a0d35741c8e920918c302d733",
+          "baseline_sha256": "71c84e27aff80714ec00a28e10a63cea6c5ed45485a9ef6a513e06e3e89d91a6",
+          "current_sha256": "71c84e27aff80714ec00a28e10a63cea6c5ed45485a9ef6a513e06e3e89d91a6",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-01/evidence/historical_integrity.json",
+          "baseline_git_blob": "17be94e88c88dbc4d379e333d35a39a17efb1a3e",
+          "baseline_sha256": "8efb64084a92f16ea8c5fc404fa922db5c067d6ed6c46ee17957511287e3e581",
+          "current_sha256": "8efb64084a92f16ea8c5fc404fa922db5c067d6ed6c46ee17957511287e3e581",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-01/evidence/independent_document_review.json",
+          "baseline_git_blob": "b4fc1d64e576d4f54ff279056ea580c8dfbded0f",
+          "baseline_sha256": "347479e5bf3256e58e85bbf1af4b3fb8b8fb45e01f6b8f8c67f445b29ebce7a2",
+          "current_sha256": "347479e5bf3256e58e85bbf1af4b3fb8b8fb45e01f6b8f8c67f445b29ebce7a2",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-01/evidence/negative_probes.json",
+          "baseline_git_blob": "f998b2d02b656342212f7a46aee0dca0a061dabb",
+          "baseline_sha256": "4f9b7252413b621dbb5ced529bf2d008b875618dc4f1bc56ee3ddc64654c6e50",
+          "current_sha256": "4f9b7252413b621dbb5ced529bf2d008b875618dc4f1bc56ee3ddc64654c6e50",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-01/evidence/pr_handoff.json",
+          "baseline_git_blob": "653bf2bc7074175d3d16d72510d97ad157c95cfa",
+          "baseline_sha256": "575f2f68d4df8e881c26733b2cb152ea0b5d1f56acfaf1c1485d297b3e3b7209",
+          "current_sha256": "575f2f68d4df8e881c26733b2cb152ea0b5d1f56acfaf1c1485d297b3e3b7209",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-01/evidence/preflight_checks.json",
+          "baseline_git_blob": "3b4f6911f4d121ef882dc3acdc9fd0afe5595aee",
+          "baseline_sha256": "1119c8def01ade83f8e77f9e99678f82fb211e96887e07f1bd8ded7a0be5524a",
+          "current_sha256": "1119c8def01ade83f8e77f9e99678f82fb211e96887e07f1bd8ded7a0be5524a",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-01/evidence/requirement_traceability.json",
+          "baseline_git_blob": "3f63dfce26f539b6cd8972a059c789168524192f",
+          "baseline_sha256": "ab66d5cb2f7b190cd6e48768397f81abccae1b4a3def5fcce6a38f4d981768bb",
+          "current_sha256": "ab66d5cb2f7b190cd6e48768397f81abccae1b4a3def5fcce6a38f4d981768bb",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-01/evidence/source_comparison.json",
+          "baseline_git_blob": "68891fcd78bd150b73e7f87b10af6bb329228437",
+          "baseline_sha256": "2953b49c794fd5cc45a99ef7ab7d1bb3e83f25062af9c9fca788ee7418a70898",
+          "current_sha256": "2953b49c794fd5cc45a99ef7ab7d1bb3e83f25062af9c9fca788ee7418a70898",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-01/evidence/task_record.json",
+          "baseline_git_blob": "5b4fb725d370527c1b242d9e3dba35cd1642e27f",
+          "baseline_sha256": "95211bb87c47f7ddf3451523affc46423ae13d0d2f8b446da8b0a4e805c594a1",
+          "current_sha256": "95211bb87c47f7ddf3451523affc46423ae13d0d2f8b446da8b0a4e805c594a1",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-01/evidence/validation_attempt_01.json",
+          "baseline_git_blob": "d0f80a1abe048a0f88f3641a85a27e6c701088c9",
+          "baseline_sha256": "d4473850955bbd8ce4dd6bc2aaf8cca5e4919e1912bfea49837d772e51296fbc",
+          "current_sha256": "d4473850955bbd8ce4dd6bc2aaf8cca5e4919e1912bfea49837d772e51296fbc",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-01/evidence/validation_results.json",
+          "baseline_git_blob": "6a018bc28183fa36e7ed1ceea2ac1b2ede27b9f9",
+          "baseline_sha256": "84d16ecf1d0fc23ad792a24d702548b120a3a866291955f60e46e19aa9817849",
+          "current_sha256": "84d16ecf1d0fc23ad792a24d702548b120a3a866291955f60e46e19aa9817849",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-01/evidence/word_markdown_mapping.json",
+          "baseline_git_blob": "ae64d0e6ddb04b26e90673e5ddef0a41ab826c6e",
+          "baseline_sha256": "ffdfe1b01dda7f880d0a688fb2c0ea1b37aa4e40512befa6a6383ae757cd5a96",
+          "current_sha256": "ffdfe1b01dda7f880d0a688fb2c0ea1b37aa4e40512befa6a6383ae757cd5a96",
+          "unchanged": true
+        },
+        {
+          "path": "docs/sync/PR3_MANAGEMENT_INTEGRATION.md",
+          "baseline_git_blob": "dc4716d4e6bc1a429eb97333d8f2c07f8aba1dd3",
+          "baseline_sha256": "6f99457577750894b4b07d83cecf4cd10b68ce5ec710b72e7d832e6a4f082377",
+          "current_sha256": "6f99457577750894b4b07d83cecf4cd10b68ce5ec710b72e7d832e6a4f082377",
+          "unchanged": true
+        },
+        {
+          "path": "docs/sync/evidence/pr3_management_validation.json",
+          "baseline_git_blob": "bf193e00605fea931e4d9dfc9d14d36f1e75b9d3",
+          "baseline_sha256": "01bb6a1dc9f2fa7b147f8982024caeeda197d66844298fc29a61571a5f476867",
+          "current_sha256": "01bb6a1dc9f2fa7b147f8982024caeeda197d66844298fc29a61571a5f476867",
+          "unchanged": true
+        },
+        {
+          "path": "docs/sync/evidence/pr3_source_comparison.json",
+          "baseline_git_blob": "32ee4fb94de49301ef9dee753c318cd169cd1eb5",
+          "baseline_sha256": "d238b1bdc23b74f39e60b66a7e60cce823092077261cf7a042a129134d51b5ec",
+          "current_sha256": "d238b1bdc23b74f39e60b66a7e60cce823092077261cf7a042a129134d51b5ec",
+          "unchanged": true
+        },
+        {
+          "path": "docs/tasks/TASK_BACKLOG.md",
+          "baseline_git_blob": "9c6b83bc506d9a467a1e3c8f0ae4978855d62bce",
+          "baseline_sha256": "94e5d059e345732cf260269471903f269fb0430acc89d8403cf3c68583f28dc1",
+          "current_sha256": "94e5d059e345732cf260269471903f269fb0430acc89d8403cf3c68583f28dc1",
+          "unchanged": true
+        },
+        {
+          "path": "docs/tasks/TASK_TEMPLATE.md",
+          "baseline_git_blob": "93413016b8b430ce02eb2f348e4e0b625bd836c9",
+          "baseline_sha256": "1e93f0278e490414118874711fd4178e578a566ba3f9a687ccf5db76200ade87",
+          "current_sha256": "1e93f0278e490414118874711fd4178e578a566ba3f9a687ccf5db76200ade87",
+          "unchanged": true
+        },
+        {
+          "path": "docs/testing/TEST_PLAN.md",
+          "baseline_git_blob": "b451c6b5308813f650322d3a9e7b189299103e38",
+          "baseline_sha256": "ec770f329671881a660fda55f50d3b19f0337707a4eb05832a3f1f0b046d59be",
+          "current_sha256": "ec770f329671881a660fda55f50d3b19f0337707a4eb05832a3f1f0b046d59be",
+          "unchanged": true
+        },
+        {
+          "path": "prompts/CHATGPT_REVIEW_SESSION.md",
+          "baseline_git_blob": "ab827e515e7dd7a8eda7f7cf2f4aa5d167ccc8cb",
+          "baseline_sha256": "ba8bcff7989de32f793e21ca042c6f9201d048a2ddda8d0ff4901306eaa280f4",
+          "current_sha256": "ba8bcff7989de32f793e21ca042c6f9201d048a2ddda8d0ff4901306eaa280f4",
+          "unchanged": true
+        },
+        {
+          "path": "prompts/CODEX_M0_START.md",
+          "baseline_git_blob": "5a0ba5bc475e1df36a3b94e4c46a1448867cbb21",
+          "baseline_sha256": "2c6bfcdf7e9e096b02b9ea1e84006f9ac0ad6adea798187cb5a5567071e8bdf5",
+          "current_sha256": "2c6bfcdf7e9e096b02b9ea1e84006f9ac0ad6adea798187cb5a5567071e8bdf5",
+          "unchanged": true
+        },
+        {
+          "path": "prompts/CODEX_NEW_SESSION.md",
+          "baseline_git_blob": "9e63ad4a4c1daf5a314e22dd45ea37688c87c3b7",
+          "baseline_sha256": "12b2e357ce6d4d3037d04cba3fffd939a644c99ea471d71bef6d6024c0f51ec2",
+          "current_sha256": "12b2e357ce6d4d3037d04cba3fffd939a644c99ea471d71bef6d6024c0f51ec2",
+          "unchanged": true
+        },
+        {
+          "path": "scripts/build_chatgpt_pack.py",
+          "baseline_git_blob": "f3f7e27818c1c73ce0a62669f9ff58eaa1cfdb8a",
+          "baseline_sha256": "4cb5cf8377f011aa9377a4e1d6432cd96a4397a053da69aff59ee66b2a014f5e",
+          "current_sha256": "4cb5cf8377f011aa9377a4e1d6432cd96a4397a053da69aff59ee66b2a014f5e",
+          "unchanged": true
+        },
+        {
+          "path": "scripts/build_m0_01_register.py",
+          "baseline_git_blob": "72ac8da77e8787e6d71ed08ce438ae7645ade998",
+          "baseline_sha256": "f736a5ca4bb684a209b071b8fa9678da330a5a215e382ffa5ecf48b9c00ee168",
+          "current_sha256": "f736a5ca4bb684a209b071b8fa9678da330a5a215e382ffa5ecf48b9c00ee168",
+          "unchanged": true
+        },
+        {
+          "path": "scripts/check_knowledge.py",
+          "baseline_git_blob": "bc5e8a280f6d51d86a8b8b5d40473f3d7974f1dd",
+          "baseline_sha256": "78c14eae63633bb742954a8b0b66844e9eb2ea04508c39b0a761706363aa92d5",
+          "current_sha256": "78c14eae63633bb742954a8b0b66844e9eb2ea04508c39b0a761706363aa92d5",
+          "unchanged": true
+        },
+        {
+          "path": "scripts/check_m0_01.py",
+          "baseline_git_blob": "d3bc0187e362ba9e52a50eb58f12ca66fddd3818",
+          "baseline_sha256": "44ce141435a9af03f097882a0d272fbdc75e0b4213c13931efc6af7c45a07afe",
+          "current_sha256": "44ce141435a9af03f097882a0d272fbdc75e0b4213c13931efc6af7c45a07afe",
+          "unchanged": true
+        }
+      ],
+      "whitespace_commands": [
+        {
+          "command": [
+            "git",
+            "-c",
+            "core.whitespace=blank-at-eol,space-before-tab,cr-at-eol",
+            "diff",
+            "--check"
+          ],
+          "cwd": "D:\\suyin\\m0-02-scope-closure",
+          "started_at_utc": "2026-10-16T13:05:39.023710+00:00",
+          "finished_at_utc": "2026-10-16T13:05:39.145521+00:00",
+          "expected": "exit 0; no whitespace errors under the existing CRLF convention",
+          "exit_code": 2,
+          "stdout": "CHATGPT_KNOWLEDGE_PACK.md:897: trailing whitespace.\n+版本：设计基线 V1.0 · 文档整理版  \r\nCHATGPT_KNOWLEDGE_PACK.md:898: trailing whitespace.\n+日期：2026-10-14  \r\nCHATGPT_KNOWLEDGE_PACK.md:992: trailing whitespace.\n+版本：设计基线 V1.0 · 数据模型实施设计  \r\nCHATGPT_KNOWLEDGE_PACK.md:993: trailing whitespace.\n+日期：2026-10-14  \r\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "git",
+            "-c",
+            "core.whitespace=blank-at-eol,space-before-tab,cr-at-eol",
+            "diff",
+            "--check",
+            "--cached"
+          ],
+          "cwd": "D:\\suyin\\m0-02-scope-closure",
+          "started_at_utc": "2026-10-16T13:05:39.145521+00:00",
+          "finished_at_utc": "2026-10-16T13:05:39.247448+00:00",
+          "expected": "exit 0; no whitespace errors under the existing CRLF convention",
+          "exit_code": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "git",
+            "-c",
+            "core.whitespace=blank-at-eol,space-before-tab,cr-at-eol",
+            "diff",
+            "--check",
+            "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+          ],
+          "cwd": "D:\\suyin\\m0-02-scope-closure",
+          "started_at_utc": "2026-10-16T13:05:39.247448+00:00",
+          "finished_at_utc": "2026-10-16T13:05:39.402007+00:00",
+          "expected": "exit 0; no whitespace errors under the existing CRLF convention",
+          "exit_code": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      ],
+      "approval_continuation_head": "06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df",
+      "preapproval_evidence": [
+        {
+          "path": "docs/reviews/M0-02/evidence/command_runs.json",
+          "sha256": "2c534f18d353aa9bc080e59b0fa8e3179526a4d7e0b5e2eaf93d427260444ab3",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/command_runs_validation.json",
+          "sha256": "9507e783d1bc0e3d782fcd3f592cfa48b2436c3d5475edadaba97c18bcada791",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/final_diff_review.json",
+          "sha256": "4ce19399990b6cf93e169bcb781aedb419b2e065fdd580bff3f49dc4b0a53ca1",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/git_transport.json",
+          "sha256": "3ad9b827645da6ac1705ea1fa80b2673f8ca9de94502fe627f6456a68884f87a",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/independent_review.json",
+          "sha256": "00efe2f5de8c0006bc8041fba4712173a8103a54d74d78aeb53050c7e0e67c0f",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/legacy_before_first_output_exists.json",
+          "sha256": "c8962f83d573c06114b81b1dd3f3025828a73b1598e33d78665f5d01efa9e55a",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/legacy_command_run.json",
+          "sha256": "7ae012a02410830d5fab4852fd565599a4402544a92496b1ccab1244decdadf2",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/legacy_validation.json",
+          "sha256": "4c65d5727f106efadaebf0652cf8eb0cf8187b9db589f4460e1cdbf2ab3a787b",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/legacy_validation_final.json",
+          "sha256": "8d7fdb503447c6b01a1a9d55497efd8b1b8362642285099258f6040a50759686",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/negative_probes.json",
+          "sha256": "9db9daa2393a24ffe1eee83f418c36a606c5fe6bc9b15cb6c8de512c8427e265",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/negative_probes_initial.json",
+          "sha256": "efed0d4247300fab7b88d8642ee8b009dcfd1ca828dddae3128d5d0502ac1103",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/other_workspaces_after.json",
+          "sha256": "bfc88eb25e720feec22086409b591861113bf964d8059a9f5963e7ba20d4b5b4",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/other_workspaces_before.json",
+          "sha256": "874e7d3c5d8761627398b7abb453ecc0dd8cea6824473b1bcbc03fbfa120e6f0",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/validation_after_probe_fix.json",
+          "sha256": "c8a2eaa897bc3c3314a629eeb32f38d4e8f7b4a3af68752ce436159a8a578306",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/validation_before_first_output_exists.json",
+          "sha256": "3fa8624382589523968d4d64a22e1e20ce8d50c0375be431c2e8a0e68f40d4a5",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/validation_initial.json",
+          "sha256": "49524d18181cf90ec7ee2b3664531d2a8d0d71b971906d4a0969530d1548f434",
+          "unchanged": true
+        },
+        {
+          "path": "docs/reviews/M0-02/evidence/validation_results.json",
+          "sha256": "a42b80f63f6042adf5ff3ed8577913e4982458736b5cda49b1c7fef68195cebc",
+          "unchanged": true
+        }
+      ],
+      "append_only_approved_layers": [
+        {
+          "path": "DECISION_LOG.md",
+          "prior_sha256": "80a787b9e7bcf995e605af2472436aaae5af351adb81606a6365b00c21139aa7",
+          "prior_byte_count": 2304,
+          "prior_prefix_unchanged": true,
+          "appended_byte_count": 2499
+        },
+        {
+          "path": "docs/PRD.md",
+          "prior_sha256": "6072594bacb369b72117beb6f71d55649e90c5c17937fc62e5a722052df2ebef",
+          "prior_byte_count": 19934,
+          "prior_prefix_unchanged": true,
+          "appended_byte_count": 3934
+        },
+        {
+          "path": "docs/decisions/CHANGE_CONTROL.md",
+          "prior_sha256": "991b05a45b23ee2b8d645610395c726f117257759098ac83c46f6d5a1ca797ed",
+          "prior_byte_count": 3304,
+          "prior_prefix_unchanged": true,
+          "appended_byte_count": 899
+        },
+        {
+          "path": "docs/requirements/PRIORITY_SCOPE.md",
+          "prior_sha256": "bd6976d517fc816dea22bcf03290654c70bbd56221e3da1b79c0ed204c6c7b74",
+          "prior_byte_count": 1782,
+          "prior_prefix_unchanged": true,
+          "appended_byte_count": 2237
+        }
+      ]
+    },
+    {
+      "check": "five_Word_bytes_CRC_XML_and_preserved_UI_source_gaps",
+      "started_at_utc": "2026-10-16T13:05:39.402007+00:00",
+      "finished_at_utc": "2026-10-16T13:05:39.433011+00:00",
+      "passed": true,
+      "errors": [],
+      "word_pairs": [
+        {
+          "word_path": "docs/original_word/01_正式PRD_V1.0.docx",
+          "markdown_path": "docs/PRD.md",
+          "zip_crc_bad_member": null,
+          "paragraph_count": 415,
+          "embedded_media": [],
+          "extracted_text_sha256": "cbe2cb02c02d3aaf7f633ae72e7697e985997b0be9a0040d7e695cb464fa0d2c"
+        },
+        {
+          "word_path": "docs/original_word/02_技术架构_V1.0.docx",
+          "markdown_path": "docs/TECHNICAL_ARCHITECTURE.md",
+          "zip_crc_bad_member": null,
+          "paragraph_count": 95,
+          "embedded_media": [],
+          "extracted_text_sha256": "badbe4f5e9bfd1b5948a6f66e2d8c46f0d2ed4679abaad6977efaf85226ba536"
+        },
+        {
+          "word_path": "docs/original_word/03_数据库设计_V1.0.docx",
+          "markdown_path": "docs/DATABASE_DESIGN.md",
+          "zip_crc_bad_member": null,
+          "paragraph_count": 206,
+          "embedded_media": [],
+          "extracted_text_sha256": "3b0020fee8c43ffd4c93767b17c9534d158b3a425ef7f562cc5bf947c4a111c2"
+        },
+        {
+          "word_path": "docs/original_word/04_工程规范_V1.0.docx",
+          "markdown_path": "docs/ENGINEERING_STANDARDS.md",
+          "zip_crc_bad_member": null,
+          "paragraph_count": 59,
+          "embedded_media": [],
+          "extracted_text_sha256": "54fa915a3a80cb06f69e7fa89b5d785afa1bc15b46c0929ab97a3fd6afd95c99"
+        },
+        {
+          "word_path": "docs/original_word/05_Codex分阶段开发方案_V1.0.docx",
+          "markdown_path": "docs/CODEX_DEVELOPMENT_PLAN.md",
+          "zip_crc_bad_member": null,
+          "paragraph_count": 50,
+          "embedded_media": [],
+          "extracted_text_sha256": "c02028c0c75c8c5935141a206d7368375b8fe68b0010d0d12a23e8274c7f98d9"
+        }
+      ],
+      "tracked_reference_images": [],
+      "original_source_images": [],
+      "embedded_media_count": 0,
+      "semantic_equivalence": "not_established",
+      "layout_review": "not_run"
+    },
+    {
+      "check": "inherited_13_findings_17_risks_still_unresolved",
+      "started_at_utc": "2026-10-16T13:05:39.433011+00:00",
+      "finished_at_utc": "2026-10-16T13:05:39.472124+00:00",
+      "passed": true,
+      "errors": [],
+      "finding_ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F12",
+        "F13"
+      ],
+      "risk_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17"
+      ],
+      "conflict_count": 37,
+      "status_counts": {
+        "open": 33,
+        "registered": 3,
+        "current_status_corrected": 1
+      }
+    },
+    {
+      "check": "35_subREQ_exact_sources_priorities_risks_dependencies_and_matrix",
+      "started_at_utc": "2026-10-16T13:05:39.472124+00:00",
+      "finished_at_utc": "2026-10-16T13:05:39.599463+00:00",
+      "passed": true,
+      "errors": [],
+      "subrequirement_count": 35,
+      "parent_counts": {
+        "D014": 7,
+        "D017": 6,
+        "D020": 3,
+        "D024": 8,
+        "D035": 1,
+        "D058": 4,
+        "D045": 2,
+        "D011": 1,
+        "D059": 1,
+        "D098": 1,
+        "D100": 1
+      },
+      "approved_former_candidate_count": 14,
+      "approved_former_candidate_ids": [
+        "REQ-D014-02",
+        "REQ-D014-03",
+        "REQ-D014-04",
+        "REQ-D014-05",
+        "REQ-D014-07",
+        "REQ-D017-05",
+        "REQ-D024-01",
+        "REQ-D024-02",
+        "REQ-D024-03",
+        "REQ-D024-04",
+        "REQ-D024-06",
+        "REQ-D024-07",
+        "REQ-D035-01",
+        "REQ-D058-02"
+      ],
+      "pending_candidate_count": 0,
+      "pending_candidate_ids": [],
+      "requirements": [
+        {
+          "req_id": "REQ-D014-01",
+          "parent_d": "D014",
+          "exact_source_span": "541-599",
+          "supporting_d_count": 6,
+          "priority": "P1",
+          "priority_approval_status": "not_applicable",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [
+            "SC-01"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-08",
+            "M0-10",
+            "M4"
+          ]
+        },
+        {
+          "req_id": "REQ-D014-02",
+          "parent_d": "D014",
+          "exact_source_span": "541-599",
+          "supporting_d_count": 6,
+          "priority": "P1",
+          "priority_approval_status": "approved",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [
+            "SC-01"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-08",
+            "M0-10",
+            "M4"
+          ]
+        },
+        {
+          "req_id": "REQ-D014-03",
+          "parent_d": "D014",
+          "exact_source_span": "541-599",
+          "supporting_d_count": 6,
+          "priority": "P1",
+          "priority_approval_status": "approved",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [
+            "SC-01"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-08",
+            "M0-10",
+            "M4"
+          ]
+        },
+        {
+          "req_id": "REQ-D014-04",
+          "parent_d": "D014",
+          "exact_source_span": "541-599",
+          "supporting_d_count": 6,
+          "priority": "P1",
+          "priority_approval_status": "approved",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [
+            "SC-01"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-08",
+            "M0-10",
+            "M4"
+          ]
+        },
+        {
+          "req_id": "REQ-D014-05",
+          "parent_d": "D014",
+          "exact_source_span": "541-599",
+          "supporting_d_count": 6,
+          "priority": "P1",
+          "priority_approval_status": "approved",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [
+            "SC-01",
+            "SC-06"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-08",
+            "M0-10",
+            "M4"
+          ]
+        },
+        {
+          "req_id": "REQ-D014-06",
+          "parent_d": "D014",
+          "exact_source_span": "541-599",
+          "supporting_d_count": 6,
+          "priority": "P0",
+          "priority_approval_status": "not_applicable",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [
+            "SC-01"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-08",
+            "M0-10",
+            "M4"
+          ]
+        },
+        {
+          "req_id": "REQ-D014-07",
+          "parent_d": "D014",
+          "exact_source_span": "541-599",
+          "supporting_d_count": 6,
+          "priority": "P2",
+          "priority_approval_status": "approved",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [
+            "SC-01"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-08",
+            "M0-10",
+            "M4"
+          ]
+        },
+        {
+          "req_id": "REQ-D017-01",
+          "parent_d": "D017",
+          "exact_source_span": "702-745",
+          "supporting_d_count": 9,
+          "priority": "P1",
+          "priority_approval_status": "not_applicable",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [
+            "SC-03"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-08",
+            "M0-10",
+            "M3"
+          ]
+        },
+        {
+          "req_id": "REQ-D017-02",
+          "parent_d": "D017",
+          "exact_source_span": "702-745",
+          "supporting_d_count": 9,
+          "priority": "P1",
+          "priority_approval_status": "not_applicable",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [
+            "SC-03"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-08",
+            "M0-10",
+            "M3"
+          ]
+        },
+        {
+          "req_id": "REQ-D017-03",
+          "parent_d": "D017",
+          "exact_source_span": "702-745",
+          "supporting_d_count": 9,
+          "priority": "P0",
+          "priority_approval_status": "not_applicable",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [
+            "SC-03"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-08",
+            "M0-10",
+            "M3"
+          ]
+        },
+        {
+          "req_id": "REQ-D017-04",
+          "parent_d": "D017",
+          "exact_source_span": "702-745",
+          "supporting_d_count": 9,
+          "priority": "P0/P1",
+          "priority_approval_status": "not_applicable",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [
+            "SC-03"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-08",
+            "M0-10",
+            "M3"
+          ]
+        },
+        {
+          "req_id": "REQ-D017-05",
+          "parent_d": "D017",
+          "exact_source_span": "702-745",
+          "supporting_d_count": 9,
+          "priority": "P1",
+          "priority_approval_status": "approved",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [
+            "SC-03"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-08",
+            "M0-10",
+            "M3"
+          ]
+        },
+        {
+          "req_id": "REQ-D017-06",
+          "parent_d": "D017",
+          "exact_source_span": "702-745",
+          "supporting_d_count": 9,
+          "priority": "P0/P1",
+          "priority_approval_status": "not_applicable",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [
+            "SC-03"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-08",
+            "M0-10",
+            "M3"
+          ]
+        },
+        {
+          "req_id": "REQ-D020-01",
+          "parent_d": "D020",
+          "exact_source_span": "842-886",
+          "supporting_d_count": 7,
+          "priority": "P1",
+          "priority_approval_status": "not_applicable",
+          "stage_approval_status": "approved",
+          "scope_decision_ids": [
+            "SC-04"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-09",
+            "M0-10",
+            "M2",
+            "M3",
+            "M6"
+          ]
+        },
+        {
+          "req_id": "REQ-D020-02",
+          "parent_d": "D020",
+          "exact_source_span": "842-886",
+          "supporting_d_count": 7,
+          "priority": "P1",
+          "priority_approval_status": "not_applicable",
+          "stage_approval_status": "approved",
+          "scope_decision_ids": [
+            "SC-04"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-09",
+            "M0-10",
+            "M2",
+            "M3",
+            "M6"
+          ]
+        },
+        {
+          "req_id": "REQ-D020-03",
+          "parent_d": "D020",
+          "exact_source_span": "842-886",
+          "supporting_d_count": 7,
+          "priority": "P1",
+          "priority_approval_status": "not_applicable",
+          "stage_approval_status": "approved",
+          "scope_decision_ids": [
+            "SC-04"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-09",
+            "M0-10",
+            "M2",
+            "M3",
+            "M6"
+          ]
+        },
+        {
+          "req_id": "REQ-D024-01",
+          "parent_d": "D024",
+          "exact_source_span": "1027-1070",
+          "supporting_d_count": 9,
+          "priority": "P1",
+          "priority_approval_status": "approved",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [
+            "SC-02"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-08",
+            "M0-10",
+            "M3"
+          ]
+        },
+        {
+          "req_id": "REQ-D024-02",
+          "parent_d": "D024",
+          "exact_source_span": "1027-1070",
+          "supporting_d_count": 9,
+          "priority": "P1",
+          "priority_approval_status": "approved",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [
+            "SC-02"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-08",
+            "M0-10",
+            "M3"
+          ]
+        },
+        {
+          "req_id": "REQ-D024-03",
+          "parent_d": "D024",
+          "exact_source_span": "1027-1070",
+          "supporting_d_count": 9,
+          "priority": "P2",
+          "priority_approval_status": "approved",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [
+            "SC-02"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-08",
+            "M0-10",
+            "M3"
+          ]
+        },
+        {
+          "req_id": "REQ-D024-04",
+          "parent_d": "D024",
+          "exact_source_span": "1027-1070",
+          "supporting_d_count": 9,
+          "priority": "P2",
+          "priority_approval_status": "approved",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [
+            "SC-02"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-08",
+            "M0-10",
+            "M3"
+          ]
+        },
+        {
+          "req_id": "REQ-D024-05",
+          "parent_d": "D024",
+          "exact_source_span": "1027-1070",
+          "supporting_d_count": 9,
+          "priority": "P0/P1",
+          "priority_approval_status": "not_applicable",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [
+            "SC-02"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-08",
+            "M0-10",
+            "M3"
+          ]
+        },
+        {
+          "req_id": "REQ-D024-06",
+          "parent_d": "D024",
+          "exact_source_span": "1027-1070",
+          "supporting_d_count": 9,
+          "priority": "P1",
+          "priority_approval_status": "approved",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [
+            "SC-02"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-08",
+            "M0-10",
+            "M3"
+          ]
+        },
+        {
+          "req_id": "REQ-D024-07",
+          "parent_d": "D024",
+          "exact_source_span": "1027-1070",
+          "supporting_d_count": 9,
+          "priority": "P1",
+          "priority_approval_status": "approved",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [
+            "SC-02"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-08",
+            "M0-10",
+            "M3"
+          ]
+        },
+        {
+          "req_id": "REQ-D024-08",
+          "parent_d": "D024",
+          "exact_source_span": "1027-1070",
+          "supporting_d_count": 9,
+          "priority": "P0/P1",
+          "priority_approval_status": "not_applicable",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [
+            "SC-02"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-08",
+            "M0-10",
+            "M3"
+          ]
+        },
+        {
+          "req_id": "REQ-D035-01",
+          "parent_d": "D035",
+          "exact_source_span": "1560-1620",
+          "supporting_d_count": 6,
+          "priority": "P1",
+          "priority_approval_status": "approved",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [
+            "SC-01"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-08",
+            "M0-10",
+            "M3",
+            "M4"
+          ]
+        },
+        {
+          "req_id": "REQ-D058-01",
+          "parent_d": "D058",
+          "exact_source_span": "2615-2663",
+          "supporting_d_count": 6,
+          "priority": "P1",
+          "priority_approval_status": "not_applicable",
+          "stage_approval_status": "approved",
+          "scope_decision_ids": [
+            "SC-05"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-08",
+            "M0-10",
+            "M4",
+            "M6"
+          ]
+        },
+        {
+          "req_id": "REQ-D058-02",
+          "parent_d": "D058",
+          "exact_source_span": "2615-2663",
+          "supporting_d_count": 6,
+          "priority": "P1",
+          "priority_approval_status": "approved",
+          "stage_approval_status": "approved",
+          "scope_decision_ids": [
+            "SC-05"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-08",
+            "M0-10",
+            "M4",
+            "M6"
+          ]
+        },
+        {
+          "req_id": "REQ-D058-03",
+          "parent_d": "D058",
+          "exact_source_span": "2615-2663",
+          "supporting_d_count": 6,
+          "priority": "P1",
+          "priority_approval_status": "not_applicable",
+          "stage_approval_status": "approved",
+          "scope_decision_ids": [
+            "SC-05"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-08",
+            "M0-10",
+            "M4",
+            "M6"
+          ]
+        },
+        {
+          "req_id": "REQ-D058-04",
+          "parent_d": "D058",
+          "exact_source_span": "2615-2663",
+          "supporting_d_count": 6,
+          "priority": "P2",
+          "priority_approval_status": "not_applicable",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [
+            "SC-05"
+          ],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-08",
+            "M0-10",
+            "M4",
+            "M6"
+          ]
+        },
+        {
+          "req_id": "REQ-D045-01",
+          "parent_d": "D045",
+          "exact_source_span": "2031-2078",
+          "supporting_d_count": 6,
+          "priority": "P0/P1",
+          "priority_approval_status": "not_applicable",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-10",
+            "M3"
+          ]
+        },
+        {
+          "req_id": "REQ-D045-02",
+          "parent_d": "D045",
+          "exact_source_span": "2031-2078",
+          "supporting_d_count": 6,
+          "priority": "P2",
+          "priority_approval_status": "not_applicable",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-10",
+            "M3"
+          ]
+        },
+        {
+          "req_id": "REQ-D011-01",
+          "parent_d": "D011",
+          "exact_source_span": "389-431",
+          "supporting_d_count": 6,
+          "priority": "P0",
+          "priority_approval_status": "not_applicable",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [],
+          "planned_task_dependencies": [
+            "M0-05",
+            "M0-06",
+            "M0-07",
+            "M0-08",
+            "M0-10"
+          ]
+        },
+        {
+          "req_id": "REQ-D059-01",
+          "parent_d": "D059",
+          "exact_source_span": "2667-2710",
+          "supporting_d_count": 2,
+          "priority": "P0/P1/P2",
+          "priority_approval_status": "not_applicable",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [],
+          "planned_task_dependencies": [
+            "M0-02",
+            "M0-10"
+          ]
+        },
+        {
+          "req_id": "REQ-D098-01",
+          "parent_d": "D098",
+          "exact_source_span": "4506-4561",
+          "supporting_d_count": 2,
+          "priority": "P0",
+          "priority_approval_status": "not_applicable",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [],
+          "planned_task_dependencies": [
+            "M0-02",
+            "M0-10"
+          ]
+        },
+        {
+          "req_id": "REQ-D100-01",
+          "parent_d": "D100",
+          "exact_source_span": "4619-4639",
+          "supporting_d_count": 7,
+          "priority": "P0",
+          "priority_approval_status": "not_applicable",
+          "stage_approval_status": "planning_only_not_product_approval",
+          "scope_decision_ids": [],
+          "planned_task_dependencies": [
+            "M0-02",
+            "M0-10"
+          ]
+        }
+      ],
+      "limitation": "Exact provenance/structure cross-check of the recorded user approval; does not establish business implementation or human acceptance."
+    },
+    {
+      "check": "six_approved_scope_decisions_and_rating_privacy_policy",
+      "started_at_utc": "2026-10-16T13:05:39.599463+00:00",
+      "finished_at_utc": "2026-10-16T13:05:39.606460+00:00",
+      "passed": true,
+      "errors": [],
+      "approved_decision_ids": [
+        "SC-01",
+        "SC-02",
+        "SC-03",
+        "SC-04",
+        "SC-05",
+        "SC-06"
+      ],
+      "approved_former_candidate_count": 14,
+      "human_acceptance": "not_reviewed",
+      "approval_source": "Current explicit user instruction; original external ChatGPT messages not independently fetched",
+      "original_approval_timestamp": null,
+      "original_approval_URL": null,
+      "rating_policy_structurally_checked": true,
+      "business_rating_tests": "not_applicable"
+    },
+    {
+      "check": "product_scope_task_authorization_and_human_gates_separate",
+      "started_at_utc": "2026-10-16T13:05:39.606460+00:00",
+      "finished_at_utc": "2026-10-16T13:05:39.607461+00:00",
+      "passed": true,
+      "errors": [],
+      "scope_decisions_pending": [],
+      "scope_decisions_approved": [
+        "SC-01",
+        "SC-02",
+        "SC-03",
+        "SC-04",
+        "SC-05",
+        "SC-06"
+      ],
+      "human_acceptance": "accepted",
+      "deployment": "not_run",
+      "task_record_present": true
+    },
+    {
+      "check": "all_repository_Markdown_links_and_anchors",
+      "started_at_utc": "2026-10-16T13:05:39.607461+00:00",
+      "finished_at_utc": "2026-10-16T13:05:40.515017+00:00",
+      "passed": true,
+      "errors": [],
+      "markdown_files": 57,
+      "local_targets_checked": 704,
+      "local_anchors_checked": 335,
+      "external_url_occurrences_not_probed": 83,
+      "parser_scope": "Inline/reference links outside code; GFM headings/HTML IDs/line anchors; snapshot uses original source directories."
+    },
+    {
+      "check": "all_JSON_local_references_and_source_lines",
+      "started_at_utc": "2026-10-16T13:05:40.515017+00:00",
+      "finished_at_utc": "2026-10-16T13:05:41.552692+00:00",
+      "passed": true,
+      "errors": [],
+      "json_files": 60,
+      "local_paths_checked": 3896,
+      "line_reference_objects_checked": 688,
+      "historical_relative_path_mappings": [
+        {
+          "historical_json": "docs/reviews/M0-00/evidence/input_snapshot.json",
+          "pointer": "original_package_manifest/path",
+          "original_relative_path": "../manifest_sha256.txt",
+          "resolution_context": "Original source package repository/ working directory",
+          "resolved_source_path": "D:\\suyin\\campus_square_v1\\manifest_sha256.txt",
+          "registered_sha256_matches": true
+        }
+      ],
+      "limitation": "Declared path/evidence/span fields checked; free-form historical prose is not a machine path."
+    },
+    {
+      "check": "18_knowledge_index_body_hashes",
+      "started_at_utc": "2026-10-16T13:05:41.552692+00:00",
+      "finished_at_utc": "2026-10-16T13:05:41.671719+00:00",
+      "passed": true,
+      "errors": [],
+      "source_count": 18,
+      "sources": [
+        {
+          "path": "PROJECT_CONTEXT.md",
+          "normalized_utf8_sha256": "7dbd2e7a13ded4d69d8dd8d9699aac71f7e3a2fcf5709f1001e01fd05248feb5",
+          "index_hash_prefix": "7dbd2e7a13ded4d6"
+        },
+        {
+          "path": "DECISION_LOG.md",
+          "normalized_utf8_sha256": "8fb94cd7a554e717c0ac9d1b4a2992d81c8257afa1e8aa2a6813e990e280bd02",
+          "index_hash_prefix": "8fb94cd7a554e717"
+        },
+        {
+          "path": "PROJECT_PROGRESS.md",
+          "normalized_utf8_sha256": "c943ee9a24654283926369710bbc1d989ccaa35f27230f5040efdc908442f16d",
+          "index_hash_prefix": "c943ee9a24654283"
+        },
+        {
+          "path": "HANDOFF.md",
+          "normalized_utf8_sha256": "74ef5e51c3a607414148a78dd2c76c256543726fb4d9eaa093012b2456525c68",
+          "index_hash_prefix": "74ef5e51c3a60741"
+        },
+        {
+          "path": "SYNC_POLICY.md",
+          "normalized_utf8_sha256": "164670eca141613ea83d0ea4ba297d88796cb98309b7d2e90b7e52161eb02d13",
+          "index_hash_prefix": "164670eca141613e"
+        },
+        {
+          "path": "AGENTS.md",
+          "normalized_utf8_sha256": "e3f3da61a09bdcdded82558b1b180efa7f01226b7ee5f4600adf7c7e7198be0b",
+          "index_hash_prefix": "e3f3da61a09bdcdd"
+        },
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "normalized_utf8_sha256": "620d3abb153b826ee6ebea184a74681d9af88a27976c4de629f7228ffee11528",
+          "index_hash_prefix": "620d3abb153b826e"
+        },
+        {
+          "path": "docs/requirements/PRIORITY_SCOPE.md",
+          "normalized_utf8_sha256": "adee5eaaf2449a889a48991155779a63aca81c1805a4cb3d849c30abb7c12a19",
+          "index_hash_prefix": "adee5eaaf2449a88"
+        },
+        {
+          "path": "docs/PRD.md",
+          "normalized_utf8_sha256": "27ca9705119e30bee6c3eba49468662941bb5b43e563cc5116e90473d973de94",
+          "index_hash_prefix": "27ca9705119e30be"
+        },
+        {
+          "path": "docs/TECHNICAL_ARCHITECTURE.md",
+          "normalized_utf8_sha256": "f6d1a4a0580e86fd482924c74822f4bdcea1e573e1b4747b820f888ba28e18e9",
+          "index_hash_prefix": "f6d1a4a0580e86fd"
+        },
+        {
+          "path": "docs/DATABASE_DESIGN.md",
+          "normalized_utf8_sha256": "177e613997fd342eea8a2cfbd1862f8c8c6063126e05fbe917c4c233e72d1982",
+          "index_hash_prefix": "177e613997fd342e"
+        },
+        {
+          "path": "docs/ENGINEERING_STANDARDS.md",
+          "normalized_utf8_sha256": "61d60aaeadf34877863d6e60526c859539a8e392f537e44dfbd2bccde877c03b",
+          "index_hash_prefix": "61d60aaeadf34877"
+        },
+        {
+          "path": "docs/CODEX_DEVELOPMENT_PLAN.md",
+          "normalized_utf8_sha256": "c0edb92d58a1128c3c6b24ed143bbcf7b7f03f543830506b617940271ed40ac2",
+          "index_hash_prefix": "c0edb92d58a1128c"
+        },
+        {
+          "path": "docs/design/UI_DESIGN_SYSTEM.md",
+          "normalized_utf8_sha256": "7639471181b0b5ef3436b91ea5f25505c0eab45dbe3bf2ea746814500d1dfb9a",
+          "index_hash_prefix": "7639471181b0b5ef"
+        },
+        {
+          "path": "docs/design/UI_AND_INTERACTION.md",
+          "normalized_utf8_sha256": "fa83c8bfe13ae94495f59e511aaba20088995715b1260408fab2e62d216d5c3c",
+          "index_hash_prefix": "fa83c8bfe13ae944"
+        },
+        {
+          "path": "docs/design/PUBLISH_FORM_COMMON_SPEC.md",
+          "normalized_utf8_sha256": "bcd64ae7ff9231869d65118f5902b3758f562c1bb32ee25aaada294f5fa4af36",
+          "index_hash_prefix": "bcd64ae7ff923186"
+        },
+        {
+          "path": "docs/testing/TEST_PLAN.md",
+          "normalized_utf8_sha256": "9918e3c46b2700c7d0f95bc5cc7e21b5599959f7d511e8a02433f13e74ed274c",
+          "index_hash_prefix": "9918e3c46b2700c7"
+        },
+        {
+          "path": "docs/decisions/CHANGE_CONTROL.md",
+          "normalized_utf8_sha256": "e63a525ce04fecf66a9725997d0abca7b6f0c75f368fc382aafb7121ecd5221b",
+          "index_hash_prefix": "e63a525ce04fecf6"
+        }
+      ],
+      "generation_head": "deedf8c99bb943a0c80f9933ca85d4249c6ed307",
+      "hash_convention": "Universal-newline text re-encoded UTF-8; distinct from raw byte SHA-256."
+    },
+    {
+      "check": "credential_private_patterns_including_Word_XML",
+      "started_at_utc": "2026-10-16T13:05:41.671719+00:00",
+      "finished_at_utc": "2026-10-16T13:05:42.430689+00:00",
+      "passed": true,
+      "errors": [],
+      "files_scanned": 134,
+      "word_xml_members_scanned": 70,
+      "findings": [],
+      "limitation": "Pattern scan cannot prove absence of every private fact or secret; no matched content emitted."
+    },
+    {
+      "check": "isolated_document_validator_negative_controls",
+      "started_at_utc": "2026-10-16T13:05:42.612372+00:00",
+      "finished_at_utc": "2026-10-16T13:05:42.612372+00:00",
+      "passed": true,
+      "errors": [],
+      "probe_count": 22,
+      "evidence": "docs/reviews/M0-02/evidence/premerge_negative_probes_20261016_repaired.json"
+    }
+  ],
+  "failed_checks": [
+    "M0_02_main_baseline_protection_allowlist_and_whitespace"
+  ],
+  "business_tests": "not_applicable",
+  "build": "not_applicable",
+  "database_migrations": "not_applicable",
+  "ui_device_preview": "not_applicable",
+  "wechat_platform_integration": "not_applicable",
+  "deployment": "not_run",
+  "human_acceptance": "accepted",
+  "product_scope_approval": "approved",
+  "reviewer": "current_user",
+  "accepted_at": null,
+  "limitations": [
+    "Document checks do not establish business correctness, full semantic equivalence, legal qualification or human acceptance; product approval is based only on the explicit user instruction.",
+    "Original Word files are unchanged; CRC/XML checks are not page rendering or layout review.",
+    "External links are syntax-only here; separately recorded GitHub reads establish only their stated live facts.",
+    "Historical M0-01 evidence remains unchanged; task-specific legacy failure is retained separately.",
+    "Planned task references are not an implementation dependency DAG or authorization to start M0-03+.",
+    "Pattern scans do not prove absence of every private fact or secret; no matched content is emitted.",
+    "Output excludes its own hash; generation HEAD is a real checked-out commit, not a claim about a future final commit."
+  ]
+}

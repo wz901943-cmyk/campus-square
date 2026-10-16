@@ -1,21 +1,21 @@
 # 校园信息广场 · ChatGPT × Codex 知识快照 V1.0
 
-- 生成时间（UTC）：2026-10-15T16:17:47+00:00
-- Git HEAD：212c016aebc43cc5208e10dea91048f8cbe5f2dc
+- 生成时间（UTC）：2026-10-16T13:12:27+00:00
+- Git HEAD：532067612c5c586c22baa0e22efafe7d367d74e2
 - 设计基线：D100，V1.0 冻结、受控变更，M0–M6 阶段交付
 - 注意：这是静态快照；不自动更新 ChatGPT 项目附件，不证明最新 GitHub 仓库状态或业务测试
 
 ## 知识源索引
 
 - PROJECT_CONTEXT.md SHA256 前16位: 7dbd2e7a13ded4d6
-- DECISION_LOG.md SHA256 前16位: 80a787b9e7bcf995
-- PROJECT_PROGRESS.md SHA256 前16位: 70b1dec19e833287
-- HANDOFF.md SHA256 前16位: 4e67894af30c3ad4
+- DECISION_LOG.md SHA256 前16位: 8fb94cd7a554e717
+- PROJECT_PROGRESS.md SHA256 前16位: 12f28fc7c89fe5c4
+- HANDOFF.md SHA256 前16位: 81d9a764864f15d4
 - SYNC_POLICY.md SHA256 前16位: 164670eca141613e
 - AGENTS.md SHA256 前16位: e3f3da61a09bdcdd
 - docs/requirements/DECISION_MATRIX.md SHA256 前16位: 620d3abb153b826e
-- docs/requirements/PRIORITY_SCOPE.md SHA256 前16位: ac031c6bbef4702e
-- docs/PRD.md SHA256 前16位: 49efc920ef58daa1
+- docs/requirements/PRIORITY_SCOPE.md SHA256 前16位: adee5eaaf2449a88
+- docs/PRD.md SHA256 前16位: 27ca9705119e30be
 - docs/TECHNICAL_ARCHITECTURE.md SHA256 前16位: f6d1a4a0580e86fd
 - docs/DATABASE_DESIGN.md SHA256 前16位: 177e613997fd342e
 - docs/ENGINEERING_STANDARDS.md SHA256 前16位: 61d60aaeadf34877
@@ -24,7 +24,7 @@
 - docs/design/UI_AND_INTERACTION.md SHA256 前16位: fa83c8bfe13ae944
 - docs/design/PUBLISH_FORM_COMMON_SPEC.md SHA256 前16位: bcd64ae7ff923186
 - docs/testing/TEST_PLAN.md SHA256 前16位: 9918e3c46b2700c7
-- docs/decisions/CHANGE_CONTROL.md SHA256 前16位: cdf6f8a852867698
+- docs/decisions/CHANGE_CONTROL.md SHA256 前16位: e63a525ce04fecf6
 
 ---
 
@@ -107,14 +107,85 @@ GitHub 仓库经审批合并后的代码、文档与实际测试为权威事实�
 - CR / Issue / PR / Commit：
 - 测试证据及人工验收：
 
+## M0-02 六组子范围正式批准补充（2026-10-16登记）
+
+原D001–D100选择及上方历史条目保持不变。用户当前指令明确转述ChatGPT前一助手完整六组方案后用户回复“全部同意”，并逐项重述和重申批准。此处仅登记产品子范围批准，不代表M0-02最终人工验收、PR合并或后续任务启动。原批准精确日期/时间/独立URL未知，保持null，当前登记日期不冒充原批准时间。
+
+| 决策ID | 批准内容 | 状态/来源 |
+|---|---|---|
+| SC-01 | P1真实完成次数、双方有效评价资格、最小提交/展示、记录及“我的”入口；适用记录双方分别确认同一完成事实；普通帖完成规则不变；匿名P0；增强信用展示P2，无信用分/权重/排行榜 | approved；当前用户明确指令 |
+| SC-02 | P1楼中楼文本、点赞/取消、作者与匿名标识、至少一种稳定排序、本人/授权管理员删除、举报及必要审核；@/图评/未另批高级排序P2，八项保留 | approved；同上 |
+| SC-03 | 图片收发P1；会话鉴权、真实类型/安全检测、隔离审核、EXIF/GPS、私有存储/生命周期及离线补拉幂等；基础文本/匿名/拉黑举报/可靠性不延期 | approved；同上 |
+| SC-04 | 三分享物料均P1；M2实现主要能力，M3所需社交联动，M6实际平台与传播验证；真实资格/匿名/可见性/素材/真机仍待后续检查 | approved；同上 |
+| SC-05 | M4实现基础反馈提交、存储、后台受理及回复；M6真实运营收集处理跟进；公开建议广场/投票P2；敏感不公开、授权访问审计 | approved；同上 |
+| SC-06 | 1至5星、4或5星好评；有效好评数÷有效评价总数×100%；零有效评价显示“暂无评价”；每参与者每合格完成记录至多1条有效对方评价；正式无效的争议/撤销评价不统计；匿名资格/统计/展示P0 | approved；同上 |
+
+来源角色、原话“全部同意”、未知时间/URL、35条/原14候选及影响/任务映射，见[批准登记](docs/reviews/M0-02/SCOPE_DECISION_REGISTER.md)、[批准记录](docs/reviews/M0-02/evidence/scope_approval_record.json)、[受控补充单](docs/reviews/M0-02/SCOPE_APPROVAL_CHANGE.md)。无效后的重评、争议处理、显示精度及生命周期可后续细化，不擅改有效唯一性和统计口径。没有新增平均分或信用算法。D045、未读提醒、反馈截图等残余项保留原来源，本次未重分P。
+
 
 ---
 
 ## 来源：PROJECT_PROGRESS.md
 
+# M0-02 合并前最终复验（2026-10-16）
+
+- 任务 `M0-02-PREMERGE-VERIFY`：最新远端起点 `deedf8c99bb943a0c80f9933ca85d4249c6ed307`，main `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`；仅复验、派生知识包必要修复及既有PR #5证据交付。
+- 本次重新运行已取得14/14组适用文档检查、22/22组隔离文档负例和18/18知识源正文/索引一致，另9组当前任务验收门禁负例通过；初测/换行修复中间失败与旧M0-01实际exit1单独保留。最终准备文件再次完整检查，见[本次复验报告](docs/reviews/M0-02/PREMERGE_VERIFY_20261016.md)，实际命令/退出码见其新证据。
+- 当前任务human_acceptance=accepted、六组产品scope=approved；原14候选11P1/3P2/0pending、35ID/来源及业务not_started/not_run不变。历史scope_approval_record中的not_reviewed按原事件保留；pr_merge_authorization与next_task_authorization仍null。
+- 现有Windows生成器恢复知识快照CRLF序列化，修复LF快照导致原有四行Markdown换行空格被当新增空白的问题；原18源正文、生成器、检查脚本、原件、旧证据均不改写。必要修复提交 `532067612c5c586c22baa0e22efafe7d367d74e2`；最终证据提交以PR实时HEAD为准。
+- PR #5继续Draft/未合并，结论ready_for_merge_review仅供用户决定是否合并。PR #6五份共享管理文件均有临时文本合并探针冲突，未改其分支；客户端方向及APP-DEC-02仍走独立受控处理。M0整体/业务/平台/上线未通过，本轮停止，不合并、不启动M0-03及后续。
+
+---
+
+以下为复验前各时点记录，旧未重跑/待验收状态不覆盖上方当前复验与已有用户验收。
+
+# 当前状态：M0-02 最终人工验收通过（2026-10-16）
+
+- 用户已在当前ChatGPT对话明确确认M0-02最终人工验收通过：[人工验收登记](docs/reviews/M0-02/HUMAN_ACCEPTANCE_20261016.md)、[GitHub PR #5批准记录](https://github.com/wz901943-cmyk/campus-square/pull/5#issuecomment-6215375249)；任务当前`human_acceptance_status=accepted`。SC-01～06原产品范围批准及35条子REQ保持不变（原14候选11P1/3P2）。
+- [PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5) 仍为Draft/open/未合并；main在登记前核验为`9d58836f5fc08e9040b6cb9fa86cccec72de55bc`。合并授权仍为空，不启动M0-03及后续任务。独立Flutter迁移评估PR #6仍待单独审查和合并决定。
+- 原14/14适用文档检查和22/22负例为验收**之前**记录的真实结果；本次仅登记用户批准，未在Codex原Windows工作区重跑完整Python检查，未执行业务六层测试、构建、真机、数据库迁移或部署。历史报告的`not_reviewed`与失败记录按其时点保留；当前状态以上述批准证据为准。M0整体未验收。
+
+---
+
+以下为人工验收前的活动/历史状态快照，以上方新增记录为当前依据。
+
 # PROJECT_PROGRESS.md
 
+## 当前状态：2026-10-16 M0-02 六组范围批准登记
+
+- 当前用户明确报告ChatGPT完整SC-01～SC-06方案后的“全部同意”，并在本次指令逐项重述、重申批准和授权登记/验证/更新既有PR。真实来源见[批准记录](docs/reviews/M0-02/evidence/scope_approval_record.json)，原消息未独立获取，原批准精确日期/时间/独立URL未知保持null。此次产品范围批准不代表M0-02最终人工验收。
+- main启动回读仍为 `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`；分支 `docs/m0-02-v1-scope-closure`，本轮起点 `06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df`；沿用[Draft PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5)，无新分支/PR，最终HEAD从Git/PR回读。
+- 六组产品范围现approved：P1最小评价/记录/我的入口；评论核心P1、@/图评/高级排序P2；私信图片P1；三分享P1且M2主要实现/M3联动/M6实际验证；反馈M4开发/M6运营；5星、4/5星好评及有效评价分母/零样本/有效唯一性/正式无效排除。匿名、权限、文件安全和可靠性P0不下调。
+- 35个稳定子REQ与11父D保留，原14候选逐项转approved（11P1、3P2，pending0），其他21条保留基线来源性质。P2批准仅为分期，不是未定义细节已批准，不计首版分母。详见[批准矩阵](docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md)。
+- 更新DECISION_LOG、PRD和优先级的批准追加层，不改原100D选择/来源或旧行号；新增[后续任务映射](docs/reviews/M0-02/APPROVED_TASK_MAPPING.md)，原TASK_BACKLOG保留。五Word仍旧归档版本，未改版/渲染；原件、M0-00/01及此前验证/复核证据保留原字节。
+- 本轮适用文档验证14/14组、22/22隔离文档负例已真实通过（退出码0）；新检查器增加六组批准/统计规则及负例，旧M0-01与此前M0-02的pending假设实际失败另留新文件，不覆盖旧结果。[本轮验证报告](docs/reviews/M0-02/VALIDATION_REPORT.md)区分当前结果与旧时点结果，知识包已用原脚本生成并核对18源，最终状态/文档更新后再次复验。
+- 当前documentation_status=completed；validation_status=passed（14组适用文档检查/22类隔离负例，非业务测试）；scope_approval_status=approved（六组产品子范围）；human_acceptance_status=not_reviewed；implementation_status=not_applicable；deployment_status=not_run。子REQ业务实现not_started、业务验证not_run；没有业务代码、微信联调、迁移或部署。
+- 停止点为用户审阅本轮文档/证据并单独人工验收M0-02。D045撤回/删除/搜索/图片预览、未读提醒、反馈截图等残余项继续来源追踪，未重新分P；合同/数据生命周期/争议工作流/真实平台检查和历史风险未整批关闭。PR保持Draft，不合并，不启动M0-03。
+
+## 以下为06775ecc及更早交付时点的历史进度
+
+下方14pending、SC待批准、旧验证统计等仅描述此前时点，不覆盖上方当前批准登记；旧证据哈希保持原值。
+
+# PROJECT_PROGRESS.md
+
+## 当前状态：2026-10-16 M0-02 独立复核与本地续验
+
+- 用户在本次ChatGPT会话单独明确“我授权”启动 **M0-02文档范围工作**，不包括候选P级取舍自动批准、PR合并、M0-03或部署；原话准确时间/独立永久URL未知，不填造。
+- 用户明确表示M0-00和M0-01均已人工验收通过；GitHub PR #4已于2026-10-16T02:11:44Z合并，main核对起点为 `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`。本节为后续当前事件；下方M0-01交付时“待人工验收、PR未合并”等文字按其历史时点阅读。
+- 本轮在既有分支 `docs/m0-02-v1-scope-closure`、[Draft PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5)继续；main实时回读仍为 `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`，续验检出起点为 `a7c69f9cc56c6b6442c4fd31b584a5ed43a22c4d`。最终提交以Git/PR实时head为准，不把知识包生成基准当最终交付SHA。
+- 独立目录 `D:\suyin\m0-02-scope-closure`，保护其他任务工作区；Git直连因TLS/凭据失败，改用已连接GitHub读取精确Git对象并校验SHA，本地 `git fsck`真实通过；连接限制及API回读见[传输证据](docs/reviews/M0-02/evidence/git_transport.json)。未创建新任务或新PR。
+- 35条子REQ已独立逐条核对父D、来源、候选P、阶段、依赖和验收；14条候选保持pending，其余21条为来源映射且不表示子REQ已经人工批准。[独立复核](docs/reviews/M0-02/INDEPENDENT_REVIEW.md)保留7项发现与修复复验；修复双方确认评价资格、图片可靠性条件、管理员评论删除、敏感反馈不公开、阶段候选和工程约束溯源；不改原D001–D100。
+- 适用文档验证13/13组、18项知识源和12类隔离负例已真实通过；初测保留知识包过期和负例设计错误的失败；旧M0-01检查器不适配新分支/白名单的失败单独保留。来源/历史/五Word/100D、链接/JSON、18源知识、范围/敏感信息与隔离负例的最终结果见[验证报告](docs/reviews/M0-02/VALIDATION_REPORT.md)，不作为业务功能测试。
+- M0-02当前：documentation_status=completed（候选文档与独立复核交付）；implementation_status=not_applicable；validation_status=passed（13组适用文档检查、12类隔离负例，非业务测试）；human_acceptance_status=not_reviewed；approval_status=approved（仅M0-02文档/检查/修复/既有PR交付）；scope_approval_status=pending；deployment_status=not_run；blocker_status=partially_blocked。SC-01～SC-06、14条候选及残余原子项范围仍待用户确认，受影响范围签署停止；M0整体未通过，不执行M0-03。
+
+## 以下为M0-01交付时的活动快照与更早历史
+
+以下未合并/待人工验收/尚未启动M0-02等表述按当时状态阅读；当前状态以上方M0-02补记与本轮任务记录为准，不改M0-00/M0-01历史审查文件或旧哈希。
+
+
 版本：V1.0 文档基线。更新时间：2026-10-16（M0-01来源与追踪登记交付）。主进度记录依据 D068、D070–D071；GitHub Issues/Projects用于具体任务，未配置项不计作完成。当前状态优先于下方明确标注的历史时点记录，不因计划存在计作实现。
+
+- 远端候选审阅入口：[M0-02 Draft PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5)，真实状态open/draft，未合并；不视为产品取舍或验收通过。
 
 ## 当前工程状态
 
@@ -224,9 +295,63 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 
 ## 来源：HANDOFF.md
 
+# M0-02 合并前最终复验（2026-10-16）
+
+- 任务 `M0-02-PREMERGE-VERIFY`：最新远端起点 `deedf8c99bb943a0c80f9933ca85d4249c6ed307`，main `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`；仅复验、派生知识包必要修复及既有PR #5证据交付。
+- 本次重新运行已取得14/14组适用文档检查、22/22组隔离文档负例和18/18知识源正文/索引一致，另9组当前任务验收门禁负例通过；初测/换行修复中间失败与旧M0-01实际exit1单独保留。最终准备文件再次完整检查，见[本次复验报告](docs/reviews/M0-02/PREMERGE_VERIFY_20261016.md)，实际命令/退出码见其新证据。
+- 当前任务human_acceptance=accepted、六组产品scope=approved；原14候选11P1/3P2/0pending、35ID/来源及业务not_started/not_run不变。历史scope_approval_record中的not_reviewed按原事件保留；pr_merge_authorization与next_task_authorization仍null。
+- 现有Windows生成器恢复知识快照CRLF序列化，修复LF快照导致原有四行Markdown换行空格被当新增空白的问题；原18源正文、生成器、检查脚本、原件、旧证据均不改写。必要修复提交 `532067612c5c586c22baa0e22efafe7d367d74e2`；最终证据提交以PR实时HEAD为准。
+- PR #5继续Draft/未合并，结论ready_for_merge_review仅供用户决定是否合并。PR #6五份共享管理文件均有临时文本合并探针冲突，未改其分支；客户端方向及APP-DEC-02仍走独立受控处理。M0整体/业务/平台/上线未通过，本轮停止，不合并、不启动M0-03及后续。
+
+---
+
+以下为复验前各时点记录，旧未重跑/待验收状态不覆盖上方当前复验与已有用户验收。
+
+# 最新交接：M0-02 已获用户最终人工验收（2026-10-16）
+
+- 当前`human_acceptance_status=accepted`，是用户在当前ChatGPT会话明确确认的结果。[验收事件](docs/reviews/M0-02/HUMAN_ACCEPTANCE_20261016.md) · [结构化记录](docs/reviews/M0-02/evidence/human_acceptance_20261016.json) · [PR #5会话证据](https://github.com/wz901943-cmyk/campus-square/pull/5#issuecomment-6215375249)。此评论是ChatGPT依据用户原话登记，不冒充GitHub原生Review；用户原消息精确时刻/永久URL未知。
+- 35条子需求、SC-01～06、14项候选的11P1/3P2、原100项D及历史Word不变；原14/14文档检查、22/22负例仍是以前运行的记录，新批准状态不是新的业务或设备测试。
+- 仅在既有分支`docs/m0-02-v1-scope-closure`登记；[PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5)继续Draft未合并。**禁止未经用户另行授权合并PR #5、修改main、启动M0-03/后续任务或部署。** Flutter CR-APP-001 PR #6保持独立待审批；新的平台特定决定不可通过此次人验偷换。
+
+---
+
+以下为人工验收前的活动/历史状态快照，以上方新增记录为当前依据。
+
+# M0-02 当前交接：六组产品范围已批准，任务仍待人工验收
+
+2026-10-16登记；仓库wz901943-cmyk/campus-square；既有分支 `docs/m0-02-v1-scope-closure` / [Draft PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5)。启动main `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`，本轮起点 `06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df`，最终HEAD以实时PR/Git为准。
+
+- 用户当前指令转述ChatGPT完整方案后的“全部同意”，并完整重申SC-01～SC-06及本次登记授权。产品批准已记录，不再将六组当pending；未知原批准时间/日期/独立链接仍null，不冒称独立读取外部原消息。详见[批准来源](docs/reviews/M0-02/evidence/scope_approval_record.json)。
+- 原14候选现14approved（11P1/3P2，0pending），35ID不变；全部六组规则见[决策登记](docs/reviews/M0-02/SCOPE_DECISION_REGISTER.md)和[机器规则](docs/reviews/M0-02/evidence/scope_decisions.json)。SC-06每人每合格记录至多一条有效对方评价；无效后重评/修改工作流不自动允许或禁止，留后续合同且不得破坏有效唯一性。P0底线、普通帖完成与残余来源能力均不变。
+- 主文档和35条范围记录已更新，PRD/优先级/决策日志仅追加批准层，旧Word/原件/历史证据不改。[后续映射](docs/reviews/M0-02/APPROVED_TASK_MAPPING.md)明确M2实现主要分享/M3联动/M6真实验证及M4反馈开发/M6运营，没有启动这些任务。
+- 本轮真实文档验证14/14组、22/22隔离负例及18源知识包正文/索引已通过；最终文档状态更新后再复验，最新结果见[验证报告](docs/reviews/M0-02/VALIDATION_REPORT.md)及[任务状态](docs/reviews/M0-02/evidence/task_record.json)。旧13组通过/失败与14pending快照属于此前HEAD，不能代表本轮已验证或当前产品仍待批准。ChatGPT附件未替换。
+- 独立目录 `D:\suyin\m0-02-scope-closure`，启动工作区干净，其他任务未提交内容不动。只更新既有分支/PR，不强推main，不自批验收/合并，不启动M0-03/业务代码/迁移/部署。
+- 停止点：用户人工审查本轮交付并单独给M0-02最终验收。human_acceptance仍not_reviewed，验收人/时间/证据null；产品scope_approval为approved。后续合同、争议/生命周期、平台真机和残余原子项边界保留，不把范围批准当业务或上线通过。
+
+## 下方是06775ecc及更早的历史交接
+
+原“等待SC-01～SC-06范围确认”“14pending”等历史文字不覆盖上方本次批准记录；不据旧交接重复发起M0-02或索取已给出的批准。
+
 # 新 ChatGPT / Codex 会话交接
 
+## 当前最新交接补记：M0-02 独立续验（2026-10-16）
+
+- 最新核验：main `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`；PR #4 merged，合并提交同main；用户已明确M0-01人工验收通过。旧“PR #4 open/M0-01待验收”段落仅是原M0-01的历史交接快照。
+- 用户当前会话明确授权 **继续M0-02文档编制、检查、修复及既有PR交付**；分支 `docs/m0-02-v1-scope-closure`。未批准任何候选P1/P2取舍、M0-03/外部生产操作、合并或本任务人工验收。
+- 新登记：`docs/reviews/M0-02/` 的子REQ矩阵/候选范围/影响分析/验收条件/结构预检。首版是否纳入最小评价、@/图评、私信图片及反馈阶段承诺，等待逐项批准；D020三种传播物料保留原决定。
+- 已在独立目录 `D:\suyin\m0-02-scope-closure`续验，原检出HEAD为 `a7c69f9cc56c6b6442c4fd31b584a5ed43a22c4d`；沿用[Draft PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5)。Git TLS/凭据直连失败，用已连接GitHub读取精确blob/tree/commit并校验原SHA后检出，保留原5个M0-02提交；`git fsck`通过。最终SHA由Git/PR回读，不填造自身提交SHA。
+- 原始34份资料、五Word、冻结产品文件和M0-00/01历史文件保留；其他分支未提交工程内容不动。35条子REQ/14条pending已独立复核并修正文档歧义；独立AI复核不代表用户人工验收。[逐条复核](docs/reviews/M0-02/INDEPENDENT_REVIEW.md)、[范围决策](docs/reviews/M0-02/SCOPE_DECISION_REGISTER.md)、[真实验证](docs/reviews/M0-02/VALIDATION_REPORT.md)、[任务状态](docs/reviews/M0-02/evidence/task_record.json)分别记录。
+- 适用本地文档验证13/13组、18项知识源正文/索引及12类隔离负例已真实通过，知识包已用原脚本生成；初次失败/修复/复验均留存。文档交付completed、验证passed；范围批准pending、人工验收not_reviewed。ChatGPT附件未上传/替换，未运行任何业务功能测试、设备/微信联调、迁移或部署。
+- 停止点：等用户逐REQ确认SC-01～SC-06（含好评口径、分享/反馈阶段）并人工验收M0-02。D045等未完全拆解的原子项继续保留并记录缺口；不自批范围、不合并、不执行M0-03及后续任务。后续只读最新PR head恢复，勿从下方旧交接重复创建M0-02。
+
+## 以下为M0-01交付及更早时点的历史交接
+
+下方“PR #4 open/待验收、M0-02未授权”等只描述当时，不覆盖上方后续事件；原始审查证据不回填。
+
+
 **日期：2026-10-16｜仓库：wz901943-cmyk/campus-square**
+
+- M0-02当前远端审阅入口：[Draft PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5)（open，未合并）；后续同分支执行本地验证、用户决策和人工验收。
 
 ## 已确定
 - V1.0 产品决策 D001–D100 与五份 Word 已归档。
@@ -501,6 +626,20 @@ P2：增强聊天、完整社团组织管理与交接、高级主页个性化、
 
 当前状态仅为design_confirmed；实现not_started，业务验证not_verified，人工验收not_reviewed，正式上线not_approved。资料排版核验与业务验证分开记录。
 
+## 当前有效补充：M0-02六组范围已批准（2026-10-16登记）
+
+本节是当前用户明确批准的子范围层，覆盖上方“图片/@/排序、评价信用等待M0核对”的历史未定状态，原D选择仍保留。依据为当前用户报告完整SC-01～SC-06方案后的“全部同意”，并在本次指令逐项重述重申；不是M0-02人工验收。未知原批准时间/URL不补造。
+
+P1：真实完成次数、双方有效评价资格、最小评价提交/展示及记录、“我的”评价入口；楼中楼文本、点赞/取消、作者标识、至少一种稳定排序、本人及授权管理员删除、举报/必要审核；私信图片发送接收；分享卡片/小程序码/海报；基础反馈提交存储及后台受理回复。评价匿名、会话/文件授权、安全审核、消息可靠性和敏感反馈不公开保持P0。
+
+P2：增强信用档案展示；@用户、图片评论、未另行批准的高级排序；公开建议广场与投票。八项评论及其他原能力保留，不因P2视为删除，不引入信用分/权重/排行榜。
+
+好评口径：1至5星，4/5星好评；有效好评数÷有效评价总数×100%；无有效评价显示“暂无评价”；每参与者每合格完成记录至多1条有效对方评价；正式判无效的争议/撤销评价排除；资格、统计、展示不能暴露匿名作者。适用互助/交易双方分别确认同一完成事实才获互评资格，普通帖子完成规则不变。
+
+阶段：三分享M2实现主要能力、M3所需社交联动、M6实际平台与传播验证；反馈M4开发提交/存储/后台受理回复，M6真实运营。真实微信资格、可见性、匿名、素材和真机条件没有因批准而通过。
+
+35条中原14候选全部approved（11 P1/3 P2，0pending），21条保留基线来源性质；35条不是整个项目首版分母。D045、未读提醒、反馈截图等残余项不自行删除/重分P。完整[批准矩阵](../reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md)、[批准来源](../reviews/M0-02/evidence/scope_approval_record.json)及[任务映射](../reviews/M0-02/APPROVED_TASK_MAPPING.md)。业务实现not_started、验证not_run、M0-02人工验收not_reviewed。
+
 
 ---
 
@@ -741,6 +880,36 @@ UI采用可爱、清新、活泼的社交风格，保持清晰文字和可辨识
 |D098|C|完整核心版 + P0/P1/P2 优先级冻结|
 |D099|C|分阶段里程碑 + 完整业务闭环验收|
 |D100|C|正式设计冻结 + 受控变更 + 分阶段交付|
+
+## 11 当前有效子范围补充：M0-02六组已批准（2026-10-16登记）
+
+本节依据当前用户明确批准SC-01～SC-06，细化并覆盖旧第2/4节有关评价、评论增强和阶段尚未确定的条件表述；不改第10节100项历史选择。用户当前指令报告前一ChatGPT助手完整方案后回复“全部同意”，并重述六组规则；原消息未被Codex独立获取，原批准时间/独立URL未知，记录日期不冒充批准时间。产品批准不等于本PR合并、M0-02人工验收或任何功能已实现。
+
+### 11 1 评价、信用与我的入口（SC-01/SC-06）
+
+P1交付真实完成次数、双方有效评价资格、最小评价提交/展示、评价记录及“我的”页面评价入口。对适用的互助/交易记录，双方分别确认同一完成事实后才有互评资格；接单、发布者确认响应或单一confirmed_at不自动证明双方完成。普通帖子按D007/D013标记完成的规则不变。完成次数按真实完成记录统计，不能按双方评价条数翻倍。评价资格/记录、统计、入口及展示保持匿名隔离P0。增强信用档案展示P2；不引入信用分、权重、排行榜或平均分。
+
+采用1至5星评价，4星和5星为好评。好评率=有效好评数量÷有效评价总数量×100%；分母是有效评价条数，不是完成数、人数或帖子数。无有效评价显示“暂无评价”，不显示虚假100%。每名参与者对同一符合评价资格的完成记录最多有效评价对方一次；正式判无效的争议或撤销评价不计统计。未决争议不自行判无效；重评/修改/撤销流程、显示精度和数据生命周期留后续合同，在不改变已批准口径和有效唯一性的前提下细化。
+
+### 11 2 评论八项（SC-02）
+
+P1：楼中楼文本评论、点赞与取消、作者标识及匿名作者保护、至少一种稳定排序、本人及授权管理员删除、举报与必要审核。P2：@用户、图片评论、未另行批准的高级排序。八项原能力全部保留，P2不等于删除；普通用户不能删他人评论，管理员仅按对象/任务授权并审计。匿名/权限/审核P0不因分期削弱。
+
+### 11 3 私信图片（SC-03）
+
+图片发送接收P1，依赖授权会话访问、真实图片类型校验和安全检测、隔离审核、EXIF/GPS清理、私有存储、文件生命周期及离线补拉/幂等可靠性。基础文本、匿名会话隔离、拉黑举报、消息可靠性不得延期。ACK不代表对方已读，私信图片不使用无鉴权公开链接。
+
+### 11 4 分享与反馈阶段（SC-04/SC-05）
+
+分享卡片、小程序码、分享海报均P1；M2实现主要分享能力，M3完成所需社交联动，M6实际平台与传播验证。微信接口资格、匿名/资源可见性、素材许可与真机条件仍需真实检查，本批准不证明平台已通过。
+
+M4实现基础反馈提交、存储、后台受理及回复，M6真实运营收集处理跟进。公开功能建议广场/投票P2。个人信息、安全漏洞等敏感反馈不公开，限本人及按任务授权处理人员访问并审计；不得写入公开日志。反馈截图等残余附件边界另保留来源追踪。
+
+### 11 5 追踪与状态
+
+完整依据：[批准登记](reviews/M0-02/SCOPE_DECISION_REGISTER.md)、[批准来源](reviews/M0-02/evidence/scope_approval_record.json)、[35条矩阵](reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md)、[后续任务映射](reviews/M0-02/APPROVED_TASK_MAPPING.md)。原14条候选现逐项approved，其他21条保留来源映射性质；D045、未读提醒、反馈截图等未完全拆解原子项不擅自删除或重新分P。五Word仍是旧归档版本，本次没有改版/渲染，不宣称已同步本补充层。
+
+业务实现not_started、业务验证not_run、M0-02最终人工验收not_reviewed；没有启动M0-03、微信联调、迁移或部署。
 
 
 ---
@@ -1520,6 +1689,12 @@ Codex 可按规范细化非关键技术细节；改变核心需求、首版 P0/P
 | 最终正式上线 | 质量与合规门禁满足后用户最终批准（D093–D094） |
 
 审批记录缺失时不补造姓名、时间或结论。既定制度不代表任何具体操作已经被批准。
+
+## 当前批准登记补充：SC-01～SC-06（2026-10-16记录）
+
+本节更新开头“当前无审批记录”的历史时点描述。用户已明确批准M0-02六组产品子范围，本次授权登记与文档验证；原D选择/来源保留，不修改上方流程或审批边界。原批准时间/独立URL未知保持null，记录时间不冒充批准时间；依据为当前用户指令对ChatGPT“全部同意”的明确转述及六组规则完整重述。
+
+本地受控记录：[CR-M0-02-SCOPE-20261016](../reviews/M0-02/SCOPE_APPROVAL_CHANGE.md)、[批准来源](../reviews/M0-02/evidence/scope_approval_record.json)、[六组规则及映射](../reviews/M0-02/SCOPE_DECISION_REGISTER.md)。产品scope approved不等于M0-02最终人工验收、PR合并、M0-03启动或部署；这些授权仍未给出。当前业务实现not_started/验证not_run，M0-02人工验收not_reviewed。
 
 
 ## 未内嵌的原始证据

@@ -1,0 +1,209 @@
+{
+  "schema_version": "1.0",
+  "task_id": "M0-02",
+  "generated_at_utc": "2026-10-16T13:12:36.448039+00:00",
+  "passed": true,
+  "probe_count": 22,
+  "probes": [
+    {
+      "case": "mismatched_parent",
+      "isolation": "deep copy in memory; no input files changed",
+      "expected": "reject with REQ ID and actual parent D differ",
+      "passed": true,
+      "detected_rules": [
+        "subREQ: parent coverage differs (including eight comments and three sharing products)",
+        "REQ-D014-01: REQ ID and actual parent D differ",
+        "REQ-D014-01: parent source span must match exact original D section, not neighbouring D",
+        "REQ-D014-01: original question/answer/confirmation UUIDs differ or absent",
+        "REQ-D014-01: SC decision topic mismatch"
+      ]
+    },
+    {
+      "case": "neighbouring_source_interval",
+      "isolation": "deep copy in memory; no input files changed",
+      "expected": "reject with parent source span must match exact",
+      "passed": true,
+      "detected_rules": [
+        "REQ-D014-01: parent source span must match exact original D section, not neighbouring D"
+      ]
+    },
+    {
+      "case": "approved_candidate_regressed_to_pending",
+      "isolation": "deep copy in memory; no input files changed",
+      "expected": "reject with exact 14 formerly pending candidates must now be approved",
+      "passed": true,
+      "detected_rules": [
+        "subREQ: exact 14 formerly pending candidates must now be approved",
+        "REQ-D014-02: priority origin/approval inconsistent"
+      ]
+    },
+    {
+      "case": "missing_comment_subitem",
+      "isolation": "deep copy in memory; no input files changed",
+      "expected": "reject with exact 35 stable unique IDs",
+      "passed": true,
+      "detected_rules": [
+        "subREQ: exact 35 stable unique IDs required",
+        "subREQ: parent coverage differs (including eight comments and three sharing products)"
+      ]
+    },
+    {
+      "case": "approved_stage_regressed_to_pending",
+      "isolation": "deep copy in memory; no input files changed",
+      "expected": "reject with approved stage mapping missing",
+      "passed": true,
+      "detected_rules": [
+        "REQ-D020-01: approved stage mapping missing or unrelated stage was upgraded"
+      ]
+    },
+    {
+      "case": "nonexistent_risk",
+      "isolation": "deep copy in memory; no input files changed",
+      "expected": "reject with invalid/duplicate inherited risk IDs",
+      "passed": true,
+      "detected_rules": [
+        "REQ-D014-01: missing/invalid/duplicate inherited risk IDs"
+      ]
+    },
+    {
+      "case": "unknown_task_dependency",
+      "isolation": "deep copy in memory; no input files changed",
+      "expected": "reject with planned task references",
+      "passed": true,
+      "detected_rules": [
+        "REQ-D014-01: invalid or authorized-as-start planned task references"
+      ]
+    },
+    {
+      "case": "fake_human_acceptance",
+      "isolation": "deep copy in memory; no input files changed",
+      "expected": "reject with implementation/business/human status overstated",
+      "passed": true,
+      "detected_rules": [
+        "REQ-D014-01: implementation/business/human status overstated"
+      ]
+    },
+    {
+      "case": "unapproved_priority_adjustment",
+      "isolation": "deep copy in memory; no input files changed",
+      "expected": "reject with priority adjusted without product authorization",
+      "passed": true,
+      "detected_rules": [
+        "REQ-D014-01: priority adjusted without product authorization"
+      ]
+    },
+    {
+      "case": "approval_evidence_removed",
+      "isolation": "deep copy in memory; no input files changed",
+      "expected": "reject with approved scope lacks actual user record",
+      "passed": true,
+      "detected_rules": [
+        "REQ-D014-02: approved scope lacks actual user record or invents approval precision"
+      ]
+    },
+    {
+      "case": "approval_record_missing_user_confirmation",
+      "isolation": "deep copy in memory; no approval/source files changed",
+      "expected": "reject with explicit current-user approval",
+      "passed": true,
+      "detected_rules": [
+        "approved scope: explicit current-user approval/quote/candidate set missing"
+      ]
+    },
+    {
+      "case": "invented_external_approval_time",
+      "isolation": "deep copy in memory; no approval/source files changed",
+      "expected": "reject with original approval timestamp or external URL invented",
+      "passed": true,
+      "detected_rules": [
+        "approved scope: original approval timestamp or external URL invented"
+      ]
+    },
+    {
+      "case": "rating_wrong_positive_stars",
+      "isolation": "deep copy in memory; no approval/source files changed",
+      "expected": "reject with approved rating policy differs: positive_stars",
+      "passed": true,
+      "detected_rules": [
+        "SC-06: approved rating policy differs: positive_stars"
+      ]
+    },
+    {
+      "case": "rating_invalid_denominator",
+      "isolation": "deep copy in memory; no approval/source files changed",
+      "expected": "reject with approved rating policy differs: denominator",
+      "passed": true,
+      "detected_rules": [
+        "SC-06: approved rating policy differs: denominator"
+      ]
+    },
+    {
+      "case": "rating_zero_sample_percentage",
+      "isolation": "deep copy in memory; no approval/source files changed",
+      "expected": "reject with approved rating policy differs: zero_valid_reviews_show_percentage",
+      "passed": true,
+      "detected_rules": [
+        "SC-06: approved rating policy differs: zero_valid_reviews_show_percentage"
+      ]
+    },
+    {
+      "case": "rating_duplicate_valid_review",
+      "isolation": "deep copy in memory; no approval/source files changed",
+      "expected": "reject with approved rating policy differs: max_valid_reviews_per_participant_per_completion_record",
+      "passed": true,
+      "detected_rules": [
+        "SC-06: approved rating policy differs: max_valid_reviews_per_participant_per_completion_record"
+      ]
+    },
+    {
+      "case": "rating_blank_invalid_exclusions",
+      "isolation": "deep copy in memory; no approval/source files changed",
+      "expected": "reject with approved rating policy differs: excluded_reviews",
+      "passed": true,
+      "detected_rules": [
+        "SC-06: approved rating policy differs: excluded_reviews"
+      ]
+    },
+    {
+      "case": "rating_anonymity_downgraded",
+      "isolation": "deep copy in memory; no approval/source files changed",
+      "expected": "reject with approved rating policy differs: anonymity_priority",
+      "passed": true,
+      "detected_rules": [
+        "SC-06: approved rating policy differs: anonymity_priority"
+      ]
+    },
+    {
+      "case": "approval_misreported_as_human_acceptance",
+      "isolation": "deep copy in memory; no approval/source files changed",
+      "expected": "reject with product approval confused with human acceptance",
+      "passed": true,
+      "detected_rules": [
+        "approved scope: product approval confused with human acceptance"
+      ]
+    },
+    {
+      "case": "missing_local_link",
+      "isolation": "resolve nonexistent path without writing",
+      "expected": "local link target missing",
+      "passed": true,
+      "detected_rule": "local link target missing"
+    },
+    {
+      "case": "synthetic_credential",
+      "isolation": "constructed in memory; matched content never emitted",
+      "expected": "github_token rule",
+      "passed": true,
+      "detected_rules": [
+        "github_token"
+      ]
+    },
+    {
+      "case": "business_code_outside_allowlist",
+      "isolation": "path classifier only; no file created",
+      "expected": "reject apps/miniprogram/pages/index.js",
+      "passed": true
+    }
+  ],
+  "scope": "Document-validator negative controls, not business tests; no protected/source file mutation."
+}
