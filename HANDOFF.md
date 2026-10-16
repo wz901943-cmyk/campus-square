@@ -1,11 +1,18 @@
 # 新 ChatGPT / Codex 会话交接
 
-## 当前最新交接补记：M0-02 （2026-10-16）
+## 当前最新交接补记：M0-02 独立续验（2026-10-16）
 
 - 最新核验：main `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`；PR #4 merged，合并提交同main；用户已明确M0-01人工验收通过。旧“PR #4 open/M0-01待验收”段落仅是原M0-01的历史交接快照。
-- 用户本会话明确授权 **启动M0-02文档任务**；分支 `docs/m0-02-v1-scope-closure`。未批准任何候选P1/P2取舍、M0-03/外部生产操作、自动合并或本任务人工验收。
+- 用户当前会话明确授权 **继续M0-02文档编制、检查、修复及既有PR交付**；分支 `docs/m0-02-v1-scope-closure`。未批准任何候选P1/P2取舍、M0-03/外部生产操作、合并或本任务人工验收。
 - 新登记：`docs/reviews/M0-02/` 的子REQ矩阵/候选范围/影响分析/验收条件/结构预检。首版是否纳入最小评价、@/图评、私信图片及反馈阶段承诺，等待逐项批准；D020三种传播物料保留原决定。
-- 当前仅经GitHub连接操作，**无独立本地Codex工作树真实测试**；同步知识包生成与完整文档检查待Codex隔离环境执行并留存证据。原始资料与M0-00/01历史文件不变。后续只继续当前M0-02范围，不启动M0-03。
+- 已在独立目录 `D:\suyin\m0-02-scope-closure`续验，原检出HEAD为 `a7c69f9cc56c6b6442c4fd31b584a5ed43a22c4d`；沿用[Draft PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5)。Git TLS/凭据直连失败，用已连接GitHub读取精确blob/tree/commit并校验原SHA后检出，保留原5个M0-02提交；`git fsck`通过。最终SHA由Git/PR回读，不填造自身提交SHA。
+- 原始34份资料、五Word、冻结产品文件和M0-00/01历史文件保留；其他分支未提交工程内容不动。35条子REQ/14条pending已独立复核并修正文档歧义；独立AI复核不代表用户人工验收。[逐条复核](docs/reviews/M0-02/INDEPENDENT_REVIEW.md)、[范围决策](docs/reviews/M0-02/SCOPE_DECISION_REGISTER.md)、[真实验证](docs/reviews/M0-02/VALIDATION_REPORT.md)、[任务状态](docs/reviews/M0-02/evidence/task_record.json)分别记录。
+- 适用本地文档验证13/13组、18项知识源正文/索引及12类隔离负例已真实通过，知识包已用原脚本生成；初次失败/修复/复验均留存。文档交付completed、验证passed；范围批准pending、人工验收not_reviewed。ChatGPT附件未上传/替换，未运行任何业务功能测试、设备/微信联调、迁移或部署。
+- 停止点：等用户逐REQ确认SC-01～SC-06（含好评口径、分享/反馈阶段）并人工验收M0-02。D045等未完全拆解的原子项继续保留并记录缺口；不自批范围、不合并、不执行M0-03及后续任务。后续只读最新PR head恢复，勿从下方旧交接重复创建M0-02。
+
+## 以下为M0-01交付及更早时点的历史交接
+
+下方“PR #4 open/待验收、M0-02未授权”等只描述当时，不覆盖上方后续事件；原始审查证据不回填。
 
 
 **日期：2026-10-16｜仓库：wz901943-cmyk/campus-square**

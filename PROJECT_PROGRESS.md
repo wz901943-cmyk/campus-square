@@ -1,11 +1,18 @@
 # PROJECT_PROGRESS.md
 
-## 当前补充：2026-10-16 M0-02 候选范围工作（后续事件）
+## 当前状态：2026-10-16 M0-02 独立复核与本地续验
 
 - 用户在本次ChatGPT会话单独明确“我授权”启动 **M0-02文档范围工作**，不包括候选P级取舍自动批准、PR合并、M0-03或部署；原话准确时间/独立永久URL未知，不填造。
 - 用户明确表示M0-00和M0-01均已人工验收通过；GitHub PR #4已于2026-10-16T02:11:44Z合并，main核对起点为 `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`。本节为后续当前事件；下方M0-01交付时“待人工验收、PR未合并”等文字按其历史时点阅读。
-- 本轮分支 `docs/m0-02-v1-scope-closure`；已生成 35 条候选子需求（其中 14 条需要范围取舍批准）、影响/验收文档和远端接口预检记录；文档候选不构成产品取舍确认。完整Codex本地知识包生成/验证尚未运行，待补；业务实现没有开始。
-- M0-02当前：documentation_status=in_progress；implementation_status=not_applicable；validation_status=not_run（完整适用文档检查）；human_acceptance_status=not_reviewed；approval_status=approved（仅启动M0-02）；deployment_status=not_run；blocker_status=partially_blocked（候选范围人工决定及完整本地验证）。M0整体未通过。
+- 本轮在既有分支 `docs/m0-02-v1-scope-closure`、[Draft PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5)继续；main实时回读仍为 `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`，续验检出起点为 `a7c69f9cc56c6b6442c4fd31b584a5ed43a22c4d`。最终提交以Git/PR实时head为准，不把知识包生成基准当最终交付SHA。
+- 独立目录 `D:\suyin\m0-02-scope-closure`，保护其他任务工作区；Git直连因TLS/凭据失败，改用已连接GitHub读取精确Git对象并校验SHA，本地 `git fsck`真实通过；连接限制及API回读见[传输证据](docs/reviews/M0-02/evidence/git_transport.json)。未创建新任务或新PR。
+- 35条子REQ已独立逐条核对父D、来源、候选P、阶段、依赖和验收；14条候选保持pending，其余21条为来源映射且不表示子REQ已经人工批准。[独立复核](docs/reviews/M0-02/INDEPENDENT_REVIEW.md)保留7项发现与修复复验；修复双方确认评价资格、图片可靠性条件、管理员评论删除、敏感反馈不公开、阶段候选和工程约束溯源；不改原D001–D100。
+- 适用文档验证13/13组、18项知识源和12类隔离负例已真实通过；初测保留知识包过期和负例设计错误的失败；旧M0-01检查器不适配新分支/白名单的失败单独保留。来源/历史/五Word/100D、链接/JSON、18源知识、范围/敏感信息与隔离负例的最终结果见[验证报告](docs/reviews/M0-02/VALIDATION_REPORT.md)，不作为业务功能测试。
+- M0-02当前：documentation_status=completed（候选文档与独立复核交付）；implementation_status=not_applicable；validation_status=passed（13组适用文档检查、12类隔离负例，非业务测试）；human_acceptance_status=not_reviewed；approval_status=approved（仅M0-02文档/检查/修复/既有PR交付）；scope_approval_status=pending；deployment_status=not_run；blocker_status=partially_blocked。SC-01～SC-06、14条候选及残余原子项范围仍待用户确认，受影响范围签署停止；M0整体未通过，不执行M0-03。
+
+## 以下为M0-01交付时的活动快照与更早历史
+
+以下未合并/待人工验收/尚未启动M0-02等表述按当时状态阅读；当前状态以上方M0-02补记与本轮任务记录为准，不改M0-00/M0-01历史审查文件或旧哈希。
 
 
 版本：V1.0 文档基线。更新时间：2026-10-16（M0-01来源与追踪登记交付）。主进度记录依据 D068、D070–D071；GitHub Issues/Projects用于具体任务，未配置项不计作完成。当前状态优先于下方明确标注的历史时点记录，不因计划存在计作实现。

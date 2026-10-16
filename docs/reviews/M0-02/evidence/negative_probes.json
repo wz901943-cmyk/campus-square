@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "task_id": "M0-02",
+  "generated_at_utc": "2026-10-16T03:14:53.217507+00:00",
+  "passed": true,
+  "probe_count": 12,
+  "probes": [
+    {
+      "case": "mismatched_parent",
+      "isolation": "deep copy in memory; no input files changed",
+      "expected": "reject with REQ ID and actual parent D differ",
+      "passed": true,
+      "detected_rules": [
+        "subREQ: parent coverage differs (including eight comments and three sharing products)",
+        "REQ-D014-01: REQ ID and actual parent D differ",
+        "REQ-D014-01: parent source span must match exact original D section, not neighbouring D",
+        "REQ-D014-01: original question/answer/confirmation UUIDs differ or absent",
+        "REQ-D014-01: SC decision topic mismatch"
+      ]
+    },
+    {
+      "case": "neighbouring_source_interval",
+      "isolation": "deep copy in memory; no input files changed",
+      "expected": "reject with parent source span must match exact",
+      "passed": true,
+      "detected_rules": [
+        "REQ-D014-01: parent source span must match exact original D section, not neighbouring D"
+      ]
+    },
+    {
+      "case": "pending_scope_self_approval",
+      "isolation": "deep copy in memory; no input files changed",
+      "expected": "reject with exact 14 pending candidate set changed",
+      "passed": true,
+      "detected_rules": [
+        "subREQ: exact 14 pending candidate set changed",
+        "REQ-D014-02: priority origin/approval inconsistent"
+      ]
+    },
+    {
+      "case": "missing_comment_subitem",
+      "isolation": "deep copy in memory; no input files changed",
+      "expected": "reject with exact 35 stable unique IDs",
+      "passed": true,
+      "detected_rules": [
+        "subREQ: exact 35 stable unique IDs required",
+        "subREQ: parent coverage differs (including eight comments and three sharing products)"
+      ]
+    },
+    {
+      "case": "stage_commitment_self_approval",
+      "isolation": "deep copy in memory; no input files changed",
+      "expected": "reject with stage proposal improperly approved",
+      "passed": true,
+      "detected_rules": [
+        "REQ-D020-01: stage proposal improperly approved or hidden"
+      ]
+    },
+    {
+      "case": "nonexistent_risk",
+      "isolation": "deep copy in memory; no input files changed",
+      "expected": "reject with invalid/duplicate inherited risk IDs",
+      "passed": true,
+      "detected_rules": [
+        "REQ-D014-01: missing/invalid/duplicate inherited risk IDs"
+      ]
+    },
+    {
+      "case": "unknown_task_dependency",
+      "isolation": "deep copy in memory; no input files changed",
+      "expected": "reject with planned task references",
+      "passed": true,
+      "detected_rules": [
+        "REQ-D014-01: invalid or authorized-as-start planned task references"
+      ]
+    },
+    {
+      "case": "fake_human_acceptance",
+      "isolation": "deep copy in memory; no input files changed",
+      "expected": "reject with implementation/business/human status overstated",
+      "passed": true,
+      "detected_rules": [
+        "REQ-D014-01: implementation/business/human status overstated"
+      ]
+    },
+    {
+      "case": "unapproved_priority_adjustment",
+      "isolation": "deep copy in memory; no input files changed",
+      "expected": "reject with priority adjusted without product authorization",
+      "passed": true,
+      "detected_rules": [
+        "REQ-D014-01: priority adjusted without product authorization"
+      ]
+    },
+    {
+      "case": "missing_local_link",
+      "isolation": "resolve nonexistent path without writing",
+      "expected": "local link target missing",
+      "passed": true,
+      "detected_rule": "local link target missing"
+    },
+    {
+      "case": "synthetic_credential",
+      "isolation": "constructed in memory; matched content never emitted",
+      "expected": "github_token rule",
+      "passed": true,
+      "detected_rules": [
+        "github_token"
+      ]
+    },
+    {
+      "case": "business_code_outside_allowlist",
+      "isolation": "path classifier only; no file created",
+      "expected": "reject apps/miniprogram/pages/index.js",
+      "passed": true
+    }
+  ],
+  "scope": "Document-validator negative controls, not business tests; no protected/source file mutation."
+}

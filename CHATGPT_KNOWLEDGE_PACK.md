@@ -1,7 +1,7 @@
 # 校园信息广场 · ChatGPT × Codex 知识快照 V1.0
 
-- 生成时间（UTC）：2026-10-15T16:17:47+00:00
-- Git HEAD：212c016aebc43cc5208e10dea91048f8cbe5f2dc
+- 生成时间（UTC）：2026-10-16T03:13:36+00:00
+- Git HEAD：a7c69f9cc56c6b6442c4fd31b584a5ed43a22c4d
 - 设计基线：D100，V1.0 冻结、受控变更，M0–M6 阶段交付
 - 注意：这是静态快照；不自动更新 ChatGPT 项目附件，不证明最新 GitHub 仓库状态或业务测试
 
@@ -9,8 +9,8 @@
 
 - PROJECT_CONTEXT.md SHA256 前16位: 7dbd2e7a13ded4d6
 - DECISION_LOG.md SHA256 前16位: 80a787b9e7bcf995
-- PROJECT_PROGRESS.md SHA256 前16位: 70b1dec19e833287
-- HANDOFF.md SHA256 前16位: 4e67894af30c3ad4
+- PROJECT_PROGRESS.md SHA256 前16位: 3c74085e8a5f86e6
+- HANDOFF.md SHA256 前16位: 6cf97280078e632d
 - SYNC_POLICY.md SHA256 前16位: 164670eca141613e
 - AGENTS.md SHA256 前16位: e3f3da61a09bdcdd
 - docs/requirements/DECISION_MATRIX.md SHA256 前16位: 620d3abb153b826e
@@ -114,7 +114,24 @@ GitHub 仓库经审批合并后的代码、文档与实际测试为权威事实�
 
 # PROJECT_PROGRESS.md
 
+## 当前状态：2026-10-16 M0-02 独立复核与本地续验
+
+- 用户在本次ChatGPT会话单独明确“我授权”启动 **M0-02文档范围工作**，不包括候选P级取舍自动批准、PR合并、M0-03或部署；原话准确时间/独立永久URL未知，不填造。
+- 用户明确表示M0-00和M0-01均已人工验收通过；GitHub PR #4已于2026-10-16T02:11:44Z合并，main核对起点为 `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`。本节为后续当前事件；下方M0-01交付时“待人工验收、PR未合并”等文字按其历史时点阅读。
+- 本轮在既有分支 `docs/m0-02-v1-scope-closure`、[Draft PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5)继续；main实时回读仍为 `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`，续验检出起点为 `a7c69f9cc56c6b6442c4fd31b584a5ed43a22c4d`。最终提交以Git/PR实时head为准，不把知识包生成基准当最终交付SHA。
+- 独立目录 `D:\suyin\m0-02-scope-closure`，保护其他任务工作区；Git直连因TLS/凭据失败，改用已连接GitHub读取精确Git对象并校验SHA，本地 `git fsck`真实通过；连接限制及API回读见[传输证据](docs/reviews/M0-02/evidence/git_transport.json)。未创建新任务或新PR。
+- 35条子REQ已独立逐条核对父D、来源、候选P、阶段、依赖和验收；14条候选保持pending，其余21条为来源映射且不表示子REQ已经人工批准。[独立复核](docs/reviews/M0-02/INDEPENDENT_REVIEW.md)保留7项发现与修复复验；修复双方确认评价资格、图片可靠性条件、管理员评论删除、敏感反馈不公开、阶段候选和工程约束溯源；不改原D001–D100。
+- 适用文档验证13/13组、18项知识源和12类隔离负例已真实通过；初测保留知识包过期和负例设计错误的失败；旧M0-01检查器不适配新分支/白名单的失败单独保留。来源/历史/五Word/100D、链接/JSON、18源知识、范围/敏感信息与隔离负例的最终结果见[验证报告](docs/reviews/M0-02/VALIDATION_REPORT.md)，不作为业务功能测试。
+- M0-02当前：documentation_status=completed（候选文档与独立复核交付）；implementation_status=not_applicable；validation_status=passed（13组适用文档检查、12类隔离负例，非业务测试）；human_acceptance_status=not_reviewed；approval_status=approved（仅M0-02文档/检查/修复/既有PR交付）；scope_approval_status=pending；deployment_status=not_run；blocker_status=partially_blocked。SC-01～SC-06、14条候选及残余原子项范围仍待用户确认，受影响范围签署停止；M0整体未通过，不执行M0-03。
+
+## 以下为M0-01交付时的活动快照与更早历史
+
+以下未合并/待人工验收/尚未启动M0-02等表述按当时状态阅读；当前状态以上方M0-02补记与本轮任务记录为准，不改M0-00/M0-01历史审查文件或旧哈希。
+
+
 版本：V1.0 文档基线。更新时间：2026-10-16（M0-01来源与追踪登记交付）。主进度记录依据 D068、D070–D071；GitHub Issues/Projects用于具体任务，未配置项不计作完成。当前状态优先于下方明确标注的历史时点记录，不因计划存在计作实现。
+
+- 远端候选审阅入口：[M0-02 Draft PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5)，真实状态open/draft，未合并；不视为产品取舍或验收通过。
 
 ## 当前工程状态
 
@@ -226,7 +243,24 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 
 # 新 ChatGPT / Codex 会话交接
 
+## 当前最新交接补记：M0-02 独立续验（2026-10-16）
+
+- 最新核验：main `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`；PR #4 merged，合并提交同main；用户已明确M0-01人工验收通过。旧“PR #4 open/M0-01待验收”段落仅是原M0-01的历史交接快照。
+- 用户当前会话明确授权 **继续M0-02文档编制、检查、修复及既有PR交付**；分支 `docs/m0-02-v1-scope-closure`。未批准任何候选P1/P2取舍、M0-03/外部生产操作、合并或本任务人工验收。
+- 新登记：`docs/reviews/M0-02/` 的子REQ矩阵/候选范围/影响分析/验收条件/结构预检。首版是否纳入最小评价、@/图评、私信图片及反馈阶段承诺，等待逐项批准；D020三种传播物料保留原决定。
+- 已在独立目录 `D:\suyin\m0-02-scope-closure`续验，原检出HEAD为 `a7c69f9cc56c6b6442c4fd31b584a5ed43a22c4d`；沿用[Draft PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5)。Git TLS/凭据直连失败，用已连接GitHub读取精确blob/tree/commit并校验原SHA后检出，保留原5个M0-02提交；`git fsck`通过。最终SHA由Git/PR回读，不填造自身提交SHA。
+- 原始34份资料、五Word、冻结产品文件和M0-00/01历史文件保留；其他分支未提交工程内容不动。35条子REQ/14条pending已独立复核并修正文档歧义；独立AI复核不代表用户人工验收。[逐条复核](docs/reviews/M0-02/INDEPENDENT_REVIEW.md)、[范围决策](docs/reviews/M0-02/SCOPE_DECISION_REGISTER.md)、[真实验证](docs/reviews/M0-02/VALIDATION_REPORT.md)、[任务状态](docs/reviews/M0-02/evidence/task_record.json)分别记录。
+- 适用本地文档验证13/13组、18项知识源正文/索引及12类隔离负例已真实通过，知识包已用原脚本生成；初次失败/修复/复验均留存。文档交付completed、验证passed；范围批准pending、人工验收not_reviewed。ChatGPT附件未上传/替换，未运行任何业务功能测试、设备/微信联调、迁移或部署。
+- 停止点：等用户逐REQ确认SC-01～SC-06（含好评口径、分享/反馈阶段）并人工验收M0-02。D045等未完全拆解的原子项继续保留并记录缺口；不自批范围、不合并、不执行M0-03及后续任务。后续只读最新PR head恢复，勿从下方旧交接重复创建M0-02。
+
+## 以下为M0-01交付及更早时点的历史交接
+
+下方“PR #4 open/待验收、M0-02未授权”等只描述当时，不覆盖上方后续事件；原始审查证据不回填。
+
+
 **日期：2026-10-16｜仓库：wz901943-cmyk/campus-square**
+
+- M0-02当前远端审阅入口：[Draft PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5)（open，未合并）；后续同分支执行本地验证、用户决策和人工验收。
 
 ## 已确定
 - V1.0 产品决策 D001–D100 与五份 Word 已归档。

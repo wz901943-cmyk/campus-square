@@ -1,0 +1,170 @@
+{
+  "schema": "m0-02-final-diff-review-v1",
+  "recorded_at_utc": "2026-10-16 03:13:10 UTC",
+  "review_kind": "independent_ai_read_only_document_delivery_review",
+  "reviewer": {
+    "kind": "ai_subagent",
+    "agent_path": "/root/semantic_review",
+    "human": false
+  },
+  "baseline_ref": "origin/main",
+  "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+  "checked_out_head": "a7c69f9cc56c6b6442c4fd31b584a5ed43a22c4d",
+  "branch": "docs/m0-02-v1-scope-closure",
+  "environment": {
+    "cwd": "D:\\suyin\\m0-02-scope-closure",
+    "os": "Windows",
+    "powershell": "7.6.5",
+    "git": "2.55.0.windows.5",
+    "python": "3.12.3"
+  },
+  "command_times_note": "Exact start/finish timestamps were not separately captured for these reviewer probes; recorded_at is this evidence write time, not a fabricated execution timestamp.",
+  "probes": [
+    {
+      "case": "initial_diff_probe_without_NUL_path_delimiters",
+      "command": "@'\nimport json,pathlib,subprocess,hashlib\nroot=pathlib.Path('.')\ntracked=subprocess.run(['git','ls-files','--cached','--others','--exclude-standard','-z'],capture_output=True,check=True).stdout.decode().split('\\0')\nbase=subprocess.run(['git','ls-tree','-r','--name-only','origin/main'],capture_output=True,check=True).stdout.decode().splitlines()\nallowed=lambda p:p in ['PROJECT_PROGRESS.md','HANDOFF.md','CHANGELOG.md','CHATGPT_KNOWLEDGE_PACK.md','scripts/check_m0_02.py'] or p.startswith('docs/reviews/M0-02/')\nchanges=[]\ndeleted=[]\nfor p in base:\n    local=root/p\n    if not local.is_file():deleted.append(p);continue\n    old=subprocess.run(['git','show','origin/main:'+p],capture_output=True,check=True).stdout\n    if local.read_bytes()!=old:changes.append(p)\nadds=sorted(set(filter(None,tracked))-set(base))\nd=json.loads((root/'docs/reviews/M0-02/evidence/subrequirements.json').read_text(encoding='utf-8'))\nr=json.loads((root/'docs/reviews/M0-02/evidence/independent_review.json').read_text(encoding='utf-8'))\nprint(json.dumps({'changed':changes,'added':adds,'deleted':deleted,'outside_scope':[p for p in changes+adds if not allowed(p)],'protected_change_count':sum(not allowed(p) for p in changes),'pending':len([x for x in d['requirements'] if x['priority_approval_status']=='pending']),'human_acceptance':sorted({x['human_acceptance_status'] for x in d['requirements']}),'reviewed_snapshot_hashes_match':[{'path':x['path'],'matched':hashlib.sha256((root/x['path']).read_bytes()).hexdigest()==x['sha256']} for x in r['recheck']['content_addressed_files']]},ensure_ascii=False))\n\n'@ | python -X utf8 -",
+      "expected": "Read every baseline file as its actual Unicode path; no protected changes, deletions or out-of-scope additions",
+      "process_exit_code": 0,
+      "process_completed": true,
+      "conclusion_valid": false,
+      "actual_observation": {
+        "changed": [
+          "CHANGELOG.md",
+          "HANDOFF.md",
+          "PROJECT_PROGRESS.md"
+        ],
+        "added_count": 26,
+        "reported_deleted_count": 5,
+        "reported_outside_scope": [
+          "docs/original_word/01_正式PRD_V1.0.docx",
+          "docs/original_word/02_技术架构_V1.0.docx",
+          "docs/original_word/03_数据库设计_V1.0.docx",
+          "docs/original_word/04_工程规范_V1.0.docx",
+          "docs/original_word/05_Codex分阶段开发方案_V1.0.docx"
+        ],
+        "reported_deletions_were_Git_quoted_octal_representations": true,
+        "pending": 14,
+        "human_acceptance": [
+          "not_reviewed"
+        ],
+        "reviewed_snapshot_hashes_match": true
+      },
+      "failure_reason": "git ls-tree without -z emitted quoted octal representations for Chinese paths under core.quotePath; comparing those strings with real Unicode filesystem paths produced false Word deletions/additions. The process did not assert correctness, so exit 0 did not establish a valid conclusion.",
+      "invalid_conclusion": "Do not use the first probe's apparent five Word additions/deletions as repository facts.",
+      "fix": "Use git ls-tree -r -z --name-only and split on NUL so Unicode file names remain literal, then rerun the read-only byte comparison."
+    },
+    {
+      "case": "corrected_NUL_diff_probe",
+      "command": "@'\nimport json,pathlib,subprocess,hashlib\nroot=pathlib.Path('.')\ntracked=subprocess.run(['git','ls-files','--cached','--others','--exclude-standard','-z'],capture_output=True,check=True).stdout.decode().split('\\0')\nbase=list(filter(None,subprocess.run(['git','ls-tree','-r','-z','--name-only','origin/main'],capture_output=True,check=True).stdout.decode().split('\\0')))\nallowed=lambda p:p in ['PROJECT_PROGRESS.md','HANDOFF.md','CHANGELOG.md','CHATGPT_KNOWLEDGE_PACK.md','scripts/check_m0_02.py'] or p.startswith('docs/reviews/M0-02/')\nchanges=[]\ndeleted=[]\nfor p in base:\n    local=root/p\n    if not local.is_file():deleted.append(p);continue\n    old=subprocess.run(['git','show','origin/main:'+p],capture_output=True,check=True).stdout\n    if local.read_bytes()!=old:changes.append(p)\nadds=sorted(set(filter(None,tracked))-set(base))\nd=json.loads((root/'docs/reviews/M0-02/evidence/subrequirements.json').read_text(encoding='utf-8'))\nr=json.loads((root/'docs/reviews/M0-02/evidence/independent_review.json').read_text(encoding='utf-8'))\nprint(json.dumps({'baseline_files':len(base),'changed':changes,'added_count':len(adds),'deleted':deleted,'outside_scope':[p for p in changes+adds if not allowed(p)],'protected_change_count':sum(not allowed(p) for p in changes),'pending':len([x for x in d['requirements'] if x['priority_approval_status']=='pending']),'human_acceptance':sorted({x['human_acceptance_status'] for x in d['requirements']}),'reviewed_snapshot_hashes_match':all(hashlib.sha256((root/x['path']).read_bytes()).hexdigest()==x['sha256'] for x in r['recheck']['content_addressed_files'])},ensure_ascii=False))\n\n'@ | python -X utf8 -",
+      "expected": "Literal Unicode paths, no deletions/out-of-scope/protected changes; 14 pending candidates and unreviewed human gates",
+      "process_exit_code": 0,
+      "conclusion_valid": true,
+      "actual_result": {
+        "baseline_files": 82,
+        "changed": [
+          "CHANGELOG.md",
+          "HANDOFF.md",
+          "PROJECT_PROGRESS.md"
+        ],
+        "added_count": 21,
+        "deleted": [],
+        "outside_scope": [],
+        "protected_change_count": 0,
+        "pending": 14,
+        "human_acceptance": [
+          "not_reviewed"
+        ],
+        "reviewed_snapshot_hashes_match": true
+      },
+      "scope_note": "Snapshot predates first knowledge-pack refresh and subsequent added final reports; it is retained as the actual corrected recheck at that moment."
+    },
+    {
+      "case": "post_refresh_read_only_diff_probe",
+      "command": "@'\nimport json,pathlib,subprocess,hashlib\nroot=pathlib.Path('.')\ntracked=subprocess.run(['git','ls-files','--cached','--others','--exclude-standard','-z'],capture_output=True,check=True).stdout.decode().split('\\0')\nbase=list(filter(None,subprocess.run(['git','ls-tree','-r','-z','--name-only','origin/main'],capture_output=True,check=True).stdout.decode().split('\\0')))\nallowed=lambda p:p in ['PROJECT_PROGRESS.md','HANDOFF.md','CHANGELOG.md','CHATGPT_KNOWLEDGE_PACK.md','scripts/check_m0_02.py'] or p.startswith('docs/reviews/M0-02/')\nchanges=[]\ndeleted=[]\nfor p in base:\n    local=root/p\n    if not local.is_file():deleted.append(p);continue\n    old=subprocess.run(['git','show','origin/main:'+p],capture_output=True,check=True).stdout\n    if local.read_bytes()!=old:changes.append(p)\nadds=sorted(set(filter(None,tracked))-set(base))\nd=json.loads((root/'docs/reviews/M0-02/evidence/subrequirements.json').read_text(encoding='utf-8'))\nr=json.loads((root/'docs/reviews/M0-02/evidence/independent_review.json').read_text(encoding='utf-8'))\nprint(json.dumps({'baseline_files':len(base),'changed':changes,'added':adds,'deleted':deleted,'outside_scope':[p for p in changes+adds if not allowed(p)],'protected_change_count':sum(not allowed(p) for p in changes),'pending':len([x for x in d['requirements'] if x['priority_approval_status']=='pending']),'human_acceptance':sorted({x['human_acceptance_status'] for x in d['requirements']}),'reviewed_snapshot_hashes_match':all(hashlib.sha256((root/x['path']).read_bytes()).hexdigest()==x['sha256'] for x in r['recheck']['content_addressed_files'])},ensure_ascii=False))\n\n'@ | python -X utf8 -",
+      "expected": "Generated knowledge pack may change within allowlist; no protected changes/deletions/out-of-scope files and candidate/human states remain unchanged",
+      "process_exit_code": 0,
+      "conclusion_valid": true,
+      "actual_result": {
+        "baseline_files": 82,
+        "changed": [
+          "CHANGELOG.md",
+          "CHATGPT_KNOWLEDGE_PACK.md",
+          "HANDOFF.md",
+          "PROJECT_PROGRESS.md"
+        ],
+        "added": [
+          "docs/reviews/M0-02/ACCEPTANCE_MATRIX.md",
+          "docs/reviews/M0-02/CODEX_HANDOFF.md",
+          "docs/reviews/M0-02/IMPACT_ANALYSIS.md",
+          "docs/reviews/M0-02/INDEPENDENT_REVIEW.md",
+          "docs/reviews/M0-02/SCOPE_DECISION_REGISTER.md",
+          "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+          "docs/reviews/M0-02/VALIDATION_REPORT.md",
+          "docs/reviews/M0-02/evidence/command_runs.json",
+          "docs/reviews/M0-02/evidence/command_runs_validation.json",
+          "docs/reviews/M0-02/evidence/git_transport.json",
+          "docs/reviews/M0-02/evidence/independent_review.json",
+          "docs/reviews/M0-02/evidence/legacy_command_run.json",
+          "docs/reviews/M0-02/evidence/legacy_validation.json",
+          "docs/reviews/M0-02/evidence/legacy_validation_final.json",
+          "docs/reviews/M0-02/evidence/negative_probes.json",
+          "docs/reviews/M0-02/evidence/negative_probes_initial.json",
+          "docs/reviews/M0-02/evidence/other_workspaces_before.json",
+          "docs/reviews/M0-02/evidence/subrequirements.json",
+          "docs/reviews/M0-02/evidence/task_record.json",
+          "docs/reviews/M0-02/evidence/validation_after_probe_fix.json",
+          "docs/reviews/M0-02/evidence/validation_initial.json",
+          "docs/reviews/M0-02/evidence/validation_results.json",
+          "scripts/check_m0_02.py"
+        ],
+        "deleted": [],
+        "outside_scope": [],
+        "protected_change_count": 0,
+        "pending": 14,
+        "human_acceptance": [
+          "not_reviewed"
+        ],
+        "reviewed_snapshot_hashes_match": true
+      },
+      "scope_note": "Working-tree snapshot after the first pack refresh; this newly written final_diff_review.json is not included in its own observed added-file list."
+    }
+  ],
+  "read_only_reviews": [
+    {
+      "area": "product_scope_and_candidates",
+      "result": "No additional unapproved product promise found; the precise 14 IDs remain pending, original priority assignments are pinned to the initial branch HEAD, and D020/D058 stage proposals remain separate pending gates."
+    },
+    {
+      "area": "residual_source_items",
+      "result": "D045 inherited retract/delete/search/preview, D017 unread reminder and D058 bug screenshot/suggestions are explicitly preserved; absence from 35 rows does not mean cancellation or automatic P2/first-version approval."
+    },
+    {
+      "area": "history_and_active_handoff",
+      "result": "Current progress/handoff/changelog clearly label old M0-01/remote-only statements as historical; the baseline byte check found protected files unchanged. In-progress final validation states are being finalized by the root execution flow."
+    },
+    {
+      "area": "validation_report_and_acceptance",
+      "result": "Reread VALIDATION_REPORT, ACCEPTANCE_MATRIX and CODEX_HANDOFF after update. They distinguish AI source review, document assertions, product decisions, human acceptance and business tests; failures and unapplied checks remain disclosed."
+    },
+    {
+      "area": "validator_review",
+      "result": "No obvious self-proof bypass found in observed script: historical source/history checks are reused unchanged, main and initial-HEAD priorities are pinned, exact source/message and negative-rule failures are checked. Limits explicitly exclude semantic entailment, full implementation DAG and business tests."
+    },
+    {
+      "area": "sensitive_information_and_file_scope",
+      "result": "Observed added files are task Markdown/JSON evidence and one document checker; no business implementation or production configuration was found. This manual/diff review supplements pattern scanning and does not prove absence of every secret."
+    }
+  ],
+  "review_conclusion": "no_additional_document_blocker_found_in_observed_state",
+  "remaining_gates": [
+    "Final document validator and pack checks must be refreshed after the root's last edits; refer to validation_results.json and command logs.",
+    "Product SC-01 through SC-06 and residual affected source items remain awaiting user decisions.",
+    "PR review, M0-02 human acceptance and any merge are separate user gates; keep existing PR #5 Draft and do not start M0-03."
+  ],
+  "product_priority_changes_approved": false,
+  "human_acceptance_status": "not_reviewed",
+  "human_reviewer": null,
+  "human_accepted_at": null,
+  "human_acceptance_evidence": null,
+  "business_tests_run": false
+}
