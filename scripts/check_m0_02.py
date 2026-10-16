@@ -259,35 +259,57 @@ def check_requirements(root, data=None, check_table=True):
 
 
 def check_gates(root):
+    """Current M0-02 task acceptance event, distinct from the historic scope approval."""
     errors = []
     register = "\n".join(old.lines(root, "docs/reviews/M0-02/SCOPE_DECISION_REGISTER.md"))
     rows = [line for line in register.splitlines() if re.match(r"\| SC-\d{2} \|", line)]
     old.need(len(rows) == 6 and {line.split("|")[1].strip() for line in rows} == SC_IDS,
              "scope register: all six SC gates must be present once", errors)
-    old.need(all("approved" in line for line in rows), "scope register: six approved SC decisions not reflected", errors)
-    task = root / EVIDENCE / "task_record.json"
-    old.need(task.is_file(), "M0-02 task status record absent", errors)
-    record = old.read_json(root, EVIDENCE / "task_record.json") if task.is_file() else {}
-    for key, expected in {"scope_approval_status": "approved", "human_acceptance_status": "not_reviewed",
-                          "implementation_status": "not_applicable", "deployment_status": "not_run"}.items():
-        old.need(record.get(key) == expected, "M0-02 task gate field differs: " + key, errors)
-    old.need(record.get("scope_decisions_pending") == [] and record.get("scope_decisions_approved") == sorted(SC_IDS) and
-             record.get("pending_subrequirement_count") == 0 and record.get("approved_former_candidate_count") == 14 and
+    old.need(all("approved" in line for line in rows), "scope register: six SC product approvals missing", errors)
+    task_path = EVIDENCE / "task_record.json"
+    task_file = root / task_path
+    old.need(task_file.is_file(), "M0-02 task status record missing", errors)
+    record = old.read_json(root, task_path) if task_file.is_file() else {}
+    expected = {"scope_approval_status": "approved", "human_acceptance_status": "accepted",
+                "implementation_status": "not_applicable", "deployment_status": "not_run"}
+    for key, value in expected.items():
+        old.need(record.get(key) == value, "M0-02 task state unexpected: " + key, errors)
+    old.need(record.get("scope_decisions_pending") == [] and
+             record.get("scope_decisions_approved") == sorted(SC_IDS) and
+             record.get("pending_subrequirement_count") == 0 and
+             record.get("approved_former_candidate_count") == 14 and
              record.get("subrequirement_count") == 35,
-             "M0-02 task counts/scope-decision gates differ", errors)
-    old.need(record.get("approval_status") == "approved" and record.get("task_id") == "M0-02" and
-             bool(record.get("approval_scope")) and
+             "M0-02 approved counts altered", errors)
+    old.need(record.get("task_id") == "M0-02" and record.get("approval_status") == "approved" and
              record.get("approval_target") == "register_approved_m0_02_scope_validate_and_update_existing_pr" and
              record.get("pr_merge_authorization") is None and record.get("next_task_authorization") is None,
-             "M0-02 task authorization mistaken for merge/next-task approval", errors)
-    for key in ("reviewer", "accepted_by", "accepted_at", "acceptance_evidence", "human_reviewer",
-                "human_accepted_at", "human_acceptance_evidence"):
-        old.need(record.get(key) is None, "M0-02 nonexistent human/scope approval filled: " + key, errors)
-    old.need(record.get("scope_approver") == "current_user" and record.get("scope_approved_at") is None and
+             "M0-02 human acceptance incorrectly authorizes merge or later task", errors)
+    acceptance_path = EVIDENCE / "human_acceptance_20261016.json"
+    acceptance = root / acceptance_path
+    old.need(acceptance.is_file(), "M0-02 explicit human acceptance evidence missing", errors)
+    human = old.read_json(root, acceptance_path) if acceptance.is_file() else {}
+    old.need(human.get("task_id") == "M0-02" and
+             human.get("human_acceptance_status") == "accepted" and
+             human.get("accepted_by") == "current_user" and
+             human.get("confirmation_quote", "").startswith("我确认 M0-02 最终人工验收通过") and
+             human.get("original_message_exact_timestamp") is None,
+             "M0-02 final human acceptance proof mismatch or fabricated precision", errors)
+    old.need(human.get("merger_authorized") is False and human.get("next_task_authorized") is False,
+             "M0-02 acceptance cannot imply merge or M0-03 authorization", errors)
+    for k in ("reviewer", "accepted_by", "human_reviewer"):
+        old.need(record.get(k) == "current_user", "M0-02 human acceptance actor missing: " + k, errors)
+    for k in ("accepted_at", "human_accepted_at"):
+        old.need(record.get(k) is None, "M0-02 user confirmation time invented: " + k, errors)
+    for k in ("acceptance_evidence", "human_acceptance_evidence"):
+        old.need(record.get(k) == acceptance_path.as_posix(),
+                 "M0-02 acceptance evidence link missing: " + k, errors)
+    old.need(record.get("scope_approver") == "current_user" and
+             record.get("scope_approved_at") is None and
              record.get("scope_approval_evidence") == APPROVAL_RECORD,
-             "M0-02 task scope approval lacks real record or invents exact time", errors)
-    return old.result(errors, scope_decisions_pending=[], scope_decisions_approved=sorted(SC_IDS), human_acceptance="not_reviewed",
-                      deployment="not_run", task_record_present=task.is_file())
+             "M0-02 scope approval provenance altered", errors)
+    return old.result(errors, scope_decisions_pending=[], scope_decisions_approved=sorted(SC_IDS),
+                      human_acceptance="accepted", deployment="not_run",
+                      task_record_present=task_file.is_file())
 
 
 def check_approved_scope(root, decisions=None, approval=None):
@@ -572,12 +594,12 @@ def main():
               "cwd": str(ROOT), "source_root": str(source_root),
               "environment": {"python": sys.version, "executable": sys.executable, "platform": platform.platform(),
                               "git": old.git(ROOT, "--version").stdout.decode().strip()},
-              "expected": "All applicable document checks pass and six user scope approvals are recorded; human acceptance remains not_reviewed",
+              "expected": "Applicable document checks and the explicit final human acceptance evidence agree; merge and downstream remain unauthorized",
               "exit_code": 0 if passed else 1, "checks": checks,
               "failed_checks": [c["check"] for c in checks if not c.get("passed")],
               "business_tests": "not_applicable", "build": "not_applicable", "database_migrations": "not_applicable",
               "ui_device_preview": "not_applicable", "wechat_platform_integration": "not_applicable", "deployment": "not_run",
-              "human_acceptance": "not_reviewed", "product_scope_approval": "approved", "reviewer": None, "accepted_at": None,
+              "human_acceptance": "accepted", "product_scope_approval": "approved", "reviewer": "current_user", "accepted_at": None,
               "limitations": [
                   "Document checks do not establish business correctness, full semantic equivalence, legal qualification or human acceptance; product approval is based only on the explicit user instruction.",
                   "Original Word files are unchanged; CRC/XML checks are not page rendering or layout review.",
