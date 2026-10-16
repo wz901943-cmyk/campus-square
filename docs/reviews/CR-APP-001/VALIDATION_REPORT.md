@@ -1,3 +1,13 @@
+# 当前整合说明：CR-APP-001-RECONCILE
+
+**当前M0-02 accepted / PR #5 merged，SC-01～SC-06 approved，35条稳定子REQ，原14候选11 P1、3 P2、0 pending。** 已确认Flutter + Dart / Android + iOS方向；FastAPI、Vue 3及既定业务/UI保留。APP-DEC-01～06仍pending_user_approval，尤其小程序码替代未批准。CR评估自身人工验收仍not_reviewed，PR #6仍Open/Draft/未合并。
+
+本轮main为`428dd210df0db06ce7f272b3194b8dfb66925d88`，旧PR #6起点`09f32148f396d763fb0762848127c94164709c23`；当前来源、合并/冲突、验证及未做项见[整合报告](RECONCILE_REPORT.md)，待决见[当前台账](PENDING_DECISIONS.md)，新增Apple ICP与条件性Google Play目标API资料见[官方补充](OFFICIAL_SOURCE_UPDATE.md)。旧证据JSON保持原字节，仅作为原时点事件；本轮当前任务记录为[evidence/reconcile/task_record.json](evidence/reconcile/task_record.json)。
+
+---
+
+以下为09f32148初始评估原文的历史快照。其“PR #5 open/未合并、M0-02未最终验收、main未含PR #5、未导入”等现在已过时；旧16/16和旧来源满足状态不冒充本轮结果，具体建议仍需相应APP-DEC批准。
+
 # CR-APP-001｜真实验证与交付边界
 
 本次验证对象是评估文档、来源、冻结历史、知识快照和独立PR范围；不等同业务、Flutter构建、性能、合规资质或人工验收。实际命令及退出码见[命令日志](evidence/command_runs.json)，逐组机器结果见[验证结果](evidence/validation_results.json)，历史检查器的兼容限制另见[旧检查实际结果](evidence/legacy_validation.json)。

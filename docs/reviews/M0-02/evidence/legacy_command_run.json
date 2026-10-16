@@ -1,0 +1,25 @@
+{
+  "command": [
+    "D:\\python\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/check_m0_01.py",
+    "--source-root",
+    "D:\\suyin\\campus_square_v1",
+    "--output",
+    "docs/reviews/M0-02/evidence/legacy_validation.json"
+  ],
+  "cwd": "D:\\suyin\\m0-02-scope-closure",
+  "started_at_utc": "2026-10-16T03:06:35.402054+00:00",
+  "finished_at_utc": "2026-10-16T03:06:44.026958+00:00",
+  "expected": "exit 1: unchanged M0-01 allowlist/branch rejects authorized M0-02 paths; preserve actual remaining failures",
+  "exit_code": 1,
+  "stdout": "{\"status\": \"failed\", \"check_count\": 11, \"failed_checks\": [\"working_tree_protection_allowlist_and_whitespace\", \"18_knowledge_snapshot_bodies_and_normalized_hashes\"], \"output\": \"D:\\\\suyin\\\\m0-02-scope-closure\\\\docs\\\\reviews\\\\M0-02\\\\evidence\\\\legacy_validation.json\"}\r\n",
+  "stderr": "",
+  "failed_checks": [
+    "working_tree_protection_allowlist_and_whitespace",
+    "18_knowledge_snapshot_bodies_and_normalized_hashes"
+  ],
+  "historical_script_modified": false,
+  "interpretation": "Legacy task-specific rejection is preserved and is not overridden or reported as a pass."
+}

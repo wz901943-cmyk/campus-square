@@ -1,0 +1,73 @@
+{
+  "task_id": "M0-02-PREMERGE-VERIFY",
+  "positive_current_task_gate_passed": true,
+  "probe_count": 9,
+  "passed": true,
+  "probes": [
+    {
+      "case": "task_acceptance_regression",
+      "passed": true,
+      "errors": [
+        "M0-02 task state unexpected: human_acceptance_status"
+      ]
+    },
+    {
+      "case": "merge_authorization_invented",
+      "passed": true,
+      "errors": [
+        "M0-02 human acceptance incorrectly authorizes merge or later task"
+      ]
+    },
+    {
+      "case": "next_task_authorization_invented",
+      "passed": true,
+      "errors": [
+        "M0-02 human acceptance incorrectly authorizes merge or later task"
+      ]
+    },
+    {
+      "case": "scope_approval_regression",
+      "passed": true,
+      "errors": [
+        "M0-02 task state unexpected: scope_approval_status"
+      ]
+    },
+    {
+      "case": "invented_user_timestamp",
+      "passed": true,
+      "errors": [
+        "M0-02 final human acceptance proof mismatch or fabricated precision"
+      ]
+    },
+    {
+      "case": "missing_user_quote",
+      "passed": true,
+      "errors": [
+        "M0-02 final human acceptance proof mismatch or fabricated precision"
+      ]
+    },
+    {
+      "case": "acceptance_implies_merge",
+      "passed": true,
+      "errors": [
+        "M0-02 acceptance cannot imply merge or M0-03 authorization"
+      ]
+    },
+    {
+      "case": "wrong_acceptance_actor",
+      "passed": true,
+      "errors": [
+        "M0-02 human acceptance actor missing: accepted_by"
+      ]
+    },
+    {
+      "case": "broken_acceptance_pointer",
+      "passed": true,
+      "errors": [
+        "M0-02 acceptance evidence link missing: human_acceptance_evidence"
+      ]
+    }
+  ],
+  "isolation": "Deep-copy task/human JSON and patch reader in memory; repository and source files unchanged",
+  "scope": "Supplemental current task gate controls, separate from the 22 existing document negatives"
+}

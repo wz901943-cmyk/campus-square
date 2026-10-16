@@ -1,0 +1,45 @@
+{
+  "pr5": {
+    "url": "https://github.com/wz901943-cmyk/campus-square/pull/5",
+    "number": 5,
+    "state": "closed",
+    "merged": true,
+    "mergeable": false,
+    "draft": false,
+    "title": "docs(M0-02): 六组范围批准、人工验收与合并前最终复验（Draft）",
+    "base": "main",
+    "base_sha": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+    "head": "docs/m0-02-v1-scope-closure",
+    "head_sha": "7be4fdc8ca96d570d4e0eca7e2e0888e9c5dfc3a",
+    "merge_commit_sha": "428dd210df0db06ce7f272b3194b8dfb66925d88",
+    "updated_at": "2026-10-16T14:09:56Z",
+    "merged_at": "2026-10-16T14:09:56Z"
+  },
+  "pr6": {
+    "url": "https://github.com/wz901943-cmyk/campus-square/pull/6",
+    "number": 6,
+    "state": "open",
+    "merged": false,
+    "mergeable": false,
+    "draft": true,
+    "title": "docs(CR-APP-001): Flutter Android/iOS迁移影响评估（待人工审查）",
+    "base": "main",
+    "base_sha": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+    "head": "docs/cr-app-001-flutter-impact",
+    "head_sha": "09f32148f396d763fb0762848127c94164709c23",
+    "merge_commit_sha": null,
+    "updated_at": "2026-10-16T11:57:52Z",
+    "merged_at": null
+  },
+  "main": {
+    "ref": "refs/heads/main",
+    "node_id": "REF_kwDOVKRE969yZWZzL2hlYWRzL21haW4",
+    "url": "https://api.github.com/repos/wz901943-cmyk/campus-square/git/refs/heads/main",
+    "object": {
+      "sha": "428dd210df0db06ce7f272b3194b8dfb66925d88",
+      "type": "commit",
+      "url": "https://api.github.com/repos/wz901943-cmyk/campus-square/git/commits/428dd210df0db06ce7f272b3194b8dfb66925d88"
+    }
+  },
+  "observed_at_utc": "2026-10-16 15:53:35 UTC"
+}

@@ -1,0 +1,290 @@
+{
+  "schema": "m0-02-approved-scope-decisions-v1",
+  "task_id": "M0-02",
+  "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+  "continuation_start_head": "06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df",
+  "approval_record": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+  "decisions": [
+    {
+      "id": "SC-01",
+      "title": "评价信用",
+      "status": "approved",
+      "affected_req_ids": [
+        "REQ-D014-01",
+        "REQ-D014-02",
+        "REQ-D014-03",
+        "REQ-D014-04",
+        "REQ-D014-05",
+        "REQ-D014-06",
+        "REQ-D014-07",
+        "REQ-D035-01"
+      ],
+      "formerly_pending_req_ids": [
+        "REQ-D014-02",
+        "REQ-D014-03",
+        "REQ-D014-04",
+        "REQ-D014-05",
+        "REQ-D014-07",
+        "REQ-D035-01"
+      ],
+      "approval_record": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "approved_by": "current_user",
+      "approved_at": null,
+      "evidence_url": null,
+      "policy": {
+        "p1": [
+          "真实完成次数",
+          "双方有效评价资格",
+          "最小评价提交与展示",
+          "评价记录",
+          "我的页面评价入口"
+        ],
+        "p0": [
+          "评价匿名隔离"
+        ],
+        "p2": [
+          "增强信用档案展示"
+        ],
+        "completion_eligibility": "适用互助/交易记录的双方分别确认同一完成事实后才取得互评资格；普通帖子完成规则仍按D007/D013，不被评价规则改写",
+        "excluded_additions": [
+          "信用分",
+          "复杂权重",
+          "排行榜"
+        ]
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed"
+    },
+    {
+      "id": "SC-02",
+      "title": "评论",
+      "status": "approved",
+      "affected_req_ids": [
+        "REQ-D024-01",
+        "REQ-D024-02",
+        "REQ-D024-03",
+        "REQ-D024-04",
+        "REQ-D024-05",
+        "REQ-D024-06",
+        "REQ-D024-07",
+        "REQ-D024-08"
+      ],
+      "formerly_pending_req_ids": [
+        "REQ-D024-01",
+        "REQ-D024-02",
+        "REQ-D024-03",
+        "REQ-D024-04",
+        "REQ-D024-06",
+        "REQ-D024-07"
+      ],
+      "approval_record": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "approved_by": "current_user",
+      "approved_at": null,
+      "evidence_url": null,
+      "policy": {
+        "p1": [
+          "楼中楼文本评论",
+          "点赞与取消",
+          "作者标识及匿名作者保护",
+          "至少一种稳定排序",
+          "本人及授权管理员删除",
+          "举报与必要审核"
+        ],
+        "p0": [
+          "匿名作者保护",
+          "权限",
+          "必要审核"
+        ],
+        "p2": [
+          "@用户",
+          "图片评论",
+          "未另行批准的高级排序"
+        ],
+        "original_capabilities_retained": 8
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed"
+    },
+    {
+      "id": "SC-03",
+      "title": "私信图片",
+      "status": "approved",
+      "affected_req_ids": [
+        "REQ-D017-01",
+        "REQ-D017-02",
+        "REQ-D017-03",
+        "REQ-D017-04",
+        "REQ-D017-05",
+        "REQ-D017-06"
+      ],
+      "formerly_pending_req_ids": [
+        "REQ-D017-05"
+      ],
+      "approval_record": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "approved_by": "current_user",
+      "approved_at": null,
+      "evidence_url": null,
+      "policy": {
+        "p1": [
+          "私信图片发送",
+          "私信图片接收"
+        ],
+        "required_dependencies": [
+          "授权会话访问",
+          "图片真实类型校验",
+          "安全检测",
+          "隔离审核",
+          "EXIF/GPS清理",
+          "私有存储",
+          "文件生命周期",
+          "离线补拉",
+          "幂等可靠性"
+        ],
+        "non_deferred_basics": [
+          "基础文本私信",
+          "匿名会话隔离",
+          "拉黑举报",
+          "消息可靠性"
+        ]
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed"
+    },
+    {
+      "id": "SC-04",
+      "title": "三类分享",
+      "status": "approved",
+      "affected_req_ids": [
+        "REQ-D020-01",
+        "REQ-D020-02",
+        "REQ-D020-03"
+      ],
+      "formerly_pending_req_ids": [],
+      "approval_record": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "approved_by": "current_user",
+      "approved_at": null,
+      "evidence_url": null,
+      "policy": {
+        "p1": [
+          "分享卡片",
+          "小程序码",
+          "分享海报"
+        ],
+        "stage_assignments": {
+          "M2": "实现主要分享能力",
+          "M3": "完成所需社交联动",
+          "M6": "实际平台与传播验证"
+        },
+        "future_real_checks": [
+          "真实微信接口资格",
+          "匿名分享",
+          "资源可见性",
+          "素材许可",
+          "真机条件"
+        ],
+        "platform_validation_status": "not_run"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed"
+    },
+    {
+      "id": "SC-05",
+      "title": "反馈中心",
+      "status": "approved",
+      "affected_req_ids": [
+        "REQ-D058-01",
+        "REQ-D058-02",
+        "REQ-D058-03",
+        "REQ-D058-04"
+      ],
+      "formerly_pending_req_ids": [
+        "REQ-D058-02"
+      ],
+      "approval_record": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "approved_by": "current_user",
+      "approved_at": null,
+      "evidence_url": null,
+      "policy": {
+        "p1": [
+          "基础反馈提交",
+          "存储",
+          "后台受理",
+          "回复"
+        ],
+        "p2": [
+          "公开功能建议广场",
+          "投票"
+        ],
+        "stage_assignments": {
+          "M4": "实现基础反馈提交、存储、后台受理及回复",
+          "M6": "真实运营收集、处理和跟进"
+        },
+        "privacy_rule": "个人信息、安全漏洞等敏感反馈不得公开，必须有授权访问和审计保护"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed"
+    },
+    {
+      "id": "SC-06",
+      "title": "好评率",
+      "status": "approved",
+      "affected_req_ids": [
+        "REQ-D014-05"
+      ],
+      "formerly_pending_req_ids": [
+        "REQ-D014-05"
+      ],
+      "approval_record": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "approved_by": "current_user",
+      "approved_at": null,
+      "evidence_url": null,
+      "policy": {
+        "rating_policy": {
+          "star_scale": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "positive_stars": [
+            4,
+            5
+          ],
+          "numerator": "有效好评数量",
+          "denominator": "有效评价总数量",
+          "formula": "有效好评数量 ÷ 有效评价总数量 × 100%",
+          "zero_valid_reviews_display": "暂无评价",
+          "zero_valid_reviews_show_percentage": false,
+          "max_valid_reviews_per_participant_per_completion_record": 1,
+          "excluded_reviews": [
+            "被正式判定无效的争议评价",
+            "被正式判定无效的撤销评价"
+          ],
+          "dispute_workflow_status": "future_contract_and_data_design",
+          "anonymity_priority": "P0",
+          "anonymity_rule": "评价资格、统计和展示不能暴露匿名发布者真实身份"
+        },
+        "forbidden_extensions": [
+          "信用分",
+          "复杂权重",
+          "排行榜",
+          "擅改好评统计口径"
+        ]
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed"
+    }
+  ],
+  "approved_decision_count": 6,
+  "previous_pending_candidate_count": 14,
+  "approved_former_candidate_count": 14,
+  "pending_former_candidate_count": 0,
+  "source_note": "原D001-D100与历史选择保留；本记录是用户批准的首版分期和SC-06新统计口径，不是业务实现/验证或M0-02人工验收。"
+}

@@ -1,0 +1,75 @@
+{
+  "main": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+  "pr5_head": "deedf8c99bb943a0c80f9933ca85d4249c6ed307",
+  "pr6_head": "09f32148f396d763fb0762848127c94164709c23",
+  "overlap": [
+    "CHANGELOG.md",
+    "CHATGPT_KNOWLEDGE_PACK.md",
+    "DECISION_LOG.md",
+    "HANDOFF.md",
+    "PROJECT_PROGRESS.md"
+  ],
+  "details": [
+    {
+      "path": "CHANGELOG.md",
+      "text_merge_exit_code": 1,
+      "has_conflicts": true,
+      "conflict_markers": 1,
+      "sha256s": {
+        "PR5": "e386cbd0d72aaa0d98efd44b247f022908183d8aba2fed731f2b27c86bad8eb6",
+        "main": "56ad8af52d2a0d54ce5d484cff9e4e2efd8a696f2fdbadf473878474004f1089",
+        "PR6": "b3da0b768120ac10e33feecde60bb45e88d2f4d731d8c4fedcbacb1ac9ac1b67"
+      }
+    },
+    {
+      "path": "CHATGPT_KNOWLEDGE_PACK.md",
+      "text_merge_exit_code": 1,
+      "has_conflicts": true,
+      "conflict_markers": 1,
+      "sha256s": {
+        "PR5": "056a8ef18ab539e87bd91e30ea1c07cfce57fd271721b6382486257d23c3ab58",
+        "main": "f09537ce94e7a8406b3fd93185abecce1b8731e98c52f8944890f241662f0a57",
+        "PR6": "9427d4281789311aa710e3259879f63bef50980564be1a0ee98da56a7cb5aaf1"
+      }
+    },
+    {
+      "path": "DECISION_LOG.md",
+      "text_merge_exit_code": 1,
+      "has_conflicts": true,
+      "conflict_markers": 1,
+      "sha256s": {
+        "PR5": "8fb94cd7a554e717c0ac9d1b4a2992d81c8257afa1e8aa2a6813e990e280bd02",
+        "main": "80a787b9e7bcf995e605af2472436aaae5af351adb81606a6365b00c21139aa7",
+        "PR6": "dca51dd1fc29d6f4ddca5da326447c591e10046db21e7c89480a6217be37f763"
+      }
+    },
+    {
+      "path": "HANDOFF.md",
+      "text_merge_exit_code": 1,
+      "has_conflicts": true,
+      "conflict_markers": 1,
+      "sha256s": {
+        "PR5": "8ec386e8810d6b82a949ae7504446141dd3565ee9e2e6f693fefd67a73516a3a",
+        "main": "f22a7b190b51805074d1a1ad27253c592ddf930d9cea5091aaecc4ae7efad24a",
+        "PR6": "32b384b3af767611992af43683a607103566502094f0878dda2cffd3bf0e79d1"
+      }
+    },
+    {
+      "path": "PROJECT_PROGRESS.md",
+      "text_merge_exit_code": 1,
+      "has_conflicts": true,
+      "conflict_markers": 1,
+      "sha256s": {
+        "PR5": "33ff24a0c04a035ab4ce6829ede6eff65d87a0e6a9d178f3c3970675bbd24822",
+        "main": "8da8404b59851dfd6f7e065bf3c0eaee987ec630a083554ef67e1921e9b3c416",
+        "PR6": "9ec72f73d5cc43c9aed5075efa8c3080eb31dc0691929399dd86fce24d4ec8df"
+      }
+    }
+  ],
+  "method": "git merge-file -p on temporary exact Git blobs; no branch merge or PR6 write",
+  "semantic_risks": [
+    "PR6 task acceptance snapshot predates later M0-02 accepted event",
+    "Retain both six approved scope additions and separately reviewed client direction; APP-DEC-02 remains undecided",
+    "Regenerate knowledge from resolved source documents after any separately authorized merge; do not take either entire snapshot"
+  ]
+}

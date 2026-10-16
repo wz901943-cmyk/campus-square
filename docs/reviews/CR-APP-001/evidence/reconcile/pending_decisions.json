@@ -1,0 +1,114 @@
+{
+  "task_id": "CR-APP-001-RECONCILE",
+  "decisions": [
+    {
+      "id": "APP-DEC-01",
+      "topic": "主账号登录/实名与校园认证分层/iOS等价登录",
+      "status": "pending_user_approval",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null
+    },
+    {
+      "id": "APP-DEC-02",
+      "topic": "SC-04小程序码受控替代",
+      "status": "pending_user_approval",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null
+    },
+    {
+      "id": "APP-DEC-03",
+      "topic": "地域/主体/渠道和iOS分发",
+      "status": "pending_user_approval",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null
+    },
+    {
+      "id": "APP-DEC-04",
+      "topic": "推送通道/覆盖/隐私与费用",
+      "status": "pending_user_approval",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null
+    },
+    {
+      "id": "APP-DEC-05",
+      "topic": "最低OS/设备/Mac/性能及预算",
+      "status": "pending_user_approval",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null
+    },
+    {
+      "id": "APP-DEC-06",
+      "topic": "Apple匿名用途风险与签署顺序",
+      "status": "pending_user_approval",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null
+    }
+  ],
+  "SC04_replacement_approved": false,
+  "chosen_distribution_channels": [],
+  "risk_gates": [
+    {
+      "id": "B01",
+      "status": "open"
+    },
+    {
+      "id": "B02",
+      "status": "open"
+    },
+    {
+      "id": "B03",
+      "status": "open"
+    },
+    {
+      "id": "B04",
+      "status": "open"
+    },
+    {
+      "id": "B05",
+      "status": "open"
+    },
+    {
+      "id": "B06",
+      "status": "open"
+    },
+    {
+      "id": "B07",
+      "status": "open"
+    },
+    {
+      "id": "R08",
+      "status": "open"
+    },
+    {
+      "id": "R09",
+      "status": "open"
+    },
+    {
+      "id": "R10",
+      "status": "open"
+    },
+    {
+      "id": "R11",
+      "status": "open"
+    },
+    {
+      "id": "R12",
+      "status": "open"
+    },
+    {
+      "id": "R13",
+      "status": "open"
+    },
+    {
+      "id": "R14",
+      "status": "open"
+    }
+  ],
+  "historical_M0_00_risks_closed": false
+}

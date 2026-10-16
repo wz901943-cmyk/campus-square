@@ -1,0 +1,439 @@
+{
+  "task_id": "M0-02",
+  "round": "six_approved_scope_registration",
+  "environment": {
+    "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+    "executable": "D:\\python\\python.exe",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "runs": [
+    {
+      "command": [
+        "git",
+        "--version"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T04:42:49.984422+00:00",
+      "finished_at_utc": "2026-10-16T04:42:50.045764+00:00",
+      "expected": "Record actual Git version",
+      "exit_code": 0,
+      "stdout": "git version 2.55.0.windows.5\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "pwsh",
+        "-NoProfile",
+        "-Command",
+        "$PSVersionTable.PSVersion.ToString()"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T04:42:50.046763+00:00",
+      "finished_at_utc": "2026-10-16T04:42:50.423615+00:00",
+      "expected": "Record actual PowerShell version",
+      "exit_code": 0,
+      "stdout": "7.6.5\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD",
+        "origin/main"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T04:42:50.424613+00:00",
+      "finished_at_utc": "2026-10-16T04:42:50.489636+00:00",
+      "expected": "Confirm existing branch start and main baseline",
+      "exit_code": 0,
+      "stdout": "06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df\n9d58836f5fc08e9040b6cb9fa86cccec72de55bc\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "remote",
+        "-v"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T04:42:50.489636+00:00",
+      "finished_at_utc": "2026-10-16T04:42:50.554151+00:00",
+      "expected": "Existing origin repository unchanged",
+      "exit_code": 0,
+      "stdout": "origin\thttps://github.com/wz901943-cmyk/campus-square.git (fetch)\norigin\thttps://github.com/wz901943-cmyk/campus-square.git (push)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "status",
+        "--porcelain=v1",
+        "--branch"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T04:42:50.555152+00:00",
+      "finished_at_utc": "2026-10-16T04:42:50.630183+00:00",
+      "expected": "List only current authorized approval-document edits; initial clean checkout separately observed before edits",
+      "exit_code": 0,
+      "stdout": "## docs/m0-02-v1-scope-closure...origin/docs/m0-02-v1-scope-closure\n M CHANGELOG.md\n M DECISION_LOG.md\n M HANDOFF.md\n M PROJECT_PROGRESS.md\n M docs/PRD.md\n M docs/requirements/PRIORITY_SCOPE.md\n M docs/reviews/M0-02/ACCEPTANCE_MATRIX.md\n M docs/reviews/M0-02/CODEX_HANDOFF.md\n M docs/reviews/M0-02/IMPACT_ANALYSIS.md\n M docs/reviews/M0-02/SCOPE_DECISION_REGISTER.md\n M docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md\n M docs/reviews/M0-02/VALIDATION_REPORT.md\n M docs/reviews/M0-02/evidence/subrequirements.json\n M docs/reviews/M0-02/evidence/task_record.json\n M scripts/check_m0_02.py\n?? docs/reviews/M0-02/APPROVED_TASK_MAPPING.md\n?? docs/reviews/M0-02/SCOPE_APPROVAL_CHANGE.md\n?? docs/reviews/M0-02/evidence/scope_approval_command_runs.json\n?? docs/reviews/M0-02/evidence/scope_approval_initial_legacy_assumptions.json\n?? docs/reviews/M0-02/evidence/scope_approval_initial_legacy_negatives.json\n?? docs/reviews/M0-02/evidence/scope_approval_legacy_command_run.json\n?? docs/reviews/M0-02/evidence/scope_approval_legacy_validation.json\n?? docs/reviews/M0-02/evidence/scope_approval_negative_initial.json\n?? docs/reviews/M0-02/evidence/scope_approval_operation_runs.json\n?? docs/reviews/M0-02/evidence/scope_approval_record.json\n?? docs/reviews/M0-02/evidence/scope_approval_validation_initial.json\n?? docs/reviews/M0-02/evidence/scope_decisions.json\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "fsck",
+        "--full",
+        "--no-dangling"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T04:42:50.631183+00:00",
+      "finished_at_utc": "2026-10-16T04:42:50.868914+00:00",
+      "expected": "Git object integrity",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "ls-remote",
+        "origin",
+        "refs/heads/main",
+        "refs/heads/docs/m0-02-v1-scope-closure"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T04:42:50.869913+00:00",
+      "finished_at_utc": "2026-10-16T04:42:51.015669+00:00",
+      "expected": "Check direct Git transport; connected GitHub reads already confirm actual refs",
+      "exit_code": 128,
+      "stdout": "",
+      "stderr": "fatal: unable to access 'https://github.com/wz901943-cmyk/campus-square.git/': schannel: AcquireCredentialsHandle failed: SEC_E_NO_CREDENTIALS (0x8009030e) - ��ȫ����û�п��õ�ƾ֤\n"
+    },
+    {
+      "command": [
+        "git",
+        "status",
+        "--porcelain=v1",
+        "--branch"
+      ],
+      "cwd": "D:\\Projects\\campus-square",
+      "started_at_utc": "2026-10-16T04:42:51.016668+00:00",
+      "finished_at_utc": "2026-10-16T04:42:51.095712+00:00",
+      "expected": "Read-only protection snapshot for other task workspace",
+      "exit_code": 0,
+      "stdout": "## codex/m0-runnable-foundation\n M .gitignore\n?? apps/\n?? docs/tasks/M0_RUNNABLE_FOUNDATION.md\n?? ops/\n?? package.json\n?? scripts/check-miniprogram.cjs\n?? scripts/export_openapi.py\n?? scripts/start-api.ps1\n?? services/\n?? tests/\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "status",
+        "--porcelain=v1",
+        "--branch"
+      ],
+      "cwd": "D:\\suyin\\m0-01-baseline-trace",
+      "started_at_utc": "2026-10-16T04:42:51.096709+00:00",
+      "finished_at_utc": "2026-10-16T04:42:51.176661+00:00",
+      "expected": "Read-only protection snapshot for other task workspace",
+      "exit_code": 0,
+      "stdout": "## docs/m0-01-baseline-trace...origin/docs/m0-01-baseline-trace\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "status",
+        "--porcelain=v1",
+        "--branch"
+      ],
+      "cwd": "D:\\suyin\\sync_runs\\20261015-latest-baseline\\worktree",
+      "started_at_utc": "2026-10-16T04:42:51.176661+00:00",
+      "finished_at_utc": "2026-10-16T04:42:51.255350+00:00",
+      "expected": "Read-only protection snapshot for other task workspace",
+      "exit_code": 0,
+      "stdout": "## sync/latest-campus-square-v1-20261015...origin/sync/latest-campus-square-v1-20261015\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "D:\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/build_chatgpt_pack.py"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T04:42:52.431112+00:00",
+      "finished_at_utc": "2026-10-16T04:42:52.726982+00:00",
+      "expected": "Generate existing static knowledge pack from current approved documents",
+      "exit_code": 0,
+      "stdout": "生成：D:\\suyin\\m0-02-scope-closure\\CHATGPT_KNOWLEDGE_PACK.md (188,303 bytes)，Git HEAD=06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "D:\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/check_knowledge.py"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T04:42:52.727986+00:00",
+      "finished_at_utc": "2026-10-16T04:42:53.861412+00:00",
+      "expected": "Existing structure checker; no business acceptance",
+      "exit_code": 0,
+      "stdout": "知识文件结构通过；未检查功能代码、测试或上线资格。\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "D:\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/build_chatgpt_pack.py"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T10:53:20.915927+00:00",
+      "finished_at_utc": "2026-10-16T10:53:21.333010+00:00",
+      "expected": "Generate existing static knowledge pack from current approved documents",
+      "exit_code": 0,
+      "stdout": "生成：D:\\suyin\\m0-02-scope-closure\\CHATGPT_KNOWLEDGE_PACK.md (189,436 bytes)，Git HEAD=06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "D:\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/check_knowledge.py"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T10:53:21.334010+00:00",
+      "finished_at_utc": "2026-10-16T10:53:22.437096+00:00",
+      "expected": "Existing structure checker; no business acceptance",
+      "exit_code": 0,
+      "stdout": "知识文件结构通过；未检查功能代码、测试或上线资格。\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.whitespace=blank-at-eol,space-before-tab,cr-at-eol",
+        "diff",
+        "--check"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T10:56:14.002312+00:00",
+      "finished_at_utc": "2026-10-16T10:56:14.107372+00:00",
+      "expected": "Check unstaged whitespace using existing CRLF convention",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.whitespace=blank-at-eol,space-before-tab,cr-at-eol",
+        "diff",
+        "--cached",
+        "--check"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T10:56:14.108373+00:00",
+      "finished_at_utc": "2026-10-16T10:56:14.226009+00:00",
+      "expected": "Check all staged whitespace including newly added files",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--name-status",
+        "06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T10:56:14.227010+00:00",
+      "finished_at_utc": "2026-10-16T10:56:14.335545+00:00",
+      "expected": "Review exact current approval delta; no unexpected deletions",
+      "exit_code": 0,
+      "stdout": "M\tCHANGELOG.md\nM\tCHATGPT_KNOWLEDGE_PACK.md\nM\tDECISION_LOG.md\nM\tHANDOFF.md\nM\tPROJECT_PROGRESS.md\nM\tdocs/PRD.md\nM\tdocs/decisions/CHANGE_CONTROL.md\nM\tdocs/requirements/PRIORITY_SCOPE.md\nM\tdocs/reviews/M0-02/ACCEPTANCE_MATRIX.md\nA\tdocs/reviews/M0-02/APPROVED_TASK_MAPPING.md\nM\tdocs/reviews/M0-02/CODEX_HANDOFF.md\nM\tdocs/reviews/M0-02/IMPACT_ANALYSIS.md\nA\tdocs/reviews/M0-02/SCOPE_APPROVAL_CHANGE.md\nA\tdocs/reviews/M0-02/SCOPE_APPROVAL_REVIEW.md\nM\tdocs/reviews/M0-02/SCOPE_DECISION_REGISTER.md\nM\tdocs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md\nM\tdocs/reviews/M0-02/VALIDATION_REPORT.md\nA\tdocs/reviews/M0-02/evidence/scope_approval_command_runs.json\nA\tdocs/reviews/M0-02/evidence/scope_approval_independent_review.json\nA\tdocs/reviews/M0-02/evidence/scope_approval_initial_legacy_assumptions.json\nA\tdocs/reviews/M0-02/evidence/scope_approval_initial_legacy_negatives.json\nA\tdocs/reviews/M0-02/evidence/scope_approval_legacy_command_run.json\nA\tdocs/reviews/M0-02/evidence/scope_approval_legacy_validation.json\nA\tdocs/reviews/M0-02/evidence/scope_approval_negative_initial.json\nA\tdocs/reviews/M0-02/evidence/scope_approval_negative_probes.json\nA\tdocs/reviews/M0-02/evidence/scope_approval_operation_runs.json\nA\tdocs/reviews/M0-02/evidence/scope_approval_other_workspaces_before.json\nA\tdocs/reviews/M0-02/evidence/scope_approval_record.json\nA\tdocs/reviews/M0-02/evidence/scope_approval_startup.json\nA\tdocs/reviews/M0-02/evidence/scope_approval_validation.json\nA\tdocs/reviews/M0-02/evidence/scope_approval_validation_before_artifact.json\nA\tdocs/reviews/M0-02/evidence/scope_approval_validation_initial.json\nA\tdocs/reviews/M0-02/evidence/scope_decisions.json\nM\tdocs/reviews/M0-02/evidence/subrequirements.json\nM\tdocs/reviews/M0-02/evidence/task_record.json\nM\tscripts/check_m0_02.py\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "fsck",
+        "--full",
+        "--no-dangling"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T10:56:14.336544+00:00",
+      "finished_at_utc": "2026-10-16T10:56:14.663465+00:00",
+      "expected": "Final object integrity",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "status",
+        "--porcelain=v1",
+        "--branch"
+      ],
+      "cwd": "D:\\Projects\\campus-square",
+      "started_at_utc": "2026-10-16T10:56:14.664467+00:00",
+      "finished_at_utc": "2026-10-16T10:56:14.750484+00:00",
+      "expected": "Other task workspace status equals before",
+      "exit_code": 128,
+      "stdout": "",
+      "stderr": "fatal: this operation must be run in a work tree\n"
+    },
+    {
+      "command": [
+        "git",
+        "status",
+        "--porcelain=v1",
+        "--branch"
+      ],
+      "cwd": "D:\\suyin\\m0-01-baseline-trace",
+      "started_at_utc": "2026-10-16T10:56:14.751485+00:00",
+      "finished_at_utc": "2026-10-16T10:56:14.848940+00:00",
+      "expected": "Other task workspace status equals before",
+      "exit_code": 0,
+      "stdout": "## docs/m0-01-baseline-trace...origin/docs/m0-01-baseline-trace\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "status",
+        "--porcelain=v1",
+        "--branch"
+      ],
+      "cwd": "D:\\suyin\\sync_runs\\20261015-latest-baseline\\worktree",
+      "started_at_utc": "2026-10-16T10:56:14.849938+00:00",
+      "finished_at_utc": "2026-10-16T10:56:14.956081+00:00",
+      "expected": "Other task workspace status equals before",
+      "exit_code": 0,
+      "stdout": "## sync/latest-campus-square-v1-20261015...origin/sync/latest-campus-square-v1-20261015\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "D:\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/check_m0_01.py",
+        "--source-root",
+        "D:/suyin/campus_square_v1",
+        "--output",
+        "docs/reviews/M0-02/evidence/scope_approval_legacy_final.json"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T10:56:16.131323+00:00",
+      "finished_at_utc": "2026-10-16T10:56:20.681567+00:00",
+      "expected": "Unchanged M0-01 checker retains actual task-specific rejection; do not report as passed",
+      "exit_code": 1,
+      "stdout": "{\"status\": \"failed\", \"check_count\": 11, \"failed_checks\": [\"working_tree_protection_allowlist_and_whitespace\"], \"output\": \"D:\\\\suyin\\\\m0-02-scope-closure\\\\docs\\\\reviews\\\\M0-02\\\\evidence\\\\scope_approval_legacy_final.json\"}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "D:\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/check_m0_02.py",
+        "--source-root",
+        "D:/suyin/campus_square_v1",
+        "--output",
+        "docs/reviews/M0-02/evidence/scope_approval_validation.json",
+        "--negative-output",
+        "docs/reviews/M0-02/evidence/scope_approval_negative_probes.json"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T10:56:20.691568+00:00",
+      "finished_at_utc": "2026-10-16T10:56:26.630583+00:00",
+      "expected": "All 14 applicable document groups and 22 isolated validator negatives pass; no business tests or human acceptance",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"passed\", \"checks\": 14, \"failed_checks\": [], \"output\": \"D:\\\\suyin\\\\m0-02-scope-closure\\\\docs\\\\reviews\\\\M0-02\\\\evidence\\\\scope_approval_validation.json\"}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "status",
+        "--porcelain=v1",
+        "--branch"
+      ],
+      "cwd": "D:/Projects/campus-square",
+      "started_at_utc": "2026-10-16T10:58:04.428470+00:00",
+      "finished_at_utc": "2026-10-16T10:58:04.512952+00:00",
+      "expected": "Read-only comparison of external original workspace; no repair/config change authorized or performed",
+      "exit_code": 128,
+      "stdout": "",
+      "stderr": "fatal: this operation must be run in a work tree\n",
+      "interpretation": "Final external original-workspace status lookup cannot complete (exit128); do not assert its status is unchanged. All current writes stay in the isolated M0-02 checkout and local evidence folders."
+    },
+    {
+      "command": [
+        "D:\\python\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/check_m0_02.py",
+        "--source-root",
+        "D:/suyin/campus_square_v1",
+        "--output",
+        "docs/reviews/M0-02/evidence/scope_approval_validation.json",
+        "--negative-output",
+        "docs/reviews/M0-02/evidence/scope_approval_negative_probes.json"
+      ],
+      "cwd": "D:\\suyin\\m0-02-scope-closure",
+      "started_at_utc": "2026-10-16T10:58:04.864000+00:00",
+      "finished_at_utc": "2026-10-16T10:58:10.981768+00:00",
+      "expected": "All 14 applicable document groups and 22 isolated validator negatives pass; no business tests or human acceptance",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"passed\", \"checks\": 14, \"failed_checks\": [], \"output\": \"D:\\\\suyin\\\\m0-02-scope-closure\\\\docs\\\\reviews\\\\M0-02\\\\evidence\\\\scope_approval_validation.json\"}\n",
+      "stderr": ""
+    }
+  ],
+  "setup_repair": {
+    "failed_command_kind": "PowerShell inline python -X utf8 -c containing Chinese curly quotation marks in replacement strings",
+    "failed_exit_code": 1,
+    "failure": "SyntaxError: unterminated string literal before any file mutation; PowerShell interpreted curly quotes",
+    "repair_command": [
+      "D:\\python\\python.exe",
+      "-X",
+      "utf8",
+      "D:/suyin/m0-02-approval-tools/finish_scope_details.py"
+    ],
+    "repair_exit_code": 0,
+    "actual_repair_stdout": "Stored exact current-instruction scope excerpt and aligned zero-review display",
+    "recorded_at_utc": "2026-10-16T04:42:51.257350+00:00"
+  },
+  "legacy_final_interpretation": {
+    "exit_code": 1,
+    "status": "failed",
+    "failed_checks": [
+      "working_tree_protection_allowlist_and_whitespace"
+    ],
+    "historical_script_unchanged": true,
+    "overall_pass_claimed": false
+  },
+  "root_review_probe": {
+    "command": [
+      "D:/python/python.exe",
+      "-X",
+      "utf8",
+      "D:/suyin/m0-02-approval-tools/review_probe.py"
+    ],
+    "cwd": "D:\\suyin\\m0-02-scope-closure",
+    "actual_exit_code": 0,
+    "actual_check_count": 15,
+    "evidence": "docs/reviews/M0-02/evidence/scope_approval_independent_review.json"
+  }
+}

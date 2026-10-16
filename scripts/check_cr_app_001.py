@@ -4,11 +4,13 @@ from pathlib import Path
 from datetime import datetime, timezone
 import argparse, hashlib, json, platform, re, subprocess, sys
 import check_m0_01 as old
+import check_cr_app_001_reconcile as reconcile
 
 ROOT=Path(__file__).resolve().parents[1]
 DIR=Path('docs/reviews/CR-APP-001')
 E=DIR/'evidence'
-MAIN='9d58836f5fc08e9040b6cb9fa86cccec72de55bc'
+HISTORICAL_MAIN='9d58836f5fc08e9040b6cb9fa86cccec72de55bc'
+MAIN='428dd210df0db06ce7f272b3194b8dfb66925d88'
 PR5='a6f191f6d7f752a6fdca531bd63e4c36f305d6fd'
 BRANCH='docs/cr-app-001-flutter-impact'
 ACTIVE={'AGENTS.md','PROJECT_CONTEXT.md','DECISION_LOG.md','PROJECT_PROGRESS.md','HANDOFF.md','CHANGELOG.md','README.md','SYNC_POLICY.md','CHATGPT_KNOWLEDGE_PACK.md'}
@@ -35,9 +37,10 @@ def scope_check(base):
     files=old.repository_files(ROOT)
     changed=[p for p in files if p not in base or (ROOT/p).read_bytes()!=base[p]['raw']]
     for p in changed:
-        need(p in ACTIVE or p.startswith(DIR.as_posix()+'/') or p=='scripts/check_cr_app_001.py','outside assessment allowlist: '+p,errors)
+        need(p in ACTIVE or p.startswith(DIR.as_posix()+'/') or p in {'scripts/check_cr_app_001.py','scripts/check_cr_app_001_reconcile.py'},'outside assessment allowlist: '+p,errors)
     need(old.git(ROOT,'branch','--show-current').stdout.decode().strip()==BRANCH,'wrong branch',errors)
-    need(old.git(ROOT,'merge-base',MAIN,'HEAD').stdout.decode().strip()==MAIN,'main not ancestor',errors)
+    lineage=reconcile.merge_lineage(ROOT)
+    need(lineage['passed'],'latest main missing from exact ordinary merge lineage',errors)
     need(not any((ROOT/p).suffix in {'.dart','.kt','.swift'} or p.startswith(('apps/','services/','packages/')) for p in changed),'business/project files introduced',errors)
     for args in [[],['--cached'],[MAIN]]:
         p=old.git(ROOT,'-c','core.whitespace=blank-at-eol,space-before-tab,cr-at-eol','diff','--check',*args,check=False)
@@ -73,10 +76,12 @@ def approval_check():
     need(prior['approved_decision_ids']==[f'SC-{i:02}' for i in range(1,7)] and prior['approval_status']=='approved','six scope approvals absent',errors)
     need(len(prior['original_candidate_ids'])==14,'14 prior candidates not preserved',errors)
     need(prior['approved_at'] is None and prior['evidence_url'] is None and not prior['original_chatgpt_messages_independently_accessed'],'invented original approval evidence',errors)
-    need(snap['base_main_sha']==MAIN and snap['pr5']['head_sha']==PR5 and snap['pr5']['state']=='open' and snap['pr5']['draft'] and not snap['pr5']['merged'],'live baseline/PR5 state differs',errors)
+    # This saved initial assessment event is immutable historical evidence.
+    # Current accepted/merged facts are checked separately against latest main.
+    need(snap['base_main_sha']==HISTORICAL_MAIN and snap['pr5']['head_sha']==PR5 and snap['pr5']['state']=='open' and snap['pr5']['draft'] and not snap['pr5']['merged'],'historical baseline/PR5 snapshot differs',errors)
     need(snap['pr5_reviews']['reviews']==[] and snap['pr5_comments']['comments']==[],'snapshot approval evidence differs',errors)
     need(auth['assessment_human_acceptance_status']==auth['m0_02_human_acceptance_status']=='not_reviewed' and auth['human_reviewer'] is None and auth['human_accepted_at'] is None,'human approval invented',errors)
-    return outcome(errors,approval_blob=blob,scope_approvals=6,original_candidates=14,main=MAIN,pr5_state='open/draft/unmerged',human_acceptance='not_reviewed')
+    return outcome(errors,approval_blob=blob,scope_approvals=6,original_candidates=14,historical_main=HISTORICAL_MAIN,historical_pr5_state='open/draft/unmerged',historical_human_acceptance='not_reviewed')
 
 def sources_check():
     errors=[]; ledger=read(E/'official_sources.json'); rows=ledger['sources']
@@ -92,7 +97,7 @@ def sources_check():
 
 def task_check():
     errors=[]; task=read(E/'task_record.json')
-    need(task['task_id']=='CR-APP-001' and task['branch']==BRANCH and task['baseline_main']==MAIN,'task identity differs',errors)
+    need(task['task_id']=='CR-APP-001' and task['branch']==BRANCH and task['baseline_main']==HISTORICAL_MAIN,'historical task identity differs',errors)
     need(task['documentation_status']=='completed' and task['implementation_status']=='not_applicable' and task['deployment_status']=='not_run','task state overstated',errors)
     need(task['human_acceptance_status']=='not_reviewed' and all(task[k] is None for k in ['human_reviewer','human_accepted_at','human_acceptance_evidence']),'human state invented',errors)
     need(task['downstream_started'] is False and task['business_tests']=='not_run' and task['device_profile']=='not_run','downstream/test state overstated',errors)
@@ -107,7 +112,7 @@ def task_check():
 def input_check():
     errors=[]; data=read(E/'source_manifest.json'); checked=0
     for row in data['inputs']:
-        if row['layer']=='main_git': raw=old.git(ROOT,'show',MAIN+':'+row['path']).stdout
+        if row['layer']=='main_git': raw=old.git(ROOT,'show',HISTORICAL_MAIN+':'+row['path']).stdout
         elif row['layer']=='pr5_git': raw=old.git(ROOT,'show',PR5+':'+row['path']).stdout
         else: raw=Path(row['source_file']).read_bytes()
         need(digest(raw)==row['sha256'],'input hash changed '+row['input_id'],errors); checked+=1
@@ -125,7 +130,8 @@ def json_check(files):
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument('--source-root',type=Path,required=True)
-    parser.add_argument('--output',type=Path,default=E/'validation_results.json')
+    parser.add_argument('--output',type=Path,default=E/'reconcile/validation_results.json')
+    parser.add_argument('--negative-output',type=Path,default=E/'reconcile/negative_probes.json')
     args=parser.parse_args(); start=datetime.now(timezone.utc).isoformat(); checks=[]
     source=args.source_root.resolve(strict=True)
     def run(name,fn):
@@ -148,14 +154,28 @@ def main():
     run('18_knowledge_source_hashes_and_bodies',lambda:old.check_knowledge_pack(ROOT))
     run('sensitive_patterns_all_text_and_Word_XML',lambda:old.check_sensitive_files(ROOT,files))
     run('100_migration_rows_choices_S_P_M_and_source_spans',impacts_check)
-    run('approvals_and_exact_PR5_input_blob',approval_check)
+    run('historical_approvals_and_exact_initial_PR5_input_blob',approval_check)
     run('official_source_status_and_access_gaps',sources_check)
     run('raw_input_hash_manifest',input_check)
     run('all_CR_JSON_syntax_and_contextual_references',lambda:json_check(files))
-    run('independent_states_performance_and_stage_coverage',task_check)
+    run('historical_independent_states_performance_and_stage_coverage',task_check)
+    negative=reconcile.run_checks(ROOT,source,run)
     report={'schema':'cr-app-001-validation-v1','task_id':'CR-APP-001','status':'passed' if all(c['passed'] for c in checks) else 'failed','started_at_utc':start,'finished_at_utc':datetime.now(timezone.utc).isoformat(),'command':[sys.executable,*sys.argv],'cwd':str(ROOT),'environment':{'python':sys.version,'platform':platform.platform(),'git':old.git(ROOT,'--version').stdout.decode().strip()},'checks':checks,'failed_checks':[c['check'] for c in checks if not c['passed']],'not_run':['business six-layer tests','Flutter generation/build','iOS macOS build','real-device Profile','push/login/share integration','database migration','store submission','deployment'],'human_acceptance':'not_reviewed','limitations':['Document/provenance consistency is not semantic proof, business acceptance, performance acceptance or legal qualification.','External rules verified separately with official web sources; no complete URL reachability sweep.','Operational inaccessible paths are observations, not false positive missing-document links.','Original Word unchanged; no layout rendering.']}
+    report.update(task_id='CR-APP-001-RECONCILE',baseline_main=MAIN,PR6_start=reconcile.START,
+                  historical_main=HISTORICAL_MAIN,checked_out_head=old.git(ROOT,'rev-parse','HEAD').stdout.decode().strip(),
+                  negative_probe_count=negative['probe_count'],negative_probes_passed=negative['passed'])
     target=args.output if args.output.is_absolute() else ROOT/args.output
-    target.parent.mkdir(parents=True,exist_ok=True); target.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    negative_target=args.negative_output if args.negative_output.is_absolute() else ROOT/args.negative_output
+    for output,value in ((target,report),(negative_target,negative)):
+        # Protect every previously committed evidence object, including failures.
+        if output.is_relative_to(ROOT):
+            rel=output.relative_to(ROOT).as_posix()
+            if old.git(ROOT,'cat-file','-e',reconcile.START+':'+rel,check=False).returncode==0 or old.git(ROOT,'cat-file','-e',MAIN+':'+rel,check=False).returncode==0:
+                raise ValueError('Refusing to overwrite pre-reconciliation evidence: '+rel)
+            if not output.resolve().is_relative_to((ROOT/E/'reconcile').resolve()):
+                raise ValueError('New repository outputs must stay in CR reconciliation evidence')
+        output.parent.mkdir(parents=True,exist_ok=True)
+        output.write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
     print(json.dumps({'status':report['status'],'groups':len(checks),'failed_checks':report['failed_checks'],'output':str(target)},ensure_ascii=True))
     return 0 if report['status']=='passed' else 1
 

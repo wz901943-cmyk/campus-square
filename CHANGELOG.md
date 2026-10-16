@@ -1,3 +1,19 @@
+# CR-APP-001-RECONCILE｜当前整合状态
+
+本轮仅将最新main通过普通Git Merge整合到既有PR #6分支并复验。核验main：`428dd210df0db06ce7f272b3194b8dfb66925d88`；PR #6起点：`09f32148f396d763fb0762848127c94164709c23`。当前事实以本节及[整合记录](docs/reviews/CR-APP-001/RECONCILE_REPORT.md)为准。
+
+- **M0-02 accepted，PR #5 merged**（GitHub实际合并时间2026-10-16T14:09:56Z）；SC-01～SC-06均approved，35条稳定子REQ，原14候选11 P1 / 3 P2 / 0 pending。原始产品批准、后来文档人验及PR合并分别有证据；业务实现not_started、业务测试not_run不变。原消息精确时刻未知仍null。
+- 用户已确认 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七类/五栏、奶油手绘UI、黄色卫衣白兔局部插画及P0/P1/P2和M0–M6治理保留。原小程序技术原文属于冻结历史，不覆盖已确认方向。
+- **APP-DEC-01～06全部pending_user_approval**；SC-04小程序码替代未批准，原三分享P1及M2/M3/M6分期不回退。当前评估人工验收not_reviewed，评审人/时刻/证据null；[待决与风险门禁](docs/reviews/CR-APP-001/PENDING_DECISIONS.md)。
+- 本轮首次适用检查已实际27/27组、43/43隔离负例、18/18知识源一致；最终暂存和最终HEAD另完整复验，结果及失败单独留证。旧16/16仅为旧交付或本次旧基线复测，不能代表整合后的验证结果。18份权威源整合后使用原生成器刷新知识包，生成HEAD不当最终提交。
+- PR #6继续Open / Draft / 未合并；仅授权将main整合进本分支，不授权将PR #6合并进main或改为Ready。合并/后续任务/业务实现/云资源/数据库迁移/发布均不在授权内。完成后停止，等用户最终人工审查。
+
+---
+
+以下来自各固定提交的历史记录，旧not_reviewed/open/未导入等仅指当时；不得覆盖上方当前M0-02 accepted与PR #5 merged事实。
+
+## PR #6 initial assessment snapshot (09f32148; historical)
+
 # 2026-10-16｜CR-APP-001 Flutter独立App迁移影响评估
 
 - 独立[Draft PR #6](https://github.com/wz901943-cmyk/campus-square/pull/6)已创建并回读，内容提交f491cce114914e7f348ff9295f91baccabd19f5d；远端树与本地验证树一致。补交接/证据后复验，不自批审核或合并。
@@ -8,7 +24,61 @@
 
 ---
 
+
+---
+
+## main M0-02 delivery snapshot (428dd210; historical execution text)
+
+# M0-02 合并前最终复验（2026-10-16）
+
+- 任务 `M0-02-PREMERGE-VERIFY`：最新远端起点 `deedf8c99bb943a0c80f9933ca85d4249c6ed307`，main `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`；仅复验、派生知识包必要修复及既有PR #5证据交付。
+- 本次重新运行已取得14/14组适用文档检查、22/22组隔离文档负例和18/18知识源正文/索引一致，另9组当前任务验收门禁负例通过；初测/换行修复中间失败与旧M0-01实际exit1单独保留。最终准备文件再次完整检查，见[本次复验报告](docs/reviews/M0-02/PREMERGE_VERIFY_20261016.md)，实际命令/退出码见其新证据。
+- 当前任务human_acceptance=accepted、六组产品scope=approved；原14候选11P1/3P2/0pending、35ID/来源及业务not_started/not_run不变。历史scope_approval_record中的not_reviewed按原事件保留；pr_merge_authorization与next_task_authorization仍null。
+- 现有Windows生成器恢复知识快照CRLF序列化，修复LF快照导致原有四行Markdown换行空格被当新增空白的问题；原18源正文、生成器、检查脚本、原件、旧证据均不改写。必要修复提交 `532067612c5c586c22baa0e22efafe7d367d74e2`；最终证据提交以PR实时HEAD为准。
+- PR #5继续Draft/未合并，结论ready_for_merge_review仅供用户决定是否合并。PR #6五份共享管理文件均有临时文本合并探针冲突，未改其分支；客户端方向及APP-DEC-02仍走独立受控处理。M0整体/业务/平台/上线未通过，本轮停止，不合并、不启动M0-03及后续。
+
+---
+
+以下为复验前各时点记录，旧未重跑/待验收状态不覆盖上方当前复验与已有用户验收。
+
+# 2026-10-16 — M0-02 最终人工验收登记
+
+- 依据用户在当前ChatGPT会话明确确认的原话，将M0-02最终`human_acceptance_status`登记为`accepted`：[验收登记](docs/reviews/M0-02/HUMAN_ACCEPTANCE_20261016.md)、[PR #5评论](https://github.com/wz901943-cmyk/campus-square/pull/5#issuecomment-6215375249)。原消息确切时间/永久URL未知，评论非GitHub原生Approve Review。
+- 35子REQ、SC-01～06和14候选范围、原100D、历史验证与失败保留；用户验收不冒称本次重跑14/14文档、22/22负例或业务/真机/Flutter测试。
+- PR #5保持Draft、未合并，不授权修改main、合并PR #6或启动M0-03及其后续，更不授权部署与上线。
+
+---
+
+以下为人工验收前的活动/历史状态快照，以上方新增记录为当前依据。
+
 # 资料变更记录
+
+## 2026-10-16 — M0-02 SC-01～SC-06正式批准登记
+
+- 依据当前用户明确报告并重申的“全部同意”及六组完整规则，登记产品scope approved；原批准时间/日期/独立URL未知保持null，不填造GitHub批准链接或任务人工验收。
+- 原14候选逐项approved（11P1/3P2，0pending），35ID与原D/消息来源保留；正式记录5星、4/5好评、有效评价分母、零“暂无评价”、有效唯一性、正式无效排除和匿名P0；三分享M2主要实现/M3联动/M6实际验证，反馈M4开发/M6运营。
+- 同步范围/影响/验收/任务状态、DECISION_LOG/PRD/优先级批准追加层及后续任务映射、进度交接与18源知识包；原件、五Word、原TASK_BACKLOG及历史evidence不改。
+- 本轮适用文档检查、旧脚本不适配失败、修复和隔离负例另存新证据；没有业务代码/测试、微信联调、迁移或部署。M0-02最终人工验收仍not_reviewed，PR #5保持Draft，不合并、不启动M0-03。
+
+
+## 2026-10-16 — M0-02 既有Draft PR独立复核与本地续验
+
+- 沿用 `docs/m0-02-v1-scope-closure` 与 Draft PR #5，main回读仍为 `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`，续验起点 `a7c69f9cc56c6b6442c4fd31b584a5ed43a22c4d`；另建独立目录保护其他未提交工作。Git TLS/凭据失败通过GitHub连接读取原对象及精确SHA核验处理，失败原因保留。
+- 对35条子REQ逐条独立复核，14条候选保持pending；修复评价资格双方确认（不改变普通帖子完成规则）、无源排名标题、图片可靠性条件、管理员评论删除、敏感反馈不公开、阶段候选及关联D工程约束来源；保留未完全拆解原子项和原D001–D100。
+- 新增本任务适用检查脚本、独立复核及真实命令/环境/退出码证据；保留旧检查器白名单不兼容、过期知识包和负例设计错误的初次失败，修复后另记复验。知识包用原脚本生成并核对18项正文与源索引；最终结果见[M0-02验证报告](docs/reviews/M0-02/VALIDATION_REPORT.md)。
+- 同步进度、交接、验收矩阵和知识快照，不修改历史证据/原件，不上传ChatGPT附件，不新增产品批准、人工验收、PR合并、业务代码/业务测试、迁移、部署或M0-03。
+
+以下M0-02远端预检及更早条目为历史时点记录，“未执行本地验证”等不覆盖本次续验报告。
+
+## 2026-10-16 — M0-02 首版子范围候选登记（未人工批准/未完成完整验证）
+
+- 回读main `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`、PR #4已合并及当前对M0-01人工验收的明确确认；本轮启动授权仅限M0-02文档和独立PR。
+- 新增 35 条子REQ（14 条为范围候选待决定），覆盖评价信用、评论八项、私信图片/可靠性、三类分享产物、主页评价入口与基础反馈；不改变D001–D100及既有P级。
+- 明确SC-01～SC-06人工产品门禁；匿名、权限、必要审核、消息可靠性不得延期；人工验收和最终合并未发生。
+- GitHub远端调用可做有限结构预检，未执行本地Codex命令、完整知识包重建或业务测试；完整适用验证留待本分支后续补充并如实登记。
+
+
+- 本轮新建 [Draft PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5)，当前仅供候选范围评审及本地Codex续验，未自行合并。
 
 ## 2026-10-16 — M0-01 基线、来源与追踪登记（任务人工验收待进行）
 

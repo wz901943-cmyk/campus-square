@@ -1,0 +1,41 @@
+{
+  "task_id": "CR-APP-001-RECONCILE",
+  "repository": "wz901943-cmyk/campus-square",
+  "branch": "docs/cr-app-001-flutter-impact",
+  "main": "428dd210df0db06ce7f272b3194b8dfb66925d88",
+  "PR6_start": "09f32148f396d763fb0762848127c94164709c23",
+  "PR5_head": "7be4fdc8ca96d570d4e0eca7e2e0888e9c5dfc3a",
+  "PR5_merged": true,
+  "PR5_merge_commit": "428dd210df0db06ce7f272b3194b8dfb66925d88",
+  "PR5_merged_at": "2026-10-16T14:09:56Z",
+  "m0_02_human_acceptance_status": "accepted",
+  "scope_status": "approved",
+  "scope_decisions": [
+    "SC-01",
+    "SC-02",
+    "SC-03",
+    "SC-04",
+    "SC-05",
+    "SC-06"
+  ],
+  "subrequirement_count": 35,
+  "former_candidate_priorities": {
+    "P1": 11,
+    "P2": 3,
+    "pending": 0
+  },
+  "PR6_state": "open",
+  "PR6_draft": true,
+  "PR6_merged": false,
+  "platform_direction_status": "approved",
+  "target_client": [
+    "Flutter",
+    "Dart",
+    "Android",
+    "iOS"
+  ],
+  "assessment_human_acceptance_status": "not_reviewed",
+  "pr_merge_authorization": null,
+  "next_task_authorization": null,
+  "authority": "Current user instruction plus successful live GitHub reads and imported main evidence; precise earlier user confirmation timestamp remains null"
+}

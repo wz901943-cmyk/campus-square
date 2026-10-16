@@ -1,3 +1,13 @@
+# 当前整合说明：CR-APP-001-RECONCILE
+
+**当前M0-02 accepted / PR #5 merged，SC-01～SC-06 approved，35条稳定子REQ，原14候选11 P1、3 P2、0 pending。** 已确认Flutter + Dart / Android + iOS方向；FastAPI、Vue 3及既定业务/UI保留。APP-DEC-01～06仍pending_user_approval，尤其小程序码替代未批准。CR评估自身人工验收仍not_reviewed，PR #6仍Open/Draft/未合并。
+
+本轮main为`428dd210df0db06ce7f272b3194b8dfb66925d88`，旧PR #6起点`09f32148f396d763fb0762848127c94164709c23`；当前来源、合并/冲突、验证及未做项见[整合报告](RECONCILE_REPORT.md)，待决见[当前台账](PENDING_DECISIONS.md)，新增Apple ICP与条件性Google Play目标API资料见[官方补充](OFFICIAL_SOURCE_UPDATE.md)。旧证据JSON保持原字节，仅作为原时点事件；本轮当前任务记录为[evidence/reconcile/task_record.json](evidence/reconcile/task_record.json)。
+
+---
+
+以下为09f32148初始评估原文的历史快照。其“PR #5 open/未合并、M0-02未最终验收、main未含PR #5、未导入”等现在已过时；旧16/16和旧来源满足状态不冒充本轮结果，具体建议仍需相应APP-DEC批准。
+
 # CR-APP-001｜D001–D100逐项迁移影响矩阵
 
 每一行来自冻结矩阵与原S消息；原选择、P级和M阶段保留为历史基线，不把旧技术原文改成新投票。新方向由当前用户明确确认，详情见[授权证据](evidence/authorization_record.json)。实际后续排期及SC覆盖层见[M0–M6映射](MILESTONE_AND_DOCUMENT_PLAN.md)。

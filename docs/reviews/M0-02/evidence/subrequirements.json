@@ -1,0 +1,4056 @@
+{
+  "schema": "m0-02-approved-scope-v2",
+  "generated_on": "2026-10-16",
+  "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+  "task_id": "M0-02",
+  "start_authorization": {
+    "type": "user_current_chat",
+    "date": "2026-10-16",
+    "approved_scope": "M0-02 documentation and isolated PR only",
+    "exact_time": null,
+    "evidence_url": null
+  },
+  "product_priority_changes_approved": true,
+  "notes": "35条是本轮重点范围拆解；原14候选均按SC-01～SC-06批准转approved，其他21条仍保留baseline来源性质，不伪造成额外21次人工批准；全部业务未实现/未测试/任务人工验收未进行。",
+  "requirements": [
+    {
+      "id": "REQ-D014-01",
+      "parent_d": "D014",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D084"
+      ],
+      "title": "互助/交易完成事实可追踪",
+      "proposed_priority": "P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M2/M4",
+      "dependencies": "双方真实参与记录与完成状态",
+      "acceptance_criteria": "真实完成次数只统计真实有效完成记录；用于评价资格的互助/交易记录须双方分别确认同一完成事实，保留双方/对应响应/行为人/版本；普通帖子完成仍按D007/D013，不由单一confirmed_at、接单或发布者确认申请推断互评资格；完成次数不按评价条数重复计数",
+      "risk_ids": [
+        "F01",
+        "R01",
+        "R05"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "541-599",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "4bde115f-5baf-4a6d-b5d0-73ae25015b92",
+          "user_answer": "38cf09dd-7af6-43f9-a4dd-d2fb8973e1f7",
+          "assistant_confirmation": "d964ebe9-20a2-4609-819b-3cf668f53955"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D011",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 389,
+          "end_line": 431,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D084",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3830,
+          "end_line": 3871,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-10",
+        "M4"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [
+        "SC-01"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints"
+    },
+    {
+      "id": "REQ-D014-02",
+      "parent_d": "D014",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D084"
+      ],
+      "title": "有效双向评价资格",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "approved",
+      "stage": "M4",
+      "dependencies": "SC-01已批准；同一记录双方确认完成、授权身份与后续争议合同",
+      "acceptance_criteria": "仅同一互助/交易记录中分别确认完成的参与双方获得互评资格；每名参与者针对同一符合资格的完成记录最多有效评价对方一次；非参与者、重复及越权拒绝；普通帖子完成规则不变",
+      "risk_ids": [
+        "F01",
+        "R01",
+        "R02"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "541-599",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "4bde115f-5baf-4a6d-b5d0-73ae25015b92",
+          "user_answer": "38cf09dd-7af6-43f9-a4dd-d2fb8973e1f7",
+          "assistant_confirmation": "d964ebe9-20a2-4609-819b-3cf668f53955"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D011",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 389,
+          "end_line": 431,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D084",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3830,
+          "end_line": 3871,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-10",
+        "M4"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [
+        "SC-01"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "priority_approval_history": [
+        {
+          "status": "pending",
+          "at_commit": "06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df"
+        },
+        {
+          "status": "approved",
+          "evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+          "approved_by": "current_user",
+          "approved_at": null
+        }
+      ],
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints"
+    },
+    {
+      "id": "REQ-D014-03",
+      "parent_d": "D014",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D084"
+      ],
+      "title": "提交与查看最小评价",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "approved",
+      "stage": "M4",
+      "dependencies": "SC-01/SC-06已批准；评价资格、5星规则、匿名保护、审核与后续数据政策",
+      "acceptance_criteria": "P1支持最小评价提交、展示及记录；使用1至5星并按已批准资格去重；非参与者不能伪造评价；正式无效的争议或撤销评价不计统计；撤销/争议工作流留后续合同，评价与展示不得泄漏匿名身份",
+      "risk_ids": [
+        "F01",
+        "R01",
+        "R02"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "541-599",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "4bde115f-5baf-4a6d-b5d0-73ae25015b92",
+          "user_answer": "38cf09dd-7af6-43f9-a4dd-d2fb8973e1f7",
+          "assistant_confirmation": "d964ebe9-20a2-4609-819b-3cf668f53955"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D011",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 389,
+          "end_line": 431,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D084",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3830,
+          "end_line": 3871,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-10",
+        "M4"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [
+        "SC-01"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "priority_approval_history": [
+        {
+          "status": "pending",
+          "at_commit": "06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df"
+        },
+        {
+          "status": "approved",
+          "evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+          "approved_by": "current_user",
+          "approved_at": null
+        }
+      ],
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints"
+    },
+    {
+      "id": "REQ-D014-04",
+      "parent_d": "D014",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D084"
+      ],
+      "title": "已完成次数与基础评价记录",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "approved",
+      "stage": "M4",
+      "dependencies": "SC-01已批准；真实完成事实、评价记录与主页展示权限",
+      "acceptance_criteria": "P1展示有依据的真实完成次数和基础评价记录；完成次数按完成记录而非评价条数统计；仅统计真实有效事实；匿名来源不可经关联、时间或聚合变化推断",
+      "risk_ids": [
+        "F01",
+        "R01",
+        "R02"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "541-599",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "4bde115f-5baf-4a6d-b5d0-73ae25015b92",
+          "user_answer": "38cf09dd-7af6-43f9-a4dd-d2fb8973e1f7",
+          "assistant_confirmation": "d964ebe9-20a2-4609-819b-3cf668f53955"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D011",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 389,
+          "end_line": 431,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D084",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3830,
+          "end_line": 3871,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-10",
+        "M4"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [
+        "SC-01"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "priority_approval_history": [
+        {
+          "status": "pending",
+          "at_commit": "06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df"
+        },
+        {
+          "status": "approved",
+          "evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+          "approved_by": "current_user",
+          "approved_at": null
+        }
+      ],
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints"
+    },
+    {
+      "id": "REQ-D014-05",
+      "parent_d": "D014",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D084"
+      ],
+      "title": "5星评价及有效评价好评率",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "approved",
+      "stage": "M4",
+      "dependencies": "SC-01/SC-06已批准；有效评价资格、唯一性与正式无效判定；争议工作流及数据生命周期后续细化",
+      "acceptance_criteria": "采用1至5星；4星和5星为好评；好评率=有效好评数量÷有效评价总数量×100%；无有效评价只显示“暂无评价”，不显示好评百分比（包括100%）；每名参与者对同一符合评价资格的完成记录最多有效评价对方一次；被正式判定无效的争议或撤销评价不计统计；资格、统计和展示不得暴露匿名发布者真实身份",
+      "risk_ids": [
+        "F01",
+        "R01"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "541-599",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "4bde115f-5baf-4a6d-b5d0-73ae25015b92",
+          "user_answer": "38cf09dd-7af6-43f9-a4dd-d2fb8973e1f7",
+          "assistant_confirmation": "d964ebe9-20a2-4609-819b-3cf668f53955"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D011",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 389,
+          "end_line": 431,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D084",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3830,
+          "end_line": 3871,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-10",
+        "M4"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [
+        "SC-01",
+        "SC-06"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "priority_approval_history": [
+        {
+          "status": "pending",
+          "at_commit": "06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df"
+        },
+        {
+          "status": "approved",
+          "evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+          "approved_by": "current_user",
+          "approved_at": null
+        }
+      ],
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints",
+      "rating_policy_ref": "SC-06",
+      "rating_policy_path": "docs/reviews/M0-02/evidence/scope_decisions.json"
+    },
+    {
+      "id": "REQ-D014-06",
+      "parent_d": "D014",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D084"
+      ],
+      "title": "评价匿名隔离与聚合安全",
+      "proposed_priority": "P0",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M4/M5",
+      "dependencies": "M0-05隐私与权限、M0-07数据政策",
+      "acceptance_criteria": "作者真实关联、时间、标签、聚合变化及日志/导出均不能泄漏匿名身份",
+      "risk_ids": [
+        "R02"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "541-599",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "4bde115f-5baf-4a6d-b5d0-73ae25015b92",
+          "user_answer": "38cf09dd-7af6-43f9-a4dd-d2fb8973e1f7",
+          "assistant_confirmation": "d964ebe9-20a2-4609-819b-3cf668f53955"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D011",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 389,
+          "end_line": 431,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D084",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3830,
+          "end_line": 3871,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-10",
+        "M4"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [
+        "SC-01"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints"
+    },
+    {
+      "id": "REQ-D014-07",
+      "parent_d": "D014",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D084"
+      ],
+      "title": "增强信用档案展示（P2分期已批准）",
+      "proposed_priority": "P2",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "approved",
+      "stage": "后续",
+      "dependencies": "SC-01已批准P2分期；具体增强设计仍需后续明确，不引入信用算法",
+      "acceptance_criteria": "增强信用档案展示保留为P2，不计首版；本次只批准分期，不批准未定义装饰或排名；不得自行引入信用分、权重、排行榜或扩展统计口径",
+      "risk_ids": [
+        "F01",
+        "R01"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "541-599",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "4bde115f-5baf-4a6d-b5d0-73ae25015b92",
+          "user_answer": "38cf09dd-7af6-43f9-a4dd-d2fb8973e1f7",
+          "assistant_confirmation": "d964ebe9-20a2-4609-819b-3cf668f53955"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D011",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 389,
+          "end_line": 431,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D084",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3830,
+          "end_line": 3871,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-10",
+        "M4"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [
+        "SC-01"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "priority_approval_history": [
+        {
+          "status": "pending",
+          "at_commit": "06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df"
+        },
+        {
+          "status": "approved",
+          "evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+          "approved_by": "current_user",
+          "approved_at": null
+        }
+      ],
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints"
+    },
+    {
+      "id": "REQ-D017-01",
+      "parent_d": "D017",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D045",
+        "D081",
+        "D084",
+        "D088"
+      ],
+      "title": "陌生人消息请求与接收设置",
+      "proposed_priority": "P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M3",
+      "dependencies": "M0-05权限合同",
+      "acceptance_criteria": "未接受请求的收发受限；拒绝/拉黑有效且不可绕过",
+      "risk_ids": [
+        "F08",
+        "R02"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "702-745",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "21e446c0-3202-4993-8e2f-bd43aeff2601",
+          "user_answer": "4dff9261-4740-4a10-aa72-a377da0d7f71",
+          "assistant_confirmation": "d0ad1882-521a-44c0-86a1-3e165ea7632a"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D011",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 389,
+          "end_line": 431,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D045",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2031,
+          "end_line": 2078,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D081",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3692,
+          "end_line": 3733,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D084",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3830,
+          "end_line": 3871,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D088",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4012,
+          "end_line": 4054,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-10",
+        "M3"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [
+        "SC-03"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints"
+    },
+    {
+      "id": "REQ-D017-02",
+      "parent_d": "D017",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D045",
+        "D081",
+        "D084",
+        "D088"
+      ],
+      "title": "基础文本私信和持久化",
+      "proposed_priority": "P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M3",
+      "dependencies": "会话模型/内容审核与访问控制",
+      "acceptance_criteria": "成功状态区分本地等待/服务端接收；断线后可补拉，重复消息幂等",
+      "risk_ids": [
+        "F08",
+        "R02"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "702-745",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "21e446c0-3202-4993-8e2f-bd43aeff2601",
+          "user_answer": "4dff9261-4740-4a10-aa72-a377da0d7f71",
+          "assistant_confirmation": "d0ad1882-521a-44c0-86a1-3e165ea7632a"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D011",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 389,
+          "end_line": 431,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D045",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2031,
+          "end_line": 2078,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D081",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3692,
+          "end_line": 3733,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D084",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3830,
+          "end_line": 3871,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D088",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4012,
+          "end_line": 4054,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-10",
+        "M3"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [
+        "SC-03"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints"
+    },
+    {
+      "id": "REQ-D017-03",
+      "parent_d": "D017",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D045",
+        "D081",
+        "D084",
+        "D088"
+      ],
+      "title": "匿名帖专属会话隔离",
+      "proposed_priority": "P0",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M3",
+      "dependencies": "M0-05匿名DTO与后端授权",
+      "acceptance_criteria": "匿名会话无法由会话成员ID/通知/公开主页关联发布者真实身份",
+      "risk_ids": [
+        "R02"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "702-745",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "21e446c0-3202-4993-8e2f-bd43aeff2601",
+          "user_answer": "4dff9261-4740-4a10-aa72-a377da0d7f71",
+          "assistant_confirmation": "d0ad1882-521a-44c0-86a1-3e165ea7632a"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D011",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 389,
+          "end_line": 431,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D045",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2031,
+          "end_line": 2078,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D081",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3692,
+          "end_line": 3733,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D084",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3830,
+          "end_line": 3871,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D088",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4012,
+          "end_line": 4054,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-10",
+        "M3"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [
+        "SC-03"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints"
+    },
+    {
+      "id": "REQ-D017-04",
+      "parent_d": "D017",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D045",
+        "D081",
+        "D084",
+        "D088"
+      ],
+      "title": "聊天拉黑举报与联系隐私",
+      "proposed_priority": "P0/P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M3",
+      "dependencies": "举报最小处理闭环及对象权限",
+      "acceptance_criteria": "拉黑后拒绝发送；举报有受理审计；非参与者不能查看私信",
+      "risk_ids": [
+        "F08",
+        "R02",
+        "R06"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "702-745",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "21e446c0-3202-4993-8e2f-bd43aeff2601",
+          "user_answer": "4dff9261-4740-4a10-aa72-a377da0d7f71",
+          "assistant_confirmation": "d0ad1882-521a-44c0-86a1-3e165ea7632a"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D011",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 389,
+          "end_line": 431,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D045",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2031,
+          "end_line": 2078,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D081",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3692,
+          "end_line": 3733,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D084",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3830,
+          "end_line": 3871,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D088",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4012,
+          "end_line": 4054,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-10",
+        "M3"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [
+        "SC-03"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints"
+    },
+    {
+      "id": "REQ-D017-05",
+      "parent_d": "D017",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D045",
+        "D081",
+        "D084",
+        "D088"
+      ],
+      "title": "私信图片发送/接收",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "approved",
+      "stage": "M3",
+      "dependencies": "SC-03已批准P1；M0-05/06/07/08的会话鉴权、私有文件、安全审核及生命周期合同",
+      "acceptance_criteria": "P1图片发送/接收仅限授权会话成员；验证真实图片类型与安全检测，隔离审核、EXIF/GPS清理、私有存储及文件生命周期；失败不得送达；离线补拉、ACK丢失重试和幂等可靠性完整适用；具体期限待数据政策明确",
+      "risk_ids": [
+        "F08",
+        "R16"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "702-745",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "21e446c0-3202-4993-8e2f-bd43aeff2601",
+          "user_answer": "4dff9261-4740-4a10-aa72-a377da0d7f71",
+          "assistant_confirmation": "d0ad1882-521a-44c0-86a1-3e165ea7632a"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D011",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 389,
+          "end_line": 431,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D045",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2031,
+          "end_line": 2078,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D081",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3692,
+          "end_line": 3733,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D084",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3830,
+          "end_line": 3871,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D088",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4012,
+          "end_line": 4054,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-10",
+        "M3"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [
+        "SC-03"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "priority_approval_history": [
+        {
+          "status": "pending",
+          "at_commit": "06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df"
+        },
+        {
+          "status": "approved",
+          "evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+          "approved_by": "current_user",
+          "approved_at": null
+        }
+      ],
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints"
+    },
+    {
+      "id": "REQ-D017-06",
+      "parent_d": "D017",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D045",
+        "D081",
+        "D084",
+        "D088"
+      ],
+      "title": "已纳入范围消息的离线可靠投递",
+      "proposed_priority": "P0/P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M3/M5",
+      "dependencies": "SC-03已批准图片P1；文本和图片消息、幂等键、服务端ACK及离线补拉合同",
+      "acceptance_criteria": "P1文本和图片均须可靠保存、离线补拉；ACK丢失/重复请求不形成重复消息；不得将服务端接收冒充对方已读；匿名会话隔离、拉黑举报与消息可靠性不延期",
+      "risk_ids": [
+        "F08",
+        "R02"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "702-745",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "21e446c0-3202-4993-8e2f-bd43aeff2601",
+          "user_answer": "4dff9261-4740-4a10-aa72-a377da0d7f71",
+          "assistant_confirmation": "d0ad1882-521a-44c0-86a1-3e165ea7632a"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D011",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 389,
+          "end_line": 431,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D045",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2031,
+          "end_line": 2078,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D081",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3692,
+          "end_line": 3733,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D084",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3830,
+          "end_line": 3871,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D088",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4012,
+          "end_line": 4054,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-10",
+        "M3"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [
+        "SC-03"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints"
+    },
+    {
+      "id": "REQ-D020-01",
+      "parent_d": "D020",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D094",
+        "D095"
+      ],
+      "title": "帖子分享卡片",
+      "proposed_priority": "P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M2/M3/M6",
+      "dependencies": "SC-04已批准M2实现主要能力/M3社交联动/M6真实验证；公开可见性、匿名输出与微信条件",
+      "acceptance_criteria": "分享卡片不输出匿名作者身份；审核/删除/过期内容不能绕开详情权限",
+      "risk_ids": [
+        "F07",
+        "R16"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "842-886",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "13aa1372-ef1b-431b-820a-e9471a69baff",
+          "user_answer": "7a6e9e87-87a3-4aef-879f-9e56eda01719",
+          "assistant_confirmation": "69712fbc-c905-4bc3-a812-b6a05297d038"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D011",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 389,
+          "end_line": 431,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D094",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4287,
+          "end_line": 4328,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D095",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4332,
+          "end_line": 4372,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-09",
+        "M0-10",
+        "M2",
+        "M3",
+        "M6"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "approved",
+      "scope_decision_ids": [
+        "SC-04"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints"
+    },
+    {
+      "id": "REQ-D020-02",
+      "parent_d": "D020",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D094",
+        "D095"
+      ],
+      "title": "小程序码生成与访问",
+      "proposed_priority": "P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M2/M3/M6",
+      "dependencies": "SC-04已批准M2实现主要能力/M3社交联动/M6真实验证；微信主体/接口资格待M0-09及后续真实核验",
+      "acceptance_criteria": "小程序码映射公开可访问资源，不包含私密令牌；联调未完成不得标已测试",
+      "risk_ids": [
+        "F07",
+        "R08",
+        "R16"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "842-886",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "13aa1372-ef1b-431b-820a-e9471a69baff",
+          "user_answer": "7a6e9e87-87a3-4aef-879f-9e56eda01719",
+          "assistant_confirmation": "69712fbc-c905-4bc3-a812-b6a05297d038"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D011",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 389,
+          "end_line": 431,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D094",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4287,
+          "end_line": 4328,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D095",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4332,
+          "end_line": 4372,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-09",
+        "M0-10",
+        "M2",
+        "M3",
+        "M6"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "approved",
+      "scope_decision_ids": [
+        "SC-04"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints"
+    },
+    {
+      "id": "REQ-D020-03",
+      "parent_d": "D020",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D094",
+        "D095"
+      ],
+      "title": "分享海报及下载",
+      "proposed_priority": "P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M2/M3/M6",
+      "dependencies": "SC-04已批准M2实现主要能力/M3社交联动/M6真实验证；素材许可、匿名可见性与图像生成条件",
+      "acceptance_criteria": "海报不泄漏匿名真实身份、敏感位置信息或认证材料；截图核验",
+      "risk_ids": [
+        "F07",
+        "R16"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "842-886",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "13aa1372-ef1b-431b-820a-e9471a69baff",
+          "user_answer": "7a6e9e87-87a3-4aef-879f-9e56eda01719",
+          "assistant_confirmation": "69712fbc-c905-4bc3-a812-b6a05297d038"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D011",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 389,
+          "end_line": 431,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D094",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4287,
+          "end_line": 4328,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D095",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4332,
+          "end_line": 4372,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-09",
+        "M0-10",
+        "M2",
+        "M3",
+        "M6"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "approved",
+      "scope_decision_ids": [
+        "SC-04"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints"
+    },
+    {
+      "id": "REQ-D024-01",
+      "parent_d": "D024",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D046",
+        "D081",
+        "D084",
+        "D088"
+      ],
+      "title": "楼中楼文本评论/回复",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "approved",
+      "stage": "M3",
+      "dependencies": "SC-02已批准P1；同帖父评论、身份与服务端对象权限",
+      "acceptance_criteria": "不同帖子父评论ID拒绝；稳定分页；匿名帖作者仍以匿名回复",
+      "risk_ids": [
+        "F02",
+        "R01",
+        "R02"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "1027-1070",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "8c1320bd-3d85-4467-93b6-9f8d322694f4",
+          "user_answer": "a05ebdf4-b73c-43da-a459-532e27795560",
+          "assistant_confirmation": "ab75ee2b-5991-425d-8c7e-a5647dea6df2"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D011",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 389,
+          "end_line": 431,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D046",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2082,
+          "end_line": 2124,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D081",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3692,
+          "end_line": 3733,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D084",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3830,
+          "end_line": 3871,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D088",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4012,
+          "end_line": 4054,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-10",
+        "M3"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [
+        "SC-02"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "priority_approval_history": [
+        {
+          "status": "pending",
+          "at_commit": "06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df"
+        },
+        {
+          "status": "approved",
+          "evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+          "approved_by": "current_user",
+          "approved_at": null
+        }
+      ],
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints"
+    },
+    {
+      "id": "REQ-D024-02",
+      "parent_d": "D024",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D046",
+        "D081",
+        "D084",
+        "D088"
+      ],
+      "title": "评论点赞与取消",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "approved",
+      "stage": "M3",
+      "dependencies": "SC-02已批准P1；认证用户、幂等与私密点赞记录",
+      "acceptance_criteria": "同用户-评论组合去重；计数可靠且不显示默认隐藏的点赞轨迹",
+      "risk_ids": [
+        "F02",
+        "R01"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "1027-1070",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "8c1320bd-3d85-4467-93b6-9f8d322694f4",
+          "user_answer": "a05ebdf4-b73c-43da-a459-532e27795560",
+          "assistant_confirmation": "ab75ee2b-5991-425d-8c7e-a5647dea6df2"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D011",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 389,
+          "end_line": 431,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D046",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2082,
+          "end_line": 2124,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D081",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3692,
+          "end_line": 3733,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D084",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3830,
+          "end_line": 3871,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D088",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4012,
+          "end_line": 4054,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-10",
+        "M3"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [
+        "SC-02"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "priority_approval_history": [
+        {
+          "status": "pending",
+          "at_commit": "06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df"
+        },
+        {
+          "status": "approved",
+          "evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+          "approved_by": "current_user",
+          "approved_at": null
+        }
+      ],
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints"
+    },
+    {
+      "id": "REQ-D024-03",
+      "parent_d": "D024",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D046",
+        "D081",
+        "D084",
+        "D088"
+      ],
+      "title": "@用户提及",
+      "proposed_priority": "P2",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "approved",
+      "stage": "后续",
+      "dependencies": "SC-02已批准P2；后续提及权限、通知去重及匿名不可定位",
+      "acceptance_criteria": "@用户保留为已批准P2，不计首版；不得通过@定位匿名帖作者；未来进入实现前须明确提及权限、通知和反滥用合同",
+      "risk_ids": [
+        "F02",
+        "R01",
+        "R02"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "1027-1070",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "8c1320bd-3d85-4467-93b6-9f8d322694f4",
+          "user_answer": "a05ebdf4-b73c-43da-a459-532e27795560",
+          "assistant_confirmation": "ab75ee2b-5991-425d-8c7e-a5647dea6df2"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D011",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 389,
+          "end_line": 431,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D046",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2082,
+          "end_line": 2124,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D081",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3692,
+          "end_line": 3733,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D084",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3830,
+          "end_line": 3871,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D088",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4012,
+          "end_line": 4054,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-10",
+        "M3"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [
+        "SC-02"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "priority_approval_history": [
+        {
+          "status": "pending",
+          "at_commit": "06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df"
+        },
+        {
+          "status": "approved",
+          "evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+          "approved_by": "current_user",
+          "approved_at": null
+        }
+      ],
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints"
+    },
+    {
+      "id": "REQ-D024-04",
+      "parent_d": "D024",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D046",
+        "D081",
+        "D084",
+        "D088"
+      ],
+      "title": "图片评论",
+      "proposed_priority": "P2",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "approved",
+      "stage": "后续",
+      "dependencies": "SC-02已批准P2；后续上传隔离、审核、文件权限与EXIF清理",
+      "acceptance_criteria": "图片评论保留为已批准P2，不计首版且不视为删除；未来实现仍须完整权限/审核/删除/异常保护，不因P2削弱安全要求",
+      "risk_ids": [
+        "F02",
+        "R01"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "1027-1070",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "8c1320bd-3d85-4467-93b6-9f8d322694f4",
+          "user_answer": "a05ebdf4-b73c-43da-a459-532e27795560",
+          "assistant_confirmation": "ab75ee2b-5991-425d-8c7e-a5647dea6df2"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D011",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 389,
+          "end_line": 431,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D046",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2082,
+          "end_line": 2124,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D081",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3692,
+          "end_line": 3733,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D084",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3830,
+          "end_line": 3871,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D088",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4012,
+          "end_line": 4054,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-10",
+        "M3"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [
+        "SC-02"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "priority_approval_history": [
+        {
+          "status": "pending",
+          "at_commit": "06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df"
+        },
+        {
+          "status": "approved",
+          "evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+          "approved_by": "current_user",
+          "approved_at": null
+        }
+      ],
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints"
+    },
+    {
+      "id": "REQ-D024-05",
+      "parent_d": "D024",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D046",
+        "D081",
+        "D084",
+        "D088"
+      ],
+      "title": "评论作者及匿名作者标识",
+      "proposed_priority": "P0/P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M3",
+      "dependencies": "匿名上下文身份映射与最小DTO",
+      "acceptance_criteria": "匿名帖作者回复显示匿名作者；普通参与者不能伪装原帖作者",
+      "risk_ids": [
+        "F02",
+        "R02"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "1027-1070",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "8c1320bd-3d85-4467-93b6-9f8d322694f4",
+          "user_answer": "a05ebdf4-b73c-43da-a459-532e27795560",
+          "assistant_confirmation": "ab75ee2b-5991-425d-8c7e-a5647dea6df2"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D011",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 389,
+          "end_line": 431,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D046",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2082,
+          "end_line": 2124,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D081",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3692,
+          "end_line": 3733,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D084",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3830,
+          "end_line": 3871,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D088",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4012,
+          "end_line": 4054,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-10",
+        "M3"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [
+        "SC-02"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints"
+    },
+    {
+      "id": "REQ-D024-06",
+      "parent_d": "D024",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D046",
+        "D081",
+        "D084",
+        "D088"
+      ],
+      "title": "评论排序与稳定分页",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "approved",
+      "stage": "M3",
+      "dependencies": "SC-02已批准P1至少一种稳定排序；高级排序P2，稳定次序/分页合同后续细化",
+      "acceptance_criteria": "P1至少一种稳定排序，分页无遗漏或重复；@、图片评论及未另行批准的高级排序保留P2，不擅定热度算法或新增首版排序承诺",
+      "risk_ids": [
+        "F02",
+        "R01"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "1027-1070",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "8c1320bd-3d85-4467-93b6-9f8d322694f4",
+          "user_answer": "a05ebdf4-b73c-43da-a459-532e27795560",
+          "assistant_confirmation": "ab75ee2b-5991-425d-8c7e-a5647dea6df2"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D011",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 389,
+          "end_line": 431,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D046",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2082,
+          "end_line": 2124,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D081",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3692,
+          "end_line": 3733,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D084",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3830,
+          "end_line": 3871,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D088",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4012,
+          "end_line": 4054,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-10",
+        "M3"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [
+        "SC-02"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "priority_approval_history": [
+        {
+          "status": "pending",
+          "at_commit": "06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df"
+        },
+        {
+          "status": "approved",
+          "evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+          "approved_by": "current_user",
+          "approved_at": null
+        }
+      ],
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints",
+      "deferred_subcapabilities": [
+        {
+          "capability": "未另行批准的高级排序",
+          "priority": "P2",
+          "approval_decision": "SC-02"
+        }
+      ]
+    },
+    {
+      "id": "REQ-D024-07",
+      "parent_d": "D024",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D046",
+        "D081",
+        "D084",
+        "D088"
+      ],
+      "title": "本人/授权管理员删除评论",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "approved",
+      "stage": "M3",
+      "dependencies": "SC-02已批准P1；本人/管理员对象和任务权限、引用占位、后续数据政策",
+      "acceptance_criteria": "普通用户仅能删除本人评论，不能删除他人内容；管理员仅按对象/任务授权删除并记录审计；有子回复处理及审核留存策略",
+      "risk_ids": [
+        "F02",
+        "R01"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "1027-1070",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "8c1320bd-3d85-4467-93b6-9f8d322694f4",
+          "user_answer": "a05ebdf4-b73c-43da-a459-532e27795560",
+          "assistant_confirmation": "ab75ee2b-5991-425d-8c7e-a5647dea6df2"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D011",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 389,
+          "end_line": 431,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D046",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2082,
+          "end_line": 2124,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D081",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3692,
+          "end_line": 3733,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D084",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3830,
+          "end_line": 3871,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D088",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4012,
+          "end_line": 4054,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-10",
+        "M3"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [
+        "SC-02"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "priority_approval_history": [
+        {
+          "status": "pending",
+          "at_commit": "06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df"
+        },
+        {
+          "status": "approved",
+          "evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+          "approved_by": "current_user",
+          "approved_at": null
+        }
+      ],
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints"
+    },
+    {
+      "id": "REQ-D024-08",
+      "parent_d": "D024",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D011",
+        "D043",
+        "D046",
+        "D081",
+        "D084",
+        "D088"
+      ],
+      "title": "评论举报及必要内容审核",
+      "proposed_priority": "P0/P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M3",
+      "dependencies": "M2/M3最小受理/处理与审计",
+      "acceptance_criteria": "违规文本/图片阻止公开；举报有可追踪处理；不可将审核整体拖至M4",
+      "risk_ids": [
+        "F02",
+        "R06"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "1027-1070",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "8c1320bd-3d85-4467-93b6-9f8d322694f4",
+          "user_answer": "a05ebdf4-b73c-43da-a459-532e27795560",
+          "assistant_confirmation": "ab75ee2b-5991-425d-8c7e-a5647dea6df2"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D011",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 389,
+          "end_line": 431,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D046",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2082,
+          "end_line": 2124,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D081",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3692,
+          "end_line": 3733,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D084",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3830,
+          "end_line": 3871,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D088",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4012,
+          "end_line": 4054,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-10",
+        "M3"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [
+        "SC-02"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints"
+    },
+    {
+      "id": "REQ-D035-01",
+      "parent_d": "D035",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D014",
+        "D011",
+        "D043"
+      ],
+      "title": "我的页面评价入口与真实功能一致",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "approved",
+      "stage": "M3/M4",
+      "dependencies": "SC-01已批准P1评价与记录；主页匿名保护、真实接口与状态合同",
+      "acceptance_criteria": "“我的”页面提供与P1最小评价提交/展示及记录一致的评价入口；不展示虚假评价详情或虚假好评率；入口、详情和聚合数据不得反向关联匿名身份；实现与业务测试仍待后续实际交付",
+      "risk_ids": [
+        "F01",
+        "R01"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "1560-1620",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "9af2e84a-deb5-41f1-8af5-0d25b1d773a5",
+          "user_answer": "ce54c9ef-7038-4d96-87a1-4cacc9c9d55d",
+          "assistant_confirmation": "a576104d-e515-4bc2-af07-bca1e4ed0b2c"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D014",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 541,
+          "end_line": 599,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D011",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 389,
+          "end_line": 431,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-08",
+        "M0-10",
+        "M3",
+        "M4"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [
+        "SC-01"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "priority_approval_history": [
+        {
+          "status": "pending",
+          "at_commit": "06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df"
+        },
+        {
+          "status": "approved",
+          "evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+          "approved_by": "current_user",
+          "approved_at": null
+        }
+      ],
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints"
+    },
+    {
+      "id": "REQ-D058-01",
+      "parent_d": "D058",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D081",
+        "D082",
+        "D084"
+      ],
+      "title": "基础意见反馈提交",
+      "proposed_priority": "P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M4/M6",
+      "dependencies": "SC-05已批准M4提交/存储/后台处理及回复，M6真实运营；身份、私密访问和数据政策",
+      "acceptance_criteria": "认证用户可提交，服务端校验，保存成功后可查询本人反馈状态；个人信息、安全漏洞等敏感反馈不公开，仅本人及按任务授权处理人员可见，不进入公开建议广场或公开日志",
+      "risk_ids": [
+        "F09",
+        "R05"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "2615-2663",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "2cc030be-4305-4fe0-9f7b-5734790bf423",
+          "user_answer": "953273b9-bc58-466c-a910-b097a18001d5",
+          "assistant_confirmation": "24e5ffe0-5b7b-4333-9677-35b8c78d7444"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D081",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3692,
+          "end_line": 3733,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D082",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3737,
+          "end_line": 3781,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D084",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3830,
+          "end_line": 3871,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-10",
+        "M4",
+        "M6"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "approved",
+      "scope_decision_ids": [
+        "SC-05"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints"
+    },
+    {
+      "id": "REQ-D058-02",
+      "parent_d": "D058",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D081",
+        "D082",
+        "D084"
+      ],
+      "title": "后台反馈受理及回复",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "approved",
+      "stage": "M4/M6",
+      "dependencies": "SC-05已批准M4受理/回复；管理员任务/对象权限、审计及反馈状态合同",
+      "acceptance_criteria": "管理员仅按任务授权受理/分类/回复并审计；普通用户无后台越权；个人信息、安全漏洞等敏感反馈不公开，仅本人及按任务授权处理人员可见",
+      "risk_ids": [
+        "F09",
+        "R05"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "2615-2663",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "2cc030be-4305-4fe0-9f7b-5734790bf423",
+          "user_answer": "953273b9-bc58-466c-a910-b097a18001d5",
+          "assistant_confirmation": "24e5ffe0-5b7b-4333-9677-35b8c78d7444"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D081",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3692,
+          "end_line": 3733,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D082",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3737,
+          "end_line": 3781,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D084",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3830,
+          "end_line": 3871,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-10",
+        "M4",
+        "M6"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "approved",
+      "scope_decision_ids": [
+        "SC-05"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "priority_approval_history": [
+        {
+          "status": "pending",
+          "at_commit": "06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df"
+        },
+        {
+          "status": "approved",
+          "evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+          "approved_by": "current_user",
+          "approved_at": null
+        }
+      ],
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints"
+    },
+    {
+      "id": "REQ-D058-03",
+      "parent_d": "D058",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D081",
+        "D082",
+        "D084"
+      ],
+      "title": "试运营反馈整理与跟进",
+      "proposed_priority": "P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M6",
+      "dependencies": "SC-05已批准M4基础反馈开发、M6真实运营收集处理跟进；真实自愿用户及上线门禁",
+      "acceptance_criteria": "M4须有基础反馈提交、存储、后台受理及回复的实际开发证据；M6在合法批准后进行真实运营收集、处理和跟进；运营过程不替代M4开发或业务验证；敏感反馈不公开",
+      "risk_ids": [
+        "F09"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "2615-2663",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "2cc030be-4305-4fe0-9f7b-5734790bf423",
+          "user_answer": "953273b9-bc58-466c-a910-b097a18001d5",
+          "assistant_confirmation": "24e5ffe0-5b7b-4333-9677-35b8c78d7444"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D081",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3692,
+          "end_line": 3733,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D082",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3737,
+          "end_line": 3781,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D084",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3830,
+          "end_line": 3871,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-10",
+        "M4",
+        "M6"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "approved",
+      "scope_decision_ids": [
+        "SC-05"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints"
+    },
+    {
+      "id": "REQ-D058-04",
+      "parent_d": "D058",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D081",
+        "D082",
+        "D084"
+      ],
+      "title": "公开建议广场与投票",
+      "proposed_priority": "P2",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "后续",
+      "dependencies": "基础反馈先交付",
+      "acceptance_criteria": "单独后续任务；首版分母不计公开投票和复杂共创分析",
+      "risk_ids": [
+        "F09"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "2615-2663",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "2cc030be-4305-4fe0-9f7b-5734790bf423",
+          "user_answer": "953273b9-bc58-466c-a910-b097a18001d5",
+          "assistant_confirmation": "24e5ffe0-5b7b-4333-9677-35b8c78d7444"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D081",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3692,
+          "end_line": 3733,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D082",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3737,
+          "end_line": 3781,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D084",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3830,
+          "end_line": 3871,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-10",
+        "M4",
+        "M6"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [
+        "SC-05"
+      ],
+      "scope_approver": "current_user",
+      "scope_approved_at": null,
+      "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "source_interpretation": "父D原选择/关联工程约束保留；SC-01～SC-06按当前用户明确批准补充首版分期和统计规则，非新增业务实现或任务人工验收",
+      "scope_approval_status": "approved",
+      "current_scope_origin": "approved_SC_partition_with_inherited_P0_constraints"
+    },
+    {
+      "id": "REQ-D045-01",
+      "parent_d": "D045",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D017",
+        "D043",
+        "D088"
+      ],
+      "title": "基本消息可靠保存",
+      "proposed_priority": "P0/P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M3",
+      "dependencies": "D017身份与消息合同",
+      "acceptance_criteria": "持续保存、幂等、补拉和隐私保护为首版底线",
+      "risk_ids": [
+        "R02"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "2031-2078",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "bb53f42b-ab46-4350-a36b-236f7560bf71",
+          "user_answer": "18f73993-0705-4e77-848b-92ba95f3aa74",
+          "assistant_confirmation": "e1dd8195-9d43-4fad-bf3e-5905a5782722"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D017",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 702,
+          "end_line": 745,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D088",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4012,
+          "end_line": 4054,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-10",
+        "M3"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [],
+      "scope_approver": null,
+      "scope_approved_at": null,
+      "scope_approval_evidence": null,
+      "source_interpretation": "父D原选择及关联D约束的拆解；具体验收为待后续合同/测试设计细化的检查条件，不是新增批准",
+      "scope_approval_status": "not_applicable",
+      "current_scope_origin": "inherited_baseline_mapping"
+    },
+    {
+      "id": "REQ-D045-02",
+      "parent_d": "D045",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D017",
+        "D043",
+        "D088"
+      ],
+      "title": "已读/引用/置顶/免打扰/自动消失",
+      "proposed_priority": "P2",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "后续",
+      "dependencies": "基本持久聊天",
+      "acceptance_criteria": "增强交互独立跟踪；服务器ACK不得冒充对方已读",
+      "risk_ids": [
+        "F08"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "2031-2078",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "bb53f42b-ab46-4350-a36b-236f7560bf71",
+          "user_answer": "18f73993-0705-4e77-848b-92ba95f3aa74",
+          "assistant_confirmation": "e1dd8195-9d43-4fad-bf3e-5905a5782722"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D017",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 702,
+          "end_line": 745,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D088",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4012,
+          "end_line": 4054,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-10",
+        "M3"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [],
+      "scope_approver": null,
+      "scope_approved_at": null,
+      "scope_approval_evidence": null,
+      "source_interpretation": "父D原选择及关联D约束的拆解；具体验收为待后续合同/测试设计细化的检查条件，不是新增批准",
+      "scope_approval_status": "not_applicable",
+      "current_scope_origin": "inherited_baseline_mapping"
+    },
+    {
+      "id": "REQ-D011-01",
+      "parent_d": "D011",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100",
+        "D017",
+        "D043",
+        "D084"
+      ],
+      "title": "所有分类匿名发布的跨功能隐私",
+      "proposed_priority": "P0",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M2–M5",
+      "dependencies": "身份与文件权限",
+      "acceptance_criteria": "主页、关注、评论、评价、分享、通知、私信、日志均验证匿名隔离",
+      "risk_ids": [
+        "R02"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "389-431",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "7a5d3ee1-10dd-44f3-b086-b97cd4cc27c5",
+          "user_answer": "6b7380f6-a1fc-4fdb-849b-7935aab32bcb",
+          "assistant_confirmation": "62cc7e20-1e31-4b5d-b386-a30f785e6ff9"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D017",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 702,
+          "end_line": 745,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D043",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 1931,
+          "end_line": 1978,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D084",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3830,
+          "end_line": 3871,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-10"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [],
+      "scope_approver": null,
+      "scope_approved_at": null,
+      "scope_approval_evidence": null,
+      "source_interpretation": "父D原选择及关联D约束的拆解；具体验收为待后续合同/测试设计细化的检查条件，不是新增批准",
+      "scope_approval_status": "not_applicable",
+      "current_scope_origin": "inherited_baseline_mapping"
+    },
+    {
+      "id": "REQ-D059-01",
+      "parent_d": "D059",
+      "related_d": [
+        "D098",
+        "D100"
+      ],
+      "title": "完整核心版分期界限",
+      "proposed_priority": "P0/P1/P2",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M0–M6",
+      "dependencies": "D098冻结策略",
+      "acceptance_criteria": "首版分母仅批准的P0/P1，不能以100项D作为已实现功能总数",
+      "risk_ids": [
+        "CF-H07"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "2667-2710",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "24e5ffe0-5b7b-4333-9677-35b8c78d7444",
+          "user_answer": "cf5f35f5-6d66-47ec-9425-586aa7a60df9",
+          "assistant_confirmation": "efb34f21-d662-4753-b1b5-7dec1319f489"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-02",
+        "M0-10"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [],
+      "scope_approver": null,
+      "scope_approved_at": null,
+      "scope_approval_evidence": null,
+      "source_interpretation": "父D原选择及关联D约束的拆解；具体验收为待后续合同/测试设计细化的检查条件，不是新增批准",
+      "scope_approval_status": "not_applicable",
+      "current_scope_origin": "inherited_baseline_mapping"
+    },
+    {
+      "id": "REQ-D098-01",
+      "parent_d": "D098",
+      "related_d": [
+        "D059",
+        "D100"
+      ],
+      "title": "P0/P1/P2冻结与变更门禁",
+      "proposed_priority": "P0",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M0–M6",
+      "dependencies": "用户审查候选子范围",
+      "acceptance_criteria": "候选P级不自动批准；核心变更必须有影响分析和明确批准",
+      "risk_ids": [
+        "CF-H05",
+        "CF-H07"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "4506-4561",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "b306a046-e998-4ed2-9b4e-fe500bacd62b",
+          "user_answer": "67735ffd-77b6-4a4e-9281-3d72b4fec677",
+          "assistant_confirmation": "33ee7267-3cdc-42f4-a3ab-90b6280432de"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D100",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4619,
+          "end_line": 4639,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-02",
+        "M0-10"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [],
+      "scope_approver": null,
+      "scope_approved_at": null,
+      "scope_approval_evidence": null,
+      "source_interpretation": "父D原选择及关联D约束的拆解；具体验收为待后续合同/测试设计细化的检查条件，不是新增批准",
+      "scope_approval_status": "not_applicable",
+      "current_scope_origin": "inherited_baseline_mapping"
+    },
+    {
+      "id": "REQ-D100-01",
+      "parent_d": "D100",
+      "related_d": [
+        "D059",
+        "D098",
+        "D069",
+        "D072",
+        "D092",
+        "D093",
+        "D099"
+      ],
+      "title": "人工审批及阶段退出条件",
+      "proposed_priority": "P0",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M0–M6",
+      "dependencies": "受控变更+验收证据",
+      "acceptance_criteria": "PR合并、结构验证与M0-02人工验收分别记录",
+      "risk_ids": [
+        "CF-H05"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "4619-4639",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+        "message_ids": {
+          "question": "4b695221-676b-484a-9a57-459341dc871c",
+          "user_answer": "faf21b1d-4f9e-452c-a70c-61df5020386b",
+          "assistant_confirmation": "e06d0b06-38a4-490c-85d0-c7a04754374c"
+        }
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null,
+      "supporting_sources": [
+        {
+          "decision_id": "D059",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 2667,
+          "end_line": 2710,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D098",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4506,
+          "end_line": 4561,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D069",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3140,
+          "end_line": 3174,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D072",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 3276,
+          "end_line": 3319,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D092",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4196,
+          "end_line": 4239,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D093",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4243,
+          "end_line": 4283,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        },
+        {
+          "decision_id": "D099",
+          "path": "docs/requirements/SOURCE_EVIDENCE.md",
+          "start_line": 4565,
+          "end_line": 4615,
+          "nature": "existing_cross_cutting_or_engineering_constraint_not_new_product_scope"
+        }
+      ],
+      "planned_task_dependencies": [
+        "M0-02",
+        "M0-10"
+      ],
+      "task_mapping_status": "planning_reference_not_task_start_authorization",
+      "stage_approval_status": "planning_only_not_product_approval",
+      "scope_decision_ids": [],
+      "scope_approver": null,
+      "scope_approved_at": null,
+      "scope_approval_evidence": null,
+      "source_interpretation": "父D原选择及关联D约束的拆解；具体验收为待后续合同/测试设计细化的检查条件，不是新增批准",
+      "scope_approval_status": "not_applicable",
+      "current_scope_origin": "inherited_baseline_mapping"
+    }
+  ],
+  "stage_mapping_note": "SC-04已批准M2实现主要分享能力/M3所需社交联动/M6真实平台与传播验证；SC-05已批准M4基础反馈开发/M6真实运营。其他任务参考不等于启动授权。",
+  "supporting_source_note": "原D与消息UUID保留；新统计口径和分期以scope_approval_record及scope_decisions为批准来源；ACK/幂等、扫描/EXIF、任务权限等继承原工程约束。",
+  "scope_approval_record": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+  "scope_decisions": "docs/reviews/M0-02/evidence/scope_decisions.json",
+  "previous_delivery_commit": "06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df",
+  "formerly_pending_candidate_count": 14,
+  "approved_former_candidate_count": 14,
+  "pending_candidate_count": 0
+}

@@ -1,3 +1,13 @@
+# 当前整合说明：CR-APP-001-RECONCILE
+
+**当前M0-02 accepted / PR #5 merged，SC-01～SC-06 approved，35条稳定子REQ，原14候选11 P1、3 P2、0 pending。** 已确认Flutter + Dart / Android + iOS方向；FastAPI、Vue 3及既定业务/UI保留。APP-DEC-01～06仍pending_user_approval，尤其小程序码替代未批准。CR评估自身人工验收仍not_reviewed，PR #6仍Open/Draft/未合并。
+
+本轮main为`428dd210df0db06ce7f272b3194b8dfb66925d88`，旧PR #6起点`09f32148f396d763fb0762848127c94164709c23`；当前来源、合并/冲突、验证及未做项见[整合报告](RECONCILE_REPORT.md)，待决见[当前台账](PENDING_DECISIONS.md)，新增Apple ICP与条件性Google Play目标API资料见[官方补充](OFFICIAL_SOURCE_UPDATE.md)。旧证据JSON保持原字节，仅作为原时点事件；本轮当前任务记录为[evidence/reconcile/task_record.json](evidence/reconcile/task_record.json)。
+
+---
+
+以下为09f32148初始评估原文的历史快照。其“PR #5 open/未合并、M0-02未最终验收、main未含PR #5、未导入”等现在已过时；旧16/16和旧来源满足状态不冒充本轮结果，具体建议仍需相应APP-DEC批准。
+
 # CR-APP-001｜风险与合规核验边界
 
 核验日期：2026-10-16（Asia/Shanghai）；按中国大陆提供校园UGC/即时通讯服务的条件场景评估，实际发行地域待APP-DEC-03确认。本文件是要求/缺口登记，不能证明个人主体必能上架。官方规则核实、产品适用性、实际满足证据三个状态分开。[官方来源台账](evidence/official_sources.json)记录URL、条款定位、访问结果与推论；未阅读的页面不作为已核实依据。
