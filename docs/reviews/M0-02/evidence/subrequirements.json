@@ -937,7 +937,7 @@
       "source": {
         "matrix_path": "docs/requirements/DECISION_MATRIX.md",
         "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
-        "evidence_line_range": "2020-2055",
+        "evidence_line_range": "2031-2078",
         "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
       },
       "implementation_status": "not_started",
@@ -967,7 +967,7 @@
       "source": {
         "matrix_path": "docs/requirements/DECISION_MATRIX.md",
         "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
-        "evidence_line_range": "2020-2055",
+        "evidence_line_range": "2031-2078",
         "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
       },
       "implementation_status": "not_started",
