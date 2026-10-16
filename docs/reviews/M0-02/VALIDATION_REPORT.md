@@ -24,3 +24,9 @@
 - M0-02产品取舍SC-01～SC-06尚待用户批准；按需部分关闭，不得擅自修改冻结P级/DECISION_LOG。
 
 状态：文档候选草案已编制；结构预检通过，但**完整文档验证尚未完成**；`human_acceptance_status=not_reviewed`、`deployment_status=not_run`。
+
+## 追加：GitHub远端回读预检
+
+完成首次候选提交后，通过 GitHub 读取本分支9个文件（五份M0-02文档、子REQ JSON、三份活动文档），实际执行并通过13项有限断言：远端文件可读、JSON可解析、ID唯一、35条ID均在矩阵、D024八项、D020三项、D045证据行2031–2078已修正、14项待批准没有被标已批准、受保护历史文件不在本次变更清单、简单明文密钥模式未命中、CHANGELOG/HANDOFF/PROJECT_PROGRESS均含任务记录。该模式扫描不是完整秘密审计。
+
+GitHub compare回读显示相对main基准 ahead 1（在D045修正和交接补交之前），首次提交仅改九个预定路径，没有删除；后续提交需再次回读真实HEAD/文件列表。这里没有声称运行本地diff、18项知识包检查、完整来源语义对照或业务测试，全部仍待Codex本地续验。续验步骤见 [CODEX_HANDOFF](CODEX_HANDOFF.md)。
