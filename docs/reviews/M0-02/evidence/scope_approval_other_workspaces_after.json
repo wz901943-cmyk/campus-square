@@ -1,0 +1,17 @@
+{
+  "D:/Projects/campus-square": {
+    "exit_code": 128,
+    "stdout": "",
+    "unchanged": false
+  },
+  "D:/suyin/m0-01-baseline-trace": {
+    "exit_code": 0,
+    "stdout": "## docs/m0-01-baseline-trace...origin/docs/m0-01-baseline-trace\n",
+    "unchanged": true
+  },
+  "D:/suyin/sync_runs/20261015-latest-baseline/worktree": {
+    "exit_code": 0,
+    "stdout": "## sync/latest-campus-square-v1-20261015...origin/sync/latest-campus-square-v1-20261015\n",
+    "unchanged": true
+  }
+}

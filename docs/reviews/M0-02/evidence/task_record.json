@@ -3,7 +3,7 @@
   "repository": "wz901943-cmyk/campus-square",
   "branch": "docs/m0-02-v1-scope-closure",
   "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
-  "continuation_start_head": "a7c69f9cc56c6b6442c4fd31b584a5ed43a22c4d",
+  "continuation_start_head": "06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df",
   "pull_request": "https://github.com/wz901943-cmyk/campus-square/pull/5",
   "pull_request_status": "open_draft",
   "documentation_status": "completed",
@@ -11,37 +11,30 @@
   "validation_status": "passed",
   "human_acceptance_status": "not_reviewed",
   "approval_status": "approved",
-  "approval_scope": "M0-02 documentation, checks, repairs, existing branch commits and existing Draft PR delivery only; current user instruction 2026-10-16",
-  "scope_approval_status": "pending",
-  "scope_decisions_pending": [
-    "SC-01",
-    "SC-02",
-    "SC-03",
-    "SC-04",
-    "SC-05",
-    "SC-06"
-  ],
-  "pending_subrequirement_count": 14,
+  "approval_scope": "Current user explicitly authorizes registering SC-01..SC-06 approved product scope, documentation synchronization, applicable checks and existing Draft PR #5 update; excludes task final human acceptance, merge and M0-03+",
+  "scope_approval_status": "approved",
+  "scope_decisions_pending": [],
+  "pending_subrequirement_count": 0,
   "subrequirement_count": 35,
   "deployment_status": "not_run",
   "blocker_status": "partially_blocked",
   "blockers": [
-    "Product scope decisions remain pending; no signed API/model scope or final range closure",
-    "User M0-02 acceptance and PR review/merge remain separate and not performed by Codex"
+    "M0-02 final human acceptance remains not_reviewed",
+    "Future contracts/data policies/platform checks and residual atomic scope must be resolved in separately authorized tasks"
   ],
   "human_reviewer": null,
   "human_accepted_at": null,
   "human_acceptance_evidence": null,
-  "scope_approver": null,
+  "scope_approver": "current_user",
   "scope_approved_at": null,
-  "scope_approval_evidence": null,
+  "scope_approval_evidence": "docs/reviews/M0-02/evidence/scope_approval_record.json",
   "pr_merge_authorization": null,
   "next_task_authorization": null,
   "business_tests": "not_applicable",
   "database_migrations": "not_applicable",
   "wechat_platform_integration": "not_run",
   "chatgpt_attachment_sync": "not_performed",
-  "notes": "Document validation status is separate from original D design confirmation, product scope approval, human acceptance, PR merge and deployment. Final SHA must be read from Git/PR, not inferred from snapshot generation HEAD.",
+  "notes": "Six product scope approvals are now approved from current explicit user instruction. Historical pending evidence stays unchanged at 06775ecc. Final SHA read from Git/PR; no self-referential commit claim.",
   "record_id": "M0-02-CONTINUATION-20261016",
   "requirement_ids": [
     "REQ-D014-01",
@@ -81,27 +74,27 @@
     "REQ-D100-01"
   ],
   "stage": "M0",
-  "priority": "P0/P1 boundaries; P2 candidate retained",
-  "scope": "Independent document review and applicable validation of existing M0-02 deliverables; fixes, static pack and existing Draft PR #5 only",
+  "priority": "P0/P1 approved boundaries; approved P2 partition retained for later delivery",
+  "scope": "Register the six user-approved M0-02 scope decisions; update 35 stable REQ mappings and 14 formerly pending states; documents and applicable validation only",
   "repository_url": "https://github.com/wz901943-cmyk/campus-square",
-  "checked_out_head": "a7c69f9cc56c6b6442c4fd31b584a5ed43a22c4d",
+  "checked_out_head": "06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df",
   "change_commit": null,
   "owner": null,
   "recorded_by": "Codex root; independent AI document review separate from user acceptance",
-  "recorded_at": "2026-10-16T03:13:34.456129+00:00",
+  "recorded_at": "2026-10-16T04:45:31.912809+00:00",
   "reviewer": null,
   "accepted_by": null,
   "accepted_at": null,
   "acceptance_evidence": null,
-  "approval_target": "continue_m0_02_documentation_validation_repairs_existing_pr",
+  "approval_target": "register_approved_m0_02_scope_validate_and_update_existing_pr",
   "approved_by": "user in current chat; no independent identity or exact message timestamp asserted",
-  "approval_date": "2026-10-16",
-  "approval_recorded_at": "2026-10-16T03:09:08.972675+00:00",
+  "approval_date": null,
+  "approval_recorded_at": "2026-10-16T04:36:45.595622+00:00",
   "approval_evidence": {
     "type": "current_user_instruction",
     "exact_message_time": null,
     "permanent_url": null,
-    "quote": "本次已获授权的是M0-02文档编制、检查、修复及独立PR交付。"
+    "quote": "现授权在既有 M0-02 分支中登记这些已批准决策、更新受影响文档、完成适用验证，并更新既有 PR #5。"
   },
   "risk_ids": [
     "F01",
@@ -118,17 +111,16 @@
     "CF-H07"
   ],
   "blocked_scope": [
-    "Product scope approval and signed API/model scope",
-    "M0-02 human acceptance",
+    "M0-02 final human acceptance",
     "PR merge",
-    "M0-03 and later tasks"
+    "M0-03 and later task start",
+    "Business implementation and real platform validation"
   ],
   "validation_scope": "Document/source/history/hash/link/knowledge/scope/security-pattern and validator negative controls only",
   "validation_results": [
     "docs/reviews/M0-02/VALIDATION_REPORT.md",
-    "docs/reviews/M0-02/evidence/validation_results.json",
-    "docs/reviews/M0-02/evidence/command_runs.json",
-    "docs/reviews/M0-02/evidence/command_runs_validation.json"
+    "docs/reviews/M0-02/evidence/scope_approval_validation.json",
+    "docs/reviews/M0-02/evidence/scope_approval_command_runs.json"
   ],
   "not_run_reasons": {
     "external_url_full_crawl": "No repository URL crawler/owner permissions for broad external probes; exact main/PR checked through GitHub API",
@@ -141,11 +133,22 @@
     "Word_rendering": "Five historical Word archives unchanged byte-for-byte; this task creates no new Word/layout artifact"
   },
   "next_steps": [
-    "User explicitly decides SC-01..SC-06 per affected REQ and residual scope items",
-    "User reviews M0-02 deliverables and gives separate acceptance",
-    "Keep PR Draft; no merge or M0-03 by Codex"
+    "User reviews updated PR #5 and actual checks, then gives separate M0-02 final human acceptance",
+    "Keep PR Draft; merge requires separate authorization",
+    "Do not start M0-03 or business development"
   ],
-  "range_closure_status": "pending_user_scope_decisions",
+  "range_closure_status": "six_group_product_scope_approved_pending_task_acceptance",
   "working_tree_has_uncommitted_changes": true,
-  "change_commit_note": "Record prepared before its own commit; final delivery SHA comes from live Git/PR rather than self-referential metadata."
+  "change_commit_note": "Record prepared before its own commit; final delivery SHA comes from live Git/PR rather than self-referential metadata.",
+  "scope_decisions_approved": [
+    "SC-01",
+    "SC-02",
+    "SC-03",
+    "SC-04",
+    "SC-05",
+    "SC-06"
+  ],
+  "approved_former_candidate_count": 14,
+  "approval_recorded_at_note": "Actual time the current source record was written, not the unknown original ChatGPT approval time",
+  "approval_date_note": "Original ChatGPT product approval date is unknown. Current registration date is recorded separately in scope_approval_record.recorded_on; no exact prior approval timestamp inferred."
 }

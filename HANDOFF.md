@@ -1,3 +1,18 @@
+# M0-02 当前交接：六组产品范围已批准，任务仍待人工验收
+
+2026-10-16登记；仓库wz901943-cmyk/campus-square；既有分支 `docs/m0-02-v1-scope-closure` / [Draft PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5)。启动main `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`，本轮起点 `06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df`，最终HEAD以实时PR/Git为准。
+
+- 用户当前指令转述ChatGPT完整方案后的“全部同意”，并完整重申SC-01～SC-06及本次登记授权。产品批准已记录，不再将六组当pending；未知原批准时间/日期/独立链接仍null，不冒称独立读取外部原消息。详见[批准来源](docs/reviews/M0-02/evidence/scope_approval_record.json)。
+- 原14候选现14approved（11P1/3P2，0pending），35ID不变；全部六组规则见[决策登记](docs/reviews/M0-02/SCOPE_DECISION_REGISTER.md)和[机器规则](docs/reviews/M0-02/evidence/scope_decisions.json)。SC-06每人每合格记录至多一条有效对方评价；无效后重评/修改工作流不自动允许或禁止，留后续合同且不得破坏有效唯一性。P0底线、普通帖完成与残余来源能力均不变。
+- 主文档和35条范围记录已更新，PRD/优先级/决策日志仅追加批准层，旧Word/原件/历史证据不改。[后续映射](docs/reviews/M0-02/APPROVED_TASK_MAPPING.md)明确M2实现主要分享/M3联动/M6真实验证及M4反馈开发/M6运营，没有启动这些任务。
+- 本轮真实文档验证14/14组、22/22隔离负例及18源知识包正文/索引已通过；最终文档状态更新后再复验，最新结果见[验证报告](docs/reviews/M0-02/VALIDATION_REPORT.md)及[任务状态](docs/reviews/M0-02/evidence/task_record.json)。旧13组通过/失败与14pending快照属于此前HEAD，不能代表本轮已验证或当前产品仍待批准。ChatGPT附件未替换。
+- 独立目录 `D:\suyin\m0-02-scope-closure`，启动工作区干净，其他任务未提交内容不动。只更新既有分支/PR，不强推main，不自批验收/合并，不启动M0-03/业务代码/迁移/部署。
+- 停止点：用户人工审查本轮交付并单独给M0-02最终验收。human_acceptance仍not_reviewed，验收人/时间/证据null；产品scope_approval为approved。后续合同、争议/生命周期、平台真机和残余原子项边界保留，不把范围批准当业务或上线通过。
+
+## 下方是06775ecc及更早的历史交接
+
+原“等待SC-01～SC-06范围确认”“14pending”等历史文字不覆盖上方本次批准记录；不据旧交接重复发起M0-02或索取已给出的批准。
+
 # 新 ChatGPT / Codex 会话交接
 
 ## 当前最新交接补记：M0-02 独立续验（2026-10-16）

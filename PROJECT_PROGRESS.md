@@ -1,5 +1,22 @@
 # PROJECT_PROGRESS.md
 
+## 当前状态：2026-10-16 M0-02 六组范围批准登记
+
+- 当前用户明确报告ChatGPT完整SC-01～SC-06方案后的“全部同意”，并在本次指令逐项重述、重申批准和授权登记/验证/更新既有PR。真实来源见[批准记录](docs/reviews/M0-02/evidence/scope_approval_record.json)，原消息未独立获取，原批准精确日期/时间/独立URL未知保持null。此次产品范围批准不代表M0-02最终人工验收。
+- main启动回读仍为 `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`；分支 `docs/m0-02-v1-scope-closure`，本轮起点 `06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df`；沿用[Draft PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5)，无新分支/PR，最终HEAD从Git/PR回读。
+- 六组产品范围现approved：P1最小评价/记录/我的入口；评论核心P1、@/图评/高级排序P2；私信图片P1；三分享P1且M2主要实现/M3联动/M6实际验证；反馈M4开发/M6运营；5星、4/5星好评及有效评价分母/零样本/有效唯一性/正式无效排除。匿名、权限、文件安全和可靠性P0不下调。
+- 35个稳定子REQ与11父D保留，原14候选逐项转approved（11P1、3P2，pending0），其他21条保留基线来源性质。P2批准仅为分期，不是未定义细节已批准，不计首版分母。详见[批准矩阵](docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md)。
+- 更新DECISION_LOG、PRD和优先级的批准追加层，不改原100D选择/来源或旧行号；新增[后续任务映射](docs/reviews/M0-02/APPROVED_TASK_MAPPING.md)，原TASK_BACKLOG保留。五Word仍旧归档版本，未改版/渲染；原件、M0-00/01及此前验证/复核证据保留原字节。
+- 本轮适用文档验证14/14组、22/22隔离文档负例已真实通过（退出码0）；新检查器增加六组批准/统计规则及负例，旧M0-01与此前M0-02的pending假设实际失败另留新文件，不覆盖旧结果。[本轮验证报告](docs/reviews/M0-02/VALIDATION_REPORT.md)区分当前结果与旧时点结果，知识包已用原脚本生成并核对18源，最终状态/文档更新后再次复验。
+- 当前documentation_status=completed；validation_status=passed（14组适用文档检查/22类隔离负例，非业务测试）；scope_approval_status=approved（六组产品子范围）；human_acceptance_status=not_reviewed；implementation_status=not_applicable；deployment_status=not_run。子REQ业务实现not_started、业务验证not_run；没有业务代码、微信联调、迁移或部署。
+- 停止点为用户审阅本轮文档/证据并单独人工验收M0-02。D045撤回/删除/搜索/图片预览、未读提醒、反馈截图等残余项继续来源追踪，未重新分P；合同/数据生命周期/争议工作流/真实平台检查和历史风险未整批关闭。PR保持Draft，不合并，不启动M0-03。
+
+## 以下为06775ecc及更早交付时点的历史进度
+
+下方14pending、SC待批准、旧验证统计等仅描述此前时点，不覆盖上方当前批准登记；旧证据哈希保持原值。
+
+# PROJECT_PROGRESS.md
+
 ## 当前状态：2026-10-16 M0-02 独立复核与本地续验
 
 - 用户在本次ChatGPT会话单独明确“我授权”启动 **M0-02文档范围工作**，不包括候选P级取舍自动批准、PR合并、M0-03或部署；原话准确时间/独立永久URL未知，不填造。

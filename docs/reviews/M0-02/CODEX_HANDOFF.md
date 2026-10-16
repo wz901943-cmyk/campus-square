@@ -1,3 +1,17 @@
+# M0-02 最新交接：六组产品范围已批准（2026-10-16登记）
+
+现有分支/PR #5不变，起点`06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df`。当前用户明确重申ChatGPT六组完整方案及“全部同意”，批准来源见[evidence/scope_approval_record.json](evidence/scope_approval_record.json)，原消息时间/独立URL未知且未独立取得外部原文。
+
+SC-01～SC-06均approved，原14候选14approved/0pending；范围和统计规则见[SCOPE_DECISION_REGISTER](SCOPE_DECISION_REGISTER.md)、[35条矩阵](SUBREQUIREMENT_SCOPE_MATRIX.md)及[结构化规则](evidence/scope_decisions.json)。产品范围批准不等于M0-02最终人工验收，human_acceptance仍not_reviewed，验收人/时间/证据null。
+
+本轮只做文档/需求同步及适用检查。最新验证用scripts/check_m0_02.py和原知识包脚本，新增输出以scope_approval前缀保存；此前所有evidence和原件不覆盖。PRD/优先级/DECISION_LOG仅追加批准层，五Word仍旧归档，后续映射单独叠加。本轮14组适用文档检查、22类隔离负例和18源知识一致性已真实通过；最终文档状态更新后再复验。真实结果见[验证报告](VALIDATION_REPORT.md)。
+
+完成本轮后停止等待用户人工验收；PR保持Draft，不合并、不启动M0-03。D045/未读提醒/反馈截图等残余项保留，真实平台/合同/生命周期/争议流程后续按授权设计，不由本文自批。
+
+## 以下为06775ecc及更早时点的历史交接
+
+旧“候选pending/尚待六组批准”等不覆盖本次明确产品批准；不重复创建分支/PR或索要已给批准。
+
 # M0-02 当前续验交接（2026-10-16，不启动M0-03）
 
 沿用既有分支 `docs/m0-02-v1-scope-closure` 与 [Draft PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5)；main `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`，本轮检出起点 `a7c69f9cc56c6b6442c4fd31b584a5ed43a22c4d`。本轮只继续原任务，没有重建PR或批准范围。
