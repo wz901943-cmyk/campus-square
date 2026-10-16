@@ -10,6 +10,8 @@
 
 **日期：2026-10-16｜仓库：wz901943-cmyk/campus-square**
 
+- M0-02当前远端审阅入口：[Draft PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5)（open，未合并）；后续同分支执行本地验证、用户决策和人工验收。
+
 ## 已确定
 - V1.0 产品决策 D001–D100 与五份 Word 已归档。
 - 私有GitHub仓库已存在；知识库整理PR #1已合并，main核对基准为 `25ce87f5c78bcd4c0fa96eae7febb4583a066ea5`。

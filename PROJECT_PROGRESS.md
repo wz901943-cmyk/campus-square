@@ -10,6 +10,8 @@
 
 版本：V1.0 文档基线。更新时间：2026-10-16（M0-01来源与追踪登记交付）。主进度记录依据 D068、D070–D071；GitHub Issues/Projects用于具体任务，未配置项不计作完成。当前状态优先于下方明确标注的历史时点记录，不因计划存在计作实现。
 
+- 远端候选审阅入口：[M0-02 Draft PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5)，真实状态open/draft，未合并；不视为产品取舍或验收通过。
+
 ## 当前工程状态
 
 - 私有仓库 [wz901943-cmyk/campus-square](https://github.com/wz901943-cmyk/campus-square) 已存在，默认分支main。知识库整理PR #1已合并，核对基准为 `25ce87f5c78bcd4c0fa96eae7febb4583a066ea5`。
