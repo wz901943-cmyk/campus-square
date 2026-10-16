@@ -1,5 +1,13 @@
 # PROJECT_PROGRESS.md
 
+## 当前补充：2026-10-16 M0-02 候选范围工作（后续事件）
+
+- 用户在本次ChatGPT会话单独明确“我授权”启动 **M0-02文档范围工作**，不包括候选P级取舍自动批准、PR合并、M0-03或部署；原话准确时间/独立永久URL未知，不填造。
+- 用户明确表示M0-00和M0-01均已人工验收通过；GitHub PR #4已于2026-10-16T02:11:44Z合并，main核对起点为 `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`。本节为后续当前事件；下方M0-01交付时“待人工验收、PR未合并”等文字按其历史时点阅读。
+- 本轮分支 `docs/m0-02-v1-scope-closure`；已生成 35 条候选子需求（其中 14 条需要范围取舍批准）、影响/验收文档和远端接口预检记录；文档候选不构成产品取舍确认。完整Codex本地知识包生成/验证尚未运行，待补；业务实现没有开始。
+- M0-02当前：documentation_status=in_progress；implementation_status=not_applicable；validation_status=not_run（完整适用文档检查）；human_acceptance_status=not_reviewed；approval_status=approved（仅启动M0-02）；deployment_status=not_run；blocker_status=partially_blocked（候选范围人工决定及完整本地验证）。M0整体未通过。
+
+
 版本：V1.0 文档基线。更新时间：2026-10-16（M0-01来源与追踪登记交付）。主进度记录依据 D068、D070–D071；GitHub Issues/Projects用于具体任务，未配置项不计作完成。当前状态优先于下方明确标注的历史时点记录，不因计划存在计作实现。
 
 ## 当前工程状态

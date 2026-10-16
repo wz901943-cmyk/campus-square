@@ -1,0 +1,1098 @@
+{
+  "schema": "m0-02-proposal-v1",
+  "generated_on": "2026-10-16",
+  "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+  "task_id": "M0-02",
+  "start_authorization": {
+    "type": "user_current_chat",
+    "date": "2026-10-16",
+    "approved_scope": "M0-02 documentation and isolated PR only",
+    "exact_time": null,
+    "evidence_url": null
+  },
+  "product_priority_changes_approved": false,
+  "notes": "全部条目为需求拆解记录；baseline 表示已有D/优先级原则有依据，并不表示本M0-02矩阵获得人工验收。candidate尚待用户逐项批准。",
+  "requirements": [
+    {
+      "id": "REQ-D014-01",
+      "parent_d": "D014",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "互助/交易完成事实可追踪",
+      "proposed_priority": "P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M2/M4",
+      "dependencies": "双方真实参与记录与完成状态",
+      "acceptance_criteria": "每个完成事实保留参与双方/对应响应/行为人/版本；未完成不形成评价资格",
+      "risk_ids": [
+        "F01",
+        "R01",
+        "R05"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "541-599",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D014-02",
+      "parent_d": "D014",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "有效双向评价资格",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "stage": "M4",
+      "dependencies": "完成事实、授权身份与争议规则",
+      "acceptance_criteria": "仅具资格双方互评；单方申请或接单不构成完成；重复及越权拒绝",
+      "risk_ids": [
+        "F01",
+        "R01",
+        "R02"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "541-599",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D014-03",
+      "parent_d": "D014",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "提交与查看最小评价",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "stage": "M4",
+      "dependencies": "评价资格、匿名保护、审核与数据政策",
+      "acceptance_criteria": "提交/撤销/查看权限和恶意内容审核有用例，非参与者不能伪造评价",
+      "risk_ids": [
+        "F01",
+        "R01",
+        "R02"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "541-599",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D014-04",
+      "parent_d": "D014",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "已完成次数与基础评价记录",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "stage": "M4",
+      "dependencies": "事实模型和主页展示权限",
+      "acceptance_criteria": "统计仅含真实有效完成；匿名来源不可经关联数据推断",
+      "risk_ids": [
+        "F01",
+        "R01",
+        "R02"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "541-599",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D014-05",
+      "parent_d": "D014",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "好评率定义及显示",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "stage": "M4",
+      "dependencies": "评价尺度、分子分母、争议撤销规则需批准",
+      "acceptance_criteria": "无样本不得假设100%；统计公式、分母及争议影响在批准前不进入实现",
+      "risk_ids": [
+        "F01",
+        "R01"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "541-599",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D014-06",
+      "parent_d": "D014",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "评价匿名隔离与聚合安全",
+      "proposed_priority": "P0",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M4/M5",
+      "dependencies": "M0-05隐私与权限、M0-07数据政策",
+      "acceptance_criteria": "作者真实关联、时间、标签、聚合变化及日志/导出均不能泄漏匿名身份",
+      "risk_ids": [
+        "R02"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "541-599",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D014-07",
+      "parent_d": "D014",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "增强信用档案装饰/排名",
+      "proposed_priority": "P2",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "stage": "后续",
+      "dependencies": "首版最小评价与事实摘要",
+      "acceptance_criteria": "后续追踪；不自造信用分、复杂权重/排行榜并混入首版",
+      "risk_ids": [
+        "F01",
+        "R01"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "541-599",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D017-01",
+      "parent_d": "D017",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "陌生人消息请求与接收设置",
+      "proposed_priority": "P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M3",
+      "dependencies": "M0-05权限合同",
+      "acceptance_criteria": "未接受请求的收发受限；拒绝/拉黑有效且不可绕过",
+      "risk_ids": [
+        "F08",
+        "R02"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "702-745",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D017-02",
+      "parent_d": "D017",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "基础文本私信和持久化",
+      "proposed_priority": "P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M3",
+      "dependencies": "会话模型/内容审核与访问控制",
+      "acceptance_criteria": "成功状态区分本地等待/服务端接收；断线后可补拉，重复消息幂等",
+      "risk_ids": [
+        "F08",
+        "R02"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "702-745",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D017-03",
+      "parent_d": "D017",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "匿名帖专属会话隔离",
+      "proposed_priority": "P0",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M3",
+      "dependencies": "M0-05匿名DTO与后端授权",
+      "acceptance_criteria": "匿名会话无法由会话成员ID/通知/公开主页关联发布者真实身份",
+      "risk_ids": [
+        "R02"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "702-745",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D017-04",
+      "parent_d": "D017",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "聊天拉黑举报与联系隐私",
+      "proposed_priority": "P0/P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M3",
+      "dependencies": "举报最小处理闭环及对象权限",
+      "acceptance_criteria": "拉黑后拒绝发送；举报有受理审计；非参与者不能查看私信",
+      "risk_ids": [
+        "F08",
+        "R02",
+        "R06"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "702-745",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D017-05",
+      "parent_d": "D017",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "私信图片发送/接收",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "stage": "M3",
+      "dependencies": "M0-07私有文件隔离/审核/EXIF清理",
+      "acceptance_criteria": "图片只向授权会话成员开放；扫描不通过不得送达；撤销与过期策略可测试",
+      "risk_ids": [
+        "F08",
+        "R16"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "702-745",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D017-06",
+      "parent_d": "D017",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "图片与文本离线可靠投递",
+      "proposed_priority": "P0/P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M3/M5",
+      "dependencies": "幂等键、服务端ACK、补拉",
+      "acceptance_criteria": "ACK丢失/重复请求不形成重复消息；不得声称对方已读",
+      "risk_ids": [
+        "F08",
+        "R02"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "702-745",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D020-01",
+      "parent_d": "D020",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "帖子分享卡片",
+      "proposed_priority": "P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M2/M6",
+      "dependencies": "公开可见性与匿名输出、微信能力",
+      "acceptance_criteria": "分享卡片不输出匿名作者身份；审核/删除/过期内容不能绕开详情权限",
+      "risk_ids": [
+        "F07",
+        "R16"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "842-886",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D020-02",
+      "parent_d": "D020",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "小程序码生成与访问",
+      "proposed_priority": "P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M2/M6",
+      "dependencies": "真实微信主体接口资格待M0-09核验",
+      "acceptance_criteria": "小程序码映射公开可访问资源，不包含私密令牌；联调未完成不得标已测试",
+      "risk_ids": [
+        "F07",
+        "R08",
+        "R16"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "842-886",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D020-03",
+      "parent_d": "D020",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "分享海报及下载",
+      "proposed_priority": "P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M2/M6",
+      "dependencies": "素材许可、匿名可见性、图像生成",
+      "acceptance_criteria": "海报不泄漏匿名真实身份、敏感位置信息或认证材料；截图核验",
+      "risk_ids": [
+        "F07",
+        "R16"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "842-886",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D024-01",
+      "parent_d": "D024",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "楼中楼文本评论/回复",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "stage": "M3",
+      "dependencies": "同帖父评论与服务端对象权限",
+      "acceptance_criteria": "不同帖子父评论ID拒绝；稳定分页；匿名帖作者仍以匿名回复",
+      "risk_ids": [
+        "F02",
+        "R01",
+        "R02"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "1027-1070",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D024-02",
+      "parent_d": "D024",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "评论点赞与取消",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "stage": "M3",
+      "dependencies": "认证用户/幂等键/私密点赞记录",
+      "acceptance_criteria": "同用户-评论组合去重；计数可靠且不显示默认隐藏的点赞轨迹",
+      "risk_ids": [
+        "F02",
+        "R01"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "1027-1070",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D024-03",
+      "parent_d": "D024",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "@用户提及",
+      "proposed_priority": "P2",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "stage": "后续",
+      "dependencies": "提及权限、通知去重、匿名不可定位",
+      "acceptance_criteria": "不得通过@定位匿名帖作者；如果选择P1必须补提及权限和反滥用设计",
+      "risk_ids": [
+        "F02",
+        "R01",
+        "R02"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "1027-1070",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D024-04",
+      "parent_d": "D024",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "图片评论",
+      "proposed_priority": "P2",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "stage": "后续",
+      "dependencies": "上传隔离、审核、私有文件和EXIF清理",
+      "acceptance_criteria": "如果首版选择P1，必须增加权限/审核/删除/异常测试，否则保持候选P2",
+      "risk_ids": [
+        "F02",
+        "R01"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "1027-1070",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D024-05",
+      "parent_d": "D024",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "评论作者及匿名作者标识",
+      "proposed_priority": "P0/P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M3",
+      "dependencies": "匿名上下文身份映射与最小DTO",
+      "acceptance_criteria": "匿名帖作者回复显示匿名作者；普通参与者不能伪装原帖作者",
+      "risk_ids": [
+        "F02",
+        "R02"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "1027-1070",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D024-06",
+      "parent_d": "D024",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "评论排序与稳定分页",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "stage": "M3",
+      "dependencies": "排序规则+同时间次序",
+      "acceptance_criteria": "至少一种稳定排序，分页无遗漏/重复；多种高级排序另定",
+      "risk_ids": [
+        "F02",
+        "R01"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "1027-1070",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D024-07",
+      "parent_d": "D024",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "本人/授权管理员删除评论",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "stage": "M3",
+      "dependencies": "对象权限、引用占位、数据政策",
+      "acceptance_criteria": "不能删他人内容；有子回复处理及审核留存策略",
+      "risk_ids": [
+        "F02",
+        "R01"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "1027-1070",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D024-08",
+      "parent_d": "D024",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "评论举报及必要内容审核",
+      "proposed_priority": "P0/P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M3",
+      "dependencies": "M2/M3最小受理/处理与审计",
+      "acceptance_criteria": "违规文本/图片阻止公开；举报有可追踪处理；不可将审核整体拖至M4",
+      "risk_ids": [
+        "F02",
+        "R06"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "1027-1070",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D035-01",
+      "parent_d": "D035",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "我的页面评价入口与真实功能一致",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "stage": "M3/M4",
+      "dependencies": "D014批准的评价子范围",
+      "acceptance_criteria": "无首版评价则不得展示可用的虚假评价详情；可采用明确的不可用状态经批准",
+      "risk_ids": [
+        "F01",
+        "R01"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "1560-1620",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D058-01",
+      "parent_d": "D058",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "基础意见反馈提交",
+      "proposed_priority": "P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M4/M6",
+      "dependencies": "受理范围、隐私、存储和权限",
+      "acceptance_criteria": "认证用户可提交，服务端校验，保存成功后可查询本人反馈状态",
+      "risk_ids": [
+        "F09",
+        "R05"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "2615-2663",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D058-02",
+      "parent_d": "D058",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "后台反馈受理及回复",
+      "proposed_priority": "P1",
+      "priority_origin": "candidate_requires_user_scope_approval",
+      "priority_approval_status": "pending",
+      "stage": "M4/M6",
+      "dependencies": "管理员最小权限、反馈状态模型",
+      "acceptance_criteria": "管理员可受理/分类/回复并审计；普通用户无后台越权",
+      "risk_ids": [
+        "F09",
+        "R05"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "2615-2663",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D058-03",
+      "parent_d": "D058",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "试运营反馈整理与跟进",
+      "proposed_priority": "P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M6",
+      "dependencies": "M4基础反馈能力/真实自愿用户",
+      "acceptance_criteria": "试运行时能记录处理结果；M6运营过程不能替代M4开发证据",
+      "risk_ids": [
+        "F09"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "2615-2663",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D058-04",
+      "parent_d": "D058",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "公开建议广场与投票",
+      "proposed_priority": "P2",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "后续",
+      "dependencies": "基础反馈先交付",
+      "acceptance_criteria": "单独后续任务；首版分母不计公开投票和复杂共创分析",
+      "risk_ids": [
+        "F09"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "2615-2663",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D045-01",
+      "parent_d": "D045",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "基本消息可靠保存",
+      "proposed_priority": "P0/P1",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M3",
+      "dependencies": "D017身份与消息合同",
+      "acceptance_criteria": "持续保存、幂等、补拉和隐私保护为首版底线",
+      "risk_ids": [
+        "R02"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "2020-2055",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D045-02",
+      "parent_d": "D045",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "已读/引用/置顶/免打扰/自动消失",
+      "proposed_priority": "P2",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "后续",
+      "dependencies": "基本持久聊天",
+      "acceptance_criteria": "增强交互独立跟踪；服务器ACK不得冒充对方已读",
+      "risk_ids": [
+        "F08"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "2020-2055",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D011-01",
+      "parent_d": "D011",
+      "related_d": [
+        "D059",
+        "D098",
+        "D100"
+      ],
+      "title": "所有分类匿名发布的跨功能隐私",
+      "proposed_priority": "P0",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M2–M5",
+      "dependencies": "身份与文件权限",
+      "acceptance_criteria": "主页、关注、评论、评价、分享、通知、私信、日志均验证匿名隔离",
+      "risk_ids": [
+        "R02"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "389-431",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D059-01",
+      "parent_d": "D059",
+      "related_d": [
+        "D098",
+        "D100"
+      ],
+      "title": "完整核心版分期界限",
+      "proposed_priority": "P0/P1/P2",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M0–M6",
+      "dependencies": "D098冻结策略",
+      "acceptance_criteria": "首版分母仅批准的P0/P1，不能以100项D作为已实现功能总数",
+      "risk_ids": [
+        "CF-H07"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "2667-2710",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D098-01",
+      "parent_d": "D098",
+      "related_d": [
+        "D059",
+        "D100"
+      ],
+      "title": "P0/P1/P2冻结与变更门禁",
+      "proposed_priority": "P0",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M0–M6",
+      "dependencies": "用户审查候选子范围",
+      "acceptance_criteria": "候选P级不自动批准；核心变更必须有影响分析和明确批准",
+      "risk_ids": [
+        "CF-H05",
+        "CF-H07"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "4506-4561",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    },
+    {
+      "id": "REQ-D100-01",
+      "parent_d": "D100",
+      "related_d": [
+        "D059",
+        "D098"
+      ],
+      "title": "人工审批及阶段退出条件",
+      "proposed_priority": "P0",
+      "priority_origin": "existing_baseline_mapping",
+      "priority_approval_status": "not_applicable",
+      "stage": "M0–M6",
+      "dependencies": "受控变更+验收证据",
+      "acceptance_criteria": "PR合并、结构验证与M0-02人工验收分别记录",
+      "risk_ids": [
+        "CF-H05"
+      ],
+      "source": {
+        "matrix_path": "docs/requirements/DECISION_MATRIX.md",
+        "evidence_path": "docs/requirements/SOURCE_EVIDENCE.md",
+        "evidence_line_range": "4619-4639",
+        "baseline_commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc"
+      },
+      "implementation_status": "not_started",
+      "business_validation_status": "not_run",
+      "human_acceptance_status": "not_reviewed",
+      "implementation_issue": null,
+      "implementation_pr": null
+    }
+  ]
+}
