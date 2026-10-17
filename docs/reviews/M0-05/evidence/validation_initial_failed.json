@@ -1,0 +1,284 @@
+{
+  "task": "M0-05",
+  "executed_at_utc": "2026-10-17T16:03:18.621000+00:00",
+  "execution_head": "758589ed7768f93ccbc4390f3a613bd97bb108ef",
+  "worktree_changes_present": true,
+  "python": "3.12.3",
+  "platform": "win32",
+  "checks": [
+    {
+      "name": "scope_original_artifacts_and_historical_bytes",
+      "status": "passed",
+      "details": {
+        "baseline_files": 473,
+        "unchanged_baseline_files": 467,
+        "changed_active_files": [
+          "AGENTS.md",
+          "CHANGELOG.md",
+          "CHATGPT_KNOWLEDGE_PACK.md",
+          "HANDOFF.md",
+          "PROJECT_CONTEXT.md",
+          "PROJECT_PROGRESS.md"
+        ],
+        "new_files": [
+          "docs/reviews/M0-05/ANONYMITY_DATA_FLOW.md",
+          "docs/reviews/M0-05/IDENTITY_AND_PERMISSION_MATRIX.md",
+          "docs/reviews/M0-05/README.md",
+          "docs/reviews/M0-05/SCENARIO_REVIEW.md",
+          "docs/reviews/M0-05/SENSITIVE_ACCESS_AND_SESSION_RULES.md",
+          "docs/reviews/M0-05/SOURCE_TRACEABILITY.md",
+          "docs/reviews/M0-05/STAGE_EXIT_REPORT.md",
+          "docs/reviews/M0-05/VALIDATION_REPORT.md",
+          "docs/reviews/M0-05/evidence/acceptance_record.json",
+          "docs/reviews/M0-05/evidence/operational_record.json",
+          "docs/reviews/M0-05/evidence/policy_register.json",
+          "docs/reviews/M0-05/evidence/scenario_register.json",
+          "docs/reviews/M0-05/evidence/source_register.json",
+          "docs/reviews/M0-05/evidence/task_record.json",
+          "docs/reviews/M0-05/evidence/validate.py"
+        ],
+        "old_active_bodies_byte_preserved": 5
+      }
+    },
+    {
+      "name": "source_exact_spans_and_raw_hashes",
+      "status": "passed",
+      "details": {
+        "sources": 69
+      }
+    },
+    {
+      "name": "matrix_roles_anonymity_sensitive_guards_and_scenarios",
+      "status": "passed",
+      "details": {
+        "roles": 14,
+        "rules": 40,
+        "written_scenarios": 67,
+        "runtime_tests": "not_run"
+      }
+    },
+    {
+      "name": "readable_tables_match_machine_evidence",
+      "status": "failed",
+      "error": "Source table digest differs: TASK-05"
+    },
+    {
+      "name": "meaningful_document_drift_negative_probes",
+      "status": "passed",
+      "details": {
+        "negative_probes": 11,
+        "cases": [
+          {
+            "name": "superadmin_sensitive_grant",
+            "rejected": true
+          },
+          {
+            "name": "unverified_write_opened",
+            "rejected": true
+          },
+          {
+            "name": "unapproved_anonymous_trace_opened",
+            "rejected": true
+          },
+          {
+            "name": "global_anonymous_identifier",
+            "rejected": true
+          },
+          {
+            "name": "invented_sensitive_approver",
+            "rejected": true
+          },
+          {
+            "name": "unknown_source_reference",
+            "rejected": true
+          },
+          {
+            "name": "candidate_session_policy_self_frozen",
+            "rejected": true
+          },
+          {
+            "name": "source_excerpt_fabricated",
+            "rejected": true
+          },
+          {
+            "name": "source_byte_hash_drift",
+            "rejected": true
+          },
+          {
+            "name": "orphaned_scenario_rule",
+            "rejected": true
+          },
+          {
+            "name": "walkthrough_claimed_runtime_pass",
+            "rejected": true
+          }
+        ],
+        "scope": "in-memory documentation evidence mutations; no runtime security tests"
+      }
+    },
+    {
+      "name": "existing_product_platform_and_visual_gates_preserved",
+      "status": "passed",
+      "details": {
+        "APP_pending": 6,
+        "risks_open": 14,
+        "UIC_approved": 3,
+        "final_reference_images": 36,
+        "M004_historical_human_acceptance": "not_reviewed"
+      }
+    },
+    {
+      "name": "delegated_acceptance_authorization_and_truthful_statuses",
+      "status": "passed",
+      "details": {
+        "delegated_acceptance": "pending",
+        "independent_human_review": "not_reviewed",
+        "business_tests": "not_run"
+      }
+    },
+    {
+      "name": "repository_json_syntax",
+      "status": "passed",
+      "details": {
+        "json_files": 201
+      }
+    },
+    {
+      "name": "original_18_knowledge_source_bodies_and_hashes",
+      "status": "passed",
+      "details": {
+        "passed": true,
+        "errors": [],
+        "source_count": 18,
+        "sources": [
+          {
+            "path": "PROJECT_CONTEXT.md",
+            "normalized_utf8_sha256": "1b03e237d5c9025b5d78828b7c961b449a0b99d43494e64f97a07bf246211423",
+            "index_hash_prefix": "1b03e237d5c9025b"
+          },
+          {
+            "path": "DECISION_LOG.md",
+            "normalized_utf8_sha256": "f5cd52722227ddab0b3a221c1ee85b94e633b1bebe5f42c46d917a39fa406f58",
+            "index_hash_prefix": "f5cd52722227ddab"
+          },
+          {
+            "path": "PROJECT_PROGRESS.md",
+            "normalized_utf8_sha256": "2f67ebbd533945fa4b38f6ef460731d50ecf3bd26e57a0555316c50f28bbc932",
+            "index_hash_prefix": "2f67ebbd533945fa"
+          },
+          {
+            "path": "HANDOFF.md",
+            "normalized_utf8_sha256": "07964b60d3610c3121de2d58f121bec30d74f050b25fe3d92efd7ee6329ae3e2",
+            "index_hash_prefix": "07964b60d3610c31"
+          },
+          {
+            "path": "SYNC_POLICY.md",
+            "normalized_utf8_sha256": "4406be6800c896abbb70cb0e2f59b8432d7b15ab19fbd20fd0f482bfb520fbad",
+            "index_hash_prefix": "4406be6800c896ab"
+          },
+          {
+            "path": "AGENTS.md",
+            "normalized_utf8_sha256": "70b118b3ce07bf98e41d345d1fba1e3e1f5cbaf7ecface5ad7ebadcd0b0283d0",
+            "index_hash_prefix": "70b118b3ce07bf98"
+          },
+          {
+            "path": "docs/requirements/DECISION_MATRIX.md",
+            "normalized_utf8_sha256": "620d3abb153b826ee6ebea184a74681d9af88a27976c4de629f7228ffee11528",
+            "index_hash_prefix": "620d3abb153b826e"
+          },
+          {
+            "path": "docs/requirements/PRIORITY_SCOPE.md",
+            "normalized_utf8_sha256": "adee5eaaf2449a889a48991155779a63aca81c1805a4cb3d849c30abb7c12a19",
+            "index_hash_prefix": "adee5eaaf2449a88"
+          },
+          {
+            "path": "docs/PRD.md",
+            "normalized_utf8_sha256": "27ca9705119e30bee6c3eba49468662941bb5b43e563cc5116e90473d973de94",
+            "index_hash_prefix": "27ca9705119e30be"
+          },
+          {
+            "path": "docs/TECHNICAL_ARCHITECTURE.md",
+            "normalized_utf8_sha256": "f6d1a4a0580e86fd482924c74822f4bdcea1e573e1b4747b820f888ba28e18e9",
+            "index_hash_prefix": "f6d1a4a0580e86fd"
+          },
+          {
+            "path": "docs/DATABASE_DESIGN.md",
+            "normalized_utf8_sha256": "177e613997fd342eea8a2cfbd1862f8c8c6063126e05fbe917c4c233e72d1982",
+            "index_hash_prefix": "177e613997fd342e"
+          },
+          {
+            "path": "docs/ENGINEERING_STANDARDS.md",
+            "normalized_utf8_sha256": "61d60aaeadf34877863d6e60526c859539a8e392f537e44dfbd2bccde877c03b",
+            "index_hash_prefix": "61d60aaeadf34877"
+          },
+          {
+            "path": "docs/CODEX_DEVELOPMENT_PLAN.md",
+            "normalized_utf8_sha256": "c0edb92d58a1128c3c6b24ed143bbcf7b7f03f543830506b617940271ed40ac2",
+            "index_hash_prefix": "c0edb92d58a1128c"
+          },
+          {
+            "path": "docs/design/UI_DESIGN_SYSTEM.md",
+            "normalized_utf8_sha256": "eff9fc56f974bda4a4a783c5c87778075d9900afc04f59ac1940f8d2303054f6",
+            "index_hash_prefix": "eff9fc56f974bda4"
+          },
+          {
+            "path": "docs/design/UI_AND_INTERACTION.md",
+            "normalized_utf8_sha256": "fa83c8bfe13ae94495f59e511aaba20088995715b1260408fab2e62d216d5c3c",
+            "index_hash_prefix": "fa83c8bfe13ae944"
+          },
+          {
+            "path": "docs/design/PUBLISH_FORM_COMMON_SPEC.md",
+            "normalized_utf8_sha256": "bcd64ae7ff9231869d65118f5902b3758f562c1bb32ee25aaada294f5fa4af36",
+            "index_hash_prefix": "bcd64ae7ff923186"
+          },
+          {
+            "path": "docs/testing/TEST_PLAN.md",
+            "normalized_utf8_sha256": "9918e3c46b2700c7d0f95bc5cc7e21b5599959f7d511e8a02433f13e74ed274c",
+            "index_hash_prefix": "9918e3c46b2700c7"
+          },
+          {
+            "path": "docs/decisions/CHANGE_CONTROL.md",
+            "normalized_utf8_sha256": "e63a525ce04fecf66a9725997d0abca7b6f0c75f368fc382aafb7121ecd5221b",
+            "index_hash_prefix": "e63a525ce04fecf6"
+          }
+        ],
+        "generation_head": "758589ed7768f93ccbc4390f3a613bd97bb108ef",
+        "hash_convention": "Universal-newline text re-encoded UTF-8; distinct from raw byte SHA-256."
+      }
+    },
+    {
+      "name": "original_markdown_links_and_anchors",
+      "status": "failed",
+      "error": "Original read-only check failed: ['docs/reviews/M0-05/SOURCE_TRACEABILITY.md:7: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:8: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:9: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:10: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:11: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:12: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:13: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:14: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:15: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:16: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:17: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:18: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:19: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:20: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:21: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:22: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:23: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:24: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:25: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:26: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:27: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:28: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:29: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:30: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:31: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:32: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:33: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:34: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:35: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:36: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:37: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:38: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:39: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:40: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:41: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:42: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:43: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:44: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:45: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:46: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:47: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:48: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:49: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:50: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:51: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:52: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:53: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:54: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:55: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:56: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:57: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:58: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:59: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:60: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:61: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:62: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:63: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:64: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:65: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:66: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:67: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:68: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:69: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:70: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:71: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:72: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:73: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:75: local link escapes repository', 'docs/reviews/M0-05/SOURCE_TRACEABILITY.md:76: local link escapes repository', 'docs/reviews/M0-05/VALIDATION_REPORT.md:3: local link target missing']"
+    },
+    {
+      "name": "original_secret_and_private_data_patterns",
+      "status": "passed",
+      "details": {
+        "passed": true,
+        "errors": [],
+        "files_scanned": 21,
+        "word_xml_members_scanned": 0,
+        "findings": [],
+        "limitation": "Pattern scan cannot prove absence of every private fact or secret; no matched content emitted."
+      }
+    },
+    {
+      "name": "git_diff_and_object_integrity",
+      "status": "passed",
+      "details": {
+        "diff_check": "passed",
+        "fsck": "passed",
+        "main_refs_unchanged_by_this_script": true
+      }
+    }
+  ],
+  "passed": 10,
+  "total": 12,
+  "all_passed": false,
+  "limitations": [
+    "document validation and source-bound walkthrough only",
+    "no API/WS/MFA/file security or business tests executed",
+    "no independent human review or release acceptance"
+  ]
+}

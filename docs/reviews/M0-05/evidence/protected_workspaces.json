@@ -1,0 +1,14 @@
+{
+  "repositories_checked": 14,
+  "tracked_repository_files_checked": 3470,
+  "original_source_files_checked": 34,
+  "content_mtime_HEAD_and_status_unchanged": true,
+  "changed_workspaces": [],
+  "before_manifest_sha256": "deb610ae255c574babb578b9485de1e0a4df0265e2247f40ff85f50a240f0582",
+  "after_manifest_sha256": "deb610ae255c574babb578b9485de1e0a4df0265e2247f40ff85f50a240f0582",
+  "scope": "14 existing repositories tracked files/HEAD/status + 34 original source files; excludes new M0-05 repository and tool directories",
+  "local_full_manifests": [
+    "D:/suyin/m0-05-tools-20261017/protected_before.json",
+    "D:/suyin/m0-05-tools-20261017/protected_after.json"
+  ]
+}

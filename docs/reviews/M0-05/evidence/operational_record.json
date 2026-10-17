@@ -1,0 +1,9 @@
+{
+  "setup_failure": "git clone --no-hardlinks --no-checkout failed: MSYS NtCreateDirectoryObject 0xC0000022",
+  "recovery": "fresh independent git init + copy existing objects; exact commit/tree checked against connected GitHub branch read",
+  "source_workspace_modified": false,
+  "existing_main_refs_modified": false,
+  "global_credentials_modified": false,
+  "source_main": "758589ed7768f93ccbc4390f3a613bd97bb108ef",
+  "source_tree": "655fa3cf927957f90e5d303679d270c6f5f70e29"
+}

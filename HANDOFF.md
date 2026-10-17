@@ -1,3 +1,17 @@
+# 2026-10-18｜M0-05身份、匿名与敏感权限设计
+
+- 负责人“好的，你执行下一步吧”授权本轮，随后“你帮我验收了就行”明确委托助手验收；独立分支`docs/m0-05-permission-matrix`，实时main基准`758589ed7768f93ccbc4390f3a613bd97bb108ef`。PR #17/#18均已合并，M0-03设计为accepted_by_delegated_assistant；原素材/横幅和图标暂选不变。
+- [M0-05入口](docs/reviews/M0-05/README.md)交付14种逻辑身份/上下文角色、40条权限规则、单帖/单会话匿名标识范围、敏感字段/任务/MFA/撤权规则和67条书面场景。实际检查与委托验收见该入口；不将文档走查记为后端越权测试。
+- 本轮M0-05设计交付已通过委托助手验收（accepted_by_delegated_assistant），验收者Codex助手；独立人工review仍not_reviewed。[验收记录](docs/reviews/M0-05/evidence/acceptance_record.json)绑定实际检查与开放实施门禁。M0-04前置资料已核对适用，原独立人验/未运行项不篡改；会话三个候选数值不定稿。
+- APP-DEC-01～06仍待批、14风险open。敏感调阅/追溯/赋权/解冻无实际审批配置则拒绝；具体请求/历史/代申请/匿名聚合与数据政策仍留后续合同，不借文档批准缺失的权限。
+- 本轮交付独立Draft PR，任务启动及委托验收不推定合并授权；不自批GitHub APPROVE、不修改main、不强推、不自动启动M0-06/07、M1或Flutter业务/数据库迁移/部署。D/35子REQ/SC/UIC/P级及原图/历史证据保留。
+
+<!-- M0_05_CURRENT_END -->
+
+**以下为PR #18及更早时点历史正文，按原字节保留。旧“不启动M0-05”已由本轮明确授权更新；旧PR待合并或M0-03未通过只表示原时点。其他产品/敏感权限/平台/数据/上线门禁继续有效。**
+
+---
+
 # 2026-10-17｜M0-03 补充设计确认与合并授权
 
 负责人针对“补充设计确认”和“PR #18 审查/合并”明确指令：“好，帮我把这两项做了吧。”本轮据此完成首页横幅的委托助手设计验收（accepted_by_delegated_assistant），App图标仍为用户暂定，不推断最终冻结或独立人工逐项批准。[审查/范围与合并停止条件](docs/reviews/M0-03-ACCEPTANCE/CLOSEOUT_REVIEW.md)、[本轮授权和审查记录](docs/reviews/M0-03-ACCEPTANCE/evidence/closeout/review_record.json)。
