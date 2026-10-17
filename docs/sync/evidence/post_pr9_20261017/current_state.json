@@ -1,0 +1,47 @@
+{
+  "task": "POST-PR9-STATUS-SYNC",
+  "observed_at_utc": "2026-10-17T02:03:52.576Z",
+  "baseline_main": "9be5e006b4ca301b3eb6e1cc820efd1890b0f1e8",
+  "branch": "docs/post-pr9-status-sync",
+  "pr9": {
+    "state": "closed",
+    "merged": true,
+    "base": "main",
+    "merge_commit_sha": "9be5e006b4ca301b3eb6e1cc820efd1890b0f1e8",
+    "head": "89c5e2f38348cc79cc279a4a1e8941dbd4b77c0a",
+    "merged_at": "2026-10-17T01:53:49Z",
+    "changed_files": 30,
+    "parents": [
+      "16c060f7b626d6d8a78d030742943c9a9ed145a4",
+      "89c5e2f38348cc79cc279a4a1e8941dbd4b77c0a"
+    ]
+  },
+  "documentation_scope": "status synchronization and knowledge refresh only",
+  "human_acceptance_status": "not_reviewed",
+  "human_reviewer": null,
+  "human_accepted_at": null,
+  "human_acceptance_evidence": null,
+  "pr9_separate_human_acceptance": "not_inferred_from_merge",
+  "pending_decisions": {
+    "APP-DEC-01": "pending_user_approval",
+    "APP-DEC-02": "pending_user_approval",
+    "APP-DEC-03": "pending_user_approval",
+    "APP-DEC-04": "pending_user_approval",
+    "APP-DEC-05": "pending_user_approval",
+    "APP-DEC-06": "pending_user_approval"
+  },
+  "risk_gates": "14 open",
+  "M0_03": "not_started",
+  "client_development": "not_started",
+  "next_task_authorization": null,
+  "new_pr_target_state": "open_draft_unmerged",
+  "not_run": [
+    "business tests",
+    "Flutter/Dart/Android/iOS/HarmonyOS build",
+    "device/performance tests",
+    "deployment",
+    "store qualification",
+    "database migration",
+    "ChatGPT attachment upload"
+  ]
+}

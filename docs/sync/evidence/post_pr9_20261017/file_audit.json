@@ -1,0 +1,515 @@
+{
+  "baseline_main": "9be5e006b4ca301b3eb6e1cc820efd1890b0f1e8",
+  "activity_documents": [
+    {
+      "path": "AGENTS.md",
+      "reason": "追加 PR #9 合并后的权威状态及历史边界，保留原正文。",
+      "baseline_hits": [
+        {
+          "line": 1,
+          "text": "# 2026-10-17｜PR #8 后当前项目状态"
+        },
+        {
+          "line": 3,
+          "text": "- 本轮核验的 **main HEAD：`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6 已合并 `b11817290ed7d665cea0a676fcaca0a29582a9de`，PR #7 已合并 `7f732908a1e54cba6c7bb08c8bd803f2a672b2f3`，PR #8 已合并 `16c060f7b626d6d8a78d030742943c9a9ed145a4`。这是本轮分支起点/观察基准，不冒充本分支最终提交。"
+        },
+        {
+          "line": 7,
+          "text": "- 本次仅为 **PR #8 后全局状态一致性审查与必要文档修复**，独立分支和新 Draft PR 待负责人审查；本任务人工验收 `not_reviewed`，不授权批准、合并或改为 Ready。M0-03、Flutter/HarmonyOS 工程、业务实现、业务/真机/性能测试、迁移和部署均未启动；已合并文档不等于客户端实现或测试通过。"
+        },
+        {
+          "line": 10,
+          "text": "**下方是各早期交付时点的记录。旧标题中的“当前”、PR #6/#7/#8 待合并/待审及旧 main SHA 仅描述当时，不覆盖本节；仍有效的需求与工程约束继续保留。PR #7 的“后续状态同步 PR”即已合并的 PR #7，本轮新 Draft PR 是另一独立交付。**"
+        }
+      ],
+      "disposition": "append explicit later authority and retain original bytes"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "reason": "追加本轮独立状态同步事件。",
+      "baseline_hits": [
+        {
+          "line": 3,
+          "text": "核验 main `16c060f7b626d6d8a78d030742943c9a9ed145a4`，PR #6/#7/#8 均已合并；项目负责人已接受 CR-APP-001 迁移评估。修复活动入口/CR 说明的过时状态、两份 Codex 启动提示的小程序基线，并按原生成器重建知识包；历史机器证据、冻结需求和旧失败保持不变。APP-DEC-01～06 pending，14 门禁 open，无 M0-03 或客户端开发。本轮独立 Draft PR 待人工审查，不批准/合并/改 Ready。实际分类、命令与未执行项见[全局审查记录](docs/reviews/CR-APP-001/POST_PR8_STATE_AUDIT.md)。"
+        },
+        {
+          "line": 85,
+          "text": "- 本轮适用文档检查、旧脚本不适配失败、修复和隔离负例另存新证据；没有业务代码/测试、微信联调、迁移或部署。M0-02最终人工验收仍not_reviewed，PR #5保持Draft，不合并、不启动M0-03。"
+        },
+        {
+          "line": 105,
+          "text": "- 本轮新建 [Draft PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5)，当前仅供候选范围评审及本地Codex续验，未自行合并。"
+        }
+      ],
+      "disposition": "append explicit later authority and retain original bytes"
+    },
+    {
+      "path": "CHATGPT_KNOWLEDGE_PACK.md",
+      "reason": "仅使用原生成器重建 18 源派生知识包。",
+      "baseline_hits": [
+        {
+          "line": 4,
+          "text": "- Git HEAD：16c060f7b626d6d8a78d030742943c9a9ed145a4"
+        },
+        {
+          "line": 33,
+          "text": "# 2026-10-17｜PR #8 后当前项目状态"
+        },
+        {
+          "line": 35,
+          "text": "- 本轮核验的 **main HEAD：`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6 已合并 `b11817290ed7d665cea0a676fcaca0a29582a9de`，PR #7 已合并 `7f732908a1e54cba6c7bb08c8bd803f2a672b2f3`，PR #8 已合并 `16c060f7b626d6d8a78d030742943c9a9ed145a4`。这是本轮分支起点/观察基准，不冒充本分支最终提交。"
+        },
+        {
+          "line": 39,
+          "text": "- 本次仅为 **PR #8 后全局状态一致性审查与必要文档修复**，独立分支和新 Draft PR 待负责人审查；本任务人工验收 `not_reviewed`，不授权批准、合并或改为 Ready。M0-03、Flutter/HarmonyOS 工程、业务实现、业务/真机/性能测试、迁移和部署均未启动；已合并文档不等于客户端实现或测试通过。"
+        },
+        {
+          "line": 42,
+          "text": "**下方是各早期交付时点的记录。旧标题中的“当前”、PR #6/#7/#8 待合并/待审及旧 main SHA 仅描述当时，不覆盖本节；仍有效的需求与工程约束继续保留。PR #7 的“后续状态同步 PR”即已合并的 PR #7，本轮新 Draft PR 是另一独立交付。**"
+        },
+        {
+          "line": 134,
+          "text": "# 2026-10-17｜PR #8 后当前项目状态"
+        },
+        {
+          "line": 136,
+          "text": "- 本轮核验的 **main HEAD：`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6 已合并 `b11817290ed7d665cea0a676fcaca0a29582a9de`，PR #7 已合并 `7f732908a1e54cba6c7bb08c8bd803f2a672b2f3`，PR #8 已合并 `16c060f7b626d6d8a78d030742943c9a9ed145a4`。这是本轮分支起点/观察基准，不冒充本分支最终提交。"
+        },
+        {
+          "line": 140,
+          "text": "- 本次仅为 **PR #8 后全局状态一致性审查与必要文档修复**，独立分支和新 Draft PR 待负责人审查；本任务人工验收 `not_reviewed`，不授权批准、合并或改为 Ready。M0-03、Flutter/HarmonyOS 工程、业务实现、业务/真机/性能测试、迁移和部署均未启动；已合并文档不等于客户端实现或测试通过。"
+        },
+        {
+          "line": 143,
+          "text": "**下方是各早期交付时点的记录。旧标题中的“当前”、PR #6/#7/#8 待合并/待审及旧 main SHA 仅描述当时，不覆盖本节；仍有效的需求与工程约束继续保留。PR #7 的“后续状态同步 PR”即已合并的 PR #7，本轮新 Draft PR 是另一独立交付。**"
+        },
+        {
+          "line": 252,
+          "text": "# 2026-10-17｜PR #8 后当前项目状态"
+        },
+        {
+          "line": 254,
+          "text": "- 本轮核验的 **main HEAD：`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6 已合并 `b11817290ed7d665cea0a676fcaca0a29582a9de`，PR #7 已合并 `7f732908a1e54cba6c7bb08c8bd803f2a672b2f3`，PR #8 已合并 `16c060f7b626d6d8a78d030742943c9a9ed145a4`。这是本轮分支起点/观察基准，不冒充本分支最终提交。"
+        },
+        {
+          "line": 258,
+          "text": "- 本次仅为 **PR #8 后全局状态一致性审查与必要文档修复**，独立分支和新 Draft PR 待负责人审查；本任务人工验收 `not_reviewed`，不授权批准、合并或改为 Ready。M0-03、Flutter/HarmonyOS 工程、业务实现、业务/真机/性能测试、迁移和部署均未启动；已合并文档不等于客户端实现或测试通过。"
+        },
+        {
+          "line": 261,
+          "text": "**下方是各早期交付时点的记录。旧标题中的“当前”、PR #6/#7/#8 待合并/待审及旧 main SHA 仅描述当时，不覆盖本节；仍有效的需求与工程约束继续保留。PR #7 的“后续状态同步 PR”即已合并的 PR #7，本轮新 Draft PR 是另一独立交付。**"
+        },
+        {
+          "line": 360,
+          "text": "- main启动回读仍为 `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`；分支 `docs/m0-02-v1-scope-closure`，本轮起点 `06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df`；沿用[Draft PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5)，无新分支/PR，最终HEAD从Git/PR回读。"
+        },
+        {
+          "line": 366,
+          "text": "- 停止点为用户审阅本轮文档/证据并单独人工验收M0-02。D045撤回/删除/搜索/图片预览、未读提醒、反馈截图等残余项继续来源追踪，未重新分P；合同/数据生命周期/争议工作流/真实平台检查和历史风险未整批关闭。PR保持Draft，不合并，不启动M0-03。"
+        },
+        {
+          "line": 378,
+          "text": "- 本轮在既有分支 `docs/m0-02-v1-scope-closure`、[Draft PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5)继续；main实时回读仍为 `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`，续验检出起点为 `a7c69f9cc56c6b6442c4fd31b584a5ed43a22c4d`。最终提交以Git/PR实时head为准，不把知识包生成基准当最终交付SHA。"
+        },
+        {
+          "line": 501,
+          "text": "# 2026-10-17｜PR #8 后当前项目状态"
+        },
+        {
+          "line": 503,
+          "text": "- 本轮核验的 **main HEAD：`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6 已合并 `b11817290ed7d665cea0a676fcaca0a29582a9de`，PR #7 已合并 `7f732908a1e54cba6c7bb08c8bd803f2a672b2f3`，PR #8 已合并 `16c060f7b626d6d8a78d030742943c9a9ed145a4`。这是本轮分支起点/观察基准，不冒充本分支最终提交。"
+        },
+        {
+          "line": 507,
+          "text": "- 本次仅为 **PR #8 后全局状态一致性审查与必要文档修复**，独立分支和新 Draft PR 待负责人审查；本任务人工验收 `not_reviewed`，不授权批准、合并或改为 Ready。M0-03、Flutter/HarmonyOS 工程、业务实现、业务/真机/性能测试、迁移和部署均未启动；已合并文档不等于客户端实现或测试通过。"
+        },
+        {
+          "line": 510,
+          "text": "**下方是各早期交付时点的记录。旧标题中的“当前”、PR #6/#7/#8 待合并/待审及旧 main SHA 仅描述当时，不覆盖本节；仍有效的需求与工程约束继续保留。PR #7 的“后续状态同步 PR”即已合并的 PR #7，本轮新 Draft PR 是另一独立交付。**"
+        },
+        {
+          "line": 624,
+          "text": "- 用户当前会话明确授权 **继续M0-02文档编制、检查、修复及既有PR交付**；分支 `docs/m0-02-v1-scope-closure`。未批准任何候选P1/P2取舍、M0-03/外部生产操作、合并或本任务人工验收。"
+        },
+        {
+          "line": 674,
+          "text": "# 2026-10-17｜PR #8 后当前项目状态"
+        },
+        {
+          "line": 676,
+          "text": "- 本轮核验的 **main HEAD：`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6 已合并 `b11817290ed7d665cea0a676fcaca0a29582a9de`，PR #7 已合并 `7f732908a1e54cba6c7bb08c8bd803f2a672b2f3`，PR #8 已合并 `16c060f7b626d6d8a78d030742943c9a9ed145a4`。这是本轮分支起点/观察基准，不冒充本分支最终提交。"
+        },
+        {
+          "line": 680,
+          "text": "- 本次仅为 **PR #8 后全局状态一致性审查与必要文档修复**，独立分支和新 Draft PR 待负责人审查；本任务人工验收 `not_reviewed`，不授权批准、合并或改为 Ready。M0-03、Flutter/HarmonyOS 工程、业务实现、业务/真机/性能测试、迁移和部署均未启动；已合并文档不等于客户端实现或测试通过。"
+        },
+        {
+          "line": 683,
+          "text": "**下方是各早期交付时点的记录。旧标题中的“当前”、PR #6/#7/#8 待合并/待审及旧 main SHA 仅描述当时，不覆盖本节；仍有效的需求与工程约束继续保留。PR #7 的“后续状态同步 PR”即已合并的 PR #7，本轮新 Draft PR 是另一独立交付。**"
+        },
+        {
+          "line": 767,
+          "text": "# 2026-10-17｜PR #8 后当前项目状态"
+        },
+        {
+          "line": 769,
+          "text": "- 本轮核验的 **main HEAD：`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6 已合并 `b11817290ed7d665cea0a676fcaca0a29582a9de`，PR #7 已合并 `7f732908a1e54cba6c7bb08c8bd803f2a672b2f3`，PR #8 已合并 `16c060f7b626d6d8a78d030742943c9a9ed145a4`。这是本轮分支起点/观察基准，不冒充本分支最终提交。"
+        },
+        {
+          "line": 773,
+          "text": "- 本次仅为 **PR #8 后全局状态一致性审查与必要文档修复**，独立分支和新 Draft PR 待负责人审查；本任务人工验收 `not_reviewed`，不授权批准、合并或改为 Ready。M0-03、Flutter/HarmonyOS 工程、业务实现、业务/真机/性能测试、迁移和部署均未启动；已合并文档不等于客户端实现或测试通过。"
+        },
+        {
+          "line": 776,
+          "text": "**下方是各早期交付时点的记录。旧标题中的“当前”、PR #6/#7/#8 待合并/待审及旧 main SHA 仅描述当时，不覆盖本节；仍有效的需求与工程约束继续保留。PR #7 的“后续状态同步 PR”即已合并的 PR #7，本轮新 Draft PR 是另一独立交付。**"
+        }
+      ],
+      "disposition": "regenerate using unchanged original generator; old blob retained in Git"
+    },
+    {
+      "path": "CHATGPT_PROJECT_INSTRUCTIONS.md",
+      "reason": "修正恢复入口仍引用旧 main 的当前状态，保留原指令。",
+      "baseline_hits": [
+        {
+          "line": 3,
+          "text": "你是“校园信息广场”独立手机 App 的产品设计、UI 评审、工程计划与验收协作助手。项目首轮已完成100项设计决策，V1.0冻结，不再从零设计。开发事实须核对 GitHub 仓库 wz901943-cmyk/campus-square 最新合并版本。PR #6（CR-APP-001）、PR #7、PR #8 均已合并；本轮核验 main 为 `16c060f7b626d6d8a78d030742943c9a9ed145a4`。迁移影响评估已 accepted，不代表客户端实现/测试；APP-DEC-01～06 仍待批，14 门禁开放，M0-03 未授权；当前全局状态见 docs/reviews/CR-APP-001/POST_PR8_STATE_AUDIT.md 及 AGENTS.md、PROJECT_PROGRESS.md 和 HANDOFF.md 顶部的权威状态覆盖层。"
+        }
+      ],
+      "disposition": "append explicit later authority and retain original bytes"
+    },
+    {
+      "path": "DECISION_LOG.md",
+      "reason": "仅追加状态入口和历史边界，没有新产品决策。",
+      "baseline_hits": [
+        {
+          "line": 1,
+          "text": "# 2026-10-17｜PR #8 后当前项目状态"
+        },
+        {
+          "line": 3,
+          "text": "- 本轮核验的 **main HEAD：`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6 已合并 `b11817290ed7d665cea0a676fcaca0a29582a9de`，PR #7 已合并 `7f732908a1e54cba6c7bb08c8bd803f2a672b2f3`，PR #8 已合并 `16c060f7b626d6d8a78d030742943c9a9ed145a4`。这是本轮分支起点/观察基准，不冒充本分支最终提交。"
+        },
+        {
+          "line": 7,
+          "text": "- 本次仅为 **PR #8 后全局状态一致性审查与必要文档修复**，独立分支和新 Draft PR 待负责人审查；本任务人工验收 `not_reviewed`，不授权批准、合并或改为 Ready。M0-03、Flutter/HarmonyOS 工程、业务实现、业务/真机/性能测试、迁移和部署均未启动；已合并文档不等于客户端实现或测试通过。"
+        },
+        {
+          "line": 10,
+          "text": "**下方是各早期交付时点的记录。旧标题中的“当前”、PR #6/#7/#8 待合并/待审及旧 main SHA 仅描述当时，不覆盖本节；仍有效的需求与工程约束继续保留。PR #7 的“后续状态同步 PR”即已合并的 PR #7，本轮新 Draft PR 是另一独立交付。**"
+        }
+      ],
+      "disposition": "append explicit later authority and retain original bytes"
+    },
+    {
+      "path": "HANDOFF.md",
+      "reason": "追加 PR #9 合并后的权威状态及历史边界，保留原正文。",
+      "baseline_hits": [
+        {
+          "line": 1,
+          "text": "# 2026-10-17｜PR #8 后当前项目状态"
+        },
+        {
+          "line": 3,
+          "text": "- 本轮核验的 **main HEAD：`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6 已合并 `b11817290ed7d665cea0a676fcaca0a29582a9de`，PR #7 已合并 `7f732908a1e54cba6c7bb08c8bd803f2a672b2f3`，PR #8 已合并 `16c060f7b626d6d8a78d030742943c9a9ed145a4`。这是本轮分支起点/观察基准，不冒充本分支最终提交。"
+        },
+        {
+          "line": 7,
+          "text": "- 本次仅为 **PR #8 后全局状态一致性审查与必要文档修复**，独立分支和新 Draft PR 待负责人审查；本任务人工验收 `not_reviewed`，不授权批准、合并或改为 Ready。M0-03、Flutter/HarmonyOS 工程、业务实现、业务/真机/性能测试、迁移和部署均未启动；已合并文档不等于客户端实现或测试通过。"
+        },
+        {
+          "line": 10,
+          "text": "**下方是各早期交付时点的记录。旧标题中的“当前”、PR #6/#7/#8 待合并/待审及旧 main SHA 仅描述当时，不覆盖本节；仍有效的需求与工程约束继续保留。PR #7 的“后续状态同步 PR”即已合并的 PR #7，本轮新 Draft PR 是另一独立交付。**"
+        },
+        {
+          "line": 124,
+          "text": "- 用户当前会话明确授权 **继续M0-02文档编制、检查、修复及既有PR交付**；分支 `docs/m0-02-v1-scope-closure`。未批准任何候选P1/P2取舍、M0-03/外部生产操作、合并或本任务人工验收。"
+        }
+      ],
+      "disposition": "append explicit later authority and retain original bytes"
+    },
+    {
+      "path": "PROJECT_CONTEXT.md",
+      "reason": "追加 PR #9 合并后的权威状态及历史边界，保留原正文。",
+      "baseline_hits": [
+        {
+          "line": 1,
+          "text": "# 2026-10-17｜PR #8 后当前项目状态"
+        },
+        {
+          "line": 3,
+          "text": "- 本轮核验的 **main HEAD：`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6 已合并 `b11817290ed7d665cea0a676fcaca0a29582a9de`，PR #7 已合并 `7f732908a1e54cba6c7bb08c8bd803f2a672b2f3`，PR #8 已合并 `16c060f7b626d6d8a78d030742943c9a9ed145a4`。这是本轮分支起点/观察基准，不冒充本分支最终提交。"
+        },
+        {
+          "line": 7,
+          "text": "- 本次仅为 **PR #8 后全局状态一致性审查与必要文档修复**，独立分支和新 Draft PR 待负责人审查；本任务人工验收 `not_reviewed`，不授权批准、合并或改为 Ready。M0-03、Flutter/HarmonyOS 工程、业务实现、业务/真机/性能测试、迁移和部署均未启动；已合并文档不等于客户端实现或测试通过。"
+        },
+        {
+          "line": 10,
+          "text": "**下方是各早期交付时点的记录。旧标题中的“当前”、PR #6/#7/#8 待合并/待审及旧 main SHA 仅描述当时，不覆盖本节；仍有效的需求与工程约束继续保留。PR #7 的“后续状态同步 PR”即已合并的 PR #7，本轮新 Draft PR 是另一独立交付。**"
+        }
+      ],
+      "disposition": "append explicit later authority and retain original bytes"
+    },
+    {
+      "path": "PROJECT_PROGRESS.md",
+      "reason": "追加 PR #9 合并后的权威状态及历史边界，保留原正文。",
+      "baseline_hits": [
+        {
+          "line": 1,
+          "text": "# 2026-10-17｜PR #8 后当前项目状态"
+        },
+        {
+          "line": 3,
+          "text": "- 本轮核验的 **main HEAD：`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6 已合并 `b11817290ed7d665cea0a676fcaca0a29582a9de`，PR #7 已合并 `7f732908a1e54cba6c7bb08c8bd803f2a672b2f3`，PR #8 已合并 `16c060f7b626d6d8a78d030742943c9a9ed145a4`。这是本轮分支起点/观察基准，不冒充本分支最终提交。"
+        },
+        {
+          "line": 7,
+          "text": "- 本次仅为 **PR #8 后全局状态一致性审查与必要文档修复**，独立分支和新 Draft PR 待负责人审查；本任务人工验收 `not_reviewed`，不授权批准、合并或改为 Ready。M0-03、Flutter/HarmonyOS 工程、业务实现、业务/真机/性能测试、迁移和部署均未启动；已合并文档不等于客户端实现或测试通过。"
+        },
+        {
+          "line": 10,
+          "text": "**下方是各早期交付时点的记录。旧标题中的“当前”、PR #6/#7/#8 待合并/待审及旧 main SHA 仅描述当时，不覆盖本节；仍有效的需求与工程约束继续保留。PR #7 的“后续状态同步 PR”即已合并的 PR #7，本轮新 Draft PR 是另一独立交付。**"
+        },
+        {
+          "line": 109,
+          "text": "- main启动回读仍为 `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`；分支 `docs/m0-02-v1-scope-closure`，本轮起点 `06775ecc02c9fd3b8a26d3b8e6f1b9daa8eb52df`；沿用[Draft PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5)，无新分支/PR，最终HEAD从Git/PR回读。"
+        },
+        {
+          "line": 115,
+          "text": "- 停止点为用户审阅本轮文档/证据并单独人工验收M0-02。D045撤回/删除/搜索/图片预览、未读提醒、反馈截图等残余项继续来源追踪，未重新分P；合同/数据生命周期/争议工作流/真实平台检查和历史风险未整批关闭。PR保持Draft，不合并，不启动M0-03。"
+        },
+        {
+          "line": 127,
+          "text": "- 本轮在既有分支 `docs/m0-02-v1-scope-closure`、[Draft PR #5](https://github.com/wz901943-cmyk/campus-square/pull/5)继续；main实时回读仍为 `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`，续验检出起点为 `a7c69f9cc56c6b6442c4fd31b584a5ed43a22c4d`。最终提交以Git/PR实时head为准，不把知识包生成基准当最终交付SHA。"
+        }
+      ],
+      "disposition": "append explicit later authority and retain original bytes"
+    },
+    {
+      "path": "README.md",
+      "reason": "追加 PR #9 合并后的权威状态及历史边界，保留原正文。",
+      "baseline_hits": [
+        {
+          "line": 1,
+          "text": "# 2026-10-17｜PR #8 后当前项目状态"
+        },
+        {
+          "line": 3,
+          "text": "- 本轮核验的 **main HEAD：`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6 已合并 `b11817290ed7d665cea0a676fcaca0a29582a9de`，PR #7 已合并 `7f732908a1e54cba6c7bb08c8bd803f2a672b2f3`，PR #8 已合并 `16c060f7b626d6d8a78d030742943c9a9ed145a4`。这是本轮分支起点/观察基准，不冒充本分支最终提交。"
+        },
+        {
+          "line": 7,
+          "text": "- 本次仅为 **PR #8 后全局状态一致性审查与必要文档修复**，独立分支和新 Draft PR 待负责人审查；本任务人工验收 `not_reviewed`，不授权批准、合并或改为 Ready。M0-03、Flutter/HarmonyOS 工程、业务实现、业务/真机/性能测试、迁移和部署均未启动；已合并文档不等于客户端实现或测试通过。"
+        },
+        {
+          "line": 10,
+          "text": "**下方是各早期交付时点的记录。旧标题中的“当前”、PR #6/#7/#8 待合并/待审及旧 main SHA 仅描述当时，不覆盖本节；仍有效的需求与工程约束继续保留。PR #7 的“后续状态同步 PR”即已合并的 PR #7，本轮新 Draft PR 是另一独立交付。**"
+        }
+      ],
+      "disposition": "append explicit later authority and retain original bytes"
+    },
+    {
+      "path": "SYNC_POLICY.md",
+      "reason": "追加 PR #9 合并后的权威状态及历史边界，保留原正文。",
+      "baseline_hits": [
+        {
+          "line": 1,
+          "text": "# 2026-10-17｜PR #8 后当前项目状态"
+        },
+        {
+          "line": 3,
+          "text": "- 本轮核验的 **main HEAD：`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6 已合并 `b11817290ed7d665cea0a676fcaca0a29582a9de`，PR #7 已合并 `7f732908a1e54cba6c7bb08c8bd803f2a672b2f3`，PR #8 已合并 `16c060f7b626d6d8a78d030742943c9a9ed145a4`。这是本轮分支起点/观察基准，不冒充本分支最终提交。"
+        },
+        {
+          "line": 7,
+          "text": "- 本次仅为 **PR #8 后全局状态一致性审查与必要文档修复**，独立分支和新 Draft PR 待负责人审查；本任务人工验收 `not_reviewed`，不授权批准、合并或改为 Ready。M0-03、Flutter/HarmonyOS 工程、业务实现、业务/真机/性能测试、迁移和部署均未启动；已合并文档不等于客户端实现或测试通过。"
+        },
+        {
+          "line": 10,
+          "text": "**下方是各早期交付时点的记录。旧标题中的“当前”、PR #6/#7/#8 待合并/待审及旧 main SHA 仅描述当时，不覆盖本节；仍有效的需求与工程约束继续保留。PR #7 的“后续状态同步 PR”即已合并的 PR #7，本轮新 Draft PR 是另一独立交付。**"
+        }
+      ],
+      "disposition": "append explicit later authority and retain original bytes"
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/ARCHITECTURE_AND_DEPENDENCIES.md",
+      "reason": "旧 PR #8 当前状态已过时；追加简短历史界线和本轮状态入口，不改评估/设计内容。",
+      "baseline_hits": [
+        {
+          "line": 1,
+          "text": "# 2026-10-17｜PR #8 后当前状态"
+        },
+        {
+          "line": 3,
+          "text": "本轮核验 main **`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6/#7/#8 均已合并，对应提交与来源见[全局审查记录](POST_PR8_STATE_AUDIT.md)。**CR-APP-001 迁移影响评估项目方接受状态为 accepted**，负责人明确授权的 PR #6 合并已完成；GitHub 原生 APPROVE review 因作者不能自批而未创建，不声称独立 reviewer approval。"
+        },
+        {
+          "line": 5,
+          "text": "Flutter + Dart 首期 Android 与 iOS；HarmonyOS 后续第三客户端适配、当前不开发。M0-02 accepted / PR #5 merged；APP-DEC-01～06 全部 pending_user_approval，SC-04 小程序码替代未批，14 项 B01–B07/R08–R14 门禁仍 open；产品/优先级/架构合同不变。本轮仅独立 Draft 文档 PR 待审，人工验收 not_reviewed，不合并/不改 Ready/不启动 M0-03；文档合并不证明业务、Flutter 构建、真机/性能或部署通过。"
+        }
+      ],
+      "disposition": "append explicit later authority and retain original bytes"
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/DECISION_IMPACT_MATRIX.md",
+      "reason": "旧 PR #8 当前状态已过时；追加简短历史界线和本轮状态入口，不改评估/设计内容。",
+      "baseline_hits": [
+        {
+          "line": 1,
+          "text": "# 2026-10-17｜PR #8 后当前状态"
+        },
+        {
+          "line": 3,
+          "text": "本轮核验 main **`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6/#7/#8 均已合并，对应提交与来源见[全局审查记录](POST_PR8_STATE_AUDIT.md)。**CR-APP-001 迁移影响评估项目方接受状态为 accepted**，负责人明确授权的 PR #6 合并已完成；GitHub 原生 APPROVE review 因作者不能自批而未创建，不声称独立 reviewer approval。"
+        },
+        {
+          "line": 5,
+          "text": "Flutter + Dart 首期 Android 与 iOS；HarmonyOS 后续第三客户端适配、当前不开发。M0-02 accepted / PR #5 merged；APP-DEC-01～06 全部 pending_user_approval，SC-04 小程序码替代未批，14 项 B01–B07/R08–R14 门禁仍 open；产品/优先级/架构合同不变。本轮仅独立 Draft 文档 PR 待审，人工验收 not_reviewed，不合并/不改 Ready/不启动 M0-03；文档合并不证明业务、Flutter 构建、真机/性能或部署通过。"
+        }
+      ],
+      "disposition": "append explicit later authority and retain original bytes"
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/HARMONYOS_DECISION.md",
+      "reason": "旧 PR #8 当前状态已过时；追加简短历史界线和本轮状态入口，不改评估/设计内容。",
+      "baseline_hits": [
+        {
+          "line": 1,
+          "text": "# 2026-10-17｜PR #8 后当前状态"
+        },
+        {
+          "line": 3,
+          "text": "本轮核验 main **`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6/#7/#8 均已合并，对应提交与来源见[全局审查记录](POST_PR8_STATE_AUDIT.md)。**CR-APP-001 迁移影响评估项目方接受状态为 accepted**，负责人明确授权的 PR #6 合并已完成；GitHub 原生 APPROVE review 因作者不能自批而未创建，不声称独立 reviewer approval。"
+        },
+        {
+          "line": 5,
+          "text": "Flutter + Dart 首期 Android 与 iOS；HarmonyOS 后续第三客户端适配、当前不开发。M0-02 accepted / PR #5 merged；APP-DEC-01～06 全部 pending_user_approval，SC-04 小程序码替代未批，14 项 B01–B07/R08–R14 门禁仍 open；产品/优先级/架构合同不变。本轮仅独立 Draft 文档 PR 待审，人工验收 not_reviewed，不合并/不改 Ready/不启动 M0-03；文档合并不证明业务、Flutter 构建、真机/性能或部署通过。"
+        },
+        {
+          "line": 48,
+          "text": "本轮文档、检查和文件同步见[本次验证报告](HARMONYOS_VALIDATION.md)。交付人工验收 **not_reviewed**，评审人/时刻/证据 null；PR #6 保持 Open / Draft / 未合并。没有客户端实施、业务/真机测试或部署结果。完成登记及必要同步后立即停止，等待项目负责人人工审查。"
+        }
+      ],
+      "disposition": "append explicit later authority and retain original bytes"
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/MILESTONE_AND_DOCUMENT_PLAN.md",
+      "reason": "旧 PR #8 当前状态已过时；追加简短历史界线和本轮状态入口，不改评估/设计内容。",
+      "baseline_hits": [
+        {
+          "line": 1,
+          "text": "# 2026-10-17｜PR #8 后当前状态"
+        },
+        {
+          "line": 3,
+          "text": "本轮核验 main **`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6/#7/#8 均已合并，对应提交与来源见[全局审查记录](POST_PR8_STATE_AUDIT.md)。**CR-APP-001 迁移影响评估项目方接受状态为 accepted**，负责人明确授权的 PR #6 合并已完成；GitHub 原生 APPROVE review 因作者不能自批而未创建，不声称独立 reviewer approval。"
+        },
+        {
+          "line": 5,
+          "text": "Flutter + Dart 首期 Android 与 iOS；HarmonyOS 后续第三客户端适配、当前不开发。M0-02 accepted / PR #5 merged；APP-DEC-01～06 全部 pending_user_approval，SC-04 小程序码替代未批，14 项 B01–B07/R08–R14 门禁仍 open；产品/优先级/架构合同不变。本轮仅独立 Draft 文档 PR 待审，人工验收 not_reviewed，不合并/不改 Ready/不启动 M0-03；文档合并不证明业务、Flutter 构建、真机/性能或部署通过。"
+        }
+      ],
+      "disposition": "append explicit later authority and retain original bytes"
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/PENDING_DECISIONS.md",
+      "reason": "旧 PR #8 当前状态已过时；追加简短历史界线和本轮状态入口，不改评估/设计内容。",
+      "baseline_hits": [
+        {
+          "line": 1,
+          "text": "# 2026-10-17｜PR #8 后当前状态"
+        },
+        {
+          "line": 3,
+          "text": "本轮核验 main **`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6/#7/#8 均已合并，对应提交与来源见[全局审查记录](POST_PR8_STATE_AUDIT.md)。**CR-APP-001 迁移影响评估项目方接受状态为 accepted**，负责人明确授权的 PR #6 合并已完成；GitHub 原生 APPROVE review 因作者不能自批而未创建，不声称独立 reviewer approval。"
+        },
+        {
+          "line": 5,
+          "text": "Flutter + Dart 首期 Android 与 iOS；HarmonyOS 后续第三客户端适配、当前不开发。M0-02 accepted / PR #5 merged；APP-DEC-01～06 全部 pending_user_approval，SC-04 小程序码替代未批，14 项 B01–B07/R08–R14 门禁仍 open；产品/优先级/架构合同不变。本轮仅独立 Draft 文档 PR 待审，人工验收 not_reviewed，不合并/不改 Ready/不启动 M0-03；文档合并不证明业务、Flutter 构建、真机/性能或部署通过。"
+        }
+      ],
+      "disposition": "append explicit later authority and retain original bytes"
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/POST_MERGE_STATUS_SYNC.md",
+      "reason": "旧 PR #8 当前状态已过时；追加简短历史界线和本轮状态入口，不改评估/设计内容。",
+      "baseline_hits": [
+        {
+          "line": 1,
+          "text": "# 2026-10-17｜PR #8 后当前状态"
+        },
+        {
+          "line": 3,
+          "text": "本轮核验 main **`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6/#7/#8 均已合并，对应提交与来源见[全局审查记录](POST_PR8_STATE_AUDIT.md)。**CR-APP-001 迁移影响评估项目方接受状态为 accepted**，负责人明确授权的 PR #6 合并已完成；GitHub 原生 APPROVE review 因作者不能自批而未创建，不声称独立 reviewer approval。"
+        },
+        {
+          "line": 5,
+          "text": "Flutter + Dart 首期 Android 与 iOS；HarmonyOS 后续第三客户端适配、当前不开发。M0-02 accepted / PR #5 merged；APP-DEC-01～06 全部 pending_user_approval，SC-04 小程序码替代未批，14 项 B01–B07/R08–R14 门禁仍 open；产品/优先级/架构合同不变。本轮仅独立 Draft 文档 PR 待审，人工验收 not_reviewed，不合并/不改 Ready/不启动 M0-03；文档合并不证明业务、Flutter 构建、真机/性能或部署通过。"
+        }
+      ],
+      "disposition": "append explicit later authority and retain original bytes"
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/README.md",
+      "reason": "旧 PR #8 当前状态已过时；追加简短历史界线和本轮状态入口，不改评估/设计内容。",
+      "baseline_hits": [
+        {
+          "line": 1,
+          "text": "# 2026-10-17｜PR #8 后当前状态"
+        },
+        {
+          "line": 3,
+          "text": "本轮核验 main **`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6/#7/#8 均已合并，对应提交与来源见[全局审查记录](POST_PR8_STATE_AUDIT.md)。**CR-APP-001 迁移影响评估项目方接受状态为 accepted**，负责人明确授权的 PR #6 合并已完成；GitHub 原生 APPROVE review 因作者不能自批而未创建，不声称独立 reviewer approval。"
+        },
+        {
+          "line": 5,
+          "text": "Flutter + Dart 首期 Android 与 iOS；HarmonyOS 后续第三客户端适配、当前不开发。M0-02 accepted / PR #5 merged；APP-DEC-01～06 全部 pending_user_approval，SC-04 小程序码替代未批，14 项 B01–B07/R08–R14 门禁仍 open；产品/优先级/架构合同不变。本轮仅独立 Draft 文档 PR 待审，人工验收 not_reviewed，不合并/不改 Ready/不启动 M0-03；文档合并不证明业务、Flutter 构建、真机/性能或部署通过。"
+        }
+      ],
+      "disposition": "append explicit later authority and retain original bytes"
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/RISK_AND_COMPLIANCE.md",
+      "reason": "旧 PR #8 当前状态已过时；追加简短历史界线和本轮状态入口，不改评估/设计内容。",
+      "baseline_hits": [
+        {
+          "line": 1,
+          "text": "# 2026-10-17｜PR #8 后当前状态"
+        },
+        {
+          "line": 3,
+          "text": "本轮核验 main **`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6/#7/#8 均已合并，对应提交与来源见[全局审查记录](POST_PR8_STATE_AUDIT.md)。**CR-APP-001 迁移影响评估项目方接受状态为 accepted**，负责人明确授权的 PR #6 合并已完成；GitHub 原生 APPROVE review 因作者不能自批而未创建，不声称独立 reviewer approval。"
+        },
+        {
+          "line": 5,
+          "text": "Flutter + Dart 首期 Android 与 iOS；HarmonyOS 后续第三客户端适配、当前不开发。M0-02 accepted / PR #5 merged；APP-DEC-01～06 全部 pending_user_approval，SC-04 小程序码替代未批，14 项 B01–B07/R08–R14 门禁仍 open；产品/优先级/架构合同不变。本轮仅独立 Draft 文档 PR 待审，人工验收 not_reviewed，不合并/不改 Ready/不启动 M0-03；文档合并不证明业务、Flutter 构建、真机/性能或部署通过。"
+        }
+      ],
+      "disposition": "append explicit later authority and retain original bytes"
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/UI_PERFORMANCE_ACCEPTANCE.md",
+      "reason": "旧 PR #8 当前状态已过时；追加简短历史界线和本轮状态入口，不改评估/设计内容。",
+      "baseline_hits": [
+        {
+          "line": 1,
+          "text": "# 2026-10-17｜PR #8 后当前状态"
+        },
+        {
+          "line": 3,
+          "text": "本轮核验 main **`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6/#7/#8 均已合并，对应提交与来源见[全局审查记录](POST_PR8_STATE_AUDIT.md)。**CR-APP-001 迁移影响评估项目方接受状态为 accepted**，负责人明确授权的 PR #6 合并已完成；GitHub 原生 APPROVE review 因作者不能自批而未创建，不声称独立 reviewer approval。"
+        },
+        {
+          "line": 5,
+          "text": "Flutter + Dart 首期 Android 与 iOS；HarmonyOS 后续第三客户端适配、当前不开发。M0-02 accepted / PR #5 merged；APP-DEC-01～06 全部 pending_user_approval，SC-04 小程序码替代未批，14 项 B01–B07/R08–R14 门禁仍 open；产品/优先级/架构合同不变。本轮仅独立 Draft 文档 PR 待审，人工验收 not_reviewed，不合并/不改 Ready/不启动 M0-03；文档合并不证明业务、Flutter 构建、真机/性能或部署通过。"
+        }
+      ],
+      "disposition": "append explicit later authority and retain original bytes"
+    }
+  ],
+  "unchanged_templates": {
+    "prompts/CODEX_NEW_SESSION.md": "未把 #6/#7/#8 列为唯一已合并 PR，无旧 HEAD，要求先查最新状态，无须修改。",
+    "prompts/CODEX_M0_START.md": "现有模板已要求单独授权且未声明旧 main；不启动任何任务。"
+  },
+  "historical_records": "POST_PR8_STATE_AUDIT.md, post_pr8_audit/*.json, prior reports and all older machine evidence unchanged; their current_state refers to the dated event only."
+}
