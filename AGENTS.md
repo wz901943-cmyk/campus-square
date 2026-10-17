@@ -1,3 +1,15 @@
+# 2026-10-17｜M0-03 补充设计确认与合并授权
+
+负责人针对“补充设计确认”和“PR #18 审查/合并”明确指令：“好，帮我把这两项做了吧。”本轮据此完成首页横幅的委托助手设计验收（accepted_by_delegated_assistant），App图标仍为用户暂定，不推断最终冻结或独立人工逐项批准。[审查/范围与合并停止条件](docs/reviews/M0-03-ACCEPTANCE/CLOSEOUT_REVIEW.md)、[本轮授权和审查记录](docs/reviews/M0-03-ACCEPTANCE/evidence/closeout/review_record.json)。
+
+PR #18已获检查通过后的明确合并授权，按精确审查HEAD普通Merge；此新授权替代下方旧“保持Draft/不得合并PR18”要求，实际执行结果以[GitHub PR18](https://github.com/wz901943-cmyk/campus-square/pull/18)回读为准，不提前声称已合并。横幅源PNG/提示词、47素材、38参考图和历史验收均保留；最新设计确认见横幅manifest及本轮记录。
+
+本轮结束后停止：M0-03原设计阶段验收保留，6APP待决/14风险及M0整体/运行设备/上线门禁不变，不启动M0-05/M1/Flutter业务开发。
+
+以下为本轮前历史正文，原始字节保留。旧待确认/未合并/禁止合并仅约束各自时点；当前以本轮明确授权和实时PR事实为准。
+
+---
+
 # 2026-10-17｜M0-03设计阶段委托验收通过
 
 - 负责人再次明确委托“M0-03你帮我验收了吧”。助手复查后给出**M0-03设计阶段 accepted_by_delegated_assistant**，见[最终验收报告](docs/reviews/M0-03-ACCEPTANCE/FINAL_ACCEPTANCE.md)和[验收记录](docs/reviews/M0-03-ACCEPTANCE/evidence/final_acceptance.json)。不是独立人工review或上线验收。

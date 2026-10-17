@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "requestedWidth": "320",
+      "heroWidth": 318,
+      "heroHeight": 106,
+      "copyWithinHero": true,
+      "pageOverflow": false
+    },
+    {
+      "requestedWidth": "390",
+      "heroWidth": 388,
+      "heroHeight": 129.328125,
+      "copyWithinHero": true,
+      "pageOverflow": false
+    },
+    {
+      "requestedWidth": "430",
+      "heroWidth": 428,
+      "heroHeight": 142.65625,
+      "copyWithinHero": true,
+      "pageOverflow": false
+    }
+  ],
+  "mobile": {
+    "pageOverflow": false,
+    "loaded": [
+      {
+        "complete": true,
+        "width": 2172,
+        "height": 724
+      },
+      {
+        "complete": true,
+        "width": 2172,
+        "height": 724
+      },
+      {
+        "complete": true,
+        "width": 2172,
+        "height": 724
+      }
+    ]
+  },
+  "errors": [],
+  "method": "Local Chrome via Playwright; static HTML preview only, not Flutter or real-device validation"
+}

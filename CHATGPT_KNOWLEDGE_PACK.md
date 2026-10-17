@@ -1,18 +1,18 @@
 # 校园信息广场 · ChatGPT × Codex 知识快照 V1.0
 
-- 生成时间（UTC）：2026-10-17T15:17:40+00:00
-- Git HEAD：f34c32b3e42f1ae6a9dca60472261c46f1209f70
+- 生成时间（UTC）：2026-10-17T15:31:22+00:00
+- Git HEAD：d0b980b8814e9ff2e175d4a9c133c492b58ab32e
 - 设计基线：D100，V1.0 冻结、受控变更，M0–M6 阶段交付
 - 注意：这是静态快照；不自动更新 ChatGPT 项目附件，不证明最新 GitHub 仓库状态或业务测试
 
 ## 知识源索引
 
-- PROJECT_CONTEXT.md SHA256 前16位: ea6c139c2c893fbf
-- DECISION_LOG.md SHA256 前16位: 206b0792dec2b880
-- PROJECT_PROGRESS.md SHA256 前16位: c856f54474810ea3
-- HANDOFF.md SHA256 前16位: daa3077860afe170
+- PROJECT_CONTEXT.md SHA256 前16位: 89eb65d9841b7e13
+- DECISION_LOG.md SHA256 前16位: f5cd52722227ddab
+- PROJECT_PROGRESS.md SHA256 前16位: 369f8889f8ca8bfc
+- HANDOFF.md SHA256 前16位: 2ce9dedd9c9e5bb8
 - SYNC_POLICY.md SHA256 前16位: 4406be6800c896ab
-- AGENTS.md SHA256 前16位: 78b4093a685fafc1
+- AGENTS.md SHA256 前16位: 039a1d4e7732f229
 - docs/requirements/DECISION_MATRIX.md SHA256 前16位: 620d3abb153b826e
 - docs/requirements/PRIORITY_SCOPE.md SHA256 前16位: adee5eaaf2449a88
 - docs/PRD.md SHA256 前16位: 27ca9705119e30be
@@ -20,7 +20,7 @@
 - docs/DATABASE_DESIGN.md SHA256 前16位: 177e613997fd342e
 - docs/ENGINEERING_STANDARDS.md SHA256 前16位: 61d60aaeadf34877
 - docs/CODEX_DEVELOPMENT_PLAN.md SHA256 前16位: c0edb92d58a1128c
-- docs/design/UI_DESIGN_SYSTEM.md SHA256 前16位: 1ecc65c2335352fd
+- docs/design/UI_DESIGN_SYSTEM.md SHA256 前16位: eff9fc56f974bda4
 - docs/design/UI_AND_INTERACTION.md SHA256 前16位: fa83c8bfe13ae944
 - docs/design/PUBLISH_FORM_COMMON_SPEC.md SHA256 前16位: bcd64ae7ff923186
 - docs/testing/TEST_PLAN.md SHA256 前16位: 9918e3c46b2700c7
@@ -29,6 +29,18 @@
 ---
 
 ## 来源：PROJECT_CONTEXT.md
+
+# 2026-10-17｜M0-03 补充设计确认与合并授权
+
+负责人针对“补充设计确认”和“PR #18 审查/合并”明确指令：“好，帮我把这两项做了吧。”本轮据此完成首页横幅的委托助手设计验收（accepted_by_delegated_assistant），App图标仍为用户暂定，不推断最终冻结或独立人工逐项批准。[审查/范围与合并停止条件](docs/reviews/M0-03-ACCEPTANCE/CLOSEOUT_REVIEW.md)、[本轮授权和审查记录](docs/reviews/M0-03-ACCEPTANCE/evidence/closeout/review_record.json)。
+
+PR #18已获检查通过后的明确合并授权，按精确审查HEAD普通Merge；此新授权替代下方旧“保持Draft/不得合并PR18”要求，实际执行结果以[GitHub PR18](https://github.com/wz901943-cmyk/campus-square/pull/18)回读为准，不提前声称已合并。横幅源PNG/提示词、47素材、38参考图和历史验收均保留；最新设计确认见横幅manifest及本轮记录。
+
+本轮结束后停止：M0-03原设计阶段验收保留，6APP待决/14风险及M0整体/运行设备/上线门禁不变，不启动M0-05/M1/Flutter业务开发。
+
+以下为本轮前历史正文，原始字节保留。旧待确认/未合并/禁止合并仅约束各自时点；当前以本轮明确授权和实时PR事实为准。
+
+---
 
 # 2026-10-17｜M0-03 App 图标用户暂选补充
 
@@ -195,6 +207,18 @@ GitHub 仓库经审批合并后的代码、文档与实际测试为权威事实�
 ---
 
 ## 来源：DECISION_LOG.md
+
+# 2026-10-17｜M0-03 补充设计确认与合并授权
+
+负责人针对“补充设计确认”和“PR #18 审查/合并”明确指令：“好，帮我把这两项做了吧。”本轮据此完成首页横幅的委托助手设计验收（accepted_by_delegated_assistant），App图标仍为用户暂定，不推断最终冻结或独立人工逐项批准。[审查/范围与合并停止条件](docs/reviews/M0-03-ACCEPTANCE/CLOSEOUT_REVIEW.md)、[本轮授权和审查记录](docs/reviews/M0-03-ACCEPTANCE/evidence/closeout/review_record.json)。
+
+PR #18已获检查通过后的明确合并授权，按精确审查HEAD普通Merge；此新授权替代下方旧“保持Draft/不得合并PR18”要求，实际执行结果以[GitHub PR18](https://github.com/wz901943-cmyk/campus-square/pull/18)回读为准，不提前声称已合并。横幅源PNG/提示词、47素材、38参考图和历史验收均保留；最新设计确认见横幅manifest及本轮记录。
+
+本轮结束后停止：M0-03原设计阶段验收保留，6APP待决/14风险及M0整体/运行设备/上线门禁不变，不启动M0-05/M1/Flutter业务开发。
+
+以下为本轮前历史正文，原始字节保留。旧待确认/未合并/禁止合并仅约束各自时点；当前以本轮明确授权和实时PR事实为准。
+
+---
 
 # 2026-10-17｜M0-03 App 图标用户暂选补充
 
@@ -397,6 +421,18 @@ PR #9 已合并，本轮 main 观察基准为 `9be5e006b4ca301b3eb6e1cc820efd189
 ---
 
 ## 来源：PROJECT_PROGRESS.md
+
+# 2026-10-17｜M0-03 补充设计确认与合并授权
+
+负责人针对“补充设计确认”和“PR #18 审查/合并”明确指令：“好，帮我把这两项做了吧。”本轮据此完成首页横幅的委托助手设计验收（accepted_by_delegated_assistant），App图标仍为用户暂定，不推断最终冻结或独立人工逐项批准。[审查/范围与合并停止条件](docs/reviews/M0-03-ACCEPTANCE/CLOSEOUT_REVIEW.md)、[本轮授权和审查记录](docs/reviews/M0-03-ACCEPTANCE/evidence/closeout/review_record.json)。
+
+PR #18已获检查通过后的明确合并授权，按精确审查HEAD普通Merge；此新授权替代下方旧“保持Draft/不得合并PR18”要求，实际执行结果以[GitHub PR18](https://github.com/wz901943-cmyk/campus-square/pull/18)回读为准，不提前声称已合并。横幅源PNG/提示词、47素材、38参考图和历史验收均保留；最新设计确认见横幅manifest及本轮记录。
+
+本轮结束后停止：M0-03原设计阶段验收保留，6APP待决/14风险及M0整体/运行设备/上线门禁不变，不启动M0-05/M1/Flutter业务开发。
+
+以下为本轮前历史正文，原始字节保留。旧待确认/未合并/禁止合并仅约束各自时点；当前以本轮明确授权和实时PR事实为准。
+
+---
 
 # 2026-10-17｜M0-03 首页欢迎横幅补充
 
@@ -817,6 +853,18 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：HANDOFF.md
+
+# 2026-10-17｜M0-03 补充设计确认与合并授权
+
+负责人针对“补充设计确认”和“PR #18 审查/合并”明确指令：“好，帮我把这两项做了吧。”本轮据此完成首页横幅的委托助手设计验收（accepted_by_delegated_assistant），App图标仍为用户暂定，不推断最终冻结或独立人工逐项批准。[审查/范围与合并停止条件](docs/reviews/M0-03-ACCEPTANCE/CLOSEOUT_REVIEW.md)、[本轮授权和审查记录](docs/reviews/M0-03-ACCEPTANCE/evidence/closeout/review_record.json)。
+
+PR #18已获检查通过后的明确合并授权，按精确审查HEAD普通Merge；此新授权替代下方旧“保持Draft/不得合并PR18”要求，实际执行结果以[GitHub PR18](https://github.com/wz901943-cmyk/campus-square/pull/18)回读为准，不提前声称已合并。横幅源PNG/提示词、47素材、38参考图和历史验收均保留；最新设计确认见横幅manifest及本轮记录。
+
+本轮结束后停止：M0-03原设计阶段验收保留，6APP待决/14风险及M0整体/运行设备/上线门禁不变，不启动M0-05/M1/Flutter业务开发。
+
+以下为本轮前历史正文，原始字节保留。旧待确认/未合并/禁止合并仅约束各自时点；当前以本轮明确授权和实时PR事实为准。
+
+---
 
 # 2026-10-17｜M0-03 首页欢迎横幅补充
 
@@ -1264,6 +1312,18 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：AGENTS.md
+
+# 2026-10-17｜M0-03 补充设计确认与合并授权
+
+负责人针对“补充设计确认”和“PR #18 审查/合并”明确指令：“好，帮我把这两项做了吧。”本轮据此完成首页横幅的委托助手设计验收（accepted_by_delegated_assistant），App图标仍为用户暂定，不推断最终冻结或独立人工逐项批准。[审查/范围与合并停止条件](docs/reviews/M0-03-ACCEPTANCE/CLOSEOUT_REVIEW.md)、[本轮授权和审查记录](docs/reviews/M0-03-ACCEPTANCE/evidence/closeout/review_record.json)。
+
+PR #18已获检查通过后的明确合并授权，按精确审查HEAD普通Merge；此新授权替代下方旧“保持Draft/不得合并PR18”要求，实际执行结果以[GitHub PR18](https://github.com/wz901943-cmyk/campus-square/pull/18)回读为准，不提前声称已合并。横幅源PNG/提示词、47素材、38参考图和历史验收均保留；最新设计确认见横幅manifest及本轮记录。
+
+本轮结束后停止：M0-03原设计阶段验收保留，6APP待决/14风险及M0整体/运行设备/上线门禁不变，不启动M0-05/M1/Flutter业务开发。
+
+以下为本轮前历史正文，原始字节保留。旧待确认/未合并/禁止合并仅约束各自时点；当前以本轮明确授权和实时PR事实为准。
+
+---
 
 # 2026-10-17｜M0-03设计阶段委托验收通过
 
@@ -2341,6 +2401,14 @@ D099 确定顺序：M0 工程准备 → M1 账号认证 → M2 信息广场 → 
 ---
 
 ## 来源：docs/design/UI_DESIGN_SYSTEM.md
+
+# 2026-10-17｜首页横幅委托设计审查通过
+
+负责人“好，帮我把这两项做了吧。”明确授权补充设计确认及PR18审查/合并。首页横幅现为 **accepted_by_delegated_assistant**，由Codex按委托完成设计审查，未伪造负责人逐项亲审或独立人工review；PNG与提示词字节不变。[横幅当前清单](banners/home-welcome-v1/manifest.json)、[本轮审查](../reviews/M0-03-ACCEPTANCE/CLOSEOUT_REVIEW.md)。App图标保留user_provisionally_selected，未最终冻结。
+
+以下历史规范与原检查记录保留，旧待确认/未合并描述其原时点。
+
+---
 
 # 2026-10-17｜首页欢迎横幅独立素材
 

@@ -1,3 +1,11 @@
+# 2026-10-17｜横幅设计确认更新
+
+负责人明确委托完成设计确认及PR18审查/合并后，本横幅通过 **委托助手设计验收（accepted_by_delegated_assistant）**。源PNG及提示词原字节保留。实际确认者为Codex助手，不登记独立人工review或负责人逐项亲审。[当前清单](manifest.json)、[本轮审查和检查](../../../reviews/M0-03-ACCEPTANCE/CLOSEOUT_REVIEW.md)。
+
+下方为初次交付时的历史正文，待确认和8/8结果描述初次交付时点。
+
+---
+
 # 首页校园欢迎横幅 V1
 
 状态：已生成并交付，**待用户视觉确认**（generated_pending_user_visual_review）。负责人“好，那你补一下吧”授权补齐首页欢迎横幅，不把制作授权视为对成品的最终确认。
