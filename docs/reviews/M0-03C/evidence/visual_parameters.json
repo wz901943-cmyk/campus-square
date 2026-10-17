@@ -1,0 +1,524 @@
+{
+  "task_id": "M0-03C",
+  "baseline_main": "edff736d212379f7b393d31a4b228a8b593e408d",
+  "status": "reviewable_candidate_not_frozen",
+  "product_approval": false,
+  "palettes": {
+    "light": {
+      "page": "#FFF9EF",
+      "surface": "#FFFEFA",
+      "text": "#4B3027",
+      "secondary": "#756C68",
+      "border": "#4B3027",
+      "accent": "#FF986B",
+      "on_accent": "#4B3027",
+      "accent_soft": "#FFE4D0",
+      "focus": "#2F6486",
+      "error_fg": "#A52931",
+      "error_bg": "#FDEBEC",
+      "success_fg": "#2E6235",
+      "success_bg": "#E0F1C9",
+      "pending_fg": "#7B4A09",
+      "pending_bg": "#FFF0CF",
+      "info_fg": "#2F6486",
+      "info_bg": "#DDF1FC",
+      "button_border": "#4B3027"
+    },
+    "dark": {
+      "page": "#211B18",
+      "surface": "#2E2521",
+      "text": "#F8ECDD",
+      "secondary": "#D4C1B5",
+      "border": "#A88F7C",
+      "accent": "#FFAE86",
+      "on_accent": "#38241C",
+      "accent_soft": "#49352B",
+      "focus": "#9FD1F5",
+      "error_fg": "#FFB4AB",
+      "error_bg": "#40201C",
+      "success_fg": "#BFDEA5",
+      "success_bg": "#213421",
+      "pending_fg": "#FFD58A",
+      "pending_bg": "#3B2E1A",
+      "info_fg": "#9FD1F5",
+      "info_bg": "#20333D",
+      "button_border": "#38241C"
+    }
+  },
+  "metrics": [
+    {
+      "id": "space.base",
+      "value": 4,
+      "unit": "logical_px",
+      "scope": "间距基数",
+      "note": "不从截图px换算",
+      "status": "candidate_not_frozen"
+    },
+    {
+      "id": "space.page",
+      "value": 16,
+      "unit": "logical_px",
+      "scope": "页侧留白",
+      "note": "窄屏/大字允许重排",
+      "status": "candidate_not_frozen"
+    },
+    {
+      "id": "space.card",
+      "value": 16,
+      "unit": "logical_px",
+      "scope": "卡片内边距",
+      "note": "真实字号/内容可增长",
+      "status": "candidate_not_frozen"
+    },
+    {
+      "id": "space.group",
+      "value": 12,
+      "unit": "logical_px",
+      "scope": "组件组间距",
+      "note": "不靠空白表达唯一结构",
+      "status": "candidate_not_frozen"
+    },
+    {
+      "id": "radius.card",
+      "value": 20,
+      "unit": "logical_px",
+      "scope": "卡片圆角",
+      "note": "候选逻辑尺寸",
+      "status": "candidate_not_frozen"
+    },
+    {
+      "id": "radius.button",
+      "value": 20,
+      "unit": "logical_px",
+      "scope": "主按钮圆角",
+      "note": "不改变触控命中区域规则",
+      "status": "candidate_not_frozen"
+    },
+    {
+      "id": "radius.sheet",
+      "value": 24,
+      "unit": "logical_px",
+      "scope": "面板上缘圆角",
+      "note": "不遮挡可滚动内容",
+      "status": "candidate_not_frozen"
+    },
+    {
+      "id": "stroke.default",
+      "value": 1.5,
+      "unit": "logical_px",
+      "scope": "描边宽度",
+      "note": "物理像素/抗锯齿后须实测",
+      "status": "candidate_not_frozen"
+    },
+    {
+      "id": "touch.minimum",
+      "value": 48,
+      "unit": "logical_px",
+      "scope": "最小触控宽和高",
+      "note": "与实际图标尺寸分开；候选跨端目标非真机通过",
+      "status": "candidate_not_frozen"
+    },
+    {
+      "id": "row.minimum",
+      "value": 56,
+      "unit": "logical_px",
+      "scope": "常规行最小高度",
+      "note": "最小值，字体放大后必须增高",
+      "status": "candidate_not_frozen"
+    },
+    {
+      "id": "nav.minimum",
+      "value": 56,
+      "unit": "logical_px",
+      "scope": "底栏内容最小高度",
+      "note": "另加真实底部安全区，不锁固定总高度",
+      "status": "candidate_not_frozen"
+    },
+    {
+      "id": "font.page_title",
+      "value": 22,
+      "unit": "logical_px",
+      "scope": "页标题",
+      "note": "系统字体缩放适用",
+      "status": "candidate_not_frozen"
+    },
+    {
+      "id": "font.card_title",
+      "value": 18,
+      "unit": "logical_px",
+      "scope": "卡片标题",
+      "note": "允许换行",
+      "status": "candidate_not_frozen"
+    },
+    {
+      "id": "font.body",
+      "value": 16,
+      "unit": "logical_px",
+      "scope": "正文",
+      "note": "跟随系统缩放，不烘焙进图片",
+      "status": "candidate_not_frozen"
+    },
+    {
+      "id": "font.secondary",
+      "value": 14,
+      "unit": "logical_px",
+      "scope": "辅助/字段说明",
+      "note": "不以小号隐藏必要信息",
+      "status": "candidate_not_frozen"
+    },
+    {
+      "id": "font.label",
+      "value": 16,
+      "unit": "logical_px",
+      "scope": "按钮/字段标签",
+      "note": "错误/标签可换行",
+      "status": "candidate_not_frozen"
+    },
+    {
+      "id": "type.line_height",
+      "value": 1.5,
+      "unit": "multiplier",
+      "scope": "正文/说明行高",
+      "note": "仅排版候选，缩放后不能裁剪",
+      "status": "candidate_not_frozen"
+    },
+    {
+      "id": "motion.press",
+      "value": 100,
+      "unit": "ms",
+      "scope": "按压反馈",
+      "note": "非性能预算；不承诺FPS/最低OS；减少动态效果仍保留文字与必要状态反馈",
+      "status": "candidate_not_frozen"
+    },
+    {
+      "id": "motion.like",
+      "value": 160,
+      "unit": "ms",
+      "scope": "轻量点赞反馈",
+      "note": "非性能预算；不承诺FPS/最低OS；减少动态效果仍保留文字与必要状态反馈",
+      "status": "candidate_not_frozen"
+    },
+    {
+      "id": "motion.sheet",
+      "value": 180,
+      "unit": "ms",
+      "scope": "面板过渡",
+      "note": "非性能预算；不承诺FPS/最低OS；减少动态效果仍保留文字与必要状态反馈",
+      "status": "candidate_not_frozen"
+    },
+    {
+      "id": "motion.page",
+      "value": 200,
+      "unit": "ms",
+      "scope": "页面过渡",
+      "note": "非性能预算；不承诺FPS/最低OS；减少动态效果仍保留文字与必要状态反馈",
+      "status": "candidate_not_frozen"
+    },
+    {
+      "id": "motion.success",
+      "value": 180,
+      "unit": "ms",
+      "scope": "成功反馈",
+      "note": "非性能预算；不承诺FPS/最低OS；减少动态效果仍保留文字与必要状态反馈",
+      "status": "candidate_not_frozen"
+    },
+    {
+      "id": "motion.reduced",
+      "value": 0,
+      "unit": "ms",
+      "scope": "减少动态效果下非必要位移动效",
+      "note": "非性能预算；不承诺FPS/最低OS；减少动态效果仍保留文字与必要状态反馈",
+      "status": "candidate_not_frozen"
+    }
+  ],
+  "state_tokens": {
+    "UIB-S01": {
+      "name": "ready",
+      "semantic_role": "neutral",
+      "foreground": "text",
+      "background": "surface",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S02": {
+      "name": "pristine",
+      "semantic_role": "neutral",
+      "foreground": "text",
+      "background": "surface",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S03": {
+      "name": "loading",
+      "semantic_role": "pending",
+      "foreground": "pending_fg",
+      "background": "pending_bg",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S04": {
+      "name": "refreshing",
+      "semantic_role": "pending",
+      "foreground": "pending_fg",
+      "background": "pending_bg",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S05": {
+      "name": "paging",
+      "semantic_role": "pending",
+      "foreground": "pending_fg",
+      "background": "pending_bg",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S06": {
+      "name": "empty",
+      "semantic_role": "neutral",
+      "foreground": "text",
+      "background": "surface",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S07": {
+      "name": "invalid",
+      "semantic_role": "error",
+      "foreground": "error_fg",
+      "background": "error_bg",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S08": {
+      "name": "submitting",
+      "semantic_role": "pending",
+      "foreground": "pending_fg",
+      "background": "pending_bg",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S09": {
+      "name": "uncertain",
+      "semantic_role": "pending",
+      "foreground": "pending_fg",
+      "background": "pending_bg",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S10": {
+      "name": "success",
+      "semantic_role": "success",
+      "foreground": "success_fg",
+      "background": "success_bg",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S11": {
+      "name": "review_pending",
+      "semantic_role": "pending",
+      "foreground": "pending_fg",
+      "background": "pending_bg",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S12": {
+      "name": "review_rejected",
+      "semantic_role": "error",
+      "foreground": "error_fg",
+      "background": "error_bg",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S13": {
+      "name": "forbidden",
+      "semantic_role": "neutral",
+      "foreground": "text",
+      "background": "surface",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S14": {
+      "name": "session_expired",
+      "semantic_role": "neutral",
+      "foreground": "text",
+      "background": "surface",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S15": {
+      "name": "network_error",
+      "semantic_role": "error",
+      "foreground": "error_fg",
+      "background": "error_bg",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S16": {
+      "name": "upload_failed",
+      "semantic_role": "error",
+      "foreground": "error_fg",
+      "background": "error_bg",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S17": {
+      "name": "unavailable_content",
+      "semantic_role": "neutral",
+      "foreground": "text",
+      "background": "surface",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S18": {
+      "name": "completed",
+      "semantic_role": "neutral",
+      "foreground": "text",
+      "background": "surface",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S19": {
+      "name": "expired",
+      "semantic_role": "neutral",
+      "foreground": "text",
+      "background": "surface",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S20": {
+      "name": "deleted",
+      "semantic_role": "neutral",
+      "foreground": "text",
+      "background": "surface",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S21": {
+      "name": "full",
+      "semantic_role": "neutral",
+      "foreground": "text",
+      "background": "surface",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S22": {
+      "name": "intent_pending",
+      "semantic_role": "pending",
+      "foreground": "pending_fg",
+      "background": "pending_bg",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S23": {
+      "name": "intent_rejected",
+      "semantic_role": "error",
+      "foreground": "error_fg",
+      "background": "error_bg",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S24": {
+      "name": "application_confirmed",
+      "semantic_role": "success",
+      "foreground": "success_fg",
+      "background": "success_bg",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S25": {
+      "name": "blocked",
+      "semantic_role": "error",
+      "foreground": "error_fg",
+      "background": "error_bg",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S26": {
+      "name": "reconnecting",
+      "semantic_role": "pending",
+      "foreground": "pending_fg",
+      "background": "pending_bg",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S27": {
+      "name": "msg_pending_ack",
+      "semantic_role": "pending",
+      "foreground": "pending_fg",
+      "background": "pending_bg",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S28": {
+      "name": "msg_server_received",
+      "semantic_role": "neutral",
+      "foreground": "text",
+      "background": "surface",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S29": {
+      "name": "frozen",
+      "semantic_role": "error",
+      "foreground": "error_fg",
+      "background": "error_bg",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    },
+    "UIB-S30": {
+      "name": "policy_pending",
+      "semantic_role": "neutral",
+      "foreground": "text",
+      "background": "surface",
+      "non_color_cue": "状态名称/说明文字及必要图形；匿名身份与权限不依赖配色"
+    }
+  },
+  "component_ids": [
+    "UIB-C01",
+    "UIB-C02",
+    "UIB-C03",
+    "UIB-C04",
+    "UIB-C05",
+    "UIB-C06",
+    "UIB-C07",
+    "UIB-C08",
+    "UIB-C09",
+    "UIB-C10",
+    "UIB-C11",
+    "UIB-C12",
+    "UIB-C13",
+    "UIB-C14",
+    "UIB-C15",
+    "UIB-C16"
+  ],
+  "common_rules": [
+    "所有主题相同业务/权限事实",
+    "仅配色与布局候选，无新图片/视觉稿",
+    "禁用原因有文字，不通过任意降低透明度逃避可读性",
+    "减少动态效果不隐藏成功/失败状态",
+    "字体放大不以固定高裁剪，不强行将系统缩放限制到测试最大值"
+  ],
+  "scale_test_points": [
+    1.0,
+    1.3,
+    2.0
+  ],
+  "scale_test_points_status": "proposed_sampling_not_scaling_cap",
+  "production_palette_selected": false,
+  "visual_acceptance": "not_reviewed",
+  "device_validation": "not_run",
+  "official_sources": [
+    {
+      "id": "EXT-TEXT",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+      "checked_date": "2026-10-17",
+      "use": "不透明候选普通文本4.5参考；先比较原值，未依赖大字例外"
+    },
+    {
+      "id": "EXT-NONTEXT",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html",
+      "checked_date": "2026-10-17",
+      "use": "适用的必要非文本/边界/焦点与相邻色3:1参考"
+    },
+    {
+      "id": "EXT-FORMULA",
+      "url": "https://www.w3.org/TR/WCAG22/#dfn-relative-luminance",
+      "checked_date": "2026-10-17",
+      "use": "sRGB相对亮度及对比度公式"
+    },
+    {
+      "id": "EXT-FLUTTER-UNIT",
+      "url": "https://api.flutter.dev/flutter/dart-ui/FlutterView/devicePixelRatio.html",
+      "checked_date": "2026-10-17",
+      "use": "Flutter逻辑与物理像素区分，不由截图反推比例"
+    },
+    {
+      "id": "EXT-FLUTTER-A11Y",
+      "url": "https://docs.flutter.dev/ui/accessibility",
+      "checked_date": "2026-10-17",
+      "use": "48×48触控、对比度/大字及辅助技术的官方检查参考；不选定Flutter版本"
+    },
+    {
+      "id": "EXT-SAFEAREA",
+      "url": "https://docs.flutter.dev/ui/adaptive-responsive/safearea-mediaquery",
+      "checked_date": "2026-10-17",
+      "use": "按窗口/键盘/安全区适配，不硬编码截图高度"
+    },
+    {
+      "id": "EXT-ANDROID",
+      "url": "https://developer.android.com/guide/topics/ui/accessibility/apps",
+      "checked_date": "2026-10-17",
+      "use": "48dp平台参考，不替代跨端真机核验"
+    }
+  ]
+}

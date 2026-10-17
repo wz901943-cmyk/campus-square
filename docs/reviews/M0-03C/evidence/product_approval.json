@@ -1,0 +1,43 @@
+{
+  "record_id": "M0-03C-PRODUCT-APPROVAL-20261017",
+  "recorded_at_utc": "2026-10-17T07:25:16.725486+00:00",
+  "approval_source": "explicit_current_user_reply_to_specific_three_item_question",
+  "question_item_id": "[\"request_user_input_async\",\"call_e5a1615f46b4416a97a8df3431f8a181\",0]",
+  "approver": "current_user",
+  "approval_date": "2026-10-17",
+  "approval_timezone": "Asia/Shanghai",
+  "original_message_timestamp": null,
+  "original_message_permalink": null,
+  "exact_reply": "批准上述三项方案",
+  "proposal_path": "docs/reviews/M0-03C/evidence/product_proposal_before_approval.txt",
+  "proposal_sha256": "2a84b1d4813d0f0fb9021ba4ed55df33794215cebaedb892c32d8c35bf46f189",
+  "approved_items": [
+    {
+      "id": "UIC-P01",
+      "status": "approved",
+      "summary": "校园生活标题选填，其余六类及子场景必填；长度及计数另定。"
+    },
+    {
+      "id": "UIC-P02",
+      "status": "approved",
+      "summary": "校园生活话题可不选或单选五个图示固定话题之一；不加自由标签、兴趣编辑或高级主页功能。"
+    },
+    {
+      "id": "UIC-P03",
+      "status": "approved",
+      "summary": "拼车/活动/拼单总人数含发起人；拼车合格多人申请待确认不占额、整体占额、不足整笔拒绝、成功取消释放；同行者不自动获得账号/会话/评价资格；活动两模式保留；搭子/拼单人数为目标。"
+    }
+  ],
+  "exclusions": [
+    "APP-DEC-01..06",
+    "material_license_clearance",
+    "visual_candidate_acceptance",
+    "full_M0_03_acceptance",
+    "M0_04_start",
+    "Flutter_HarmonyOS_implementation",
+    "deployment"
+  ],
+  "independent_github_approve_review": false,
+  "notice": "项目负责人明确批准三项产品规则；并非归档/阶段独立人工验收。原问题链接的完整影响分析按原字节封存，精确原消息时间/URL未知。 封存为原始UTF-8文本以保留原字节及原相对链接上下文；没有改写原提案。",
+  "proposal_original_relative_link_base": "docs/reviews/M0-03C/PRODUCT_DECISION_PROPOSALS.md"
+}

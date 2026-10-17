@@ -1,0 +1,891 @@
+{
+  "task_id": "M0-03C",
+  "baseline_main": "edff736d212379f7b393d31a4b228a8b593e408d",
+  "audited_at_utc": "2026-10-17T07:22:52.336947+00:00",
+  "references": [
+    {
+      "id": "UI-REF-001",
+      "path": "docs/design/references/ui-originals/picture/08C047EF-FF44-45E1-B3AB-F7813922A7D8.PNG",
+      "sha256": "2b9526b0e3b300b1ab086c0a6921145d647a6d7544eccba0b9510454af291f6a",
+      "size_bytes": 1645217,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-002",
+      "path": "docs/design/references/ui-originals/picture/0D24A454-502D-4269-BC9B-8B1ECD9AEAA0.PNG",
+      "sha256": "f252c4b64126162d57839e7f477d581c1d8b07b0cf4f59f2de2a7b4fbd81fd3f",
+      "size_bytes": 1673472,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-003",
+      "path": "docs/design/references/ui-originals/picture/21FB4236-89FC-449A-AEA3-7FBC703ADCAB.PNG",
+      "sha256": "3ba1bb684d68c6db8b68368726ea83e1d6c8e0fc04411a40bda453f4cb07d935",
+      "size_bytes": 1809878,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-004",
+      "path": "docs/design/references/ui-originals/picture/2657C0F9-7367-49EC-92E5-02C61B49637A.PNG",
+      "sha256": "2f26b3629dd0158e72e3c7dab1e7d623bd4c1104bd051a7bc21def2bfc8cf4a4",
+      "size_bytes": 1708692,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-005",
+      "path": "docs/design/references/ui-originals/picture/37D25186-D7B0-4AC6-AE20-BFE3CA989D0E.PNG",
+      "sha256": "1f89af95468d84c685240bc041a1a51f1a35e3ef016dee538e6be4d763830e77",
+      "size_bytes": 1692852,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-006",
+      "path": "docs/design/references/ui-originals/picture/38A311DF-7318-4915-96E9-0FB35E9BA4C4.JPG",
+      "sha256": "292dc62ffda96d33c82980bbece28dc523d5c948756798284938e05d6b8f28f9",
+      "size_bytes": 388272,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-007",
+      "path": "docs/design/references/ui-originals/picture/3EDC36AA-4578-4904-B395-D9266738741A.PNG",
+      "sha256": "b7b31fb07def515cf6a56458ca73d0c84ddd42130fb1a0bdc1a2937e8008e694",
+      "size_bytes": 1873348,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-008",
+      "path": "docs/design/references/ui-originals/picture/4159A56F-5AD4-46C7-8A26-2E4990444006.PNG",
+      "sha256": "b410a94abd323e1965fcf6f3183c88be7223a5fff9cb6fd43a82fd7e7402f11d",
+      "size_bytes": 1521830,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-009",
+      "path": "docs/design/references/ui-originals/picture/5492FF6D-6C10-4BA5-9BA7-6C418B2F185C.PNG",
+      "sha256": "1df57e3a1060939b070edf803d62229087709d055307f4293c766bdea7ec823b",
+      "size_bytes": 2143811,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-010",
+      "path": "docs/design/references/ui-originals/picture/56F09FAF-EF76-4938-ACA4-FC823FC764AC.PNG",
+      "sha256": "ec5e237982b8a7e8fe6ba9c674ab04eb27df567be667a1ab1243dbe8d9da94da",
+      "size_bytes": 1563477,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-011",
+      "path": "docs/design/references/ui-originals/picture/56F36708-0061-4793-9E9C-86504A9B683B.PNG",
+      "sha256": "4da7e263307fe083087f4a96749495e27ee008fd1ffe3a122cfc9708755a1212",
+      "size_bytes": 1782178,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-012",
+      "path": "docs/design/references/ui-originals/picture/5FC67F68-FA19-4C13-A3C5-33C4412FE31A.PNG",
+      "sha256": "5c4eb5fc02af0714b0a8d48f5f6dffb2ef4058f3066e4b3d7f713a2c517f9fb8",
+      "size_bytes": 1773645,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-013",
+      "path": "docs/design/references/ui-originals/picture/62F854A2-C70C-45E9-AA1F-1C34C1D68157.PNG",
+      "sha256": "f72a00c672a33b2530aa45f62b254b5f6e6aa98b8b4f9d5229d55fe9eb82454f",
+      "size_bytes": 1582055,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-014",
+      "path": "docs/design/references/ui-originals/picture/693C0D29-62EC-4219-9114-C02A66817D1C.JPG",
+      "sha256": "e54cca766a51a6d8d7c9faa9d7145983afca9fc40ba17a5e94d2a1357534cd9b",
+      "size_bytes": 200358,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-015",
+      "path": "docs/design/references/ui-originals/picture/758BC63C-1EF8-4F9D-94AB-E2C94B5BF97F.PNG",
+      "sha256": "79eee0bb21427ef7eabc04b5ffd12e3c4755e05d109543a2aafd731fd9e3ccd4",
+      "size_bytes": 2035377,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-016",
+      "path": "docs/design/references/ui-originals/picture/8355AA6D-1EF5-47A1-9EC5-354A051DF648.PNG",
+      "sha256": "038af3bb62d4b1378f48b54ef01640ad77d6130d55f41fd4a7c48438aab11508",
+      "size_bytes": 1546545,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-017",
+      "path": "docs/design/references/ui-originals/picture/86CC650B-3276-4815-9FB6-B6C649A28BBB.PNG",
+      "sha256": "ef27d758f89b7cba3371c30691754dc8590ad4310dd8d25a3f940f8e56bfbad1",
+      "size_bytes": 1640376,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-018",
+      "path": "docs/design/references/ui-originals/picture/8D05B79F-06EC-4204-B9BA-ED1B450BFE82.PNG",
+      "sha256": "23ed99d29dea4221e441c71134482efefaafe34a351be8ab2f414cd5d756510e",
+      "size_bytes": 1710032,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-019",
+      "path": "docs/design/references/ui-originals/picture/942D02ED-BC78-42D7-A1B6-99E3754C1DDE.PNG",
+      "sha256": "7c322d8a4c91f464f61badcc7eb85a05ce707effb56f70594448ded12a5a40c6",
+      "size_bytes": 2223002,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-020",
+      "path": "docs/design/references/ui-originals/picture/99416F68-0E2D-4868-8966-0AECE1E6CAC3.PNG",
+      "sha256": "1fc13dbf3d5340627b67edb6879fbd672ac0e7aab1965cd4298a0db41e415c2e",
+      "size_bytes": 1803437,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-021",
+      "path": "docs/design/references/ui-originals/picture/A82D3B93-4183-43B2-BCA8-20E11D1C1AC8.PNG",
+      "sha256": "c384a1cb6369c626b89c5ba497e3af0070749661951ef3443cc6a3b3a9c385db",
+      "size_bytes": 2550276,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-022",
+      "path": "docs/design/references/ui-originals/picture/A8A382ED-325C-44C9-8DA6-8F7DB7B01C90.JPG",
+      "sha256": "57f1eb7eeca5dff3f5c096e69c9fc10831dd693f14a6e087b50dc1806a5cd9c6",
+      "size_bytes": 373102,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-023",
+      "path": "docs/design/references/ui-originals/picture/B0257DB4-0888-4267-BBA3-7CCABF4065D5.PNG",
+      "sha256": "af44d49e5b825f007d90416e0eae6be541051412d6b08622f3b0aed1616a1abf",
+      "size_bytes": 1537178,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-024",
+      "path": "docs/design/references/ui-originals/picture/BAB81CD5-9978-4CB5-A78F-87645A1FDD12.PNG",
+      "sha256": "465114af25d17d01ab9874bad95f6b018f7e7204ad9a0dcdac23cdb8677d9668",
+      "size_bytes": 1611214,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-025",
+      "path": "docs/design/references/ui-originals/picture/C6DD268C-FC6B-45CE-80A4-5FC25E2972D2.PNG",
+      "sha256": "004fdb00faa06e2c8bd70c54133008661302230060c16918787f17ae0b90a047",
+      "size_bytes": 2095075,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-026",
+      "path": "docs/design/references/ui-originals/picture/D102377F-7D9C-4231-AC6D-1B46A286195D.PNG",
+      "sha256": "e757228732426489b9d0151a10661d6b3c500ee4d8cc4435a8132530a2dd1cf7",
+      "size_bytes": 1769393,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-027",
+      "path": "docs/design/references/ui-originals/picture/D1FC4529-E835-40FE-A8CC-62AD09D6B5CE.PNG",
+      "sha256": "ecd6216977e7d8760217c6f394eff4f2a82fa69e337623c785cc6fbb0d2a7d12",
+      "size_bytes": 1566239,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-028",
+      "path": "docs/design/references/ui-originals/picture/D4F10668-8637-4672-B67A-36F254A6704D.PNG",
+      "sha256": "76c70ea9dd4b8be91f64f6d570aaf0efc4a5facb5e1bac81986c71ce41304c8f",
+      "size_bytes": 2025434,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-029",
+      "path": "docs/design/references/ui-originals/picture/D5169127-1A46-4478-BDED-96E87658DF25.PNG",
+      "sha256": "75a671b890be3f3e309bd69d602ef6f2e5a899039e092affe3cf55056dd348a0",
+      "size_bytes": 1667757,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-030",
+      "path": "docs/design/references/ui-originals/picture/D8C062AF-96FB-456A-9C6C-F5B4534B9A1F.PNG",
+      "sha256": "a804fa0d9970966750e2c29e9c531c2f1c3c0f5db8d60e58ebd3f78182055588",
+      "size_bytes": 1673220,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-031",
+      "path": "docs/design/references/ui-originals/picture/DD94A960-DA20-46D2-9D27-26BDFA0B0749.PNG",
+      "sha256": "f5d687132c3e5f8d4b5a199b680fca1aeecca5f94f359c82b0b73183a8875cdb",
+      "size_bytes": 2096274,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-032",
+      "path": "docs/design/references/ui-originals/picture/E33B3FCC-A7E6-4C82-B46B-0BA5D273776A.PNG",
+      "sha256": "eace42e78fd330af55e539855ca5671aaa7dc49e1834bf97fd993da5fe6fe3d4",
+      "size_bytes": 1999401,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-033",
+      "path": "docs/design/references/ui-originals/picture/E40B7897-9ED6-4B91-B1F4-F5904EEFDA4B.PNG",
+      "sha256": "62c2515f9ab371c3dcbafaa6c90653eb02a3ba4480af3c4c5e8c331099c9d578",
+      "size_bytes": 2059490,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-034",
+      "path": "docs/design/references/ui-originals/picture/EEF4ECC7-5E7E-4378-8D8F-47BE24BB161C.JPG",
+      "sha256": "2dba78a7cba9eeb4ec384dbdcccd02a7fd5710ff2be39d46b9aeac75bf308e06",
+      "size_bytes": 366226,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-035",
+      "path": "docs/design/references/ui-originals/picture/F74D3E61-7BD5-466F-9F25-CC26C0E6DCAC.JPG",
+      "sha256": "a66765d0c640e68f289b13c712cfa7035f105bdbb8784c0e2461496eddcdc8ad",
+      "size_bytes": 375136,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "UI-REF-036",
+      "path": "docs/design/references/ui-originals/picture/F7A4C95A-A042-4E45-B0FA-1B349A81386C.PNG",
+      "sha256": "04ed5b84952603dcaabacf62cdc1f56ca6e981648af6fe01e1bf0ccc96a22010",
+      "size_bytes": 1559298,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": "user_confirmed_final",
+      "detailed_visual_acceptance_status": null,
+      "license_status": "not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "ARCHIVE-HOME-V2",
+      "path": "docs/design/references/homepage-v2.png",
+      "sha256": "9025a72e59be6d0e5b0bc21ab88a5cc3fdfc3002e24ee6c5fd3b9c33052f087d",
+      "size_bytes": 1941449,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": null,
+      "detailed_visual_acceptance_status": "not_reviewed",
+      "license_status": "unknown_not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    },
+    {
+      "id": "ARCHIVE-THREE-PANEL-V1",
+      "path": "docs/design/references/ui-three-panel-v1.png",
+      "sha256": "59d12b28c25572436e9685f1825c9a1815eec4b70a8efd203214b98fb95ddb41",
+      "size_bytes": 1864788,
+      "asset_kind": "whole_ui_reference_not_independent_production_asset",
+      "confirmation_status": null,
+      "detailed_visual_acceptance_status": "not_reviewed",
+      "license_status": "unknown_not_verified",
+      "license_evidence": null,
+      "distribution_clearance": "not_established_by_reference_confirmation"
+    }
+  ],
+  "existing_independent_font_or_svg_files": [],
+  "repository_license_notice_files": [],
+  "named_local_source_roots": [
+    {
+      "root": "D:\\suyin\\pic",
+      "exists": true,
+      "files": []
+    },
+    {
+      "root": "D:\\suyin\\picture",
+      "exists": true,
+      "files": [
+        {
+          "relative_path": "08C047EF-FF44-45E1-B3AB-F7813922A7D8.PNG",
+          "size_bytes": 1645217,
+          "sha256": "2b9526b0e3b300b1ab086c0a6921145d647a6d7544eccba0b9510454af291f6a",
+          "mtime_ns": 1792045874099323600,
+          "exact_reference_match": "UI-REF-001",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "0D24A454-502D-4269-BC9B-8B1ECD9AEAA0.PNG",
+          "size_bytes": 1673472,
+          "sha256": "f252c4b64126162d57839e7f477d581c1d8b07b0cf4f59f2de2a7b4fbd81fd3f",
+          "mtime_ns": 1792206287574185400,
+          "exact_reference_match": "UI-REF-002",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "21FB4236-89FC-449A-AEA3-7FBC703ADCAB.PNG",
+          "size_bytes": 1809878,
+          "sha256": "3ba1bb684d68c6db8b68368726ea83e1d6c8e0fc04411a40bda453f4cb07d935",
+          "mtime_ns": 1792206281256134200,
+          "exact_reference_match": "UI-REF-003",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "2657C0F9-7367-49EC-92E5-02C61B49637A.PNG",
+          "size_bytes": 1708692,
+          "sha256": "2f26b3629dd0158e72e3c7dab1e7d623bd4c1104bd051a7bc21def2bfc8cf4a4",
+          "mtime_ns": 1792206297193644200,
+          "exact_reference_match": "UI-REF-004",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "37D25186-D7B0-4AC6-AE20-BFE3CA989D0E.PNG",
+          "size_bytes": 1692852,
+          "sha256": "1f89af95468d84c685240bc041a1a51f1a35e3ef016dee538e6be4d763830e77",
+          "mtime_ns": 1792206266796258900,
+          "exact_reference_match": "UI-REF-005",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "38A311DF-7318-4915-96E9-0FB35E9BA4C4.JPG",
+          "size_bytes": 388272,
+          "sha256": "292dc62ffda96d33c82980bbece28dc523d5c948756798284938e05d6b8f28f9",
+          "mtime_ns": 1792206287353631300,
+          "exact_reference_match": "UI-REF-006",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "3EDC36AA-4578-4904-B395-D9266738741A.PNG",
+          "size_bytes": 1873348,
+          "sha256": "b7b31fb07def515cf6a56458ca73d0c84ddd42130fb1a0bdc1a2937e8008e694",
+          "mtime_ns": 1792206268521552000,
+          "exact_reference_match": "UI-REF-007",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "4159A56F-5AD4-46C7-8A26-2E4990444006.PNG",
+          "size_bytes": 1521830,
+          "sha256": "b410a94abd323e1965fcf6f3183c88be7223a5fff9cb6fd43a82fd7e7402f11d",
+          "mtime_ns": 1792206277511682000,
+          "exact_reference_match": "UI-REF-008",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "5492FF6D-6C10-4BA5-9BA7-6C418B2F185C.PNG",
+          "size_bytes": 2143811,
+          "sha256": "1df57e3a1060939b070edf803d62229087709d055307f4293c766bdea7ec823b",
+          "mtime_ns": 1792206252624885600,
+          "exact_reference_match": "UI-REF-009",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "56F09FAF-EF76-4938-ACA4-FC823FC764AC.PNG",
+          "size_bytes": 1563477,
+          "sha256": "ec5e237982b8a7e8fe6ba9c674ab04eb27df567be667a1ab1243dbe8d9da94da",
+          "mtime_ns": 1792206258764932800,
+          "exact_reference_match": "UI-REF-010",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "56F36708-0061-4793-9E9C-86504A9B683B.PNG",
+          "size_bytes": 1782178,
+          "sha256": "4da7e263307fe083087f4a96749495e27ee008fd1ffe3a122cfc9708755a1212",
+          "mtime_ns": 1792206267599580600,
+          "exact_reference_match": "UI-REF-011",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "5FC67F68-FA19-4C13-A3C5-33C4412FE31A.PNG",
+          "size_bytes": 1773645,
+          "sha256": "5c4eb5fc02af0714b0a8d48f5f6dffb2ef4058f3066e4b3d7f713a2c517f9fb8",
+          "mtime_ns": 1792206271146838800,
+          "exact_reference_match": "UI-REF-012",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "62F854A2-C70C-45E9-AA1F-1C34C1D68157.PNG",
+          "size_bytes": 1582055,
+          "sha256": "f72a00c672a33b2530aa45f62b254b5f6e6aa98b8b4f9d5229d55fe9eb82454f",
+          "mtime_ns": 1792206262175733700,
+          "exact_reference_match": "UI-REF-013",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "693C0D29-62EC-4219-9114-C02A66817D1C.JPG",
+          "size_bytes": 200358,
+          "sha256": "e54cca766a51a6d8d7c9faa9d7145983afca9fc40ba17a5e94d2a1357534cd9b",
+          "mtime_ns": 1792206284426319600,
+          "exact_reference_match": "UI-REF-014",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "758BC63C-1EF8-4F9D-94AB-E2C94B5BF97F.PNG",
+          "size_bytes": 2035377,
+          "sha256": "79eee0bb21427ef7eabc04b5ffd12e3c4755e05d109543a2aafd731fd9e3ccd4",
+          "mtime_ns": 1792206256889973700,
+          "exact_reference_match": "UI-REF-015",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "8355AA6D-1EF5-47A1-9EC5-354A051DF648.PNG",
+          "size_bytes": 1546545,
+          "sha256": "038af3bb62d4b1378f48b54ef01640ad77d6130d55f41fd4a7c48438aab11508",
+          "mtime_ns": 1792206271937103700,
+          "exact_reference_match": "UI-REF-016",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "86CC650B-3276-4815-9FB6-B6C649A28BBB.PNG",
+          "size_bytes": 1640376,
+          "sha256": "ef27d758f89b7cba3371c30691754dc8590ad4310dd8d25a3f940f8e56bfbad1",
+          "mtime_ns": 1792206261371502500,
+          "exact_reference_match": "UI-REF-017",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "8D05B79F-06EC-4204-B9BA-ED1B450BFE82.PNG",
+          "size_bytes": 1710032,
+          "sha256": "23ed99d29dea4221e441c71134482efefaafe34a351be8ab2f414cd5d756510e",
+          "mtime_ns": 1792206266753469300,
+          "exact_reference_match": "UI-REF-018",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "942D02ED-BC78-42D7-A1B6-99E3754C1DDE.PNG",
+          "size_bytes": 2223002,
+          "sha256": "7c322d8a4c91f464f61badcc7eb85a05ce707effb56f70594448ded12a5a40c6",
+          "mtime_ns": 1792206264456758000,
+          "exact_reference_match": "UI-REF-019",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "99416F68-0E2D-4868-8966-0AECE1E6CAC3.PNG",
+          "size_bytes": 1803437,
+          "sha256": "1fc13dbf3d5340627b67edb6879fbd672ac0e7aab1965cd4298a0db41e415c2e",
+          "mtime_ns": 1792206282915863000,
+          "exact_reference_match": "UI-REF-020",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "A82D3B93-4183-43B2-BCA8-20E11D1C1AC8.PNG",
+          "size_bytes": 2550276,
+          "sha256": "c384a1cb6369c626b89c5ba497e3af0070749661951ef3443cc6a3b3a9c385db",
+          "mtime_ns": 1792206282370980600,
+          "exact_reference_match": "UI-REF-021",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "A8A382ED-325C-44C9-8DA6-8F7DB7B01C90.JPG",
+          "size_bytes": 373102,
+          "sha256": "57f1eb7eeca5dff3f5c096e69c9fc10831dd693f14a6e087b50dc1806a5cd9c6",
+          "mtime_ns": 1792206259278396200,
+          "exact_reference_match": "UI-REF-022",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "B0257DB4-0888-4267-BBA3-7CCABF4065D5.PNG",
+          "size_bytes": 1537178,
+          "sha256": "af44d49e5b825f007d90416e0eae6be541051412d6b08622f3b0aed1616a1abf",
+          "mtime_ns": 1792206253430732300,
+          "exact_reference_match": "UI-REF-023",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "BAB81CD5-9978-4CB5-A78F-87645A1FDD12.PNG",
+          "size_bytes": 1611214,
+          "sha256": "465114af25d17d01ab9874bad95f6b018f7e7204ad9a0dcdac23cdb8677d9668",
+          "mtime_ns": 1792206252300631600,
+          "exact_reference_match": "UI-REF-024",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "C6DD268C-FC6B-45CE-80A4-5FC25E2972D2.PNG",
+          "size_bytes": 2095075,
+          "sha256": "004fdb00faa06e2c8bd70c54133008661302230060c16918787f17ae0b90a047",
+          "mtime_ns": 1792206285770432100,
+          "exact_reference_match": "UI-REF-025",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "D102377F-7D9C-4231-AC6D-1B46A286195D.PNG",
+          "size_bytes": 1769393,
+          "sha256": "e757228732426489b9d0151a10661d6b3c500ee4d8cc4435a8132530a2dd1cf7",
+          "mtime_ns": 1792206265890220900,
+          "exact_reference_match": "UI-REF-026",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "D1FC4529-E835-40FE-A8CC-62AD09D6B5CE.PNG",
+          "size_bytes": 1566239,
+          "sha256": "ecd6216977e7d8760217c6f394eff4f2a82fa69e337623c785cc6fbb0d2a7d12",
+          "mtime_ns": 1792206274257490300,
+          "exact_reference_match": "UI-REF-027",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "D4F10668-8637-4672-B67A-36F254A6704D.PNG",
+          "size_bytes": 2025434,
+          "sha256": "76c70ea9dd4b8be91f64f6d570aaf0efc4a5facb5e1bac81986c71ce41304c8f",
+          "mtime_ns": 1792206275966408500,
+          "exact_reference_match": "UI-REF-028",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "D5169127-1A46-4478-BDED-96E87658DF25.PNG",
+          "size_bytes": 1667757,
+          "sha256": "75a671b890be3f3e309bd69d602ef6f2e5a899039e092affe3cf55056dd348a0",
+          "mtime_ns": 1792206249740276100,
+          "exact_reference_match": "UI-REF-029",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "D8C062AF-96FB-456A-9C6C-F5B4534B9A1F.PNG",
+          "size_bytes": 1673220,
+          "sha256": "a804fa0d9970966750e2c29e9c531c2f1c3c0f5db8d60e58ebd3f78182055588",
+          "mtime_ns": 1792206261940406500,
+          "exact_reference_match": "UI-REF-030",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "DD94A960-DA20-46D2-9D27-26BDFA0B0749.PNG",
+          "size_bytes": 2096274,
+          "sha256": "f5d687132c3e5f8d4b5a199b680fca1aeecca5f94f359c82b0b73183a8875cdb",
+          "mtime_ns": 1792206260524821200,
+          "exact_reference_match": "UI-REF-031",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "E33B3FCC-A7E6-4C82-B46B-0BA5D273776A.PNG",
+          "size_bytes": 1999401,
+          "sha256": "eace42e78fd330af55e539855ca5671aaa7dc49e1834bf97fd993da5fe6fe3d4",
+          "mtime_ns": 1792206253236291300,
+          "exact_reference_match": "UI-REF-032",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "E40B7897-9ED6-4B91-B1F4-F5904EEFDA4B.PNG",
+          "size_bytes": 2059490,
+          "sha256": "62c2515f9ab371c3dcbafaa6c90653eb02a3ba4480af3c4c5e8c331099c9d578",
+          "mtime_ns": 1792206255281837100,
+          "exact_reference_match": "UI-REF-033",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "EEF4ECC7-5E7E-4378-8D8F-47BE24BB161C.JPG",
+          "size_bytes": 366226,
+          "sha256": "2dba78a7cba9eeb4ec384dbdcccd02a7fd5710ff2be39d46b9aeac75bf308e06",
+          "mtime_ns": 1792206287935720100,
+          "exact_reference_match": "UI-REF-034",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "F74D3E61-7BD5-466F-9F25-CC26C0E6DCAC.JPG",
+          "size_bytes": 375136,
+          "sha256": "a66765d0c640e68f289b13c712cfa7035f105bdbb8784c0e2461496eddcdc8ad",
+          "mtime_ns": 1792206277888838700,
+          "exact_reference_match": "UI-REF-035",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "F7A4C95A-A042-4E45-B0FA-1B349A81386C.PNG",
+          "size_bytes": 1559298,
+          "sha256": "04ed5b84952603dcaabacf62cdc1f56ca6e981648af6fe01e1bf0ccc96a22010",
+          "mtime_ns": 1792206254773367400,
+          "exact_reference_match": "UI-REF-036",
+          "copied_to_repository_by_this_task": false
+        }
+      ]
+    },
+    {
+      "root": "C:\\Users\\19857\\Pictures\\主要图片",
+      "exists": true,
+      "files": [
+        {
+          "relative_path": "三联UI图.png",
+          "size_bytes": 1864788,
+          "sha256": "59d12b28c25572436e9685f1825c9a1815eec4b70a8efd203214b98fb95ddb41",
+          "mtime_ns": 1792029725164471500,
+          "exact_reference_match": "ARCHIVE-THREE-PANEL-V1",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "校园助手我的页面.png",
+          "size_bytes": 1592875,
+          "sha256": "9242f5c60c1ac40e796c2b6e23837196a6f9f04d852a57d434baa538655c7a64",
+          "mtime_ns": 1792050614859872600,
+          "exact_reference_match": null,
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "校园消息中心插画界面.png",
+          "size_bytes": 1546545,
+          "sha256": "038af3bb62d4b1378f48b54ef01640ad77d6130d55f41fd4a7c48438aab11508",
+          "mtime_ns": 1792047894417934600,
+          "exact_reference_match": "UI-REF-016",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "校园跑腿聊天界面.png",
+          "size_bytes": 1566239,
+          "sha256": "ecd6216977e7d8760217c6f394eff4f2a82fa69e337623c785cc6fbb0d2a7d12",
+          "mtime_ns": 1792048459591774300,
+          "exact_reference_match": "UI-REF-027",
+          "copied_to_repository_by_this_task": false
+        },
+        {
+          "relative_path": "首页.png",
+          "size_bytes": 1941449,
+          "sha256": "9025a72e59be6d0e5b0bc21ab88a5cc3fdfc3002e24ee6c5fd3b9c33052f087d",
+          "mtime_ns": 1792034860027640600,
+          "exact_reference_match": "ARCHIVE-HOME-V2",
+          "copied_to_repository_by_this_task": false
+        }
+      ]
+    }
+  ],
+  "word_container_scan": [
+    {
+      "path": "docs/original_word/01_正式PRD_V1.0.docx",
+      "sha256": "e52760d1332be4aeaabfa0ee2590150b4b83e51c7817eb00c4435cfa1c19e642",
+      "embedded_media": 0,
+      "embedded_fonts": 0
+    },
+    {
+      "path": "docs/original_word/02_技术架构_V1.0.docx",
+      "sha256": "46c7570d68501e318f308d6256288e75e4bfc967a2b21bf51a4ba1172994e624",
+      "embedded_media": 0,
+      "embedded_fonts": 0
+    },
+    {
+      "path": "docs/original_word/03_数据库设计_V1.0.docx",
+      "sha256": "54dde19ee4c24a8222c06a265e5b3406b588fcec18517188c99a24110a801bbc",
+      "embedded_media": 0,
+      "embedded_fonts": 0
+    },
+    {
+      "path": "docs/original_word/04_工程规范_V1.0.docx",
+      "sha256": "6fd7aedc9118b32186d53adccb3deaaca72c53e5b641f849c55015040364ed2e",
+      "embedded_media": 0,
+      "embedded_fonts": 0
+    },
+    {
+      "path": "docs/original_word/05_Codex分阶段开发方案_V1.0.docx",
+      "sha256": "2430257f099dbc3930ddc23c2ea23de2ad1df8085547056b82515ffe9737b086",
+      "embedded_media": 0,
+      "embedded_fonts": 0
+    }
+  ],
+  "independent_material_needs": [
+    {
+      "id": "UIC-AS01",
+      "type": "局部兔子/手绘插画独立素材",
+      "status": "not_supplied",
+      "source": null,
+      "license": null,
+      "evidence": null,
+      "next": "负责人提供原作者/来源/许可和独立文件；不从确认图裁出生产资产"
+    },
+    {
+      "id": "UIC-AS02",
+      "type": "统一图标独立文件",
+      "status": "not_supplied",
+      "source": null,
+      "license": null,
+      "evidence": null,
+      "next": "后续受控素材任务提供原创或有凭据来源；不新增专属角色/复杂功能"
+    },
+    {
+      "id": "UIC-AS03",
+      "type": "装饰展示字体",
+      "status": "not_supplied",
+      "source": null,
+      "license": null,
+      "evidence": null,
+      "next": "当前不打包未知字体；可保留系统字体作为实现候选，具体授权/效果实施期核验"
+    },
+    {
+      "id": "UIC-AS04",
+      "type": "系统中文字体运行时使用策略",
+      "status": "planned_no_font_files_bundled",
+      "source": "platform_runtime_not_an_imported_asset",
+      "license": null,
+      "evidence": null,
+      "next": "不从Windows字体目录复制/重新分发字体；并不声明所有平台使用条件已核实"
+    }
+  ],
+  "source_zip": {
+    "path": "D:/suyin/picture.zip",
+    "sha256": "a92dd20d254dc4085a72b2b88b44e3e30dd727e86982678eec1c3905e4f890cc",
+    "files": 36,
+    "directories": 1,
+    "independent_materials_or_license_files": 0
+  },
+  "clearance_status": "missing_source_and_license_evidence",
+  "limitation": "仅指定仓库/ZIP/原始图片目录与五Word的可提供材料盘点；未访问全盘私人目录，未作法律结论，未下载/生成/裁切/复制新素材。"
+}
