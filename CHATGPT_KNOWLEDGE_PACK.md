@@ -1,7 +1,7 @@
 # 校园信息广场 · ChatGPT × Codex 知识快照 V1.0
 
-- 生成时间（UTC）：2026-10-17T14:34:25+00:00
-- Git HEAD：1bc7609d98ff5131124409e5651f6bd18439fa50
+- 生成时间（UTC）：2026-10-17T15:17:40+00:00
+- Git HEAD：f34c32b3e42f1ae6a9dca60472261c46f1209f70
 - 设计基线：D100，V1.0 冻结、受控变更，M0–M6 阶段交付
 - 注意：这是静态快照；不自动更新 ChatGPT 项目附件，不证明最新 GitHub 仓库状态或业务测试
 
@@ -9,8 +9,8 @@
 
 - PROJECT_CONTEXT.md SHA256 前16位: ea6c139c2c893fbf
 - DECISION_LOG.md SHA256 前16位: 206b0792dec2b880
-- PROJECT_PROGRESS.md SHA256 前16位: 0cf9ac8ae18f65cf
-- HANDOFF.md SHA256 前16位: 83f60ffd0db5cc29
+- PROJECT_PROGRESS.md SHA256 前16位: c856f54474810ea3
+- HANDOFF.md SHA256 前16位: daa3077860afe170
 - SYNC_POLICY.md SHA256 前16位: 4406be6800c896ab
 - AGENTS.md SHA256 前16位: 78b4093a685fafc1
 - docs/requirements/DECISION_MATRIX.md SHA256 前16位: 620d3abb153b826e
@@ -20,7 +20,7 @@
 - docs/DATABASE_DESIGN.md SHA256 前16位: 177e613997fd342e
 - docs/ENGINEERING_STANDARDS.md SHA256 前16位: 61d60aaeadf34877
 - docs/CODEX_DEVELOPMENT_PLAN.md SHA256 前16位: c0edb92d58a1128c
-- docs/design/UI_DESIGN_SYSTEM.md SHA256 前16位: a8732117d068ac1c
+- docs/design/UI_DESIGN_SYSTEM.md SHA256 前16位: 1ecc65c2335352fd
 - docs/design/UI_AND_INTERACTION.md SHA256 前16位: fa83c8bfe13ae944
 - docs/design/PUBLISH_FORM_COMMON_SPEC.md SHA256 前16位: bcd64ae7ff923186
 - docs/testing/TEST_PLAN.md SHA256 前16位: 9918e3c46b2700c7
@@ -397,6 +397,16 @@ PR #9 已合并，本轮 main 观察基准为 `9be5e006b4ca301b3eb6e1cc820efd189
 ---
 
 ## 来源：PROJECT_PROGRESS.md
+
+# 2026-10-17｜M0-03 首页欢迎横幅补充
+
+负责人“好，那你补一下吧”授权本轮补齐首页校园欢迎横幅。[交付目录与预览](docs/design/banners/home-welcome-v1/README.md)保存2172×724的透明PNG、实际提示词、来源/哈希与核验记录；左侧留给真实文字，右侧为黄色卫衣白兔及校园场景。当前为 generated_pending_user_visual_review，待负责人查看成品，不自批最终视觉。
+
+[补充记录](docs/reviews/M0-03-ACCEPTANCE/HOME_WELCOME_BANNER_ADDENDUM.md)区分文件交付、静态预览、实际实施和设备验收；原47素材、38原图、App图标暂选和历史验收保持。只补本横幅，6APP待决与14风险保持；现有PR #18保持Draft/未合并，不启动其他插画批量制作、图标平台导出或后续工程。
+
+以下保留本轮前的历史正文，原字节不改。
+
+---
 
 # 2026-10-17｜M0-03 App 图标用户暂选补充
 
@@ -807,6 +817,16 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：HANDOFF.md
+
+# 2026-10-17｜M0-03 首页欢迎横幅补充
+
+负责人“好，那你补一下吧”授权本轮补齐首页校园欢迎横幅。[交付目录与预览](docs/design/banners/home-welcome-v1/README.md)保存2172×724的透明PNG、实际提示词、来源/哈希与核验记录；左侧留给真实文字，右侧为黄色卫衣白兔及校园场景。当前为 generated_pending_user_visual_review，待负责人查看成品，不自批最终视觉。
+
+[补充记录](docs/reviews/M0-03-ACCEPTANCE/HOME_WELCOME_BANNER_ADDENDUM.md)区分文件交付、静态预览、实际实施和设备验收；原47素材、38原图、App图标暂选和历史验收保持。只补本横幅，6APP待决与14风险保持；现有PR #18保持Draft/未合并，不启动其他插画批量制作、图标平台导出或后续工程。
+
+以下保留本轮前的历史正文，原字节不改。
+
+---
 
 # 2026-10-17｜M0-03 App 图标用户暂选补充
 
@@ -2321,6 +2341,14 @@ D099 确定顺序：M0 工程准备 → M1 账号认证 → M2 信息广场 → 
 ---
 
 ## 来源：docs/design/UI_DESIGN_SYSTEM.md
+
+# 2026-10-17｜首页欢迎横幅独立素材
+
+[横幅、文字排版预览及来源](banners/home-welcome-v1/README.md)已交付：2172×724透明PNG，左侧留给真实文字，右侧为黄色卫衣白兔与校园场景。状态为 **generated_pending_user_visual_review**，尚待用户对成品确认；原首页参考图、47素材、App图标暂选与历史验收不变。使用范围仅UIB-P01首页普通局部装饰，非全页背景、专属吉祥物或新增互动。[本轮补充记录](../reviews/M0-03-ACCEPTANCE/HOME_WELCOME_BANNER_ADDENDUM.md)。
+
+以下原规范与历史状态按原始字节保留。
+
+---
 
 # 2026-10-17｜App 启动图标暂选
 

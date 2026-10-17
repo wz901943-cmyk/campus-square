@@ -1,3 +1,11 @@
+# 2026-10-17｜首页欢迎横幅独立素材
+
+[横幅、文字排版预览及来源](banners/home-welcome-v1/README.md)已交付：2172×724透明PNG，左侧留给真实文字，右侧为黄色卫衣白兔与校园场景。状态为 **generated_pending_user_visual_review**，尚待用户对成品确认；原首页参考图、47素材、App图标暂选与历史验收不变。使用范围仅UIB-P01首页普通局部装饰，非全页背景、专属吉祥物或新增互动。[本轮补充记录](../reviews/M0-03-ACCEPTANCE/HOME_WELCOME_BANNER_ADDENDUM.md)。
+
+以下原规范与历史状态按原始字节保留。
+
+---
+
 # 2026-10-17｜App 启动图标暂选
 
 负责人已暂选奶白/浅杏「右下探头兔」圆角效果，状态 **user_provisionally_selected**，未最终冻结。[源图、效果、来源与提示词](app-icon/v0-provisional/README.md)，[M0-03 补充记录](../reviews/M0-03-ACCEPTANCE/APP_ICON_ADDENDUM.md)。本选择只增加 App 启动图标设计参考，不替换页面内既有手绘图标、主题或白兔插画规范，不增加角色互动或专属吉祥物功能。AI 编辑的圆角效果仅供预览，正式资源导出和平台遮罩/安全区另行验证。
