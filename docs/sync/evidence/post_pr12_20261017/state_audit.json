@@ -1,0 +1,177 @@
+{
+  "task": "POST-PR12-STATUS-SYNC-20261017",
+  "observed_at_utc": "2026-10-17T06:04:10.835Z",
+  "baseline_main": "bac9f9f38d59d8f896a9d4c035c5086d8d9914f4",
+  "branch": "docs/post-pr12-status-sync",
+  "github": {
+    "observed_at_utc": "2026-10-17T06:04:10.835Z",
+    "pr11": {
+      "url": "https://github.com/wz901943-cmyk/campus-square/pull/11",
+      "number": 11,
+      "state": "closed",
+      "merged": true,
+      "draft": false,
+      "merge_commit_sha": "06ac761c3df32dac52b62e9958427d4878e2cbdf",
+      "merged_at": "2026-10-17T05:44:25Z",
+      "base": "main",
+      "base_sha": "c2e420a0822468d8786f09c004ded55fbcc3d003",
+      "head_sha": "9b5a9fa6b65d6753d3c7a6f19c7835c85222b0ec"
+    },
+    "pr12": {
+      "url": "https://github.com/wz901943-cmyk/campus-square/pull/12",
+      "number": 12,
+      "state": "closed",
+      "merged": true,
+      "draft": false,
+      "merge_commit_sha": "bac9f9f38d59d8f896a9d4c035c5086d8d9914f4",
+      "merged_at": "2026-10-17T05:58:35Z",
+      "base": "main",
+      "base_sha": "06ac761c3df32dac52b62e9958427d4878e2cbdf",
+      "head_sha": "e86c70425c09ebf908ce9985e35fe6002b8bbb20"
+    }
+  },
+  "documentation_status": "completed",
+  "validation_status": "passed",
+  "archive_human_acceptance_status": "not_reviewed",
+  "human_acceptance_status": "not_reviewed",
+  "reviewer": null,
+  "accepted_at": null,
+  "acceptance_evidence": null,
+  "image_confirmation": {
+    "batch_count": 36,
+    "batch_status": "user_confirmed_final",
+    "prior_original_count": 2,
+    "combined_count": 38
+  },
+  "pending_APP_DEC_count": 6,
+  "open_risk_gate_count": 14,
+  "m0_03a_started": false,
+  "flutter_or_harmonyos_started": false,
+  "product_decisions_changed": false,
+  "external_chatgpt_attachments_updated": false,
+  "audit": [
+    {
+      "path": "AGENTS.md",
+      "classification": "current_status_corrected_with_explicit_historical_boundary",
+      "baseline_sha256": "c455f8ed3940e8a80bc0d4335f213a024e876cdf5df06076feca98cae867a44e",
+      "historical_body_preserved_byte_for_byte": true,
+      "new_sha256": "be3ba1f90a2c458a4f9a3167e6909166a49d2f9103ad8cc967fac332adcfbe94",
+      "old_PR12_reference_lines": [
+        3
+      ]
+    },
+    {
+      "path": "PROJECT_PROGRESS.md",
+      "classification": "current_status_corrected_with_explicit_historical_boundary",
+      "baseline_sha256": "ef4772e45d537a6dca74a70311326940a154e23e17b9dc1857fe19b825132a5c",
+      "historical_body_preserved_byte_for_byte": true,
+      "new_sha256": "28ca004a28fc248e8b28d40dc54f1789d25a285eff931e0a68981e2d3b6bc49c",
+      "old_PR12_reference_lines": [
+        1,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "path": "HANDOFF.md",
+      "classification": "current_status_corrected_with_explicit_historical_boundary",
+      "baseline_sha256": "4105cebf5b641eba60624ef7a2e860c8ee960a3851b7eb5f0d4762c8fad8f2cd",
+      "historical_body_preserved_byte_for_byte": true,
+      "new_sha256": "aa369fba5240a11dab24fbbc230add0824cf20d5ceff6791858a0fd498d53922",
+      "old_PR12_reference_lines": [
+        1,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "path": "CHANGELOG.md",
+      "classification": "current_status_corrected_with_explicit_historical_boundary",
+      "baseline_sha256": "8422a3a5d01c0545358ee6e6e28ec79ea2dbf79ebc0a69eb340352205c8fb4c0",
+      "historical_body_preserved_byte_for_byte": true,
+      "new_sha256": "03aa76c8e55f01fc74d998ecdf1639338a5523e277406c76e1219a057093b2ad",
+      "old_PR12_reference_lines": [
+        1,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "path": "docs/design/UI_DESIGN_SYSTEM.md",
+      "classification": "current_status_corrected_with_explicit_historical_boundary",
+      "baseline_sha256": "7c94340e7cde2f9c8b516ce81799a7ab333d14d5a018c62b3ab7bbe83f31c18c",
+      "historical_body_preserved_byte_for_byte": true,
+      "new_sha256": "0f85c23dfd3c20cd641443434085c5cf8c1cd1e04b16aa368994a4cb6ab3ba3b",
+      "old_PR12_reference_lines": [
+        1,
+        5
+      ]
+    },
+    {
+      "path": "docs/design/references/README.md",
+      "classification": "current_status_corrected_with_explicit_historical_boundary",
+      "baseline_sha256": "7fdf94e5b5e477494868b29bba0d52fded6abef3151b6310bb6eeb910de9f324",
+      "historical_body_preserved_byte_for_byte": true,
+      "new_sha256": "95efa313d5db0e10b6c0d055d1b7becc51b53e2b0e6409a727136c3405a3d8fb",
+      "old_PR12_reference_lines": [
+        3,
+        5
+      ]
+    },
+    {
+      "path": "docs/sync/PR12_UI_ARCHIVE_RECONCILIATION_20261017.md",
+      "classification": "current_status_corrected_with_explicit_historical_boundary",
+      "baseline_sha256": "022e255cd73a7172c63f024040a3f2418020340202614204423538c06dac8bff",
+      "historical_body_preserved_byte_for_byte": true,
+      "new_sha256": "d818aee1253d74a3d66b15934f27265ba94e0247cdbc595d01666ce9c40ac6c7",
+      "old_PR12_reference_lines": [
+        1,
+        3,
+        8,
+        10,
+        12,
+        32,
+        34,
+        40
+      ]
+    },
+    {
+      "path": "DECISION_LOG.md",
+      "classification": "preserve_original_confirmation_provenance_or_historical_delivery_record",
+      "baseline_sha256": "16c9a3dcd34e96d8b9b931cee5b57850c8388296217e6bacc07f73b1a0e16fdf",
+      "unchanged": true,
+      "reason": "Final-confirmation decision/index/provenance and historical archive scope are separate from current merged PR state; no active PR12 merge instruction."
+    },
+    {
+      "path": "docs/design/references/UI_REFERENCE_INDEX.md",
+      "classification": "preserve_original_confirmation_provenance_or_historical_delivery_record",
+      "baseline_sha256": "db207f8eef5ef03ef8f0a2382184e29cbbebd340c0c59e0270a95ec1425267ab",
+      "unchanged": true,
+      "reason": "Final-confirmation decision/index/provenance and historical archive scope are separate from current merged PR state; no active PR12 merge instruction."
+    },
+    {
+      "path": "docs/design/references/UI_REFERENCE_MANIFEST.json",
+      "classification": "preserve_original_confirmation_provenance_or_historical_delivery_record",
+      "baseline_sha256": "2f47f42059cf7859508053be29d3669b6bd3dedf716746ec2482c07127df6871",
+      "unchanged": true,
+      "reason": "Final-confirmation decision/index/provenance and historical archive scope are separate from current merged PR state; no active PR12 merge instruction."
+    },
+    {
+      "path": "docs/design/references/sources.json",
+      "classification": "preserve_original_confirmation_provenance_or_historical_delivery_record",
+      "baseline_sha256": "389381436de07966319578693e692c75d5e927d71cc0280d43e29ef9841ac948",
+      "unchanged": true,
+      "reason": "Final-confirmation decision/index/provenance and historical archive scope are separate from current merged PR state; no active PR12 merge instruction."
+    }
+  ],
+  "audit_scope": "All Markdown and JSON PR12 references were searched; active document entries above corrected, generated knowledge rebuilt; prior docs/**/evidence snapshots retained as immutable historical evidence.",
+  "non_validation_observations": [
+    "Initial sandboxed local clone failed because Git sh subprocess was restricted; elevated independent clone succeeded. No original worktree changed.",
+    "First preflight attempted to read a local main branch absent in this independent clone; check corrected to preserve its absence, without creating or modifying main."
+  ],
+  "validation_record": "validation_results.json",
+  "validation_scope": "13 applicable status/document/image checks on changed worktree; not business or human acceptance."
+}

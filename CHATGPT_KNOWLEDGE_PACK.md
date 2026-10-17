@@ -1,7 +1,7 @@
 # 校园信息广场 · ChatGPT × Codex 知识快照 V1.0
 
-- 生成时间（UTC）：2026-10-17T05:49:39+00:00
-- Git HEAD：1057ee12baecb17c79f382aa83f74db24f4fe15c
+- 生成时间（UTC）：2026-10-17T06:06:13+00:00
+- Git HEAD：bac9f9f38d59d8f896a9d4c035c5086d8d9914f4
 - 设计基线：D100，V1.0 冻结、受控变更，M0–M6 阶段交付
 - 注意：这是静态快照；不自动更新 ChatGPT 项目附件，不证明最新 GitHub 仓库状态或业务测试
 
@@ -9,10 +9,10 @@
 
 - PROJECT_CONTEXT.md SHA256 前16位: 61d0be85efc967b4
 - DECISION_LOG.md SHA256 前16位: 9f197b39a8b1d546
-- PROJECT_PROGRESS.md SHA256 前16位: 688cf74c7a89a254
-- HANDOFF.md SHA256 前16位: 5d8a25cd5f3f5ffa
+- PROJECT_PROGRESS.md SHA256 前16位: e6f46c90c903aa21
+- HANDOFF.md SHA256 前16位: 0a4153a588922288
 - SYNC_POLICY.md SHA256 前16位: 4406be6800c896ab
-- AGENTS.md SHA256 前16位: f6804d6895d2dbc2
+- AGENTS.md SHA256 前16位: 19b525ee5f18b587
 - docs/requirements/DECISION_MATRIX.md SHA256 前16位: 620d3abb153b826e
 - docs/requirements/PRIORITY_SCOPE.md SHA256 前16位: adee5eaaf2449a88
 - docs/PRD.md SHA256 前16位: 27ca9705119e30be
@@ -20,7 +20,7 @@
 - docs/DATABASE_DESIGN.md SHA256 前16位: 177e613997fd342e
 - docs/ENGINEERING_STANDARDS.md SHA256 前16位: 61d60aaeadf34877
 - docs/CODEX_DEVELOPMENT_PLAN.md SHA256 前16位: c0edb92d58a1128c
-- docs/design/UI_DESIGN_SYSTEM.md SHA256 前16位: 5d5eec9279358ba7
+- docs/design/UI_DESIGN_SYSTEM.md SHA256 前16位: ac55d3f770fc5fb0
 - docs/design/UI_AND_INTERACTION.md SHA256 前16位: fa83c8bfe13ae944
 - docs/design/PUBLISH_FORM_COMMON_SPEC.md SHA256 前16位: bcd64ae7ff923186
 - docs/testing/TEST_PLAN.md SHA256 前16位: 9918e3c46b2700c7
@@ -276,6 +276,19 @@ PR #9 已合并，本轮 main 观察基准为 `9be5e006b4ca301b3eb6e1cc820efd189
 ---
 
 ## 来源：PROJECT_PROGRESS.md
+
+# 2026-10-17｜PR #12 合并后当前状态
+
+- **PR #11、PR #12 均已 closed / merged 到 main。** PR #11 合并提交 `06ac761c3df32dac52b62e9958427d4878e2cbdf`，北京时间13:44:25；PR #12 合并提交 `bac9f9f38d59d8f896a9d4c035c5086d8d9914f4`，北京时间13:58:35。此次 GitHub 实时拉取的 **main HEAD 为 `bac9f9f38d59d8f896a9d4c035c5086d8d9914f4`**，这是本轮基准，不能冒充本次新修正 PR 的最终 HEAD。
+- 本次仅在独立分支 `docs/post-pr12-status-sync` 修正合并后状态并刷新知识包。本次新修正 PR 保持 **Open / Draft / 未合并**，人工验收 `not_reviewed`，不自批、不改 Ready、不修改 main、不合并本次新 PR；最终提交以该新 PR 实际 HEAD 为准。[本轮状态、审计和验证](docs/sync/POST_PR12_STATUS_SYNC_20261017.md)。
+- **三个对象分别记录：** PR #11/#12 已合并；36张批量图片全部 `user_confirmed_final`；两次归档交付的人工验收仍 `not_reviewed`，评审人/时刻/证据保持空，不推断独立人工审查。另两张首页/三联规范原图同时保留，共38张，原图、索引、来源清单和已有产品决策不改写。
+- APP-DEC-01～06 仍 `pending_user_approval`，十四项风险门禁仍 open。不启动 M0-03A、完整 M0-03、Flutter/HarmonyOS 或业务开发，不新增 UI、不改图片，不构建、迁移、部署或替换外部 ChatGPT 附件。完成本次修正后停止，等待负责人审查。
+
+<!-- POST_PR12_CURRENT_END -->
+
+**以下为 PR #12 合并前及更早时点的历史记录，原始正文完整保留。旧“PR #12 未合并/保持 Draft/不得合并 PR #12”及“等待负责人审查 PR #12”仅约束当时任务，不再是当前执行指令；当前已合并事实与本次新 PR 的待审边界以上节为准。图片最终确认与归档人验继续独立，不用历史待确认文字回退36图。**
+
+---
 
 # 2026-10-17｜PR #11 合并后，PR #12 安全同步 main
 
@@ -573,6 +586,19 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：HANDOFF.md
+
+# 2026-10-17｜PR #12 合并后当前状态
+
+- **PR #11、PR #12 均已 closed / merged 到 main。** PR #11 合并提交 `06ac761c3df32dac52b62e9958427d4878e2cbdf`，北京时间13:44:25；PR #12 合并提交 `bac9f9f38d59d8f896a9d4c035c5086d8d9914f4`，北京时间13:58:35。此次 GitHub 实时拉取的 **main HEAD 为 `bac9f9f38d59d8f896a9d4c035c5086d8d9914f4`**，这是本轮基准，不能冒充本次新修正 PR 的最终 HEAD。
+- 本次仅在独立分支 `docs/post-pr12-status-sync` 修正合并后状态并刷新知识包。本次新修正 PR 保持 **Open / Draft / 未合并**，人工验收 `not_reviewed`，不自批、不改 Ready、不修改 main、不合并本次新 PR；最终提交以该新 PR 实际 HEAD 为准。[本轮状态、审计和验证](docs/sync/POST_PR12_STATUS_SYNC_20261017.md)。
+- **三个对象分别记录：** PR #11/#12 已合并；36张批量图片全部 `user_confirmed_final`；两次归档交付的人工验收仍 `not_reviewed`，评审人/时刻/证据保持空，不推断独立人工审查。另两张首页/三联规范原图同时保留，共38张，原图、索引、来源清单和已有产品决策不改写。
+- APP-DEC-01～06 仍 `pending_user_approval`，十四项风险门禁仍 open。不启动 M0-03A、完整 M0-03、Flutter/HarmonyOS 或业务开发，不新增 UI、不改图片，不构建、迁移、部署或替换外部 ChatGPT 附件。完成本次修正后停止，等待负责人审查。
+
+<!-- POST_PR12_CURRENT_END -->
+
+**以下为 PR #12 合并前及更早时点的历史记录，原始正文完整保留。旧“PR #12 未合并/保持 Draft/不得合并 PR #12”及“等待负责人审查 PR #12”仅约束当时任务，不再是当前执行指令；当前已合并事实与本次新 PR 的待审边界以上节为准。图片最终确认与归档人验继续独立，不用历史待确认文字回退36图。**
+
+---
 
 # 2026-10-17｜PR #11 合并后，PR #12 安全同步 main
 
@@ -897,6 +923,19 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：AGENTS.md
+
+# 2026-10-17｜PR #12 合并后当前状态
+
+- **PR #11、PR #12 均已 closed / merged 到 main。** PR #11 合并提交 `06ac761c3df32dac52b62e9958427d4878e2cbdf`，北京时间13:44:25；PR #12 合并提交 `bac9f9f38d59d8f896a9d4c035c5086d8d9914f4`，北京时间13:58:35。此次 GitHub 实时拉取的 **main HEAD 为 `bac9f9f38d59d8f896a9d4c035c5086d8d9914f4`**，这是本轮基准，不能冒充本次新修正 PR 的最终 HEAD。
+- 本次仅在独立分支 `docs/post-pr12-status-sync` 修正合并后状态并刷新知识包。本次新修正 PR 保持 **Open / Draft / 未合并**，人工验收 `not_reviewed`，不自批、不改 Ready、不修改 main、不合并本次新 PR；最终提交以该新 PR 实际 HEAD 为准。[本轮状态、审计和验证](docs/sync/POST_PR12_STATUS_SYNC_20261017.md)。
+- **三个对象分别记录：** PR #11/#12 已合并；36张批量图片全部 `user_confirmed_final`；两次归档交付的人工验收仍 `not_reviewed`，评审人/时刻/证据保持空，不推断独立人工审查。另两张首页/三联规范原图同时保留，共38张，原图、索引、来源清单和已有产品决策不改写。
+- APP-DEC-01～06 仍 `pending_user_approval`，十四项风险门禁仍 open。不启动 M0-03A、完整 M0-03、Flutter/HarmonyOS 或业务开发，不新增 UI、不改图片，不构建、迁移、部署或替换外部 ChatGPT 附件。完成本次修正后停止，等待负责人审查。
+
+<!-- POST_PR12_CURRENT_END -->
+
+**以下为 PR #12 合并前及更早时点的历史记录，原始正文完整保留。旧“PR #12 未合并/保持 Draft/不得合并 PR #12”及“等待负责人审查 PR #12”仅约束当时任务，不再是当前执行指令；当前已合并事实与本次新 PR 的待审边界以上节为准。图片最终确认与归档人验继续独立，不用历史待确认文字回退36图。**
+
+---
 
 # 2026-10-17｜本次任务边界与最新状态
 
@@ -1873,6 +1912,19 @@ D099 确定顺序：M0 工程准备 → M1 账号认证 → M2 信息广场 → 
 ---
 
 ## 来源：docs/design/UI_DESIGN_SYSTEM.md
+
+# 2026-10-17｜PR #12 合并后当前状态
+
+- **PR #11、PR #12 均已 closed / merged 到 main。** PR #11 合并提交 `06ac761c3df32dac52b62e9958427d4878e2cbdf`，北京时间13:44:25；PR #12 合并提交 `bac9f9f38d59d8f896a9d4c035c5086d8d9914f4`，北京时间13:58:35。此次 GitHub 实时拉取的 **main HEAD 为 `bac9f9f38d59d8f896a9d4c035c5086d8d9914f4`**，这是本轮基准，不能冒充本次新修正 PR 的最终 HEAD。
+- 本次仅在独立分支 `docs/post-pr12-status-sync` 修正合并后状态并刷新知识包。本次新修正 PR 保持 **Open / Draft / 未合并**，人工验收 `not_reviewed`，不自批、不改 Ready、不修改 main、不合并本次新 PR；最终提交以该新 PR 实际 HEAD 为准。[本轮状态、审计和验证](../sync/POST_PR12_STATUS_SYNC_20261017.md)。
+- **三个对象分别记录：** PR #11/#12 已合并；36张批量图片全部 `user_confirmed_final`；两次归档交付的人工验收仍 `not_reviewed`，评审人/时刻/证据保持空，不推断独立人工审查。另两张首页/三联规范原图同时保留，共38张，原图、索引、来源清单和已有产品决策不改写。
+- APP-DEC-01～06 仍 `pending_user_approval`，十四项风险门禁仍 open。不启动 M0-03A、完整 M0-03、Flutter/HarmonyOS 或业务开发，不新增 UI、不改图片，不构建、迁移、部署或替换外部 ChatGPT 附件。完成本次修正后停止，等待负责人审查。
+
+<!-- POST_PR12_CURRENT_END -->
+
+**以下为 PR #12 合并前及更早时点的历史记录，原始正文完整保留。旧“PR #12 未合并/保持 Draft/不得合并 PR #12”及“等待负责人审查 PR #12”仅约束当时任务，不再是当前执行指令；当前已合并事实与本次新 PR 的待审边界以上节为准。图片最终确认与归档人验继续独立，不用历史待确认文字回退36图。**
+
+---
 
 # 2026-10-17｜两次 UI 归档已在 PR #12 协调保留
 
