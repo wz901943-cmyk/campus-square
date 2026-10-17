@@ -1,0 +1,48 @@
+{
+  "task_id": "M0-03C",
+  "baseline_main": "edff736d212379f7b393d31a4b228a8b593e408d",
+  "branch": "docs/m0-03c-ui-closure",
+  "authorization": {
+    "source": "current_user_conversation",
+    "instruction": "帮我继续做吧",
+    "scope": "M0-03C视觉参数建议、三项产品待决收敛、素材来源盘点及阶段结论",
+    "date": "2026-10-17",
+    "timezone": "Asia/Shanghai",
+    "original_timestamp": null,
+    "permalink": null,
+    "inherited_merge_instruction": "你要是审查完觉得没问题就替我合并了",
+    "merge_scope": "本次文档审查/检查通过后普通PR合并，不直接推送main"
+  },
+  "product_approval_record": "docs/reviews/M0-03C/evidence/product_approval.json",
+  "product_approved_ids": [
+    "UIC-P01",
+    "UIC-P02",
+    "UIC-P03"
+  ],
+  "previous_pr15": {
+    "merged": true,
+    "merge_commit": "edff736d212379f7b393d31a4b228a8b593e408d"
+  },
+  "review_mode": "assistant_document_review_under_explicit_owner_delegation",
+  "independent_human_review": false,
+  "human_acceptance": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": null
+  },
+  "image_confirmation": "36_user_confirmed_final_plus_2_originals_preserved",
+  "archive_acceptances": "not_reviewed",
+  "palette_approval": "candidate_not_frozen_not_user_approved",
+  "material_clearance": "missing_source_and_license_evidence",
+  "full_M0_03": "not_completed",
+  "M0_04": "not_started",
+  "implementation": "not_started",
+  "business_validation": "not_run",
+  "device_validation": "not_run",
+  "deployment": "not_run",
+  "APP_pending": 6,
+  "open_risk_gates": 14,
+  "pr_lifecycle": "draft_then_review_checks_exact_head_ready_and_merge_if_no_blocking_document_defect",
+  "stop_point": "本次文档审查及已授权合并后停止；未满足完整M0-03退出条件，不自动开展M0-04或Flutter/HarmonyOS"
+}

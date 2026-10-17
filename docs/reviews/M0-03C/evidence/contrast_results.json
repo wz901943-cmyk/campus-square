@@ -1,0 +1,380 @@
+{
+  "calculated_at_utc": "2026-10-17T07:22:52.072690+00:00",
+  "input_sha256": "0dc24a78e0b2f601724b0a87f9cc26189f8c6899440485bdb13112da4ed179a3",
+  "method": "WCAG sRGB gamma 0.04045; weighted luminance; (Lmax+0.05)/(Lmin+0.05); comparison uses unrounded values",
+  "pairs": [
+    {
+      "theme": "light",
+      "foreground": "text",
+      "background": "page",
+      "foreground_hex": "#4B3027",
+      "background_hex": "#FFF9EF",
+      "kind": "text",
+      "reference_threshold": 4.5,
+      "ratio_unrounded": 11.448214577519755,
+      "reference_met": true
+    },
+    {
+      "theme": "light",
+      "foreground": "text",
+      "background": "surface",
+      "foreground_hex": "#4B3027",
+      "background_hex": "#FFFEFA",
+      "kind": "text",
+      "reference_threshold": 4.5,
+      "ratio_unrounded": 11.88246367668517,
+      "reference_met": true
+    },
+    {
+      "theme": "light",
+      "foreground": "secondary",
+      "background": "page",
+      "foreground_hex": "#756C68",
+      "background_hex": "#FFF9EF",
+      "kind": "text",
+      "reference_threshold": 4.5,
+      "ratio_unrounded": 4.8883680169834705,
+      "reference_met": true
+    },
+    {
+      "theme": "light",
+      "foreground": "secondary",
+      "background": "surface",
+      "foreground_hex": "#756C68",
+      "background_hex": "#FFFEFA",
+      "kind": "text",
+      "reference_threshold": 4.5,
+      "ratio_unrounded": 5.073791638578794,
+      "reference_met": true
+    },
+    {
+      "theme": "light",
+      "foreground": "on_accent",
+      "background": "accent",
+      "foreground_hex": "#4B3027",
+      "background_hex": "#FF986B",
+      "kind": "text",
+      "reference_threshold": 4.5,
+      "ratio_unrounded": 5.684858764512766,
+      "reference_met": true
+    },
+    {
+      "theme": "light",
+      "foreground": "text",
+      "background": "accent_soft",
+      "foreground_hex": "#4B3027",
+      "background_hex": "#FFE4D0",
+      "kind": "text",
+      "reference_threshold": 4.5,
+      "ratio_unrounded": 9.855923723736579,
+      "reference_met": true
+    },
+    {
+      "theme": "light",
+      "foreground": "error_fg",
+      "background": "error_bg",
+      "foreground_hex": "#A52931",
+      "background_hex": "#FDEBEC",
+      "kind": "text",
+      "reference_threshold": 4.5,
+      "ratio_unrounded": 6.169763199967278,
+      "reference_met": true
+    },
+    {
+      "theme": "light",
+      "foreground": "success_fg",
+      "background": "success_bg",
+      "foreground_hex": "#2E6235",
+      "background_hex": "#E0F1C9",
+      "kind": "text",
+      "reference_threshold": 4.5,
+      "ratio_unrounded": 6.036741407055668,
+      "reference_met": true
+    },
+    {
+      "theme": "light",
+      "foreground": "pending_fg",
+      "background": "pending_bg",
+      "foreground_hex": "#7B4A09",
+      "background_hex": "#FFF0CF",
+      "kind": "text",
+      "reference_threshold": 4.5,
+      "ratio_unrounded": 6.588591305168022,
+      "reference_met": true
+    },
+    {
+      "theme": "light",
+      "foreground": "info_fg",
+      "background": "info_bg",
+      "foreground_hex": "#2F6486",
+      "background_hex": "#DDF1FC",
+      "kind": "text",
+      "reference_threshold": 4.5,
+      "ratio_unrounded": 5.493400842096388,
+      "reference_met": true
+    },
+    {
+      "theme": "light",
+      "foreground": "focus",
+      "background": "page",
+      "foreground_hex": "#2F6486",
+      "background_hex": "#FFF9EF",
+      "kind": "nontext",
+      "reference_threshold": 3,
+      "ratio_unrounded": 6.097560909194434,
+      "reference_met": true
+    },
+    {
+      "theme": "light",
+      "foreground": "focus",
+      "background": "surface",
+      "foreground_hex": "#2F6486",
+      "background_hex": "#FFFEFA",
+      "kind": "nontext",
+      "reference_threshold": 3,
+      "ratio_unrounded": 6.3288511522270365,
+      "reference_met": true
+    },
+    {
+      "theme": "light",
+      "foreground": "border",
+      "background": "page",
+      "foreground_hex": "#4B3027",
+      "background_hex": "#FFF9EF",
+      "kind": "nontext",
+      "reference_threshold": 3,
+      "ratio_unrounded": 11.448214577519755,
+      "reference_met": true
+    },
+    {
+      "theme": "light",
+      "foreground": "border",
+      "background": "surface",
+      "foreground_hex": "#4B3027",
+      "background_hex": "#FFFEFA",
+      "kind": "nontext",
+      "reference_threshold": 3,
+      "ratio_unrounded": 11.88246367668517,
+      "reference_met": true
+    },
+    {
+      "theme": "light",
+      "foreground": "button_border",
+      "background": "accent",
+      "foreground_hex": "#4B3027",
+      "background_hex": "#FF986B",
+      "kind": "nontext",
+      "reference_threshold": 3,
+      "ratio_unrounded": 5.684858764512766,
+      "reference_met": true
+    },
+    {
+      "theme": "light",
+      "foreground": "button_border",
+      "background": "page",
+      "foreground_hex": "#4B3027",
+      "background_hex": "#FFF9EF",
+      "kind": "nontext",
+      "reference_threshold": 3,
+      "ratio_unrounded": 11.448214577519755,
+      "reference_met": true
+    },
+    {
+      "theme": "dark",
+      "foreground": "text",
+      "background": "page",
+      "foreground_hex": "#F8ECDD",
+      "background_hex": "#211B18",
+      "kind": "text",
+      "reference_threshold": 4.5,
+      "ratio_unrounded": 14.60645991728079,
+      "reference_met": true
+    },
+    {
+      "theme": "dark",
+      "foreground": "text",
+      "background": "surface",
+      "foreground_hex": "#F8ECDD",
+      "background_hex": "#2E2521",
+      "kind": "text",
+      "reference_threshold": 4.5,
+      "ratio_unrounded": 12.855803655452208,
+      "reference_met": true
+    },
+    {
+      "theme": "dark",
+      "foreground": "secondary",
+      "background": "page",
+      "foreground_hex": "#D4C1B5",
+      "background_hex": "#211B18",
+      "kind": "text",
+      "reference_threshold": 4.5,
+      "ratio_unrounded": 9.79616628241762,
+      "reference_met": true
+    },
+    {
+      "theme": "dark",
+      "foreground": "secondary",
+      "background": "surface",
+      "foreground_hex": "#D4C1B5",
+      "background_hex": "#2E2521",
+      "kind": "text",
+      "reference_threshold": 4.5,
+      "ratio_unrounded": 8.622047437649579,
+      "reference_met": true
+    },
+    {
+      "theme": "dark",
+      "foreground": "on_accent",
+      "background": "accent",
+      "foreground_hex": "#38241C",
+      "background_hex": "#FFAE86",
+      "kind": "text",
+      "reference_threshold": 4.5,
+      "ratio_unrounded": 8.106113258024113,
+      "reference_met": true
+    },
+    {
+      "theme": "dark",
+      "foreground": "text",
+      "background": "accent_soft",
+      "foreground_hex": "#F8ECDD",
+      "background_hex": "#49352B",
+      "kind": "text",
+      "reference_threshold": 4.5,
+      "ratio_unrounded": 9.868328552237672,
+      "reference_met": true
+    },
+    {
+      "theme": "dark",
+      "foreground": "error_fg",
+      "background": "error_bg",
+      "foreground_hex": "#FFB4AB",
+      "background_hex": "#40201C",
+      "kind": "text",
+      "reference_threshold": 4.5,
+      "ratio_unrounded": 8.581109191001712,
+      "reference_met": true
+    },
+    {
+      "theme": "dark",
+      "foreground": "success_fg",
+      "background": "success_bg",
+      "foreground_hex": "#BFDEA5",
+      "background_hex": "#213421",
+      "kind": "text",
+      "reference_threshold": 4.5,
+      "ratio_unrounded": 9.004238403756219,
+      "reference_met": true
+    },
+    {
+      "theme": "dark",
+      "foreground": "pending_fg",
+      "background": "pending_bg",
+      "foreground_hex": "#FFD58A",
+      "background_hex": "#3B2E1A",
+      "kind": "text",
+      "reference_threshold": 4.5,
+      "ratio_unrounded": 9.509912152477096,
+      "reference_met": true
+    },
+    {
+      "theme": "dark",
+      "foreground": "info_fg",
+      "background": "info_bg",
+      "foreground_hex": "#9FD1F5",
+      "background_hex": "#20333D",
+      "kind": "text",
+      "reference_threshold": 4.5,
+      "ratio_unrounded": 8.058817013946578,
+      "reference_met": true
+    },
+    {
+      "theme": "dark",
+      "foreground": "focus",
+      "background": "page",
+      "foreground_hex": "#9FD1F5",
+      "background_hex": "#211B18",
+      "kind": "nontext",
+      "reference_threshold": 3,
+      "ratio_unrounded": 10.458916751170523,
+      "reference_met": true
+    },
+    {
+      "theme": "dark",
+      "foreground": "focus",
+      "background": "surface",
+      "foreground_hex": "#9FD1F5",
+      "background_hex": "#2E2521",
+      "kind": "nontext",
+      "reference_threshold": 3,
+      "ratio_unrounded": 9.205363993960809,
+      "reference_met": true
+    },
+    {
+      "theme": "dark",
+      "foreground": "border",
+      "background": "page",
+      "foreground_hex": "#A88F7C",
+      "background_hex": "#211B18",
+      "kind": "nontext",
+      "reference_threshold": 3,
+      "ratio_unrounded": 5.576570468667714,
+      "reference_met": true
+    },
+    {
+      "theme": "dark",
+      "foreground": "border",
+      "background": "surface",
+      "foreground_hex": "#A88F7C",
+      "background_hex": "#2E2521",
+      "kind": "nontext",
+      "reference_threshold": 3,
+      "ratio_unrounded": 4.9081909937101065,
+      "reference_met": true
+    },
+    {
+      "theme": "dark",
+      "foreground": "button_border",
+      "background": "accent",
+      "foreground_hex": "#38241C",
+      "background_hex": "#FFAE86",
+      "kind": "nontext",
+      "reference_threshold": 3,
+      "ratio_unrounded": 8.106113258024113,
+      "reference_met": true
+    },
+    {
+      "theme": "dark",
+      "foreground": "accent",
+      "background": "page",
+      "foreground_hex": "#FFAE86",
+      "background_hex": "#211B18",
+      "kind": "nontext",
+      "reference_threshold": 3,
+      "ratio_unrounded": 9.43657031239847,
+      "reference_met": true
+    }
+  ],
+  "historical_diagnostics": [
+    {
+      "foreground": "#FF986B",
+      "background": "#FFF9EF",
+      "ratio_unrounded": 2.013808091237769,
+      "ordinary_text_reference_met": false
+    },
+    {
+      "foreground": "#756C68",
+      "background": "#FF986B",
+      "ratio_unrounded": 2.427424955860059,
+      "ordinary_text_reference_met": false
+    },
+    {
+      "foreground": "#FFFFFF",
+      "background": "#FF986B",
+      "ratio_unrounded": 2.1093651744889907,
+      "ordinary_text_reference_met": false
+    }
+  ],
+  "limitation": "仅不透明候选色数学计算；不测原图/渐变/文字抗锯齿/透明度/实际组件/设备，不宣称无障碍合规或已获视觉批准。"
+}

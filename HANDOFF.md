@@ -1,3 +1,18 @@
+# 2026-10-17｜M0-03C视觉候选、三项产品批准与阶段核对
+
+- PR #14、#15均已合并；本轮实际GitHub main基准`edff736d212379f7b393d31a4b228a8b593e408d`（PR #15合并提交），独立分支`docs/m0-03c-ui-closure`开展用户“帮我继续做吧”授权的M0-03C。
+- 本轮在具体三项方案问题下收到“批准上述三项方案”：**UIC-P01标题、UIC-P02固定话题、UIC-P03人数/代申请规则均approved**。详见[方案及影响](docs/reviews/M0-03C/PRODUCT_DECISION_PROPOSALS.md)、[批准原文/提案哈希](docs/reviews/M0-03C/evidence/product_approval.json)和DECISION_LOG最新层；只改变这三项，旧待决保留为历史。
+- [本轮入口](docs/reviews/M0-03C/README.md)：两主题各18色角色、23参数候选、16组件/30状态映射、32组指定色对数学计算，以及素材来源盘点和阶段退出核对。候选值尚未获具体视觉批准；无新UI图，不修改38张原图。
+- 原36图全部user_confirmed_final，旧2图及其详细视觉验收、两个归档人验仍not_reviewed；原索引/来源、D/SC及M0-03A/B证据不改写。独立素材/字体和许可凭据未提供，完整M0-03仍未完成/未验收，见[退出报告](docs/reviews/M0-03C/STAGE_EXIT_REPORT.md)。
+- 常规文档审查/检查及合并沿用用户明确授权：先Draft，助手审查无文档阻断且检查通过后转Ready，以预期HEAD普通Merge，不直接推送main或强推、不伪造独立人工review。实际合并状态及最终main HEAD以GitHub回读和最终交付为准，见[审查](docs/reviews/M0-03C/evidence/review_record.json)/[验证](docs/reviews/M0-03C/evidence/validation_results.json)。
+- APP-DEC-01～06仍待批、14风险open；本轮批准不覆盖平台/视觉/许可/阶段验收。M0-04、Flutter/HarmonyOS、业务实现、迁移/部署未启动。本轮已授权审查/合并后停止，不自动推进下一阶段。
+
+<!-- M0_03C_CURRENT_END -->
+
+**以下是PR #15及更早时点原始记录，按原字节保留。旧PR #15待合并及UIC-P01～03相关标题/话题/人数“待决”只描述当时；当前PR已合并、本轮三项已批准。其余视觉/素材/APP/归档与阶段验收门禁不因上述批准或合并自动改变。**
+
+---
+
 # 2026-10-17｜M0-03B文字规范补齐及委托审查/合并
 
 - PR #14已按用户新增明确授权，经助手文档审查与13/13复验后合并。当前GitHub main基准 `41a9c6fec5ac2f050f4a5779e4da5557c0ccc05c`；M0-03A原结果不改写，未虚构独立人工APPROVE review。

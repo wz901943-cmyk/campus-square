@@ -1,18 +1,18 @@
 # 校园信息广场 · ChatGPT × Codex 知识快照 V1.0
 
-- 生成时间（UTC）：2026-10-17T07:06:04+00:00
-- Git HEAD：41a9c6fec5ac2f050f4a5779e4da5557c0ccc05c
+- 生成时间（UTC）：2026-10-17T07:31:19+00:00
+- Git HEAD：edff736d212379f7b393d31a4b228a8b593e408d
 - 设计基线：D100，V1.0 冻结、受控变更，M0–M6 阶段交付
 - 注意：这是静态快照；不自动更新 ChatGPT 项目附件，不证明最新 GitHub 仓库状态或业务测试
 
 ## 知识源索引
 
 - PROJECT_CONTEXT.md SHA256 前16位: 61d0be85efc967b4
-- DECISION_LOG.md SHA256 前16位: 9f197b39a8b1d546
-- PROJECT_PROGRESS.md SHA256 前16位: 36aa3dcbddd00a09
-- HANDOFF.md SHA256 前16位: 2ba0c0b2425126d9
+- DECISION_LOG.md SHA256 前16位: 091386ba2a74e9a1
+- PROJECT_PROGRESS.md SHA256 前16位: 65347ae2e52c51a5
+- HANDOFF.md SHA256 前16位: 9fe617cd2e725f90
 - SYNC_POLICY.md SHA256 前16位: 4406be6800c896ab
-- AGENTS.md SHA256 前16位: 51e7edb0744ca583
+- AGENTS.md SHA256 前16位: eedd5bb09505ed92
 - docs/requirements/DECISION_MATRIX.md SHA256 前16位: 620d3abb153b826e
 - docs/requirements/PRIORITY_SCOPE.md SHA256 前16位: adee5eaaf2449a88
 - docs/PRD.md SHA256 前16位: 27ca9705119e30be
@@ -140,6 +140,22 @@ GitHub 仓库经审批合并后的代码、文档与实际测试为权威事实�
 ---
 
 ## 来源：DECISION_LOG.md
+
+# M0-03C｜UIC-P01～03三项产品规则明确批准（2026-10-17）
+
+负责人在已提供具体方案/影响分析的三项问题下明确回复“批准上述三项方案”。批准对象为UIC-P01标题、UIC-P02固定话题、UIC-P03各场景人数/代申请；批准者仅记current_user。原消息精确时刻/永久链接未知，保持null，不冒充独立GitHub APPROVE review。[原始批准记录](docs/reviews/M0-03C/evidence/product_approval.json)、[原提案字节/哈希](docs/reviews/M0-03C/evidence/product_proposal_before_approval.txt)、[当前方案与影响](docs/reviews/M0-03C/PRODUCT_DECISION_PROPOSALS.md)。
+
+| ID | 已批准内容 | 状态及后续责任 |
+|---|---|---|
+| UIC-P01 | 校园生活标题选填，其余六类及子场景必填；所有类别需有效正文 | approved；标题长度/计数及前后端错误合同M0-04/06另定，不沿用0/30示例 |
+| UIC-P02 | 校园生活话题可空或单选：校园日常、校园美食、学习生活、校园风景、今日心情；无自由输入/新增标签/话题搜索推荐；不新增个人兴趣字典/编辑或高级主页能力 | approved；七类、原P级及匿名隔离不变；既有正式需求/后续P2不取消 |
+| UIC-P03 | 拼车/活动/拼单总人数含发起人；拼车合格多人申请待确认不占额，确认整笔占额、不足整笔拒绝、成功取消释放；同行者不自动获账号/会话/评价资格；活动两模式保留，普通搭子与拼单人数仅作目标，不复用活动硬名额 | approved；本校资格、代授权/重复/取消、并发和API/数据合同M0-05/06/08细化，合同不具备前不实现相关分支；人数和商品份数分开 |
+
+评价继续沿用SC-01/06已批准口径，不新增4.9平均分。原图、D001～100、SC-01～06、P0/P1/P2与历史记录保留；本次无新视觉验收或素材许可批准。APP-DEC-01～06仍pending_user_approval，14风险open；不授予完整M0-03验收、M0-04或Flutter/HarmonyOS/部署授权。
+
+**下方旧标题/话题/人数待决描述仅表示原时点；本批准不回写旧来源或历史证据。**
+
+---
 
 # UI-REF-FINAL-20261017｜36张 UI 参考图最终确认登记
 
@@ -276,6 +292,21 @@ PR #9 已合并，本轮 main 观察基准为 `9be5e006b4ca301b3eb6e1cc820efd189
 ---
 
 ## 来源：PROJECT_PROGRESS.md
+
+# 2026-10-17｜M0-03C视觉候选、三项产品批准与阶段核对
+
+- PR #14、#15均已合并；本轮实际GitHub main基准`edff736d212379f7b393d31a4b228a8b593e408d`（PR #15合并提交），独立分支`docs/m0-03c-ui-closure`开展用户“帮我继续做吧”授权的M0-03C。
+- 本轮在具体三项方案问题下收到“批准上述三项方案”：**UIC-P01标题、UIC-P02固定话题、UIC-P03人数/代申请规则均approved**。详见[方案及影响](docs/reviews/M0-03C/PRODUCT_DECISION_PROPOSALS.md)、[批准原文/提案哈希](docs/reviews/M0-03C/evidence/product_approval.json)和DECISION_LOG最新层；只改变这三项，旧待决保留为历史。
+- [本轮入口](docs/reviews/M0-03C/README.md)：两主题各18色角色、23参数候选、16组件/30状态映射、32组指定色对数学计算，以及素材来源盘点和阶段退出核对。候选值尚未获具体视觉批准；无新UI图，不修改38张原图。
+- 原36图全部user_confirmed_final，旧2图及其详细视觉验收、两个归档人验仍not_reviewed；原索引/来源、D/SC及M0-03A/B证据不改写。独立素材/字体和许可凭据未提供，完整M0-03仍未完成/未验收，见[退出报告](docs/reviews/M0-03C/STAGE_EXIT_REPORT.md)。
+- 常规文档审查/检查及合并沿用用户明确授权：先Draft，助手审查无文档阻断且检查通过后转Ready，以预期HEAD普通Merge，不直接推送main或强推、不伪造独立人工review。实际合并状态及最终main HEAD以GitHub回读和最终交付为准，见[审查](docs/reviews/M0-03C/evidence/review_record.json)/[验证](docs/reviews/M0-03C/evidence/validation_results.json)。
+- APP-DEC-01～06仍待批、14风险open；本轮批准不覆盖平台/视觉/许可/阶段验收。M0-04、Flutter/HarmonyOS、业务实现、迁移/部署未启动。本轮已授权审查/合并后停止，不自动推进下一阶段。
+
+<!-- M0_03C_CURRENT_END -->
+
+**以下是PR #15及更早时点原始记录，按原字节保留。旧PR #15待合并及UIC-P01～03相关标题/话题/人数“待决”只描述当时；当前PR已合并、本轮三项已批准。其余视觉/素材/APP/归档与阶段验收门禁不因上述批准或合并自动改变。**
+
+---
 
 # 2026-10-17｜M0-03B文字规范补齐及委托审查/合并
 
@@ -616,6 +647,21 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：HANDOFF.md
+
+# 2026-10-17｜M0-03C视觉候选、三项产品批准与阶段核对
+
+- PR #14、#15均已合并；本轮实际GitHub main基准`edff736d212379f7b393d31a4b228a8b593e408d`（PR #15合并提交），独立分支`docs/m0-03c-ui-closure`开展用户“帮我继续做吧”授权的M0-03C。
+- 本轮在具体三项方案问题下收到“批准上述三项方案”：**UIC-P01标题、UIC-P02固定话题、UIC-P03人数/代申请规则均approved**。详见[方案及影响](docs/reviews/M0-03C/PRODUCT_DECISION_PROPOSALS.md)、[批准原文/提案哈希](docs/reviews/M0-03C/evidence/product_approval.json)和DECISION_LOG最新层；只改变这三项，旧待决保留为历史。
+- [本轮入口](docs/reviews/M0-03C/README.md)：两主题各18色角色、23参数候选、16组件/30状态映射、32组指定色对数学计算，以及素材来源盘点和阶段退出核对。候选值尚未获具体视觉批准；无新UI图，不修改38张原图。
+- 原36图全部user_confirmed_final，旧2图及其详细视觉验收、两个归档人验仍not_reviewed；原索引/来源、D/SC及M0-03A/B证据不改写。独立素材/字体和许可凭据未提供，完整M0-03仍未完成/未验收，见[退出报告](docs/reviews/M0-03C/STAGE_EXIT_REPORT.md)。
+- 常规文档审查/检查及合并沿用用户明确授权：先Draft，助手审查无文档阻断且检查通过后转Ready，以预期HEAD普通Merge，不直接推送main或强推、不伪造独立人工review。实际合并状态及最终main HEAD以GitHub回读和最终交付为准，见[审查](docs/reviews/M0-03C/evidence/review_record.json)/[验证](docs/reviews/M0-03C/evidence/validation_results.json)。
+- APP-DEC-01～06仍待批、14风险open；本轮批准不覆盖平台/视觉/许可/阶段验收。M0-04、Flutter/HarmonyOS、业务实现、迁移/部署未启动。本轮已授权审查/合并后停止，不自动推进下一阶段。
+
+<!-- M0_03C_CURRENT_END -->
+
+**以下是PR #15及更早时点原始记录，按原字节保留。旧PR #15待合并及UIC-P01～03相关标题/话题/人数“待决”只描述当时；当前PR已合并、本轮三项已批准。其余视觉/素材/APP/归档与阶段验收门禁不因上述批准或合并自动改变。**
+
+---
 
 # 2026-10-17｜M0-03B文字规范补齐及委托审查/合并
 
@@ -983,6 +1029,21 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：AGENTS.md
+
+# 2026-10-17｜M0-03C视觉候选、三项产品批准与阶段核对
+
+- PR #14、#15均已合并；本轮实际GitHub main基准`edff736d212379f7b393d31a4b228a8b593e408d`（PR #15合并提交），独立分支`docs/m0-03c-ui-closure`开展用户“帮我继续做吧”授权的M0-03C。
+- 本轮在具体三项方案问题下收到“批准上述三项方案”：**UIC-P01标题、UIC-P02固定话题、UIC-P03人数/代申请规则均approved**。详见[方案及影响](docs/reviews/M0-03C/PRODUCT_DECISION_PROPOSALS.md)、[批准原文/提案哈希](docs/reviews/M0-03C/evidence/product_approval.json)和DECISION_LOG最新层；只改变这三项，旧待决保留为历史。
+- [本轮入口](docs/reviews/M0-03C/README.md)：两主题各18色角色、23参数候选、16组件/30状态映射、32组指定色对数学计算，以及素材来源盘点和阶段退出核对。候选值尚未获具体视觉批准；无新UI图，不修改38张原图。
+- 原36图全部user_confirmed_final，旧2图及其详细视觉验收、两个归档人验仍not_reviewed；原索引/来源、D/SC及M0-03A/B证据不改写。独立素材/字体和许可凭据未提供，完整M0-03仍未完成/未验收，见[退出报告](docs/reviews/M0-03C/STAGE_EXIT_REPORT.md)。
+- 常规文档审查/检查及合并沿用用户明确授权：先Draft，助手审查无文档阻断且检查通过后转Ready，以预期HEAD普通Merge，不直接推送main或强推、不伪造独立人工review。实际合并状态及最终main HEAD以GitHub回读和最终交付为准，见[审查](docs/reviews/M0-03C/evidence/review_record.json)/[验证](docs/reviews/M0-03C/evidence/validation_results.json)。
+- APP-DEC-01～06仍待批、14风险open；本轮批准不覆盖平台/视觉/许可/阶段验收。M0-04、Flutter/HarmonyOS、业务实现、迁移/部署未启动。本轮已授权审查/合并后停止，不自动推进下一阶段。
+
+<!-- M0_03C_CURRENT_END -->
+
+**以下是PR #15及更早时点原始记录，按原字节保留。旧PR #15待合并及UIC-P01～03相关标题/话题/人数“待决”只描述当时；当前PR已合并、本轮三项已批准。其余视觉/素材/APP/归档与阶段验收门禁不因上述批准或合并自动改变。**
+
+---
 
 # 2026-10-17｜M0-03B文字规范补齐及委托审查/合并
 

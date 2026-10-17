@@ -1,3 +1,19 @@
+# M0-03C｜UIC-P01～03三项产品规则明确批准（2026-10-17）
+
+负责人在已提供具体方案/影响分析的三项问题下明确回复“批准上述三项方案”。批准对象为UIC-P01标题、UIC-P02固定话题、UIC-P03各场景人数/代申请；批准者仅记current_user。原消息精确时刻/永久链接未知，保持null，不冒充独立GitHub APPROVE review。[原始批准记录](docs/reviews/M0-03C/evidence/product_approval.json)、[原提案字节/哈希](docs/reviews/M0-03C/evidence/product_proposal_before_approval.txt)、[当前方案与影响](docs/reviews/M0-03C/PRODUCT_DECISION_PROPOSALS.md)。
+
+| ID | 已批准内容 | 状态及后续责任 |
+|---|---|---|
+| UIC-P01 | 校园生活标题选填，其余六类及子场景必填；所有类别需有效正文 | approved；标题长度/计数及前后端错误合同M0-04/06另定，不沿用0/30示例 |
+| UIC-P02 | 校园生活话题可空或单选：校园日常、校园美食、学习生活、校园风景、今日心情；无自由输入/新增标签/话题搜索推荐；不新增个人兴趣字典/编辑或高级主页能力 | approved；七类、原P级及匿名隔离不变；既有正式需求/后续P2不取消 |
+| UIC-P03 | 拼车/活动/拼单总人数含发起人；拼车合格多人申请待确认不占额，确认整笔占额、不足整笔拒绝、成功取消释放；同行者不自动获账号/会话/评价资格；活动两模式保留，普通搭子与拼单人数仅作目标，不复用活动硬名额 | approved；本校资格、代授权/重复/取消、并发和API/数据合同M0-05/06/08细化，合同不具备前不实现相关分支；人数和商品份数分开 |
+
+评价继续沿用SC-01/06已批准口径，不新增4.9平均分。原图、D001～100、SC-01～06、P0/P1/P2与历史记录保留；本次无新视觉验收或素材许可批准。APP-DEC-01～06仍pending_user_approval，14风险open；不授予完整M0-03验收、M0-04或Flutter/HarmonyOS/部署授权。
+
+**下方旧标题/话题/人数待决描述仅表示原时点；本批准不回写旧来源或历史证据。**
+
+---
+
 # UI-REF-FINAL-20261017｜36张 UI 参考图最终确认登记
 
 - 确认对象：本次用户指定 `picture.zip` 中全部36张 UI 原图，逐图 `UI-REF-001`～`UI-REF-036`；ZIP及各图 SHA-256 见 [索引](docs/design/references/UI_REFERENCE_INDEX.md) 和 [机器清单](docs/design/references/UI_REFERENCE_MANIFEST.json)。

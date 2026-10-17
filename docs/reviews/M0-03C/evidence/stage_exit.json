@@ -1,0 +1,83 @@
+{
+  "task_id": "M0-03C",
+  "baseline_main": "edff736d212379f7b393d31a4b228a8b593e408d",
+  "assessed_at_utc": "2026-10-17T07:27:58.553927+00:00",
+  "documentation_delivery": "prepared_for_review",
+  "product_items_approved": [
+    "UIC-P01",
+    "UIC-P02",
+    "UIC-P03"
+  ],
+  "full_M0_03_status": "not_completed_not_accepted",
+  "M0_04_status": "not_started",
+  "gates": [
+    {
+      "id": "UIC-G01",
+      "criterion": "原图与版本/确认状态追踪",
+      "status": "preserved_and_traceable",
+      "evidence": "38图及原索引/来源清单保留；36批量图user_confirmed_final，旧2图详细视觉验收not_reviewed",
+      "next": "不重复归档，不降级已确认图"
+    },
+    {
+      "id": "UIC-G02",
+      "criterion": "布局/组件/页面及异常状态索引",
+      "status": "documented",
+      "evidence": "M0-03A的38图/19状态组和M0-03B的35页族/16组件/30状态保留；本轮补两主题语义映射",
+      "next": "真实页面及设备验证按后续实现阶段执行，不能当作本轮已通过"
+    },
+    {
+      "id": "UIC-G03",
+      "criterion": "标题/话题/跨场景人数规则",
+      "status": "approved_by_current_user",
+      "evidence": "UIC-P01～03已由负责人明确回复批准，来源及原提案哈希留证",
+      "next": "M0-04/05/06/08按批准口径细化参数、资格和业务合同，不自动启动"
+    },
+    {
+      "id": "UIC-G04",
+      "criterion": "视觉token、实现单位、触控/字体/动效",
+      "status": "candidate_values_documented_pending_visual_acceptance",
+      "evidence": "两主题各18个颜色角色、23项具体参数；逻辑单位/缩放/安全区/减少动态效果明确",
+      "next": "候选未获具体视觉批准；实际字体/透明度/渐变/设备需后续核验"
+    },
+    {
+      "id": "UIC-G05",
+      "criterion": "颜色对比度计算与限制",
+      "status": "candidate_math_verified",
+      "evidence": "32组指定配色按未四舍五入值校核；保留M0-03B三组低对比度诊断及本轮初始失败/修正记录",
+      "next": "数学结果不等同截图/生产组件或无障碍验收"
+    },
+    {
+      "id": "UIC-G06",
+      "criterion": "独立插画/图标/字体的来源及许可",
+      "status": "missing_source_and_license_evidence",
+      "evidence": "仓库/源ZIP/指定原图目录/五Word未提供独立可复用素材或对应许可；38整页图确认不等于素材分发许可",
+      "next": "负责人提供原作者/可核查来源、独立文件及相应用途许可凭据；本轮不复制未知素材进入生产资产"
+    },
+    {
+      "id": "UIC-G07",
+      "criterion": "隐私、分类、无支付/无草稿与P级",
+      "status": "preserved",
+      "evidence": "D001～100、SC-01～06、七类五栏及P0/P1/P2不回写；6APP待决/14风险仍开",
+      "next": "新批准仅限UIC-P01～03，不扩大到平台/权限或后续开发"
+    },
+    {
+      "id": "UIC-G08",
+      "criterion": "完整M0-03阶段退出/验收",
+      "status": "not_accepted",
+      "evidence": "M0-03C可交付文档与规则批准；视觉候选及素材许可条件未满足，未取得完整阶段验收",
+      "next": "补足具体视觉/素材证据并获得真实阶段结论后，才可宣告完整M0-03结束"
+    }
+  ],
+  "exit_blocking_gate_ids": [
+    "UIC-G04",
+    "UIC-G06",
+    "UIC-G08"
+  ],
+  "explicit_non_runtime_validation": true,
+  "phase_acceptance": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": null
+  }
+}
