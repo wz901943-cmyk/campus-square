@@ -1,3 +1,17 @@
+# 2026-10-17｜交接：UI-REF-001～036 原图归档及最终确认
+
+- 本次只执行用户授权的 `picture.zip` 图片盘点、原图归档和索引，独立分支 `docs/ui-reference-batch-20261017`；main 基准 `c2e420a0822468d8786f09c004ded55fbcc3d003`，PR #11 仍 Open / Draft / 未合并。本分支不导入、不修改或合并 PR #11。
+- 用户已明确确认包内全部 36 张图片为最终确认版本，逐图状态全部 `user_confirmed_final`，确认依据见 [UI-REF-FINAL-20261017](DECISION_LOG.md)。不同页面/交互状态不改变确认状态；本归档交付人工验收 `not_reviewed` 与图片最终确认是不同对象。
+- [UI_REFERENCE_INDEX.md](docs/design/references/UI_REFERENCE_INDEX.md) 和 [机器清单](docs/design/references/UI_REFERENCE_MANIFEST.json) 登记 UI-REF-001～036、原名/目录、页面类型/具体状态、尺寸、SHA-256、备注和确认依据。ZIP 37 条目全部处理：1目录、36图（31PNG/5JPEG），保留原始字节且不裁切/压缩/覆盖；ZIP 不入库。
+- 包内完全相同重复组 0，与 PR #11 两图的 SHA-256 完全相同匹配 0；相似页面不去重、不删图。所有原图逐张查看并完整解码，校验结果以本次 Draft PR 的实际记录为准。
+- 36图均为 UI 参考截图，不是已交付的独立插画/图标/字体；素材权利证据仍未核实，不因此改变 user_confirmed_final。原始来源、冻结需求、旧审查证据保持字节；旧时点描述不覆盖本批明确确认。
+- 本次不启动 M0-03A/完整 M0-03、不生成新图、不编写 Flutter/业务代码、不迁移/构建/部署；六项 APP-DEC 仍 pending_user_approval、十四风险门禁仍 open。知识包按原脚本生成并检查，生成 HEAD 仅为基准，不自动替换外部 ChatGPT 附件。
+- 新交付保留 Draft / 未合并，人工审查等待负责人；与 PR #11 重叠的五份活动文档留待后续获授权时协调，不代替人工审核、不关闭门禁。完成本次归档后停止。
+
+以下保留此前各时点记录；其中旧“当前”、缺图和待确认措辞不能覆盖本批36图的 user_confirmed_final。现有文字规范的技术细化与素材许可分别处理，不将本批最终参考图降级。
+
+---
+
 # 2026-10-17｜PR #9 合并后权威状态同步
 
 - GitHub 实时核验（UTC 2026-10-17T02:03:52.576Z）：**[PR #9](https://github.com/wz901943-cmyk/campus-square/pull/9) 已 closed / merged，目标 main**；北京时间 2026-10-17 09:53:49 合并。普通 Merge 提交及本轮基准 main HEAD 均为 `9be5e006b4ca301b3eb6e1cc820efd1890b0f1e8`；这是观察/生成基准，最终交付提交以新 PR 的实际 HEAD 为准。

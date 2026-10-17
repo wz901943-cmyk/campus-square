@@ -1,16 +1,16 @@
 # 校园信息广场 · ChatGPT × Codex 知识快照 V1.0
 
-- 生成时间（UTC）：2026-10-17T02:08:11+00:00
-- Git HEAD：9be5e006b4ca301b3eb6e1cc820efd1890b0f1e8
+- 生成时间（UTC）：2026-10-17T03:23:30+00:00
+- Git HEAD：c2e420a0822468d8786f09c004ded55fbcc3d003
 - 设计基线：D100，V1.0 冻结、受控变更，M0–M6 阶段交付
 - 注意：这是静态快照；不自动更新 ChatGPT 项目附件，不证明最新 GitHub 仓库状态或业务测试
 
 ## 知识源索引
 
 - PROJECT_CONTEXT.md SHA256 前16位: 61d0be85efc967b4
-- DECISION_LOG.md SHA256 前16位: 3aa75ed5c7e8a2df
-- PROJECT_PROGRESS.md SHA256 前16位: 75fe79cf48806a0e
-- HANDOFF.md SHA256 前16位: d94c6e24fb1f0bdc
+- DECISION_LOG.md SHA256 前16位: 9f197b39a8b1d546
+- PROJECT_PROGRESS.md SHA256 前16位: 87357cbea440d59f
+- HANDOFF.md SHA256 前16位: af6a3421d815716d
 - SYNC_POLICY.md SHA256 前16位: 4406be6800c896ab
 - AGENTS.md SHA256 前16位: 4f9cfa5c8a6b5c87
 - docs/requirements/DECISION_MATRIX.md SHA256 前16位: 620d3abb153b826e
@@ -20,7 +20,7 @@
 - docs/DATABASE_DESIGN.md SHA256 前16位: 177e613997fd342e
 - docs/ENGINEERING_STANDARDS.md SHA256 前16位: 61d60aaeadf34877
 - docs/CODEX_DEVELOPMENT_PLAN.md SHA256 前16位: c0edb92d58a1128c
-- docs/design/UI_DESIGN_SYSTEM.md SHA256 前16位: 7639471181b0b5ef
+- docs/design/UI_DESIGN_SYSTEM.md SHA256 前16位: 0c543957b7b3f9c6
 - docs/design/UI_AND_INTERACTION.md SHA256 前16位: fa83c8bfe13ae944
 - docs/design/PUBLISH_FORM_COMMON_SPEC.md SHA256 前16位: bcd64ae7ff923186
 - docs/testing/TEST_PLAN.md SHA256 前16位: 9918e3c46b2700c7
@@ -140,6 +140,20 @@ GitHub 仓库经审批合并后的代码、文档与实际测试为权威事实�
 ---
 
 ## 来源：DECISION_LOG.md
+
+# UI-REF-FINAL-20261017｜36张 UI 参考图最终确认登记
+
+- 确认对象：本次用户指定 `picture.zip` 中全部36张 UI 原图，逐图 `UI-REF-001`～`UI-REF-036`；ZIP及各图 SHA-256 见 [索引](docs/design/references/UI_REFERENCE_INDEX.md) 和 [机器清单](docs/design/references/UI_REFERENCE_MANIFEST.json)。
+- 确认状态：全部 **user_confirmed_final**，由项目负责人在本次指令明确确认；不能因页面分类、不同交互状态或归档 PR 待审而降为待确认设计。
+- 用户依据：“我已明确确认 ZIP 中全部36张图片均为最终确认版本。全部登记为 `user_confirmed_final`，不得标记为历史稿、废弃稿或待确认设计。”
+- 来源：本次用户明确指令；日期2026-10-17（Asia/Shanghai）；原消息精确时刻与永久链接未知，机器记录保持 null；不冒充 GitHub 原生 APPROVE review。
+- 授权范围：图片盘点、原样归档、编号/页面状态/哈希索引、必要同步和独立 Draft PR。不是 M0-03A/完整 M0-03、客户端代码、独立素材制作或上线授权。
+- 独立状态：36图最终参考版本确认已发生；本次归档交付人工验收 not_reviewed、评审人/时刻/证据为空。素材/字体许可仍未核实，没有把截图内部元素登记为已具备的独立素材。
+- D001–D100、P0/P1/P2、匿名权限与既定架构保留；图中示例和校名不自动修改产品决定或实际学校配置。六项 APP-DEC 待决与十四开放门禁不变，不据图片确认关闭风险。
+
+下方为此前确认/登记的原时点记录，原文保留；不能用其旧待确认措辞回退本批36图的最终确认状态。
+
+---
 
 # 2026-10-17｜状态说明（无新增产品决策）
 
@@ -262,6 +276,20 @@ PR #9 已合并，本轮 main 观察基准为 `9be5e006b4ca301b3eb6e1cc820efd189
 ---
 
 ## 来源：PROJECT_PROGRESS.md
+
+# 2026-10-17｜36张最终确认 UI 参考图批量归档
+
+- 本次只执行用户授权的 `picture.zip` 图片盘点、原图归档和索引，独立分支 `docs/ui-reference-batch-20261017`；main 基准 `c2e420a0822468d8786f09c004ded55fbcc3d003`，PR #11 仍 Open / Draft / 未合并。本分支不导入、不修改或合并 PR #11。
+- 用户已明确确认包内全部 36 张图片为最终确认版本，逐图状态全部 `user_confirmed_final`，确认依据见 [UI-REF-FINAL-20261017](DECISION_LOG.md)。不同页面/交互状态不改变确认状态；本归档交付人工验收 `not_reviewed` 与图片最终确认是不同对象。
+- [UI_REFERENCE_INDEX.md](docs/design/references/UI_REFERENCE_INDEX.md) 和 [机器清单](docs/design/references/UI_REFERENCE_MANIFEST.json) 登记 UI-REF-001～036、原名/目录、页面类型/具体状态、尺寸、SHA-256、备注和确认依据。ZIP 37 条目全部处理：1目录、36图（31PNG/5JPEG），保留原始字节且不裁切/压缩/覆盖；ZIP 不入库。
+- 包内完全相同重复组 0，与 PR #11 两图的 SHA-256 完全相同匹配 0；相似页面不去重、不删图。所有原图逐张查看并完整解码，校验结果以本次 Draft PR 的实际记录为准。
+- 36图均为 UI 参考截图，不是已交付的独立插画/图标/字体；素材权利证据仍未核实，不因此改变 user_confirmed_final。原始来源、冻结需求、旧审查证据保持字节；旧时点描述不覆盖本批明确确认。
+- 本次不启动 M0-03A/完整 M0-03、不生成新图、不编写 Flutter/业务代码、不迁移/构建/部署；六项 APP-DEC 仍 pending_user_approval、十四风险门禁仍 open。知识包按原脚本生成并检查，生成 HEAD 仅为基准，不自动替换外部 ChatGPT 附件。
+- 新交付保留 Draft / 未合并，人工审查等待负责人；与 PR #11 重叠的五份活动文档留待后续获授权时协调，不代替人工审核、不关闭门禁。完成本次归档后停止。
+
+以下保留此前各时点记录；其中旧“当前”、缺图和待确认措辞不能覆盖本批36图的 user_confirmed_final。现有文字规范的技术细化与素材许可分别处理，不将本批最终参考图降级。
+
+---
 
 # 2026-10-17｜PR #9 合并后权威状态同步
 
@@ -521,6 +549,20 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：HANDOFF.md
+
+# 2026-10-17｜交接：UI-REF-001～036 原图归档及最终确认
+
+- 本次只执行用户授权的 `picture.zip` 图片盘点、原图归档和索引，独立分支 `docs/ui-reference-batch-20261017`；main 基准 `c2e420a0822468d8786f09c004ded55fbcc3d003`，PR #11 仍 Open / Draft / 未合并。本分支不导入、不修改或合并 PR #11。
+- 用户已明确确认包内全部 36 张图片为最终确认版本，逐图状态全部 `user_confirmed_final`，确认依据见 [UI-REF-FINAL-20261017](DECISION_LOG.md)。不同页面/交互状态不改变确认状态；本归档交付人工验收 `not_reviewed` 与图片最终确认是不同对象。
+- [UI_REFERENCE_INDEX.md](docs/design/references/UI_REFERENCE_INDEX.md) 和 [机器清单](docs/design/references/UI_REFERENCE_MANIFEST.json) 登记 UI-REF-001～036、原名/目录、页面类型/具体状态、尺寸、SHA-256、备注和确认依据。ZIP 37 条目全部处理：1目录、36图（31PNG/5JPEG），保留原始字节且不裁切/压缩/覆盖；ZIP 不入库。
+- 包内完全相同重复组 0，与 PR #11 两图的 SHA-256 完全相同匹配 0；相似页面不去重、不删图。所有原图逐张查看并完整解码，校验结果以本次 Draft PR 的实际记录为准。
+- 36图均为 UI 参考截图，不是已交付的独立插画/图标/字体；素材权利证据仍未核实，不因此改变 user_confirmed_final。原始来源、冻结需求、旧审查证据保持字节；旧时点描述不覆盖本批明确确认。
+- 本次不启动 M0-03A/完整 M0-03、不生成新图、不编写 Flutter/业务代码、不迁移/构建/部署；六项 APP-DEC 仍 pending_user_approval、十四风险门禁仍 open。知识包按原脚本生成并检查，生成 HEAD 仅为基准，不自动替换外部 ChatGPT 附件。
+- 新交付保留 Draft / 未合并，人工审查等待负责人；与 PR #11 重叠的五份活动文档留待后续获授权时协调，不代替人工审核、不关闭门禁。完成本次归档后停止。
+
+以下保留此前各时点记录；其中旧“当前”、缺图和待确认措辞不能覆盖本批36图的 user_confirmed_final。现有文字规范的技术细化与素材许可分别处理，不将本批最终参考图降级。
+
+---
 
 # 2026-10-17｜PR #9 合并后权威状态同步
 
@@ -1777,6 +1819,14 @@ D099 确定顺序：M0 工程准备 → M1 账号认证 → M2 信息广场 → 
 ---
 
 ## 来源：docs/design/UI_DESIGN_SYSTEM.md
+
+# 2026-10-17｜本批36张 UI 参考图已由用户最终确认
+
+本次 `picture.zip` 的全部36张图片均登记为 **`user_confirmed_final`**，完整编号、页面/交互状态、尺寸、SHA-256及原图链接见 [UI_REFERENCE_INDEX.md](references/UI_REFERENCE_INDEX.md) 与 [机器清单](references/UI_REFERENCE_MANIFEST.json)。来源为用户本次明确指令，正式登记见 [UI-REF-FINAL-20261017](../../DECISION_LOG.md)。不同截图与状态全部保留，不标记为历史稿、废弃稿或待确认设计。
+
+下方原有“初稿/待最终确认”等文字保留其原时点语境，不覆盖本批36张参考图的最终确认。文字规范中的技术细化、具体实现与素材许可不等于图片确认状态；本包没有提供独立插画/图标/字体素材，许可仍未核实。图中元素和示例参数不作为额外实施授权，不启动 M0-03A/完整 M0-03，不生成新图片或 Flutter 代码；归档交付 Draft PR 的人工审查另行等待负责人。
+
+---
 
 # 校园信息广场 V1.0 UI 设计规范
 
