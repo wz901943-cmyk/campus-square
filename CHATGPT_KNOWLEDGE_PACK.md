@@ -1,18 +1,18 @@
 # 校园信息广场 · ChatGPT × Codex 知识快照 V1.0
 
-- 生成时间（UTC）：2026-10-17T11:55:58+00:00
-- Git HEAD：6c8f401ce9a3282e1e3dc1e9d9988cab7d648f64
+- 生成时间（UTC）：2026-10-17T13:15:00+00:00
+- Git HEAD：9bbe66f2cd00591acd4955dffe147db50c4850d7
 - 设计基线：D100，V1.0 冻结、受控变更，M0–M6 阶段交付
 - 注意：这是静态快照；不自动更新 ChatGPT 项目附件，不证明最新 GitHub 仓库状态或业务测试
 
 ## 知识源索引
 
-- PROJECT_CONTEXT.md SHA256 前16位: c2f47a1907ed6ec0
-- DECISION_LOG.md SHA256 前16位: 58557419ee0d5792
-- PROJECT_PROGRESS.md SHA256 前16位: a44e2e5127bfbc22
-- HANDOFF.md SHA256 前16位: cb204dcd265072e6
+- PROJECT_CONTEXT.md SHA256 前16位: 590f24ce3962fe8d
+- DECISION_LOG.md SHA256 前16位: 96300bc01804093d
+- PROJECT_PROGRESS.md SHA256 前16位: 661d14db3cf0e96c
+- HANDOFF.md SHA256 前16位: 9308ca2fec1bac38
 - SYNC_POLICY.md SHA256 前16位: 4406be6800c896ab
-- AGENTS.md SHA256 前16位: e9f2c524d00675f3
+- AGENTS.md SHA256 前16位: 78b4093a685fafc1
 - docs/requirements/DECISION_MATRIX.md SHA256 前16位: 620d3abb153b826e
 - docs/requirements/PRIORITY_SCOPE.md SHA256 前16位: adee5eaaf2449a88
 - docs/PRD.md SHA256 前16位: 27ca9705119e30be
@@ -29,6 +29,20 @@
 ---
 
 ## 来源：PROJECT_CONTEXT.md
+
+# 2026-10-17｜M0-03设计阶段委托验收通过
+
+- 负责人再次明确委托“M0-03你帮我验收了吧”。助手复查后给出**M0-03设计阶段 accepted_by_delegated_assistant**，见[最终验收报告](docs/reviews/M0-03-ACCEPTANCE/FINAL_ACCEPTANCE.md)和[验收记录](docs/reviews/M0-03-ACCEPTANCE/evidence/final_acceptance.json)。不是独立人工review或上线验收。
+- 原素材缺口已用46个独立图标和1张已认可示例的普通背包白兔补齐，共47张透明PNG；[素材清单](docs/design/assets/v1/manifest.json)逐项绑定用途、来源、哈希和实际提示词。来源为负责人ChatGPT声明及后续明确AI编辑授权，不打包未知字体/第三方素材库。
+- 38张原图及历史证据不改，36图最终确认保留；两主题各18角色、23参数与32色对结论保留。其余整页场景插画为参考，后续用到时再登记独立文件，不将全量装饰抠图或未来真机验证加作本阶段门槛。
+- UIC-P01～03原批准、D/SC/P级不回退，6APP待决和14风险仍开。M0-04 PR #17已合并；M0整体、M0-04独立人验和上线不因此通过。
+- 本轮在`docs/m0-03-acceptance`更新PR #18，保持Draft/未合并；不推送main、不强推、不启动M0-05/M1/Flutter业务开发。实际HEAD及PR状态以GitHub回读为准。
+
+<!-- M0_03_FINAL_ACCEPTANCE_CURRENT_END -->
+
+**以下保留本轮补齐素材前及更早的历史原文，原字节不变。旧“素材缺失/完整阶段未通过”描述当时；本轮47素材和最终委托验收结论以上节及所链证据为准，其余产品/隐私/平台/上线边界继续保留。**
+
+---
 
 # 2026-10-17｜M0-03委托验收最新状态
 
@@ -169,6 +183,20 @@ GitHub 仓库经审批合并后的代码、文档与实际测试为权威事实�
 ---
 
 ## 来源：DECISION_LOG.md
+
+# 2026-10-17｜M0-03设计阶段委托验收通过
+
+- 负责人再次明确委托“M0-03你帮我验收了吧”。助手复查后给出**M0-03设计阶段 accepted_by_delegated_assistant**，见[最终验收报告](docs/reviews/M0-03-ACCEPTANCE/FINAL_ACCEPTANCE.md)和[验收记录](docs/reviews/M0-03-ACCEPTANCE/evidence/final_acceptance.json)。不是独立人工review或上线验收。
+- 原素材缺口已用46个独立图标和1张已认可示例的普通背包白兔补齐，共47张透明PNG；[素材清单](docs/design/assets/v1/manifest.json)逐项绑定用途、来源、哈希和实际提示词。来源为负责人ChatGPT声明及后续明确AI编辑授权，不打包未知字体/第三方素材库。
+- 38张原图及历史证据不改，36图最终确认保留；两主题各18角色、23参数与32色对结论保留。其余整页场景插画为参考，后续用到时再登记独立文件，不将全量装饰抠图或未来真机验证加作本阶段门槛。
+- UIC-P01～03原批准、D/SC/P级不回退，6APP待决和14风险仍开。M0-04 PR #17已合并；M0整体、M0-04独立人验和上线不因此通过。
+- 本轮在`docs/m0-03-acceptance`更新PR #18，保持Draft/未合并；不推送main、不强推、不启动M0-05/M1/Flutter业务开发。实际HEAD及PR状态以GitHub回读为准。
+
+<!-- M0_03_FINAL_ACCEPTANCE_CURRENT_END -->
+
+**以下保留本轮补齐素材前及更早的历史原文，原字节不变。旧“素材缺失/完整阶段未通过”描述当时；本轮47素材和最终委托验收结论以上节及所链证据为准，其余产品/隐私/平台/上线边界继续保留。**
+
+---
 
 # 2026-10-17｜M0-03委托验收最新状态
 
@@ -345,6 +373,20 @@ PR #9 已合并，本轮 main 观察基准为 `9be5e006b4ca301b3eb6e1cc820efd189
 ---
 
 ## 来源：PROJECT_PROGRESS.md
+
+# 2026-10-17｜M0-03设计阶段委托验收通过
+
+- 负责人再次明确委托“M0-03你帮我验收了吧”。助手复查后给出**M0-03设计阶段 accepted_by_delegated_assistant**，见[最终验收报告](docs/reviews/M0-03-ACCEPTANCE/FINAL_ACCEPTANCE.md)和[验收记录](docs/reviews/M0-03-ACCEPTANCE/evidence/final_acceptance.json)。不是独立人工review或上线验收。
+- 原素材缺口已用46个独立图标和1张已认可示例的普通背包白兔补齐，共47张透明PNG；[素材清单](docs/design/assets/v1/manifest.json)逐项绑定用途、来源、哈希和实际提示词。来源为负责人ChatGPT声明及后续明确AI编辑授权，不打包未知字体/第三方素材库。
+- 38张原图及历史证据不改，36图最终确认保留；两主题各18角色、23参数与32色对结论保留。其余整页场景插画为参考，后续用到时再登记独立文件，不将全量装饰抠图或未来真机验证加作本阶段门槛。
+- UIC-P01～03原批准、D/SC/P级不回退，6APP待决和14风险仍开。M0-04 PR #17已合并；M0整体、M0-04独立人验和上线不因此通过。
+- 本轮在`docs/m0-03-acceptance`更新PR #18，保持Draft/未合并；不推送main、不强推、不启动M0-05/M1/Flutter业务开发。实际HEAD及PR状态以GitHub回读为准。
+
+<!-- M0_03_FINAL_ACCEPTANCE_CURRENT_END -->
+
+**以下保留本轮补齐素材前及更早的历史原文，原字节不变。旧“素材缺失/完整阶段未通过”描述当时；本轮47素材和最终委托验收结论以上节及所链证据为准，其余产品/隐私/平台/上线边界继续保留。**
+
+---
 
 # 2026-10-17｜M0-03委托验收最新状态
 
@@ -729,6 +771,20 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：HANDOFF.md
+
+# 2026-10-17｜M0-03设计阶段委托验收通过
+
+- 负责人再次明确委托“M0-03你帮我验收了吧”。助手复查后给出**M0-03设计阶段 accepted_by_delegated_assistant**，见[最终验收报告](docs/reviews/M0-03-ACCEPTANCE/FINAL_ACCEPTANCE.md)和[验收记录](docs/reviews/M0-03-ACCEPTANCE/evidence/final_acceptance.json)。不是独立人工review或上线验收。
+- 原素材缺口已用46个独立图标和1张已认可示例的普通背包白兔补齐，共47张透明PNG；[素材清单](docs/design/assets/v1/manifest.json)逐项绑定用途、来源、哈希和实际提示词。来源为负责人ChatGPT声明及后续明确AI编辑授权，不打包未知字体/第三方素材库。
+- 38张原图及历史证据不改，36图最终确认保留；两主题各18角色、23参数与32色对结论保留。其余整页场景插画为参考，后续用到时再登记独立文件，不将全量装饰抠图或未来真机验证加作本阶段门槛。
+- UIC-P01～03原批准、D/SC/P级不回退，6APP待决和14风险仍开。M0-04 PR #17已合并；M0整体、M0-04独立人验和上线不因此通过。
+- 本轮在`docs/m0-03-acceptance`更新PR #18，保持Draft/未合并；不推送main、不强推、不启动M0-05/M1/Flutter业务开发。实际HEAD及PR状态以GitHub回读为准。
+
+<!-- M0_03_FINAL_ACCEPTANCE_CURRENT_END -->
+
+**以下保留本轮补齐素材前及更早的历史原文，原字节不变。旧“素材缺失/完整阶段未通过”描述当时；本轮47素材和最终委托验收结论以上节及所链证据为准，其余产品/隐私/平台/上线边界继续保留。**
+
+---
 
 # 2026-10-17｜M0-03委托验收最新状态
 
@@ -1140,6 +1196,20 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：AGENTS.md
+
+# 2026-10-17｜M0-03设计阶段委托验收通过
+
+- 负责人再次明确委托“M0-03你帮我验收了吧”。助手复查后给出**M0-03设计阶段 accepted_by_delegated_assistant**，见[最终验收报告](docs/reviews/M0-03-ACCEPTANCE/FINAL_ACCEPTANCE.md)和[验收记录](docs/reviews/M0-03-ACCEPTANCE/evidence/final_acceptance.json)。不是独立人工review或上线验收。
+- 原素材缺口已用46个独立图标和1张已认可示例的普通背包白兔补齐，共47张透明PNG；[素材清单](docs/design/assets/v1/manifest.json)逐项绑定用途、来源、哈希和实际提示词。来源为负责人ChatGPT声明及后续明确AI编辑授权，不打包未知字体/第三方素材库。
+- 38张原图及历史证据不改，36图最终确认保留；两主题各18角色、23参数与32色对结论保留。其余整页场景插画为参考，后续用到时再登记独立文件，不将全量装饰抠图或未来真机验证加作本阶段门槛。
+- UIC-P01～03原批准、D/SC/P级不回退，6APP待决和14风险仍开。M0-04 PR #17已合并；M0整体、M0-04独立人验和上线不因此通过。
+- 本轮在`docs/m0-03-acceptance`更新PR #18，保持Draft/未合并；不推送main、不强推、不启动M0-05/M1/Flutter业务开发。实际HEAD及PR状态以GitHub回读为准。
+
+<!-- M0_03_FINAL_ACCEPTANCE_CURRENT_END -->
+
+**以下保留本轮补齐素材前及更早的历史原文，原字节不变。旧“素材缺失/完整阶段未通过”描述当时；本轮47素材和最终委托验收结论以上节及所链证据为准，其余产品/隐私/平台/上线边界继续保留。**
+
+---
 
 # 2026-10-17｜M0-03委托验收最新状态
 

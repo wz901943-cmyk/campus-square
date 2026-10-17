@@ -1,3 +1,17 @@
+# 2026-10-17｜M0-03设计阶段委托验收通过
+
+- 负责人再次明确委托“M0-03你帮我验收了吧”。助手复查后给出**M0-03设计阶段 accepted_by_delegated_assistant**，见[最终验收报告](docs/reviews/M0-03-ACCEPTANCE/FINAL_ACCEPTANCE.md)和[验收记录](docs/reviews/M0-03-ACCEPTANCE/evidence/final_acceptance.json)。不是独立人工review或上线验收。
+- 原素材缺口已用46个独立图标和1张已认可示例的普通背包白兔补齐，共47张透明PNG；[素材清单](docs/design/assets/v1/manifest.json)逐项绑定用途、来源、哈希和实际提示词。来源为负责人ChatGPT声明及后续明确AI编辑授权，不打包未知字体/第三方素材库。
+- 38张原图及历史证据不改，36图最终确认保留；两主题各18角色、23参数与32色对结论保留。其余整页场景插画为参考，后续用到时再登记独立文件，不将全量装饰抠图或未来真机验证加作本阶段门槛。
+- UIC-P01～03原批准、D/SC/P级不回退，6APP待决和14风险仍开。M0-04 PR #17已合并；M0整体、M0-04独立人验和上线不因此通过。
+- 本轮在`docs/m0-03-acceptance`更新PR #18，保持Draft/未合并；不推送main、不强推、不启动M0-05/M1/Flutter业务开发。实际HEAD及PR状态以GitHub回读为准。
+
+<!-- M0_03_FINAL_ACCEPTANCE_CURRENT_END -->
+
+**以下保留本轮补齐素材前及更早的历史原文，原字节不变。旧“素材缺失/完整阶段未通过”描述当时；本轮47素材和最终委托验收结论以上节及所链证据为准，其余产品/隐私/平台/上线边界继续保留。**
+
+---
+
 # 2026-10-17｜M0-03委托验收最新状态
 
 - 负责人“你帮我验收了吧”授权本轮受托审查，随后明确这批图使用“ChatGPT 图片生成”。[验收报告](docs/reviews/M0-03-ACCEPTANCE/README.md)及[机器记录](docs/reviews/M0-03-ACCEPTANCE/evidence/acceptance_record.json)为当前叠加结论。
