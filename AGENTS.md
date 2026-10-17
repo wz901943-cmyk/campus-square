@@ -1,3 +1,16 @@
+# 2026-10-17｜PR #12 合并后当前状态
+
+- **PR #11、PR #12 均已 closed / merged 到 main。** PR #11 合并提交 `06ac761c3df32dac52b62e9958427d4878e2cbdf`，北京时间13:44:25；PR #12 合并提交 `bac9f9f38d59d8f896a9d4c035c5086d8d9914f4`，北京时间13:58:35。此次 GitHub 实时拉取的 **main HEAD 为 `bac9f9f38d59d8f896a9d4c035c5086d8d9914f4`**，这是本轮基准，不能冒充本次新修正 PR 的最终 HEAD。
+- 本次仅在独立分支 `docs/post-pr12-status-sync` 修正合并后状态并刷新知识包。本次新修正 PR 保持 **Open / Draft / 未合并**，人工验收 `not_reviewed`，不自批、不改 Ready、不修改 main、不合并本次新 PR；最终提交以该新 PR 实际 HEAD 为准。[本轮状态、审计和验证](docs/sync/POST_PR12_STATUS_SYNC_20261017.md)。
+- **三个对象分别记录：** PR #11/#12 已合并；36张批量图片全部 `user_confirmed_final`；两次归档交付的人工验收仍 `not_reviewed`，评审人/时刻/证据保持空，不推断独立人工审查。另两张首页/三联规范原图同时保留，共38张，原图、索引、来源清单和已有产品决策不改写。
+- APP-DEC-01～06 仍 `pending_user_approval`，十四项风险门禁仍 open。不启动 M0-03A、完整 M0-03、Flutter/HarmonyOS 或业务开发，不新增 UI、不改图片，不构建、迁移、部署或替换外部 ChatGPT 附件。完成本次修正后停止，等待负责人审查。
+
+<!-- POST_PR12_CURRENT_END -->
+
+**以下为 PR #12 合并前及更早时点的历史记录，原始正文完整保留。旧“PR #12 未合并/保持 Draft/不得合并 PR #12”及“等待负责人审查 PR #12”仅约束当时任务，不再是当前执行指令；当前已合并事实与本次新 PR 的待审边界以上节为准。图片最终确认与归档人验继续独立，不用历史待确认文字回退36图。**
+
+---
+
 # 2026-10-17｜本次任务边界与最新状态
 
 PR #11 已于北京时间13:44:25合并，main核验基准 `06ac761c3df32dac52b62e9958427d4878e2cbdf`；本次仅获授权将其安全同步到既有 PR #12，协调五份重叠文档、刷新知识包并执行适用检查。PR #12 保持 Open / Draft / 未合并，交付人验 not_reviewed；36图均 user_confirmed_final，另两张首页/三联图同时保留。下方各旧“PR #11 未合并”和此前任务授权文字按原时点保留；当前授权与停止条件以本节、PROJECT_PROGRESS、HANDOFF及[同步报告](docs/sync/PR12_UI_ARCHIVE_RECONCILIATION_20261017.md)为准。不修改main、不合并PR #12、不启动M0-03A/完整M0-03或Flutter开发；完成后停止。
