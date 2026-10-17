@@ -1,0 +1,199 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:campus-square:m0-04:design-config:v1",
+  "title": "M0-04 single-school review configuration; not deployment config",
+  "type": "object",
+  "properties": {
+    "purpose": {
+      "const": "m0_04_design_candidate"
+    },
+    "deployment_allowed": {
+      "const": false
+    },
+    "environment": {
+      "const": "isolated_development"
+    },
+    "school": {
+      "type": "object",
+      "properties": {
+        "instance_id": {
+          "const": "single-school-unconfigured"
+        },
+        "display_name": {
+          "type": "string",
+          "default": "本校",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "timezone": {
+          "const": "Asia/Shanghai"
+        },
+        "official_affiliation": {
+          "const": false
+        }
+      },
+      "required": [
+        "instance_id",
+        "display_name",
+        "timezone",
+        "official_affiliation"
+      ],
+      "additionalProperties": false
+    },
+    "security": {
+      "type": "object",
+      "properties": {
+        "default_deny": {
+          "const": true
+        },
+        "anonymous_public_identity_link": {
+          "const": false
+        },
+        "proof_files_private": {
+          "const": true
+        },
+        "session_revocation_required": {
+          "const": true
+        },
+        "admin_mfa_required": {
+          "const": true,
+          "description": "Existing mandatory MFA for superadmin and identity-reviewer roles; does not decide other-role policy"
+        },
+        "private_body_logging": {
+          "const": false
+        },
+        "quarantine_before_publish": {
+          "const": true
+        },
+        "strip_exif_gps": {
+          "const": true
+        },
+        "access_token_ttl_seconds": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "seconds; candidate only"
+        },
+        "refresh_absolute_ttl_seconds": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "seconds; pending M0-05 policy"
+        },
+        "credential_source": {
+          "const": "external_reference_only"
+        }
+      },
+      "required": [
+        "default_deny",
+        "anonymous_public_identity_link",
+        "proof_files_private",
+        "session_revocation_required",
+        "admin_mfa_required",
+        "private_body_logging",
+        "quarantine_before_publish",
+        "strip_exif_gps",
+        "access_token_ttl_seconds",
+        "refresh_absolute_ttl_seconds",
+        "credential_source"
+      ],
+      "additionalProperties": false
+    },
+    "limits": {
+      "type": "object",
+      "properties": {
+        "title_max_scalars": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "NFC Unicode scalar count"
+        },
+        "body_max_scalars": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "NFC Unicode scalar count"
+        },
+        "image_max_bytes": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "bytes"
+        },
+        "image_max_pixels": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "decoded pixels"
+        },
+        "post_image_count": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "files"
+        },
+        "page_default": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "items"
+        },
+        "page_max": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "items"
+        }
+      },
+      "required": [
+        "title_max_scalars",
+        "body_max_scalars",
+        "image_max_bytes",
+        "image_max_pixels",
+        "post_image_count",
+        "page_default",
+        "page_max"
+      ],
+      "additionalProperties": false
+    },
+    "transport": {
+      "type": "object",
+      "properties": {
+        "connect_timeout_seconds": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "seconds"
+        },
+        "read_timeout_seconds": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "seconds"
+        },
+        "total_deadline_seconds": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "seconds"
+        },
+        "server_deadline_seconds": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "seconds"
+        },
+        "idempotency_window_seconds": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "seconds; pending contract"
+        }
+      },
+      "required": [
+        "connect_timeout_seconds",
+        "read_timeout_seconds",
+        "total_deadline_seconds",
+        "server_deadline_seconds",
+        "idempotency_window_seconds"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "purpose",
+    "deployment_allowed",
+    "environment",
+    "school",
+    "security",
+    "limits",
+    "transport"
+  ],
+  "additionalProperties": false
+}

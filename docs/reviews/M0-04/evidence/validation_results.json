@@ -1,0 +1,257 @@
+{
+  "observed_at_utc": "2026-10-17T11:13:41.873433+00:00",
+  "head": "c6b03d4a213ec7a994672ce668189a6510178e47",
+  "base": "c6b03d4a213ec7a994672ce668189a6510178e47",
+  "passed": 10,
+  "total": 10,
+  "checks": [
+    {
+      "name": "scope_and_frozen_historical_bytes",
+      "status": "passed",
+      "details": {
+        "baseline_files": 312,
+        "unchanged_baseline_files": 305,
+        "changed_old_files": [
+          "AGENTS.md",
+          "CHANGELOG.md",
+          "CHATGPT_KNOWLEDGE_PACK.md",
+          "DECISION_LOG.md",
+          "HANDOFF.md",
+          "PROJECT_CONTEXT.md",
+          "PROJECT_PROGRESS.md"
+        ],
+        "new_files": [
+          "docs/reviews/M0-04/DEVICE_AND_PERFORMANCE_BUDGET.md",
+          "docs/reviews/M0-04/PARAMETERS_AND_CONFIG.md",
+          "docs/reviews/M0-04/README.md",
+          "docs/reviews/M0-04/STAGE_EXIT_REPORT.md",
+          "docs/reviews/M0-04/TECHNICAL_DECISIONS.md",
+          "docs/reviews/M0-04/VALIDATION_REPORT.md",
+          "docs/reviews/M0-04/config/single_school.example.json",
+          "docs/reviews/M0-04/config/single_school.schema.json",
+          "docs/reviews/M0-04/evidence/admin_probe_source.mjs.txt",
+          "docs/reviews/M0-04/evidence/backend_probe_async_locale_failed.json",
+          "docs/reviews/M0-04/evidence/backend_probe_initial_failed.json",
+          "docs/reviews/M0-04/evidence/backend_probe_small_config_failed.json",
+          "docs/reviews/M0-04/evidence/backend_probe_source.py.txt",
+          "docs/reviews/M0-04/evidence/backend_probe_trigram_candidate_failed.json",
+          "docs/reviews/M0-04/evidence/command_runs.json",
+          "docs/reviews/M0-04/evidence/official_sources.json",
+          "docs/reviews/M0-04/evidence/operational_failures.json",
+          "docs/reviews/M0-04/evidence/parameter_register.json",
+          "docs/reviews/M0-04/evidence/probe_lock_manifest.json",
+          "docs/reviews/M0-04/evidence/probe_package-lock.json.txt",
+          "docs/reviews/M0-04/evidence/probe_package.json.txt",
+          "docs/reviews/M0-04/evidence/probe_pyproject.toml.txt",
+          "docs/reviews/M0-04/evidence/probe_results.json",
+          "docs/reviews/M0-04/evidence/probe_uv.lock.txt",
+          "docs/reviews/M0-04/evidence/protected_workspaces.json",
+          "docs/reviews/M0-04/evidence/review_record.json",
+          "docs/reviews/M0-04/evidence/task_record.json",
+          "docs/reviews/M0-04/evidence/tool_downloads.json",
+          "docs/reviews/M0-04/evidence/validate.py",
+          "docs/reviews/M0-04/evidence/validate_config.py",
+          "docs/reviews/M0-04/evidence/validation_initial_failed.json",
+          "docs/reviews/M0-04/evidence/validation_results.json",
+          "docs/reviews/M0-04/evidence/version_decisions.json"
+        ],
+        "historical_activity_bodies_preserved": 6
+      }
+    },
+    {
+      "name": "repository_json_syntax",
+      "status": "passed",
+      "details": {
+        "json_files": 178
+      }
+    },
+    {
+      "name": "original_18_knowledge_sources",
+      "status": "passed",
+      "details": {
+        "passed": true,
+        "errors": [],
+        "source_count": 18,
+        "sources": [
+          {
+            "path": "PROJECT_CONTEXT.md",
+            "normalized_utf8_sha256": "b23cd8ca6a9d011e70c7f53e4e21658d8238bc3d0b1d309014a19052bb1562fc",
+            "index_hash_prefix": "b23cd8ca6a9d011e"
+          },
+          {
+            "path": "DECISION_LOG.md",
+            "normalized_utf8_sha256": "cb260972e779a8ce25389469daa97e904552a7c2a7e18dd3e9cb456b250b6509",
+            "index_hash_prefix": "cb260972e779a8ce"
+          },
+          {
+            "path": "PROJECT_PROGRESS.md",
+            "normalized_utf8_sha256": "32cbb581df3aa25bd4b6a1285596c6bb38e12ba17530d1c912a9bafb5ff31ce8",
+            "index_hash_prefix": "32cbb581df3aa25b"
+          },
+          {
+            "path": "HANDOFF.md",
+            "normalized_utf8_sha256": "08b854ca359da13a61811179f07816ecdc1cdad7929bda42e856cde3d21db246",
+            "index_hash_prefix": "08b854ca359da13a"
+          },
+          {
+            "path": "SYNC_POLICY.md",
+            "normalized_utf8_sha256": "4406be6800c896abbb70cb0e2f59b8432d7b15ab19fbd20fd0f482bfb520fbad",
+            "index_hash_prefix": "4406be6800c896ab"
+          },
+          {
+            "path": "AGENTS.md",
+            "normalized_utf8_sha256": "2d99b10871f2845552359ae2635edc6617b920acd75abffe932341817ea04f67",
+            "index_hash_prefix": "2d99b10871f28455"
+          },
+          {
+            "path": "docs/requirements/DECISION_MATRIX.md",
+            "normalized_utf8_sha256": "620d3abb153b826ee6ebea184a74681d9af88a27976c4de629f7228ffee11528",
+            "index_hash_prefix": "620d3abb153b826e"
+          },
+          {
+            "path": "docs/requirements/PRIORITY_SCOPE.md",
+            "normalized_utf8_sha256": "adee5eaaf2449a889a48991155779a63aca81c1805a4cb3d849c30abb7c12a19",
+            "index_hash_prefix": "adee5eaaf2449a88"
+          },
+          {
+            "path": "docs/PRD.md",
+            "normalized_utf8_sha256": "27ca9705119e30bee6c3eba49468662941bb5b43e563cc5116e90473d973de94",
+            "index_hash_prefix": "27ca9705119e30be"
+          },
+          {
+            "path": "docs/TECHNICAL_ARCHITECTURE.md",
+            "normalized_utf8_sha256": "f6d1a4a0580e86fd482924c74822f4bdcea1e573e1b4747b820f888ba28e18e9",
+            "index_hash_prefix": "f6d1a4a0580e86fd"
+          },
+          {
+            "path": "docs/DATABASE_DESIGN.md",
+            "normalized_utf8_sha256": "177e613997fd342eea8a2cfbd1862f8c8c6063126e05fbe917c4c233e72d1982",
+            "index_hash_prefix": "177e613997fd342e"
+          },
+          {
+            "path": "docs/ENGINEERING_STANDARDS.md",
+            "normalized_utf8_sha256": "61d60aaeadf34877863d6e60526c859539a8e392f537e44dfbd2bccde877c03b",
+            "index_hash_prefix": "61d60aaeadf34877"
+          },
+          {
+            "path": "docs/CODEX_DEVELOPMENT_PLAN.md",
+            "normalized_utf8_sha256": "c0edb92d58a1128c3c6b24ed143bbcf7b7f03f543830506b617940271ed40ac2",
+            "index_hash_prefix": "c0edb92d58a1128c"
+          },
+          {
+            "path": "docs/design/UI_DESIGN_SYSTEM.md",
+            "normalized_utf8_sha256": "ac55d3f770fc5fb0edfe635c63be4789155c183c8909ffdd44314ed745e1316d",
+            "index_hash_prefix": "ac55d3f770fc5fb0"
+          },
+          {
+            "path": "docs/design/UI_AND_INTERACTION.md",
+            "normalized_utf8_sha256": "fa83c8bfe13ae94495f59e511aaba20088995715b1260408fab2e62d216d5c3c",
+            "index_hash_prefix": "fa83c8bfe13ae944"
+          },
+          {
+            "path": "docs/design/PUBLISH_FORM_COMMON_SPEC.md",
+            "normalized_utf8_sha256": "bcd64ae7ff9231869d65118f5902b3758f562c1bb32ee25aaada294f5fa4af36",
+            "index_hash_prefix": "bcd64ae7ff923186"
+          },
+          {
+            "path": "docs/testing/TEST_PLAN.md",
+            "normalized_utf8_sha256": "9918e3c46b2700c7d0f95bc5cc7e21b5599959f7d511e8a02433f13e74ed274c",
+            "index_hash_prefix": "9918e3c46b2700c7"
+          },
+          {
+            "path": "docs/decisions/CHANGE_CONTROL.md",
+            "normalized_utf8_sha256": "e63a525ce04fecf66a9725997d0abca7b6f0c75f368fc382aafb7121ecd5221b",
+            "index_hash_prefix": "e63a525ce04fecf6"
+          }
+        ],
+        "generation_head": "c6b03d4a213ec7a994672ce668189a6510178e47",
+        "hash_convention": "Universal-newline text re-encoded UTF-8; distinct from raw byte SHA-256."
+      }
+    },
+    {
+      "name": "original_markdown_links_and_anchors",
+      "status": "passed",
+      "details": {
+        "passed": true,
+        "errors": [],
+        "markdown_files": 97,
+        "local_targets_checked": 2348,
+        "local_anchors_checked": 1290,
+        "external_url_occurrences_not_probed": 173,
+        "parser_scope": "Inline/reference links outside code; GFM headings/HTML IDs/line anchors; snapshot uses original source directories."
+      }
+    },
+    {
+      "name": "original_sensitive_pattern_scan",
+      "status": "passed",
+      "details": {
+        "passed": true,
+        "errors": [],
+        "files_scanned": 40,
+        "word_xml_members_scanned": 0,
+        "findings": [],
+        "limitation": "Pattern scan cannot prove absence of every private fact or secret; no matched content emitted."
+      }
+    },
+    {
+      "name": "product_platform_visual_and_human_gates",
+      "status": "passed",
+      "details": {
+        "platform_pending": 6,
+        "open_risks": 14,
+        "final_batch_images": 36,
+        "human_acceptance": "not_reviewed",
+        "M0_03": "not_accepted"
+      }
+    },
+    {
+      "name": "parameter_units_sources_status_and_pending_rules",
+      "status": "passed",
+      "details": {
+        "parameters": 37,
+        "counting": "NFC then Unicode scalar count, reject lone surrogates; not UTF-8 bytes, UTF-16 units or grapheme clusters"
+      }
+    },
+    {
+      "name": "real_probes_scopes_and_unrun_items",
+      "status": "passed",
+      "details": {
+        "config_negative_cases": 28,
+        "backend_results": {
+          "python_exact_runtime_and_stable_dependency_set": "passed",
+          "single_school_schema_and_security_negative_cases": "passed",
+          "fastapi_pydantic_httpx_compatibility": "passed",
+          "celery_json_eager_import_compatibility": "passed",
+          "python_unicode_scalar_examples": "passed",
+          "postgresql_psycopg_sqlalchemy_chinese_substring": "passed",
+          "sqlalchemy_psycopg_async_connection": "passed",
+          "temporary_postgresql_shutdown": "passed"
+        },
+        "admin_results": {
+          "portable_node_runtime": "passed",
+          "vue_sfc_typescript_compatibility": "passed",
+          "unicode_scalar_count_examples": "passed"
+        },
+        "database_gate_status": "parameterized_ILIKE_verified_trigram_optimization_not_selected"
+      }
+    },
+    {
+      "name": "actual_probe_locks_and_no_application_lock_claim",
+      "status": "passed",
+      "details": {
+        "probe_text_evidence_files": 6,
+        "application_locks_created": false
+      }
+    },
+    {
+      "name": "git_integrity_whitespace_and_branch",
+      "status": "passed",
+      "details": {
+        "diff_checks": 3,
+        "fsck": "passed",
+        "head": "c6b03d4a213ec7a994672ce668189a6510178e47"
+      }
+    }
+  ],
+  "notice": "Documentation, provenance and bounded technical-probe checks only; not business tests or human acceptance."
+}

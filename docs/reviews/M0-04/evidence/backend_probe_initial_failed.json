@@ -1,0 +1,289 @@
+{
+  "observed_at_utc": "2026-10-17T10:40:32.886106+00:00",
+  "python": "3.13.16 (main, Oct 14 2026, 01:05:56) [MSC v.1944 64 bit (AMD64)]",
+  "results": [
+    {
+      "name": "python_exact_runtime_and_stable_dependency_set",
+      "status": "passed",
+      "scope": "isolated Windows CPython 3.13; not Linux runtime or security audit",
+      "details": {
+        "python": "3.13.16 (main, Oct 14 2026, 01:05:56) [MSC v.1944 64 bit (AMD64)]",
+        "packages": {
+          "alembic": "1.20.0",
+          "amqp": "5.4.1",
+          "annotated-doc": "0.0.5",
+          "annotated-types": "0.8.0",
+          "anyio": "4.15.1",
+          "attrs": "26.1.0",
+          "billiard": "4.3.1",
+          "celery": "5.6.3",
+          "certifi": "2026.7.22",
+          "click": "8.5.0",
+          "click-didyoumean": "0.3.1",
+          "click-plugins": "1.1.1.2",
+          "click-repl": "0.4.1",
+          "colorama": "0.4.6",
+          "fastapi": "0.143.3",
+          "greenlet": "3.5.6",
+          "h11": "0.16.0",
+          "httpcore": "1.0.9",
+          "httpx": "0.28.1",
+          "idna": "3.20",
+          "iniconfig": "2.3.1",
+          "jsonschema": "4.26.0",
+          "jsonschema-specifications": "2025.9.1",
+          "kombu": "5.6.2",
+          "Mako": "1.4.3",
+          "MarkupSafe": "3.0.4",
+          "opentelemetry-api": "1.45.1",
+          "packaging": "26.3",
+          "pluggy": "1.7.0",
+          "prompt_toolkit": "3.0.53",
+          "psycopg": "3.3.6",
+          "psycopg-binary": "3.3.6",
+          "pydantic": "2.14.1",
+          "pydantic_core": "2.50.1",
+          "Pygments": "2.21.0",
+          "pytest": "9.1.1",
+          "python-dateutil": "2.9.0.post0",
+          "redis": "6.4.0",
+          "referencing": "0.37.0",
+          "rpds-py": "2026.9.1",
+          "six": "1.17.0",
+          "SQLAlchemy": "2.1.5",
+          "starlette": "1.8.0",
+          "typing_extensions": "4.16.0",
+          "typing-inspection": "0.4.4",
+          "tzdata": "2026.4",
+          "tzlocal": "5.4.4",
+          "uvicorn": "0.54.0",
+          "vine": "5.1.0",
+          "wcwidth": "0.9.2"
+        }
+      }
+    },
+    {
+      "name": "single_school_schema_and_security_negative_cases",
+      "status": "passed",
+      "scope": "design config schema and cross-field guard; not server access-control tests",
+      "details": {
+        "valid_examples": 1,
+        "negative_cases": 28,
+        "cases": [
+          {
+            "name": "missing_security_default_deny",
+            "rejected": true
+          },
+          {
+            "name": "missing_security_anonymous_public_identity_link",
+            "rejected": true
+          },
+          {
+            "name": "missing_security_proof_files_private",
+            "rejected": true
+          },
+          {
+            "name": "missing_security_session_revocation_required",
+            "rejected": true
+          },
+          {
+            "name": "missing_security_admin_mfa_required",
+            "rejected": true
+          },
+          {
+            "name": "missing_security_private_body_logging",
+            "rejected": true
+          },
+          {
+            "name": "missing_security_quarantine_before_publish",
+            "rejected": true
+          },
+          {
+            "name": "missing_security_strip_exif_gps",
+            "rejected": true
+          },
+          {
+            "name": "missing_security_access_token_ttl_seconds",
+            "rejected": true
+          },
+          {
+            "name": "missing_security_refresh_absolute_ttl_seconds",
+            "rejected": true
+          },
+          {
+            "name": "missing_security_credential_source",
+            "rejected": true
+          },
+          {
+            "name": "disable_default_deny",
+            "rejected": true
+          },
+          {
+            "name": "disable_proof_files_private",
+            "rejected": true
+          },
+          {
+            "name": "disable_session_revocation_required",
+            "rejected": true
+          },
+          {
+            "name": "disable_admin_mfa_required",
+            "rejected": true
+          },
+          {
+            "name": "disable_quarantine_before_publish",
+            "rejected": true
+          },
+          {
+            "name": "disable_strip_exif_gps",
+            "rejected": true
+          },
+          {
+            "name": "enable_anonymous_public_identity_link",
+            "rejected": true
+          },
+          {
+            "name": "enable_private_body_logging",
+            "rejected": true
+          },
+          {
+            "name": "production",
+            "rejected": true
+          },
+          {
+            "name": "deployment",
+            "rejected": true
+          },
+          {
+            "name": "unknown_secret",
+            "rejected": true
+          },
+          {
+            "name": "wrong_unit",
+            "rejected": true
+          },
+          {
+            "name": "zero_size",
+            "rejected": true
+          },
+          {
+            "name": "page_order",
+            "rejected": true
+          },
+          {
+            "name": "timeout_order",
+            "rejected": true
+          },
+          {
+            "name": "connect_order",
+            "rejected": true
+          },
+          {
+            "name": "session_order",
+            "rejected": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "fastapi_pydantic_httpx_compatibility",
+      "status": "passed",
+      "scope": "temporary in-memory echo; no product API or identity implementation",
+      "details": {
+        "non_business_in_memory_route": true,
+        "unicode_roundtrip": true,
+        "extra_fields_rejected": true,
+        "openapi_generated": true
+      }
+    },
+    {
+      "name": "celery_json_eager_import_compatibility",
+      "status": "passed",
+      "scope": "memory/eager only; Redis server/Linux delivery and beat not validated",
+      "details": {
+        "result": 5,
+        "mode": "memory_eager",
+        "real_broker": false,
+        "worker": false,
+        "scheduler": false,
+        "delivery_guarantee_validated": false
+      }
+    },
+    {
+      "name": "python_unicode_scalar_examples",
+      "status": "passed",
+      "scope": "counting examples; effective-content policy and Dart runtime not tested",
+      "details": {
+        "cases": [
+          {
+            "input": "图书馆",
+            "nfc": "图书馆",
+            "scalars": 3
+          },
+          {
+            "input": "😀",
+            "nfc": "😀",
+            "scalars": 1
+          },
+          {
+            "input": "é",
+            "nfc": "é",
+            "scalars": 1
+          },
+          {
+            "input": "👩‍💻",
+            "nfc": "👩‍💻",
+            "scalars": 3
+          },
+          {
+            "input": "A_B",
+            "nfc": "A_B",
+            "scalars": 3
+          },
+          {
+            "input": "100%",
+            "nfc": "100%",
+            "scalars": 4
+          }
+        ],
+        "lone_surrogate_must_be_rejected": true,
+        "dart_parity": "not_run"
+      }
+    },
+    {
+      "name": "postgresql_environment_start",
+      "status": "failed",
+      "error": "RuntimeError('Bounded command timed out: D:\\\\suyin\\\\m0-04-tools-20261017\\\\postgresql-17.11-3-windows-x64-binaries\\\\pgsql\\\\bin\\\\initdb.exe')",
+      "scope": "real isolated localhost PostgreSQL preparation"
+    }
+  ],
+  "commands": [
+    {
+      "argv": [
+        "D:\\suyin\\m0-04-tools-20261017\\postgresql-17.11-3-windows-x64-binaries\\pgsql\\bin\\initdb.exe",
+        "-D",
+        "D:\\suyin\\m0-04-tools-20261017\\pgdata-m004-v3",
+        "-U",
+        "m004_probe",
+        "--auth-host=scram-sha-256",
+        "--auth-local=scram-sha-256",
+        "--encoding=UTF8",
+        "--locale=C",
+        "--pwfile",
+        "D:\\suyin\\m0-04-tools-20261017\\pg-init-password.tmp"
+      ],
+      "started_at_utc": "2026-10-17T10:39:47.810950+00:00",
+      "finished_at_utc": "2026-10-17T10:40:32.875108+00:00",
+      "exit_code": null,
+      "status": "timed_out_45s",
+      "stdout": "The files belonging to this database system will be owned by user \"19857\".\nThis user must also own the server process.\n\nThe database cluster will be initialized with locale \"C\".\nThe default text search configuration will be set to \"english\".\n\nData page checksums are disabled.\n\ncreating directory D:/suyin/m0-04-tools-20261017/pgdata-m004-v3 ... ok\ncreating subdirectories ... ok\nselecting dynamic shared memory implementation ... windows\nselecting default \"max_connections\" ... 25\nselecting default \"shared_buffers\" ... ",
+      "stderr": ""
+    }
+  ],
+  "synthetic_data_only": true,
+  "limitations": [
+    "No Flutter/Dart/Android/iOS execution.",
+    "No real Redis broker, Linux Celery worker or scheduling execution.",
+    "No business, device, performance, production deployment or security-audit acceptance."
+  ]
+}

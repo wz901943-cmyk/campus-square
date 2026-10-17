@@ -1,0 +1,144 @@
+from pathlib import Path
+from datetime import datetime,timezone
+import asyncio,copy,hashlib,importlib.util,json,os,secrets,selectors,socket,subprocess,sys,unicodedata
+from importlib.metadata import distributions
+from packaging.version import Version
+from sqlalchemy import create_engine,text,URL
+from sqlalchemy.ext.asyncio import create_async_engine
+from fastapi import FastAPI
+from fastapi.testclient import TestClient
+from pydantic import BaseModel,ConfigDict
+from celery import Celery
+
+T=Path(__file__).parent;R=T.parent/'m0-04-technical-baseline';E=R/'docs/reviews/M0-04/evidence'
+results=[];commands=[]
+def check(name,fn,scope):
+    try:
+        details=fn()
+        results.append(dict(name=name,status='passed',scope=scope,details=details))
+    except Exception as exc:
+        results.append(dict(name=name,status='failed',scope=scope,error=repr(exc)))
+def run(argv,env=None):
+    start=datetime.now(timezone.utc).isoformat()
+    log_prefix=T/('pg-command-'+str(len(commands)))
+    stdout_path=log_prefix.with_suffix('.stdout.txt');stderr_path=log_prefix.with_suffix('.stderr.txt')
+    try:
+        with stdout_path.open('wb') as so,stderr_path.open('wb') as se:
+            p=subprocess.run([str(a) for a in argv],cwd=T,stdout=so,stderr=se,env=env,timeout=45)
+    except subprocess.TimeoutExpired as exc:
+        commands.append(dict(argv=[str(a) for a in argv],started_at_utc=start,finished_at_utc=datetime.now(timezone.utc).isoformat(),exit_code=None,status='timed_out_45s',stdout=stdout_path.read_text('utf-8',errors='replace'),stderr=stderr_path.read_text('utf-8',errors='replace')))
+        raise RuntimeError('Bounded command timed out: '+str(argv[0]))
+    commands.append(dict(argv=[str(a) for a in argv],started_at_utc=start,finished_at_utc=datetime.now(timezone.utc).isoformat(),exit_code=p.returncode,stdout=stdout_path.read_text('utf-8',errors='replace'),stderr=stderr_path.read_text('utf-8',errors='replace')))
+    if p.returncode:raise RuntimeError(str(argv[0])+' failed: '+commands[-1]['stderr'])
+    return commands[-1]['stdout']
+
+def stable():
+    packages={d.metadata['Name']:d.version for d in distributions()}
+    bad={k:v for k,v in packages.items() if Version(v).is_prerelease or Version(v).is_devrelease}
+    assert not bad,bad
+    assert sys.version_info[:3]==(3,13,16),sys.version
+    return dict(python=sys.version,packages=packages)
+check('python_exact_runtime_and_stable_dependency_set',stable,'isolated Windows CPython 3.13; not Linux runtime or security audit')
+
+def config():
+    spec=importlib.util.spec_from_file_location('m004_config',E/'validate_config.py');module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+    sample=json.loads((E.parent/'config/single_school.example.json').read_text('utf-8'))
+    assert module.validate_config(sample)
+    cases=[]
+    def rejected(name,value):
+        try:module.validate_config(value)
+        except ValueError:cases.append(dict(name=name,rejected=True));return
+        raise AssertionError('Unsafe config accepted: '+name)
+    for key in sample['security']:
+        v=copy.deepcopy(sample);v['security'].pop(key);rejected('missing_security_'+key,v)
+    for key in ['default_deny','proof_files_private','session_revocation_required','admin_mfa_required','quarantine_before_publish','strip_exif_gps']:
+        v=copy.deepcopy(sample);v['security'][key]=False;rejected('disable_'+key,v)
+    for key in ['anonymous_public_identity_link','private_body_logging']:
+        v=copy.deepcopy(sample);v['security'][key]=True;rejected('enable_'+key,v)
+    mutations=[('production',['environment'],'production'),('deployment',['deployment_allowed'],True),('unknown_secret',['security','password'],'synthetic-not-a-secret'),('wrong_unit',['limits','image_max_bytes'],'10MiB'),('zero_size',['limits','image_max_pixels'],0),('page_order',['limits','page_default'],101),('timeout_order',['transport','server_deadline_seconds'],60),('connect_order',['transport','connect_timeout_seconds'],40),('session_order',['security','access_token_ttl_seconds'],2592000)]
+    for name,path,value in mutations:
+        v=copy.deepcopy(sample);target=v
+        for part in path[:-1]:target=target[part]
+        target[path[-1]]=value;rejected(name,v)
+    return dict(valid_examples=1,negative_cases=len(cases),cases=cases)
+check('single_school_schema_and_security_negative_cases',config,'design config schema and cross-field guard; not server access-control tests')
+
+def http_probe():
+    class Envelope(BaseModel):
+        model_config=ConfigDict(extra='forbid')
+        text:str
+    app=FastAPI()
+    @app.post('/technical-probe',response_model=Envelope)
+    def echo(x:Envelope):return x
+    with TestClient(app) as client:
+        response=client.post('/technical-probe',json={'text':'图书馆😀'})
+        assert response.status_code==200 and response.json()=={'text':'图书馆😀'}
+        assert client.post('/technical-probe',json={'text':'x','unknown':1}).status_code==422
+        assert client.get('/openapi.json').status_code==200
+    return dict(non_business_in_memory_route=True,unicode_roundtrip=True,extra_fields_rejected=True,openapi_generated=True)
+check('fastapi_pydantic_httpx_compatibility',http_probe,'temporary in-memory echo; no product API or identity implementation')
+
+def eager():
+    app=Celery('m004_technical_probe',broker='memory://',backend='cache+memory://')
+    app.conf.update(task_always_eager=True,task_eager_propagates=True,accept_content=['json'],task_serializer='json',result_serializer='json')
+    @app.task
+    def add(a,b):return a+b
+    assert add.delay(2,3).get()==5
+    return dict(result=5,mode='memory_eager',real_broker=False,worker=False,scheduler=False,delivery_guarantee_validated=False)
+check('celery_json_eager_import_compatibility',eager,'memory/eager only; Redis server/Linux delivery and beat not validated')
+
+def unicode():
+    values=['图书馆','😀','e\u0301','👩\u200d💻','A_B','100%']
+    rows=[dict(input=x,nfc=unicodedata.normalize('NFC',x),scalars=len(unicodedata.normalize('NFC',x))) for x in values]
+    return dict(cases=rows,lone_surrogate_must_be_rejected=True,dart_parity='not_run')
+check('python_unicode_scalar_examples',unicode,'counting examples; effective-content policy and Dart runtime not tested')
+
+PG=T/'postgresql-17.11-3-windows-x64-binaries/pgsql/bin';DATA=T/'pgdata-m004-v7';started=False
+try:
+    pw=secrets.token_urlsafe(32);pwfile=T/'pg-init-password.tmp';pwfile.write_text(pw,encoding='utf-8')
+    assert not DATA.exists(),'Refuse reuse of a nonempty database'
+    try:run([PG/'initdb.exe','-D',DATA,'-U','m004_probe','--auth-host=scram-sha-256','--auth-local=scram-sha-256','--encoding=UTF8','--locale=C','--pwfile',pwfile])
+    finally:pwfile.unlink(missing_ok=True)
+    sock=socket.socket();sock.bind(('127.0.0.1',0));port=sock.getsockname()[1];sock.close()
+    run([PG/'pg_ctl.exe','-D',DATA,'-l',T/'postgresql-probe.log','-o',f'-h 127.0.0.1 -p {port} -c log_statement=none','-w','start']);started=True
+    url=URL.create('postgresql+psycopg',username='m004_probe',password=pw,host='127.0.0.1',port=port,database='postgres')
+    engine=create_engine(url,echo=False)
+    def chinese():
+        with engine.begin() as conn:
+            version=conn.execute(text('SHOW server_version')).scalar_one();assert version.startswith('17.11'),version
+            assert conn.execute(text('SHOW server_encoding')).scalar_one()=='UTF8'
+            conn.execute(text('CREATE TEMP TABLE m004_text_fixture (id integer PRIMARY KEY, tenant text NOT NULL, body text NOT NULL, visible boolean NOT NULL)'))
+            fixtures=[(1,'a','图书馆寻找搭子',True),(2,'a','图书借阅指南',True),(3,'a','图书馆私密夹具',False),(4,'b','图书馆其他学校夹具',True),(5,'a','100% 完成',True),(6,'a','1000 完成',True),(7,'a','A_B',True),(8,'a','AXB',True)]
+            for i,tenant,body,visible in fixtures:conn.execute(text('INSERT INTO m004_text_fixture VALUES (:i,:tenant,:body,:visible)'),dict(i=i,tenant=tenant,body=body,visible=visible))
+            stmt=text("SELECT id FROM m004_text_fixture WHERE tenant=:tenant AND visible AND body ILIKE :pattern ESCAPE '!' ORDER BY id")
+            cases=[]
+            for query,expected in [('图',[1,2]),('图书',[1,2]),('图书馆',[1]),('100%',[5]),('A_',[7]),("' OR 1=1 --",[])]:
+                escaped=query.replace('!','!!').replace('%','!%').replace('_','!_')
+                got=list(conn.execute(stmt,dict(tenant='a',pattern='%'+escaped+'%')).scalars())
+                assert got==expected,(query,got,expected)
+                cases.append(dict(query=query,expected=expected,actual=got))
+            simple_partial=conn.execute(text("SELECT to_tsvector('simple','图书馆寻找搭子') @@ plainto_tsquery('simple','图书')")).scalar_one()
+            assert simple_partial is False
+            assert conn.execute(text('SELECT count(*) FROM m004_text_fixture')).scalar_one()==8
+            return dict(server_version=version,encoding='UTF8',locale_provider='libc/C',cases=cases,synthetic_rows=8,temporary_table=True,pg_trgm_installed=False,optimization_status='not_selected_after_prior_locale_probe_failed; see backend_probe_trigram_candidate_failed.json',simple_fulltext_partial_chinese_match=simple_partial,measured_load=False)
+    check('postgresql_psycopg_sqlalchemy_chinese_substring',chinese,'real isolated localhost PostgreSQL; synthetic text fixture, not product authorization or capacity testing')
+    async def async_query():
+        ae=create_async_engine(url)
+        try:
+            async with ae.connect() as c:
+                assert (await c.execute(text("SELECT length('图书馆😀')"))).scalar_one()==4
+        finally:await ae.dispose()
+    check('sqlalchemy_psycopg_async_connection',lambda: asyncio.run(async_query(),loop_factory=lambda:asyncio.SelectorEventLoop(selectors.SelectSelector())) or dict(unicode_length=4,event_loop='Windows SelectorEventLoop'),'async driver connection only; Windows SelectorEventLoop explicitly selected; Linux and application server not tested')
+    engine.dispose()
+except Exception as exc:
+    results.append(dict(name='postgresql_environment_start',status='failed',error=repr(exc),scope='real isolated localhost PostgreSQL preparation'))
+finally:
+    if started:
+        try:
+            run([PG/'pg_ctl.exe','-D',DATA,'-m','fast','-w','stop'])
+            results.append(dict(name='temporary_postgresql_shutdown',status='passed',details={'running':False,'data_kept_local':True}))
+        except Exception as exc:results.append(dict(name='temporary_postgresql_shutdown',status='failed',error=repr(exc)))
+record=dict(observed_at_utc=datetime.now(timezone.utc).isoformat(),python=sys.version,results=results,commands=commands,synthetic_data_only=True,limitations=['No Flutter/Dart/Android/iOS execution.','No real Redis broker, Linux Celery worker or scheduling execution.','No business, device, performance, production deployment or security-audit acceptance.'])
+(T/'backend_probe_results.json').write_text(json.dumps(record,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+print(json.dumps(record,ensure_ascii=False))
+raise SystemExit(1 if any(x['status']=='failed' for x in results) else 0)

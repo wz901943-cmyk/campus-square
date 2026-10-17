@@ -1,0 +1,27 @@
+[
+  {
+    "action": "initial local git clone",
+    "exit_code": 1,
+    "reason": "Git MSYS NtCreateDirectoryObject 0xC0000022; recovered by isolated object-copy checkout; no global config changes"
+  },
+  {
+    "action": "first two PostgreSQL probe attempts",
+    "status": "interrupted_without_final_result",
+    "reason": "initdb/descendant pipe wait did not finish; no pass claimed; fresh private data directories used for subsequent bounded command"
+  },
+  {
+    "action": "first uv python install",
+    "exit_code": 2,
+    "reason": "download completed but minor-version link directory denied; recovered by explicitly using the downloaded interpreter in authorized directory"
+  },
+  {
+    "action": "first backend dependency resolution",
+    "status": "rejected_on_review",
+    "reason": "auto resolution admitted Kombu5.7.0b1 to satisfy redis8.1; corrected to stable Kombu5.6.2 + redis6.4.0 with prereleases disallowed"
+  },
+  {
+    "action": "inline helper edit",
+    "exit_code": 1,
+    "reason": "PowerShell string quoting produced SyntaxError; corrected with file patch; no artifact changed by failed command"
+  }
+]

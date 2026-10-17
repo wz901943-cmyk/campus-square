@@ -1,0 +1,42 @@
+{
+  "reviewed_by": "assistant",
+  "independent_human_reviewer": false,
+  "scope": "M0-04 documents, selected dependency constraints, parameter provenance, schema guard cases, probe evidence and gates",
+  "review_findings": [
+    {
+      "id": "M04-R1",
+      "finding": "Latest redis-py/Kombu combination admitted prerelease",
+      "resolution": "pin redis6.4.0/Kombu5.6.2; disallow prereleases; exact lock checked"
+    },
+    {
+      "id": "M04-R2",
+      "finding": "Native pnpm stack overflow",
+      "resolution": "switch to bundled npm11.19.1; preserve failed run"
+    },
+    {
+      "id": "M04-R3",
+      "finding": "Chinese pg_trgm extraction empty under tested locale configurations",
+      "resolution": "reject optional optimization; select parameterized ILIKE baseline; capacity remains open"
+    },
+    {
+      "id": "M04-R4",
+      "finding": "Windows Proactor incompatible with async psycopg",
+      "resolution": "bounded Selector loop probe passes; application runtime still a later gate"
+    },
+    {
+      "id": "M04-R5",
+      "finding": "httpx/Starlette TestClient deprecation warning",
+      "resolution": "current echo probe passes; warning preserved; revisit harness at M0-11"
+    }
+  ],
+  "conclusion": "no_document_delivery_blocker_after_corrections",
+  "not_a_stage_acceptance": true,
+  "human_acceptance": "not_reviewed",
+  "open_gates": [
+    "Flutter SDK/Dart/native build compatibility",
+    "Linux Redis/Celery real delivery and scheduler",
+    "device/OS/budget and six APP decisions",
+    "M0-03 visual/material acceptance",
+    "M0-04 owner acceptance"
+  ]
+}
