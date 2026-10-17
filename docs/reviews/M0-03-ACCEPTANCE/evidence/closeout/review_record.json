@@ -1,0 +1,59 @@
+{
+  "record_id": "M0-03-PR18-CLOSEOUT",
+  "recorded_at_utc": "2026-10-17T15:30:27.608435+00:00",
+  "baseline_head": "d0b980b8814e9ff2e175d4a9c133c492b58ab32e",
+  "main_observed": "6c8f401ce9a3282e1e3dc1e9d9988cab7d648f64",
+  "authorization": {
+    "quote": "好，帮我把这两项做了吧。",
+    "source": "current_conversation",
+    "context": "Assistant listed supplementary design confirmation and PR18 review/merge; user authorized both.",
+    "exact_message_time": null,
+    "message_url": null
+  },
+  "reviewer": "Codex assistant",
+  "review_type": "delegated_assistant_design_and_document_review",
+  "independent_human_review": false,
+  "independent_human_reviewer": null,
+  "owner_personally_reviewed_every_asset": false,
+  "banner_design_acceptance": "accepted_by_delegated_assistant",
+  "banner_sha256": "4e4ffb7bedd2f6103ce87e6c257dfed6c55556a6cf697de55c91e09939d1fd87",
+  "banner_manifest_before_sha256": "33371bd3a70fb183a88dcce4b605304b4eb39fd3500418486464c9dacb09b6ac",
+  "app_icon_status": "user_provisionally_selected",
+  "app_icon_final_approval": false,
+  "original_M0_03_acceptance": "accepted_by_delegated_assistant",
+  "merge_authorization": "explicit_current_user_instruction_after_successful_checks",
+  "merge_method": "merge",
+  "expected_head_policy": "Use exact final reviewed PR head, reject moved head",
+  "merge_execution_status": "authorized_after_final_head_checks; actual outcome in live PR18",
+  "pr_url": "https://github.com/wz901943-cmyk/campus-square/pull/18",
+  "blocking_findings": [],
+  "reviewed_scope": [
+    "PR18 source/asset/document changes relative to main",
+    "47 original independent assets and provenance",
+    "App icon design source and AI rounded preview; preserve provisional selection",
+    "homepage banner and real-text static light/dark preview",
+    "historical confirmation and authorization separation",
+    "all image and prompt hashes; reference preservation; snapshot consistency"
+  ],
+  "implementation_followups": [
+    "App icon deterministic mask, platform sizes and crop safety",
+    "Actual runtime font scaling, dark theme and accessibility/device checks",
+    "Extra empty-state and success illustrations only if implementation needs them"
+  ],
+  "gates_unchanged": {
+    "APP_pending": 6,
+    "risks_open": 14,
+    "M0_overall": "not_accepted",
+    "M0_05": "not_started",
+    "M1_Flutter_business": "not_started",
+    "deployment": "not_run"
+  },
+  "remote_checks_observed": {
+    "at_head": "d0b980b8814e9ff2e175d4a9c133c492b58ab32e",
+    "github_reviews": 0,
+    "review_threads": 0,
+    "workflow_runs": 0,
+    "commit_statuses": 0,
+    "meaning": "No native review or CI success inferred; final head checked again before merge"
+  }
+}

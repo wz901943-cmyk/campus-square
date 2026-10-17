@@ -1,3 +1,27 @@
+# 2026-10-17｜首页横幅委托设计审查通过
+
+负责人“好，帮我把这两项做了吧。”明确授权补充设计确认及PR18审查/合并。首页横幅现为 **accepted_by_delegated_assistant**，由Codex按委托完成设计审查，未伪造负责人逐项亲审或独立人工review；PNG与提示词字节不变。[横幅当前清单](banners/home-welcome-v1/manifest.json)、[本轮审查](../reviews/M0-03-ACCEPTANCE/CLOSEOUT_REVIEW.md)。App图标保留user_provisionally_selected，未最终冻结。
+
+以下历史规范与原检查记录保留，旧待确认/未合并描述其原时点。
+
+---
+
+# 2026-10-17｜首页欢迎横幅独立素材
+
+[横幅、文字排版预览及来源](banners/home-welcome-v1/README.md)已交付：2172×724透明PNG，左侧留给真实文字，右侧为黄色卫衣白兔与校园场景。状态为 **generated_pending_user_visual_review**，尚待用户对成品确认；原首页参考图、47素材、App图标暂选与历史验收不变。使用范围仅UIB-P01首页普通局部装饰，非全页背景、专属吉祥物或新增互动。[本轮补充记录](../reviews/M0-03-ACCEPTANCE/HOME_WELCOME_BANNER_ADDENDUM.md)。
+
+以下原规范与历史状态按原始字节保留。
+
+---
+
+# 2026-10-17｜App 启动图标暂选
+
+负责人已暂选奶白/浅杏「右下探头兔」圆角效果，状态 **user_provisionally_selected**，未最终冻结。[源图、效果、来源与提示词](app-icon/v0-provisional/README.md)，[M0-03 补充记录](../reviews/M0-03-ACCEPTANCE/APP_ICON_ADDENDUM.md)。本选择只增加 App 启动图标设计参考，不替换页面内既有手绘图标、主题或白兔插画规范，不增加角色互动或专属吉祥物功能。AI 编辑的圆角效果仅供预览，正式资源导出和平台遮罩/安全区另行验证。
+
+以下原规范与历史状态按原始字节保留。
+
+---
+
 # 2026-10-17｜PR #12 合并后当前状态
 
 - **PR #11、PR #12 均已 closed / merged 到 main。** PR #11 合并提交 `06ac761c3df32dac52b62e9958427d4878e2cbdf`，北京时间13:44:25；PR #12 合并提交 `bac9f9f38d59d8f896a9d4c035c5086d8d9914f4`，北京时间13:58:35。此次 GitHub 实时拉取的 **main HEAD 为 `bac9f9f38d59d8f896a9d4c035c5086d8d9914f4`**，这是本轮基准，不能冒充本次新修正 PR 的最终 HEAD。

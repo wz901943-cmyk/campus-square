@@ -1,0 +1,96 @@
+{
+  "record_id": "M0-03-FINAL-DELEGATED-ACCEPTANCE",
+  "recorded_at_utc": "2026-10-17T13:14:56+00:00",
+  "baseline_main": "6c8f401ce9a3282e1e3dc1e9d9988cab7d648f64",
+  "previous_pr_head": "9bbe66f2cd00591acd4955dffe147db50c4850d7",
+  "authorization": {
+    "source": "current_conversation",
+    "quote": "M0-03你帮我验收了吧",
+    "message_permalink": null,
+    "exact_message_timestamp": null
+  },
+  "phase": "M0-03",
+  "phase_scope": "UI design reference, component/state specifications and declared reusable design assets",
+  "full_phase_acceptance": "accepted_by_delegated_assistant",
+  "reviewer": "Codex assistant",
+  "independent_human_review": false,
+  "independent_human_reviewer": null,
+  "owner_direct_approval_of_every_numeric_value_or_asset": false,
+  "supersedes_current_conclusion_of": "docs/reviews/M0-03-ACCEPTANCE/evidence/acceptance_record.json",
+  "historical_records_rewritten": false,
+  "asset_manifest": "docs/design/assets/v1/manifest.json",
+  "asset_manifest_sha256": "5daca3fc5ed1cc80e5d501adc68edc7461e42c2b0161ad7c9c170cc336504be5",
+  "assets": {
+    "icons": 46,
+    "ordinary_bunny_illustrations": 1,
+    "total": 47,
+    "bundled_fonts": 0,
+    "source": "owner ChatGPT declaration + explicit AI editing authorization + output hashes/prompts"
+  },
+  "gates": [
+    {
+      "id": "UIC-G01",
+      "status": "passed",
+      "basis": "38 reference images and source hashes retained; prior36 owner confirmation retained; current homepage and three-panel reviewed as reference, without retroactive historical version claims"
+    },
+    {
+      "id": "UIC-G02",
+      "status": "passed",
+      "basis": "35 page families,11 forms,16 components,30 states,8 roles; 38 references mapped"
+    },
+    {
+      "id": "UIC-G03",
+      "status": "passed_prior_owner_approval_preserved",
+      "basis": "UIC-P01~03 unchanged"
+    },
+    {
+      "id": "UIC-G04",
+      "status": "passed_delegated_design_selection",
+      "basis": "2 palettes x18 roles;23 logical unit, typography, touch and motion parameters; no runtime claim"
+    },
+    {
+      "id": "UIC-G05",
+      "status": "passed_selected_pair_math",
+      "basis": "32 opaque color pairs; gradients/font rendering/device accessibility reserved for implementation"
+    },
+    {
+      "id": "UIC-G06",
+      "status": "passed_declared_design_asset_delivery",
+      "basis": "47 independent PNGs with source/prompt/hash/use boundary; platform system font strategy, no font redistribution"
+    },
+    {
+      "id": "UIC-G07",
+      "status": "passed_scope_preservation",
+      "basis": "D/SC/P0/P1/P2 and anonymous/privacy rules retained;6 APP decisions pending;14 risks open"
+    },
+    {
+      "id": "UIC-G08",
+      "status": "accepted_by_delegated_assistant",
+      "basis": "All original M0-03 design-stage exit criteria covered; no requirement to extract every screenshot decoration or run future implementation tests"
+    }
+  ],
+  "current_visual_review": {
+    "newly_viewed": [
+      "docs/design/references/homepage-v2.png",
+      "docs/design/references/ui-three-panel-v1.png"
+    ],
+    "historical_or_previous_turn_evidence": "prior9 reference sample and 46 output visual review, local gallery browser verification; not re-run this turn as if new",
+    "older_reference_selection": "current hashes accepted as layout/form reference under delegated review; prior historical detailed_visual_acceptance fields untouched"
+  },
+  "implementation_followups": [
+    "UI rendering with actual safe areas, keyboard and font scaling",
+    "dark theme and gradients with real fonts",
+    "accessibility and device/performance verification",
+    "extra unlisted illustration assets only if used"
+  ],
+  "other_gates": {
+    "APP_pending": 6,
+    "risks_open": 14,
+    "M0_04_PR17": "merged_without_new_human_acceptance_claim",
+    "PR18": "open_draft_not_merged",
+    "M0_05": "not_started",
+    "M0_overall": "not_accepted",
+    "M1_Flutter_business": "not_started",
+    "deployment": "not_run"
+  }
+}

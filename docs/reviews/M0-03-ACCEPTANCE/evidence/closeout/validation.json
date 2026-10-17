@@ -1,0 +1,245 @@
+{
+  "record_id": "M0-03-PR18-CLOSEOUT-VALIDATION",
+  "checked_at_utc": "2026-10-17T15:32:33.794963+00:00",
+  "checked_out_head": "d0b980b8814e9ff2e175d4a9c133c492b58ab32e",
+  "baseline_main": "6c8f401ce9a3282e1e3dc1e9d9988cab7d648f64",
+  "passed": true,
+  "groups_passed": 14,
+  "groups_total": 14,
+  "checks": [
+    {
+      "name": "current_closeout_preservation",
+      "passed": true,
+      "unchanged_prior_files": 456,
+      "active_history_suffixes": [
+        "AGENTS.md",
+        "PROJECT_CONTEXT.md",
+        "DECISION_LOG.md",
+        "PROJECT_PROGRESS.md",
+        "HANDOFF.md",
+        "CHANGELOG.md",
+        "docs/design/UI_DESIGN_SYSTEM.md",
+        "docs/design/banners/home-welcome-v1/README.md",
+        "docs/reviews/M0-03-ACCEPTANCE/README.md"
+      ],
+      "structured_updates": [
+        "docs/design/banners/home-welcome-v1/manifest.json",
+        "docs/design/banners/home-welcome-v1/preview.html"
+      ]
+    },
+    {
+      "name": "whole_PR_scope_and_baseline_protection",
+      "passed": true,
+      "main_baseline": "6c8f401ce9a3282e1e3dc1e9d9988cab7d648f64",
+      "baseline_files": 345,
+      "new_files": 128,
+      "scope": "design assets, documentation and review evidence only"
+    },
+    {
+      "name": "47_assets_prompts_sources_and_alpha",
+      "icons": 46,
+      "ordinary_bunny_illustrations": 1,
+      "alpha_pngs_verified": 47,
+      "prompts_verified": 47,
+      "source_and_output_hashes_verified": 47,
+      "bundled_fonts": 0,
+      "passed": true
+    },
+    {
+      "name": "94_local_inputs_and_mtimes",
+      "unchanged_local_files_and_mtimes": 94,
+      "passed": true
+    },
+    {
+      "name": "38_originals_and_36_zip_byte_matches",
+      "references": 38,
+      "final_owner_confirmed_batch": 36,
+      "zip_crc_and_36_byte_matches": true,
+      "passed": true
+    },
+    {
+      "name": "design_coverage_and_32_contrast_recomputations",
+      "pages": 35,
+      "forms": 11,
+      "components": 16,
+      "states": 30,
+      "roles": 8,
+      "image_to_pages": 38,
+      "audit_family_to_pages": 19,
+      "themes": 2,
+      "color_roles_per_theme": 18,
+      "metrics": 23,
+      "selected_contrast_pairs_recomputed": 32,
+      "runtime_accessibility": "not_run",
+      "passed": true
+    },
+    {
+      "name": "app_icon_two_images_and_provisional_status",
+      "passed": true,
+      "images": 2,
+      "status": "user_provisionally_selected",
+      "production_exports": "not_started"
+    },
+    {
+      "name": "banner_integrity_and_delegated_design_acceptance",
+      "passed": true,
+      "images": 1,
+      "dimensions": [
+        2172,
+        724
+      ],
+      "status": "accepted_by_delegated_assistant",
+      "same_original_output": true
+    },
+    {
+      "name": "authorization_acceptance_and_followup_separation",
+      "passed": true,
+      "design_review": "delegated_assistant",
+      "app_icon": "provisional",
+      "merge_authorized": true,
+      "independent_github_approval": "not_claimed",
+      "downstream": "not_started"
+    },
+    {
+      "name": "fresh_Chrome_preview_layout_checks",
+      "passed": true,
+      "report": "browser-validation.json",
+      "widths": [
+        320,
+        390,
+        430
+      ],
+      "mobile_viewport": 390,
+      "limitation": "Local Chrome HTML preview only, not Flutter/device testing"
+    },
+    {
+      "name": "all_Markdown_links",
+      "passed": true,
+      "errors": [],
+      "markdown_files": 105,
+      "local_targets_checked": 2510,
+      "local_anchors_checked": 1290,
+      "external_url_occurrences_not_probed": 186,
+      "parser_scope": "Inline/reference links outside code; GFM headings/HTML IDs/line anchors; snapshot uses original source directories."
+    },
+    {
+      "name": "18_knowledge_source_bodies_and_hashes",
+      "passed": true,
+      "errors": [],
+      "source_count": 18,
+      "sources": [
+        {
+          "path": "PROJECT_CONTEXT.md",
+          "normalized_utf8_sha256": "89eb65d9841b7e137afb80c649a599992b1d01ae39ed7e30fcaed43ca8db1e80",
+          "index_hash_prefix": "89eb65d9841b7e13"
+        },
+        {
+          "path": "DECISION_LOG.md",
+          "normalized_utf8_sha256": "f5cd52722227ddab0b3a221c1ee85b94e633b1bebe5f42c46d917a39fa406f58",
+          "index_hash_prefix": "f5cd52722227ddab"
+        },
+        {
+          "path": "PROJECT_PROGRESS.md",
+          "normalized_utf8_sha256": "369f8889f8ca8bfcef9f61890c9980d23b1ddedd806c8812e6c8b06eec7822f4",
+          "index_hash_prefix": "369f8889f8ca8bfc"
+        },
+        {
+          "path": "HANDOFF.md",
+          "normalized_utf8_sha256": "2ce9dedd9c9e5bb8889395af494e59c046d69345b505404137c6bb15f2203e0b",
+          "index_hash_prefix": "2ce9dedd9c9e5bb8"
+        },
+        {
+          "path": "SYNC_POLICY.md",
+          "normalized_utf8_sha256": "4406be6800c896abbb70cb0e2f59b8432d7b15ab19fbd20fd0f482bfb520fbad",
+          "index_hash_prefix": "4406be6800c896ab"
+        },
+        {
+          "path": "AGENTS.md",
+          "normalized_utf8_sha256": "039a1d4e7732f229c66979d14761e6c11656d23daa3dffd711eb0b85f12b6830",
+          "index_hash_prefix": "039a1d4e7732f229"
+        },
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "normalized_utf8_sha256": "620d3abb153b826ee6ebea184a74681d9af88a27976c4de629f7228ffee11528",
+          "index_hash_prefix": "620d3abb153b826e"
+        },
+        {
+          "path": "docs/requirements/PRIORITY_SCOPE.md",
+          "normalized_utf8_sha256": "adee5eaaf2449a889a48991155779a63aca81c1805a4cb3d849c30abb7c12a19",
+          "index_hash_prefix": "adee5eaaf2449a88"
+        },
+        {
+          "path": "docs/PRD.md",
+          "normalized_utf8_sha256": "27ca9705119e30bee6c3eba49468662941bb5b43e563cc5116e90473d973de94",
+          "index_hash_prefix": "27ca9705119e30be"
+        },
+        {
+          "path": "docs/TECHNICAL_ARCHITECTURE.md",
+          "normalized_utf8_sha256": "f6d1a4a0580e86fd482924c74822f4bdcea1e573e1b4747b820f888ba28e18e9",
+          "index_hash_prefix": "f6d1a4a0580e86fd"
+        },
+        {
+          "path": "docs/DATABASE_DESIGN.md",
+          "normalized_utf8_sha256": "177e613997fd342eea8a2cfbd1862f8c8c6063126e05fbe917c4c233e72d1982",
+          "index_hash_prefix": "177e613997fd342e"
+        },
+        {
+          "path": "docs/ENGINEERING_STANDARDS.md",
+          "normalized_utf8_sha256": "61d60aaeadf34877863d6e60526c859539a8e392f537e44dfbd2bccde877c03b",
+          "index_hash_prefix": "61d60aaeadf34877"
+        },
+        {
+          "path": "docs/CODEX_DEVELOPMENT_PLAN.md",
+          "normalized_utf8_sha256": "c0edb92d58a1128c3c6b24ed143bbcf7b7f03f543830506b617940271ed40ac2",
+          "index_hash_prefix": "c0edb92d58a1128c"
+        },
+        {
+          "path": "docs/design/UI_DESIGN_SYSTEM.md",
+          "normalized_utf8_sha256": "eff9fc56f974bda4a4a783c5c87778075d9900afc04f59ac1940f8d2303054f6",
+          "index_hash_prefix": "eff9fc56f974bda4"
+        },
+        {
+          "path": "docs/design/UI_AND_INTERACTION.md",
+          "normalized_utf8_sha256": "fa83c8bfe13ae94495f59e511aaba20088995715b1260408fab2e62d216d5c3c",
+          "index_hash_prefix": "fa83c8bfe13ae944"
+        },
+        {
+          "path": "docs/design/PUBLISH_FORM_COMMON_SPEC.md",
+          "normalized_utf8_sha256": "bcd64ae7ff9231869d65118f5902b3758f562c1bb32ee25aaada294f5fa4af36",
+          "index_hash_prefix": "bcd64ae7ff923186"
+        },
+        {
+          "path": "docs/testing/TEST_PLAN.md",
+          "normalized_utf8_sha256": "9918e3c46b2700c7d0f95bc5cc7e21b5599959f7d511e8a02433f13e74ed274c",
+          "index_hash_prefix": "9918e3c46b2700c7"
+        },
+        {
+          "path": "docs/decisions/CHANGE_CONTROL.md",
+          "normalized_utf8_sha256": "e63a525ce04fecf66a9725997d0abca7b6f0c75f368fc382aafb7121ecd5221b",
+          "index_hash_prefix": "e63a525ce04fecf6"
+        }
+      ],
+      "generation_head": "d0b980b8814e9ff2e175d4a9c133c492b58ab32e",
+      "hash_convention": "Universal-newline text re-encoded UTF-8; distinct from raw byte SHA-256."
+    },
+    {
+      "name": "sensitive_file_pattern_scan",
+      "passed": true,
+      "errors": [],
+      "files_scanned": 385,
+      "word_xml_members_scanned": 70,
+      "findings": [],
+      "limitation": "Pattern scan cannot prove absence of every private fact or secret; no matched content emitted."
+    },
+    {
+      "name": "whole_PR_diff_whitespace",
+      "passed": true
+    }
+  ],
+  "validation_scope": "Current files and working changes; report does not self-hash; exact committed-head rerun saved separately",
+  "limitations": [
+    "No independent human review or native GitHub APPROVE fabricated",
+    "No business implementation, physical-device tests or production release",
+    "Remote CI status is checked independently and not inferred from local results"
+  ]
+}

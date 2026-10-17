@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "planned": 46,
+  "delivered": 46,
+  "png_decode_and_alpha_verified": 46,
+  "original_images_hash_verified_unchanged": 38,
+  "prompts": 46,
+  "per_asset_source_records": 46,
+  "duplicates": 0,
+  "failed_attempts_not_in_delivery": [
+    "paper_plane_v1_edge_noise",
+    "paper_plane_v2_edge_noise"
+  ],
+  "documented_variants": [
+    "common/search",
+    "common/send"
+  ],
+  "visual_review": "assistant inspected all 46 displayed outputs; two failed plane outputs excluded",
+  "pixel_identical_extraction": false,
+  "product_runtime_testing": "not_in_scope",
+  "git_or_governance_changed": false
+}

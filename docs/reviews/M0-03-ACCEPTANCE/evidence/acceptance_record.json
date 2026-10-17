@@ -1,0 +1,114 @@
+{
+  "task_id": "M0-03-ACCEPTANCE",
+  "baseline_main": "6c8f401ce9a3282e1e3dc1e9d9988cab7d648f64",
+  "reviewed_at_utc": "2026-10-17T11:55:12+00:00",
+  "authorization": {
+    "source": "current_conversation",
+    "quote": "M0-03是还没有验收吗，你帮我验收了吧",
+    "message_permalink": null,
+    "exact_message_timestamp": null
+  },
+  "review_type": "delegated_assistant_design_acceptance",
+  "reviewer": "Codex assistant",
+  "independent_human_review": false,
+  "independent_human_reviewer": null,
+  "design_specification_acceptance": "passed_with_implementation_constraints",
+  "visual_parameter_selection": "accepted_by_delegated_assistant_for_design_baseline",
+  "user_direct_approval_of_each_numeric_value": false,
+  "full_phase_acceptance": "not_accepted_pending_reusable_assets",
+  "source_declaration": {
+    "provider": "current_user",
+    "tool": "ChatGPT 图片生成",
+    "quotes": [
+      "我用 AI 工具生成，可说明工具与来源",
+      "ChatGPT 图片生成"
+    ],
+    "generation_record_url": null,
+    "generation_date": null,
+    "model_version": null,
+    "input_materials_record": null,
+    "status": "owner_declared_not_independently_verified",
+    "scope": "this batch of UI reference images and depicted bunny/icons; no separate production files supplied"
+  },
+  "visual_review": {
+    "method": "current targeted visual sample plus preserved historical 38-image matrix",
+    "current_sample_ids": [
+      "UI-REF-001",
+      "UI-REF-003",
+      "UI-REF-005",
+      "UI-REF-014",
+      "UI-REF-024",
+      "UI-REF-028",
+      "UI-REF-031",
+      "UI-REF-033",
+      "UI-REF-035"
+    ],
+    "current_sample_count": 9,
+    "current_all_38_visually_reviewed": false,
+    "older_two_detailed_visual_acceptance": "not_reviewed_historical_status_preserved",
+    "historical_36_final_confirmation": "user_confirmed_final_preserved"
+  },
+  "gates": [
+    {
+      "id": "UIC-G01",
+      "status": "passed_traceability"
+    },
+    {
+      "id": "UIC-G02",
+      "status": "passed_document_design_coverage"
+    },
+    {
+      "id": "UIC-G03",
+      "status": "prior_owner_approval_preserved"
+    },
+    {
+      "id": "UIC-G04",
+      "status": "passed_delegated_design_selection"
+    },
+    {
+      "id": "UIC-G05",
+      "status": "passed_selected_pair_mathematics_only"
+    },
+    {
+      "id": "UIC-G06",
+      "status": "partial_source_declared_reusable_files_missing"
+    },
+    {
+      "id": "UIC-G07",
+      "status": "passed_scope_preservation"
+    },
+    {
+      "id": "UIC-G08",
+      "status": "not_accepted_pending_G06"
+    }
+  ],
+  "production_assets": {
+    "illustrations": [],
+    "icons": [],
+    "bundled_fonts": [],
+    "system_fonts_only": true,
+    "screenshot_cropping_authorized": false,
+    "delivery_status": "missing"
+  },
+  "runtime_device_accessibility_validation": "not_run_reserved_for_implementation_stages",
+  "original_records_rewritten": false,
+  "downstream_work_started": false,
+  "input_hashes": {
+    "docs/design/references/UI_REFERENCE_MANIFEST.json": "2f47f42059cf7859508053be29d3669b6bd3dedf716746ec2482c07127df6871",
+    "docs/design/references/sources.json": "389381436de07966319578693e692c75d5e927d71cc0280d43e29ef9841ac948",
+    "docs/reviews/M0-03B/evidence/spec_register.json": "6456684c833eea64cf2fa48f1715f621e4032b33999a191674bf895042aaee5a",
+    "docs/reviews/M0-03C/evidence/visual_parameters.json": "0dc24a78e0b2f601724b0a87f9cc26189f8c6899440485bdb13112da4ed179a3",
+    "docs/design/M0_03C_VISUAL_PARAMETER_CANDIDATES.md": "c1414b2c12327e3824b15ac56121b6cd9056ed30d82a2ed2a046bfc817c6709b",
+    "docs/reviews/M0-03C/evidence/contrast_results.json": "37c9a90817a927f89497198d0e05effe653b54d63d92425278fbb8ba4aa4f8d8",
+    "docs/reviews/M0-03C/evidence/stage_exit.json": "139d9ef2fcb9d30b354cffeafad31953e809e731ab6355ca25b0db54c1d6a553",
+    "docs/reviews/M0-03C/evidence/product_approval.json": "90a59e57666470ca917dc54339967c4ce10d65bf5c33c34c80ea4b6b4fd11f1e",
+    "docs/reviews/M0-03C/ASSET_SOURCE_AUDIT.md": "9a393f16ae0eaf88df1ff80ef4ac3603c34323eb234ddb58690890a1a2029a91",
+    "docs/reviews/M0-00/TASK_EXECUTION_ORDER.md": "ed2311349fea1847ec51b2b610d971bc0cacdfd24771beb16bcea94cf9f340c0"
+  },
+  "terms_reference": {
+    "url": "https://openai.com/policies/terms-of-use/",
+    "effective_date": "2026-01-01",
+    "checked_date": "2026-10-17",
+    "interpretation": "Terms distinguish user input responsibility, output allocation as between user and OpenAI to extent allowed by law, and possible non-unique output. This is not a third-party rights clearance or copyright guarantee."
+  }
+}

@@ -1,0 +1,382 @@
+{
+  "recorded_at_utc": "2026-10-17T13:14:56+00:00",
+  "inputs": {
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\category\\errand.png": {
+      "sha256": "1d8840acfbddfc9f77affd180d078515b1570fdef0eada8df9a71e71ec527b50",
+      "mtime_ns": 1792239393845226500
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\category__errand.txt": {
+      "sha256": "3a4ed7d4cd6a81dfe9866fe28d5c247e9acd2976a6ac3ba466a3d6ba0bb45728",
+      "mtime_ns": 1792239400961752200
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\category\\trade.png": {
+      "sha256": "0eaa301cf1ab56af263ba5568ebf34775fcad59e8994da2a26a2f4ea48e4e465",
+      "mtime_ns": 1792239452057953900
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\category__trade.txt": {
+      "sha256": "e89ed3e0a5541fb359bc7f31f052b87c375f9bdf4382ab417ec280fe7d19dee6",
+      "mtime_ns": 1792239453269649400
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\category\\carpool.png": {
+      "sha256": "223752d22c58ea4eb962b6a855de46a347c9ad68f6497daace7dc4cc4ca987b1",
+      "mtime_ns": 1792239505207721100
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\category__carpool.txt": {
+      "sha256": "49080663c0d926883d9b0b771dc30bd67369515349353c9bdfaee1672460229d",
+      "mtime_ns": 1792239506430276000
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\category\\shopping.png": {
+      "sha256": "df795dfa4bf177e9de46427c4a37ee134cd839d03a45a09e38f787b37f7d5395",
+      "mtime_ns": 1792239554121394700
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\category__shopping.txt": {
+      "sha256": "3623eece035ac7b3480aa18d79764eb2efc006a3a35bf40a8a9c05506d35b014",
+      "mtime_ns": 1792239555433556100
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\category\\companions.png": {
+      "sha256": "168c9fac54f6f788df9f7967e8accb2793a5f146b4c7e8c8cfd3eeb1e0221021",
+      "mtime_ns": 1792239634185012000
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\category__companions.txt": {
+      "sha256": "19a555b262daa782f435ee942590918f4b7febff0642a909d7ca0f541794be0a",
+      "mtime_ns": 1792239635593413400
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\category\\help.png": {
+      "sha256": "f20b92e28ba3f34631dbd3f761f4bbda73bb02bdfeee65485483d575b0bad851",
+      "mtime_ns": 1792239690628621000
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\category__help.txt": {
+      "sha256": "0f11df732bad5d9686a9ce39cd80ba555ea826b55f59379005894149e6a457d3",
+      "mtime_ns": 1792239691882890100
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\category\\life.png": {
+      "sha256": "2f954bc54e0348a5addec352798f931b687f5c8113592100ff00e3221895f0aa",
+      "mtime_ns": 1792239740471330900
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\category__life.txt": {
+      "sha256": "04de867921fc52abcc3ece8572055ae4ebe910d95c6286f65814e2a8194c572c",
+      "mtime_ns": 1792239741725805300
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\navigation\\home.png": {
+      "sha256": "ed70bd08634ab9d7ac8186a1ad7fdf62d35132749362640e2f9089a071ba8b4f",
+      "mtime_ns": 1792239787535466300
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\navigation__home.txt": {
+      "sha256": "45edddc18a6bf9a497794c482349c39cee78e8cb2e448047474135efe415b636",
+      "mtime_ns": 1792239788808033200
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\navigation\\follow.png": {
+      "sha256": "3f8d95f8657d100a740b32989ecb93ae72bb121cf4fc7f8e315e2491ced5829f",
+      "mtime_ns": 1792239826577501700
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\navigation__follow.txt": {
+      "sha256": "44a1d3ad8109f3d2ac0d1b1ca40c1186e1f29278683f3692ac65df98e493d358",
+      "mtime_ns": 1792239827932438900
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\navigation\\messages.png": {
+      "sha256": "c2f4f7d56d8347b5d16fbae6e1c65cf33e2e4792475effb994b4472db8d9619a",
+      "mtime_ns": 1792239878402951400
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\navigation__messages.txt": {
+      "sha256": "8827f54bc1d5bd5e1c30e629e2a4ad562368630a7b370d375e06edeeb3ae83ac",
+      "mtime_ns": 1792239879643533000
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\navigation\\profile.png": {
+      "sha256": "0884a069809ed3812a67d359ca5dd5f41bcba6828568ad40d90588b22d94ab26",
+      "mtime_ns": 1792239918056090200
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\navigation__profile.txt": {
+      "sha256": "19db99d2412be2b028384c872a152a61bdde6d8417d8dab16291780d9e40dc1d",
+      "mtime_ns": 1792239919392931100
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\shortcut\\lost_found.png": {
+      "sha256": "c191f6a20e7a535d6bad6c87cf7d0992dad3a9b4c0a5b3dce15a8ab366e69e09",
+      "mtime_ns": 1792239972901678900
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\shortcut__lost_found.txt": {
+      "sha256": "6b4103cf41ad82b042209cd112ae60023a64c3b000b85747a84b88e83eb1ff10",
+      "mtime_ns": 1792239974177401200
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\shortcut\\activities.png": {
+      "sha256": "8fc5803282f7027fd884500e23aa628e78384a406d650dfe7a8bd5d3d58f9800",
+      "mtime_ns": 1792240128951135300
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\shortcut__activities.txt": {
+      "sha256": "399ddfaf758e081304763ee9eec6c957524d81b4430e7a713d4cfad1ec58e7cb",
+      "mtime_ns": 1792240130301055200
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\shortcut\\activity_calendar.png": {
+      "sha256": "48dd41782554c738e6b950a088d68a41f0e5a7acedd2fe1a5a59dcd03bddef53",
+      "mtime_ns": 1792240189240713700
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\shortcut__activity_calendar.txt": {
+      "sha256": "d5071e4f83c6c8412e26fcf526cba0553949985ede63e23f3e654d84df241c89",
+      "mtime_ns": 1792240190602014000
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\common\\search.png": {
+      "sha256": "3f7a452c4e7a8f86a1756631f952dd2662d573372fceb5b7f52f35e7aa43c4d4",
+      "mtime_ns": 1792240228320260000
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\common__search.txt": {
+      "sha256": "8293f22d6c403b923127fbc8c119e972bbf252f928ee5a842caa2ab93c430e1d",
+      "mtime_ns": 1792240229578066400
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\common\\announcement.png": {
+      "sha256": "8955de6737ebc430d0df77c2952af1995eb756a8663f7e58deb7faf3ba6aedc6",
+      "mtime_ns": 1792240279014967700
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\common__announcement.txt": {
+      "sha256": "2e8d095c963ccdf23e9fb7b89032a557d5f03c1c63df9f955d79b50c02ff779c",
+      "mtime_ns": 1792240280315377500
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\common\\location.png": {
+      "sha256": "258b6b3d0b2359c81a0e2912600d254c120ff48972db0d252291e5c9c2f77562",
+      "mtime_ns": 1792240307807828200
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\common__location.txt": {
+      "sha256": "c4529b3ea491b12ced4719c3c6f9cd1b8927fc2cddc5ac7c38065c1bec8e1ab1",
+      "mtime_ns": 1792240309082583000
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\common\\time.png": {
+      "sha256": "8be69a03496df20f98964c143b1323b5a71b6853114e91f8c21bad9e8f74a9b5",
+      "mtime_ns": 1792240349685314000
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\common__time.txt": {
+      "sha256": "39c2241bf48aebb6b1429dd2a963901336b4300f9e363597370a4a6aa3a0efaf",
+      "mtime_ns": 1792240350896822500
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\common\\people.png": {
+      "sha256": "60dcdc28371849941d6ac3f9a8b29a9e2f6f054ca52a317717c6de6ff8ca7bdf",
+      "mtime_ns": 1792240389610137200
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\common__people.txt": {
+      "sha256": "a2c3c7339f20011c161037e69f438ee5e779db1895e3b4f59bbf641a9d02c219",
+      "mtime_ns": 1792240390883441900
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\common\\document.png": {
+      "sha256": "87969de5a12c89c906838371907300bd1d35bc9fc4213735ecd0e1dba4f874d4",
+      "mtime_ns": 1792240437229209900
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\common__document.txt": {
+      "sha256": "7b596a954d023303e4d574fc6619cf7f48e12ea75e089ad5cc5bd9424d3f2831",
+      "mtime_ns": 1792240438463188500
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\common\\title.png": {
+      "sha256": "6da9422986d34c5763d33923c774e90a571849d355dbded1f0812fe61e75a0d4",
+      "mtime_ns": 1792240577960179400
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\common__title.txt": {
+      "sha256": "51a68b8e1b8f2e1f548408a3e1c2da2eb68b6630b3acd2762145dc64b7819a5d",
+      "mtime_ns": 1792240579217735500
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\common\\coins.png": {
+      "sha256": "adca0bbbf8cd5e11d5be7a48115eb3bc8e1a0d33be6c85aeb8a14cf080fb4b58",
+      "mtime_ns": 1792240626208175800
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\common__coins.txt": {
+      "sha256": "f905feb8399a4ae7409a23bfbe707c392bf077417a152b47f7d4e5cb3d7bb62e",
+      "mtime_ns": 1792240627475821800
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\common\\tag.png": {
+      "sha256": "0161675a021f9b78a71ba6a6f614c86d7696019f747fd456efb61eafba55d67b",
+      "mtime_ns": 1792240678044001200
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\common__tag.txt": {
+      "sha256": "b0c70a096e91f26d63f0cb05366c0d83352df99226b9705c905cc45f203940c3",
+      "mtime_ns": 1792240679307804600
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\common\\image.png": {
+      "sha256": "07b2a563e7f725a3f7817e6792f8df5a9b07c44fa23fac3791f3cf09d2ea2226",
+      "mtime_ns": 1792240717213120500
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\common__image.txt": {
+      "sha256": "9c8c6ee34944059c712d7aa7135c26c71d83d28a7224ad39fb397d69ccbde870",
+      "mtime_ns": 1792240718461492100
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\common\\camera.png": {
+      "sha256": "a5f0c0e617e6805b05080ebf6e6776791c49722caae05d8a25d30ad6e5aadc5c",
+      "mtime_ns": 1792240756403331800
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\common__camera.txt": {
+      "sha256": "f0916c369494a4618e8fa67d12394955b57fc2dbd7d9e534267c9b096222bb3c",
+      "mtime_ns": 1792240757676663500
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\common\\anonymous.png": {
+      "sha256": "a48e5770546d65f48c68e9302c0d9a89d01fe580d80fa5fcb02fe5540a123b8a",
+      "mtime_ns": 1792240798336841400
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\common__anonymous.txt": {
+      "sha256": "c88ffb44a728b946b7f5ac16358fd5903c0574c425e10c26b1e4232cd74c9a3f",
+      "mtime_ns": 1792240799568562900
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\common\\send.png": {
+      "sha256": "d3cca10db9a2761cf4a9bf45115b43756eaf051c2da6f910c4b9a820a13faa92",
+      "mtime_ns": 1792241535679460800
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\common__send.txt": {
+      "sha256": "9046675bd6f35af9c6c8a96f584f664554375fe0d01671d7e1c8f4cd006704a6",
+      "mtime_ns": 1792241536996816100
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\common\\heart.png": {
+      "sha256": "8f756aabe3d38a21357931ae8830f064543fe4d01fd554031e34e0a030f77aca",
+      "mtime_ns": 1792240886449531600
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\common__heart.txt": {
+      "sha256": "d7b5b9e59a522f70ff5489e4674df25b1e5fee322994ad999d7ea2a809fae80a",
+      "mtime_ns": 1792240887726729100
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\common\\settings.png": {
+      "sha256": "bd6c7b90da1b30d9af0239a27f56fdad707ca2ba023d7928703cb09098f9bc98",
+      "mtime_ns": 1792241052313737200
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\common__settings.txt": {
+      "sha256": "0a0804d2dbdc4f0c5695a2e88ec9894d9bea1c343f37c14dcdfc4df9645a96ec",
+      "mtime_ns": 1792241053548867300
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\account\\posts.png": {
+      "sha256": "8c0bed8e63a74feab857b904035f846dbdb7ff2c2733fff7dd234dd3127e10d0",
+      "mtime_ns": 1792241094450517200
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\account__posts.txt": {
+      "sha256": "b633bc2563c972614597399565cd88f15a8b841e8edcb5653870684d6aa35ae0",
+      "mtime_ns": 1792241095771537900
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\common\\bookmark.png": {
+      "sha256": "d43019c87cb0c0991f3fe00bdcbf0da6380ec57b1411bbdbc6859de95d3c0015",
+      "mtime_ns": 1792241133819547400
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\common__bookmark.txt": {
+      "sha256": "b7a228c56fbb27faa3c65c743debf9781d907bc2083f1b50b632c8a48c19ba01",
+      "mtime_ns": 1792241135212342300
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\account\\participation.png": {
+      "sha256": "ebc9235fddf8c278a7bcddd68df3e3e3efc74ac1cf24a442f940111c81377115",
+      "mtime_ns": 1792241189857941400
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\account__participation.txt": {
+      "sha256": "9a37c96017cc813dd80f3edeafcf59eedbf51f42bc526fc88bbb793617a44e75",
+      "mtime_ns": 1792241191165892700
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\account\\reviews.png": {
+      "sha256": "8cfd6f2cc8d5096a48bc061e4c881aab018922075673a40ce5ff846f4f4e41eb",
+      "mtime_ns": 1792241246084696400
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\account__reviews.txt": {
+      "sha256": "45a8fce39dc1102824ada1b3842665f438d9a532b26510e988002f104dc12cb9",
+      "mtime_ns": 1792241247386145800
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\account\\verification.png": {
+      "sha256": "a453ef8b6159524c1022bfa128c71855bed5c5aa8177426d2244abe662a8340b",
+      "mtime_ns": 1792241297435804100
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\account__verification.txt": {
+      "sha256": "4803a32fd1b3b5919baadeb4a99aa930b8081b1b5c1fc6b76c432ea0042c1db8",
+      "mtime_ns": 1792241298711609600
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\account\\edit_profile.png": {
+      "sha256": "1d43a54de332e9197e6dbee2755628de90693ebf07017bae636751e1b2c76cae",
+      "mtime_ns": 1792241337469077500
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\account__edit_profile.txt": {
+      "sha256": "cb1347ca1890dd9edeafeff78f729125337eff2ad81d3c9ace1025919289c548",
+      "mtime_ns": 1792241338945484700
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\account\\privacy.png": {
+      "sha256": "9ad7d99f8040883b937d6090507bf5bb798db562cf0ca1a0ee132162e6f982ee",
+      "mtime_ns": 1792241387789258600
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\account__privacy.txt": {
+      "sha256": "4757719a3e14b1f88ba12805ac023faf238c279175f105c5f0f6429e8937c108",
+      "mtime_ns": 1792241389080859500
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\account\\feedback.png": {
+      "sha256": "0df83eb57ef351b196cae96bafc6627f1e93a4aa44fd6a31484af43d9fcf67df",
+      "mtime_ns": 1792241584782653100
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\account__feedback.txt": {
+      "sha256": "6453873ca0951ad6168b8fdf72402365c241059c67062f985dcc71372aaf5c38",
+      "mtime_ns": 1792241586065394100
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\account\\help.png": {
+      "sha256": "ebc290731600ed69f5629c03c7d316f9ba8985740266471880ed08a591884a10",
+      "mtime_ns": 1792241624654496100
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\account__help.txt": {
+      "sha256": "77e78778d7028536aa593545de03b691600c9224fcdf64cedf60cdd485780af9",
+      "mtime_ns": 1792241625954945700
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\account\\student.png": {
+      "sha256": "a0653b59e4081e5bc81c98f9bb60046141c307fd0f792ff3cdcdc07e9ab8c16c",
+      "mtime_ns": 1792241678764854800
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\account__student.txt": {
+      "sha256": "71c8d775f2367f2ec174b66ac29348633e4e38016b2746a9b39fa33e481c87bf",
+      "mtime_ns": 1792241680050390900
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\message\\notification.png": {
+      "sha256": "930f29bdf9a615be9272ce06ddf2297a3c8b9605b08bf7f0a0bdcdf25ded972f",
+      "mtime_ns": 1792241719720991400
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\message__notification.txt": {
+      "sha256": "55efee1fa1f038d779503991915629c5d5d8dac2deb3cc63f4a1b330762772f0",
+      "mtime_ns": 1792241721034545700
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\message\\request.png": {
+      "sha256": "8ab45c7a1f1d32f112e8463de14b6b088fccb2c462c5f6a6f8c3795c23198de0",
+      "mtime_ns": 1792241768678382000
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\message__request.txt": {
+      "sha256": "cda6cacf5353cd9247ef8e70142a301f5f7a4ba08b7a2d11ce570f3bc70e9a26",
+      "mtime_ns": 1792241769964141600
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\common\\edit.png": {
+      "sha256": "f276c0d71f135f083faee8026bbde0876a4793e3117c3240521cc39c270ef698",
+      "mtime_ns": 1792241814820793400
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\common__edit.txt": {
+      "sha256": "7eda262105ff5d09df7b33817c7e4a5425f27aa7cb661869156a11480c9ab895",
+      "mtime_ns": 1792241816139242700
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\common\\public_profile.png": {
+      "sha256": "4471b62b0cccdc0be6492736b1360db7102737f3af0009d5a359afc5f41281b0",
+      "mtime_ns": 1792241861788295300
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\common__public_profile.txt": {
+      "sha256": "bf1598ec95f2a159a0a71406f7febcae100a97e4849e531b48504fd21f235c93",
+      "mtime_ns": 1792241863113449300
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\common\\safety.png": {
+      "sha256": "147b0f265f9410519bc02efe611e2c3ae80610f2ffd1c9bcf02bc6afbd827b68",
+      "mtime_ns": 1792241919103914600
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\common__safety.txt": {
+      "sha256": "ee28b859759a9fed4e7936e529f0315bc46a1bbfd9bce2598ad7db33e7f3cae2",
+      "mtime_ns": 1792241920466337500
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\common\\like_outline.png": {
+      "sha256": "303e1e1c1ba3fca90a575aef9e47484bc94f883f2fa95afe3d2ac741a92e99d9",
+      "mtime_ns": 1792241965947548900
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\common__like_outline.txt": {
+      "sha256": "0f20b45432e42ba93d111bc423548004f3be665728a66b9b17949cf2aaca8dff",
+      "mtime_ns": 1792241967233582300
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\png\\common\\calendar.png": {
+      "sha256": "c6f96024e59ce8424833e6a8faa9ccca2df03a1b3c3d4fbfc2a3b44d1cd1da0a",
+      "mtime_ns": 1792242018507408000
+    },
+    "D:\\suyin\\ui-assets\\icons-v1-20261017\\prompts\\common__calendar.txt": {
+      "sha256": "a86fdbebb75fa686e2417c7c76aecdb23c2d14cf38c5c8f4af859d0543765a41",
+      "mtime_ns": 1792242019786540700
+    },
+    "D:\\suyin\\asset-previews\\20261017\\bunny-backpack-cutout-v1.png": {
+      "sha256": "56cb81d21acf3e2c4a6d18ab496af3137666073162984d944aeeff4915bc02c1",
+      "mtime_ns": 1792238863567723700
+    },
+    "D:\\suyin\\asset-previews\\20261017\\bunny-backpack-cutout-v1.prompt.txt": {
+      "sha256": "30051bd36504bee17a8b01b10588af3459a5fe9e975e620a7d0cba81321929b8",
+      "mtime_ns": 1792238880919745600
+    }
+  },
+  "notice": "Local source files copied without modification; hash and mtime are rechecked."
+}

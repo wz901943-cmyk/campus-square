@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "icons_loaded": 46,
+  "search": true,
+  "group_filter": true,
+  "background_toggle": true,
+  "size_slider": true,
+  "mobile_no_horizontal_overflow": true,
+  "console_errors": [],
+  "scope": "Local asset gallery only, not product application or device acceptance"
+}

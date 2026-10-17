@@ -1,18 +1,18 @@
 # 校园信息广场 · ChatGPT × Codex 知识快照 V1.0
 
-- 生成时间（UTC）：2026-10-17T10:47:20+00:00
-- Git HEAD：c6b03d4a213ec7a994672ce668189a6510178e47
+- 生成时间（UTC）：2026-10-17T15:31:22+00:00
+- Git HEAD：d0b980b8814e9ff2e175d4a9c133c492b58ab32e
 - 设计基线：D100，V1.0 冻结、受控变更，M0–M6 阶段交付
 - 注意：这是静态快照；不自动更新 ChatGPT 项目附件，不证明最新 GitHub 仓库状态或业务测试
 
 ## 知识源索引
 
-- PROJECT_CONTEXT.md SHA256 前16位: b23cd8ca6a9d011e
-- DECISION_LOG.md SHA256 前16位: cb260972e779a8ce
-- PROJECT_PROGRESS.md SHA256 前16位: 32cbb581df3aa25b
-- HANDOFF.md SHA256 前16位: 08b854ca359da13a
+- PROJECT_CONTEXT.md SHA256 前16位: 89eb65d9841b7e13
+- DECISION_LOG.md SHA256 前16位: f5cd52722227ddab
+- PROJECT_PROGRESS.md SHA256 前16位: 369f8889f8ca8bfc
+- HANDOFF.md SHA256 前16位: 2ce9dedd9c9e5bb8
 - SYNC_POLICY.md SHA256 前16位: 4406be6800c896ab
-- AGENTS.md SHA256 前16位: 2d99b10871f28455
+- AGENTS.md SHA256 前16位: 039a1d4e7732f229
 - docs/requirements/DECISION_MATRIX.md SHA256 前16位: 620d3abb153b826e
 - docs/requirements/PRIORITY_SCOPE.md SHA256 前16位: adee5eaaf2449a88
 - docs/PRD.md SHA256 前16位: 27ca9705119e30be
@@ -20,7 +20,7 @@
 - docs/DATABASE_DESIGN.md SHA256 前16位: 177e613997fd342e
 - docs/ENGINEERING_STANDARDS.md SHA256 前16位: 61d60aaeadf34877
 - docs/CODEX_DEVELOPMENT_PLAN.md SHA256 前16位: c0edb92d58a1128c
-- docs/design/UI_DESIGN_SYSTEM.md SHA256 前16位: ac55d3f770fc5fb0
+- docs/design/UI_DESIGN_SYSTEM.md SHA256 前16位: eff9fc56f974bda4
 - docs/design/UI_AND_INTERACTION.md SHA256 前16位: fa83c8bfe13ae944
 - docs/design/PUBLISH_FORM_COMMON_SPEC.md SHA256 前16位: bcd64ae7ff923186
 - docs/testing/TEST_PLAN.md SHA256 前16位: 9918e3c46b2700c7
@@ -29,6 +29,58 @@
 ---
 
 ## 来源：PROJECT_CONTEXT.md
+
+# 2026-10-17｜M0-03 补充设计确认与合并授权
+
+负责人针对“补充设计确认”和“PR #18 审查/合并”明确指令：“好，帮我把这两项做了吧。”本轮据此完成首页横幅的委托助手设计验收（accepted_by_delegated_assistant），App图标仍为用户暂定，不推断最终冻结或独立人工逐项批准。[审查/范围与合并停止条件](docs/reviews/M0-03-ACCEPTANCE/CLOSEOUT_REVIEW.md)、[本轮授权和审查记录](docs/reviews/M0-03-ACCEPTANCE/evidence/closeout/review_record.json)。
+
+PR #18已获检查通过后的明确合并授权，按精确审查HEAD普通Merge；此新授权替代下方旧“保持Draft/不得合并PR18”要求，实际执行结果以[GitHub PR18](https://github.com/wz901943-cmyk/campus-square/pull/18)回读为准，不提前声称已合并。横幅源PNG/提示词、47素材、38参考图和历史验收均保留；最新设计确认见横幅manifest及本轮记录。
+
+本轮结束后停止：M0-03原设计阶段验收保留，6APP待决/14风险及M0整体/运行设备/上线门禁不变，不启动M0-05/M1/Flutter业务开发。
+
+以下为本轮前历史正文，原始字节保留。旧待确认/未合并/禁止合并仅约束各自时点；当前以本轮明确授权和实时PR事实为准。
+
+---
+
+# 2026-10-17｜M0-03 App 图标用户暂选补充
+
+- 负责人查看圆角效果后明确：“可以，暂定这个了，是不是要写进M0-03”。当前暂选「右下探头兔」：奶白兔头、浅杏底、暖灰五官，折耳、斜向构图与简约纸片质感；状态仅为 user_provisionally_selected，非最终冻结。
+- [图标及来源](docs/design/app-icon/v0-provisional/README.md)保存方形设计源图、圆角效果 PNG、实际提示词和 SHA-256；[M0-03 补充记录](docs/reviews/M0-03-ACCEPTANCE/APP_ICON_ADDENDUM.md)说明确认范围。圆角图是 AI 编辑预览；正式平台尺寸、蒙版、安全区与设备效果留待实施时导出验证。
+- 原47素材、38原图、历史验收与 UIC-P01～03/D/SC/P 级保持；不引入专属吉祥物或互动功能。M0-03 原设计阶段委托验收结论保留，6 APP 待决与14风险仍开。本轮仅更新既有 PR #18 的设计记录，保持 Draft/未合并，不启动后续实施。
+
+<!-- M0_03_APP_ICON_PROVISIONAL_END -->
+
+以下为本次图标暂选补充前的历史正文，按原始字节保留；旧“本轮”检查与验收对应各自时点。
+
+---
+
+# 2026-10-17｜M0-03设计阶段委托验收通过
+
+- 负责人再次明确委托“M0-03你帮我验收了吧”。助手复查后给出**M0-03设计阶段 accepted_by_delegated_assistant**，见[最终验收报告](docs/reviews/M0-03-ACCEPTANCE/FINAL_ACCEPTANCE.md)和[验收记录](docs/reviews/M0-03-ACCEPTANCE/evidence/final_acceptance.json)。不是独立人工review或上线验收。
+- 原素材缺口已用46个独立图标和1张已认可示例的普通背包白兔补齐，共47张透明PNG；[素材清单](docs/design/assets/v1/manifest.json)逐项绑定用途、来源、哈希和实际提示词。来源为负责人ChatGPT声明及后续明确AI编辑授权，不打包未知字体/第三方素材库。
+- 38张原图及历史证据不改，36图最终确认保留；两主题各18角色、23参数与32色对结论保留。其余整页场景插画为参考，后续用到时再登记独立文件，不将全量装饰抠图或未来真机验证加作本阶段门槛。
+- UIC-P01～03原批准、D/SC/P级不回退，6APP待决和14风险仍开。M0-04 PR #17已合并；M0整体、M0-04独立人验和上线不因此通过。
+- 本轮在`docs/m0-03-acceptance`更新PR #18，保持Draft/未合并；不推送main、不强推、不启动M0-05/M1/Flutter业务开发。实际HEAD及PR状态以GitHub回读为准。
+
+<!-- M0_03_FINAL_ACCEPTANCE_CURRENT_END -->
+
+**以下保留本轮补齐素材前及更早的历史原文，原字节不变。旧“素材缺失/完整阶段未通过”描述当时；本轮47素材和最终委托验收结论以上节及所链证据为准，其余产品/隐私/平台/上线边界继续保留。**
+
+---
+
+# 2026-10-17｜M0-03委托验收最新状态
+
+- 负责人“你帮我验收了吧”授权本轮受托审查，随后明确这批图使用“ChatGPT 图片生成”。[验收报告](docs/reviews/M0-03-ACCEPTANCE/README.md)及[机器记录](docs/reviews/M0-03-ACCEPTANCE/evidence/acceptance_record.json)为当前叠加结论。
+- **设计规范及M0-03C具体视觉参数通过委托设计审查；完整M0-03仍未通过，待独立可复用插画/图标及对应来源用途记录补齐。** 接受两主题各18角色、23参数及指定配色数学结果，不把整页图当生产素材，不追加真机/独立人工通过。
+- 36图原最终确认、38图/源文件/历史记录与D/SC/P级不改；UIC-P01～03原批准保留，6项APP待决与14风险仍开。新查看9图，全部38图做文件完整性复查，不冒称本轮逐图全量视觉验收。
+- 当前main基准`6c8f401ce9a3282e1e3dc1e9d9988cab7d648f64`，M0-04 PR #17已合并。本轮独立分支`docs/m0-03-acceptance`，交付Draft PR；不自动合并或启动M0-05/M1/客户端开发。
+- 本次验收者为Codex助手；不是独立人工review，也不是负责人逐数值亲自确认。原候选/旧not_reviewed字段按当时保留，当前设计结论以本轮哈希绑定记录为准。
+
+<!-- M0_03_ACCEPTANCE_CURRENT_END -->
+
+**以下为基准main及更早时点的历史原文，原字节保留。旧“生成工具未知/参数未审查”由上方新来源与委托结论补充；完整阶段缺口及其他批准边界没有自动解除。**
+
+---
 
 # 2026-10-17｜M0-04技术版本与基础参数准备
 
@@ -155,6 +207,58 @@ GitHub 仓库经审批合并后的代码、文档与实际测试为权威事实�
 ---
 
 ## 来源：DECISION_LOG.md
+
+# 2026-10-17｜M0-03 补充设计确认与合并授权
+
+负责人针对“补充设计确认”和“PR #18 审查/合并”明确指令：“好，帮我把这两项做了吧。”本轮据此完成首页横幅的委托助手设计验收（accepted_by_delegated_assistant），App图标仍为用户暂定，不推断最终冻结或独立人工逐项批准。[审查/范围与合并停止条件](docs/reviews/M0-03-ACCEPTANCE/CLOSEOUT_REVIEW.md)、[本轮授权和审查记录](docs/reviews/M0-03-ACCEPTANCE/evidence/closeout/review_record.json)。
+
+PR #18已获检查通过后的明确合并授权，按精确审查HEAD普通Merge；此新授权替代下方旧“保持Draft/不得合并PR18”要求，实际执行结果以[GitHub PR18](https://github.com/wz901943-cmyk/campus-square/pull/18)回读为准，不提前声称已合并。横幅源PNG/提示词、47素材、38参考图和历史验收均保留；最新设计确认见横幅manifest及本轮记录。
+
+本轮结束后停止：M0-03原设计阶段验收保留，6APP待决/14风险及M0整体/运行设备/上线门禁不变，不启动M0-05/M1/Flutter业务开发。
+
+以下为本轮前历史正文，原始字节保留。旧待确认/未合并/禁止合并仅约束各自时点；当前以本轮明确授权和实时PR事实为准。
+
+---
+
+# 2026-10-17｜M0-03 App 图标用户暂选补充
+
+- 负责人查看圆角效果后明确：“可以，暂定这个了，是不是要写进M0-03”。当前暂选「右下探头兔」：奶白兔头、浅杏底、暖灰五官，折耳、斜向构图与简约纸片质感；状态仅为 user_provisionally_selected，非最终冻结。
+- [图标及来源](docs/design/app-icon/v0-provisional/README.md)保存方形设计源图、圆角效果 PNG、实际提示词和 SHA-256；[M0-03 补充记录](docs/reviews/M0-03-ACCEPTANCE/APP_ICON_ADDENDUM.md)说明确认范围。圆角图是 AI 编辑预览；正式平台尺寸、蒙版、安全区与设备效果留待实施时导出验证。
+- 原47素材、38原图、历史验收与 UIC-P01～03/D/SC/P 级保持；不引入专属吉祥物或互动功能。M0-03 原设计阶段委托验收结论保留，6 APP 待决与14风险仍开。本轮仅更新既有 PR #18 的设计记录，保持 Draft/未合并，不启动后续实施。
+
+<!-- M0_03_APP_ICON_PROVISIONAL_END -->
+
+以下为本次图标暂选补充前的历史正文，按原始字节保留；旧“本轮”检查与验收对应各自时点。
+
+---
+
+# 2026-10-17｜M0-03设计阶段委托验收通过
+
+- 负责人再次明确委托“M0-03你帮我验收了吧”。助手复查后给出**M0-03设计阶段 accepted_by_delegated_assistant**，见[最终验收报告](docs/reviews/M0-03-ACCEPTANCE/FINAL_ACCEPTANCE.md)和[验收记录](docs/reviews/M0-03-ACCEPTANCE/evidence/final_acceptance.json)。不是独立人工review或上线验收。
+- 原素材缺口已用46个独立图标和1张已认可示例的普通背包白兔补齐，共47张透明PNG；[素材清单](docs/design/assets/v1/manifest.json)逐项绑定用途、来源、哈希和实际提示词。来源为负责人ChatGPT声明及后续明确AI编辑授权，不打包未知字体/第三方素材库。
+- 38张原图及历史证据不改，36图最终确认保留；两主题各18角色、23参数与32色对结论保留。其余整页场景插画为参考，后续用到时再登记独立文件，不将全量装饰抠图或未来真机验证加作本阶段门槛。
+- UIC-P01～03原批准、D/SC/P级不回退，6APP待决和14风险仍开。M0-04 PR #17已合并；M0整体、M0-04独立人验和上线不因此通过。
+- 本轮在`docs/m0-03-acceptance`更新PR #18，保持Draft/未合并；不推送main、不强推、不启动M0-05/M1/Flutter业务开发。实际HEAD及PR状态以GitHub回读为准。
+
+<!-- M0_03_FINAL_ACCEPTANCE_CURRENT_END -->
+
+**以下保留本轮补齐素材前及更早的历史原文，原字节不变。旧“素材缺失/完整阶段未通过”描述当时；本轮47素材和最终委托验收结论以上节及所链证据为准，其余产品/隐私/平台/上线边界继续保留。**
+
+---
+
+# 2026-10-17｜M0-03委托验收最新状态
+
+- 负责人“你帮我验收了吧”授权本轮受托审查，随后明确这批图使用“ChatGPT 图片生成”。[验收报告](docs/reviews/M0-03-ACCEPTANCE/README.md)及[机器记录](docs/reviews/M0-03-ACCEPTANCE/evidence/acceptance_record.json)为当前叠加结论。
+- **设计规范及M0-03C具体视觉参数通过委托设计审查；完整M0-03仍未通过，待独立可复用插画/图标及对应来源用途记录补齐。** 接受两主题各18角色、23参数及指定配色数学结果，不把整页图当生产素材，不追加真机/独立人工通过。
+- 36图原最终确认、38图/源文件/历史记录与D/SC/P级不改；UIC-P01～03原批准保留，6项APP待决与14风险仍开。新查看9图，全部38图做文件完整性复查，不冒称本轮逐图全量视觉验收。
+- 当前main基准`6c8f401ce9a3282e1e3dc1e9d9988cab7d648f64`，M0-04 PR #17已合并。本轮独立分支`docs/m0-03-acceptance`，交付Draft PR；不自动合并或启动M0-05/M1/客户端开发。
+- 本次验收者为Codex助手；不是独立人工review，也不是负责人逐数值亲自确认。原候选/旧not_reviewed字段按当时保留，当前设计结论以本轮哈希绑定记录为准。
+
+<!-- M0_03_ACCEPTANCE_CURRENT_END -->
+
+**以下为基准main及更早时点的历史原文，原字节保留。旧“生成工具未知/参数未审查”由上方新来源与委托结论补充；完整阶段缺口及其他批准边界没有自动解除。**
+
+---
 
 # M0-04｜普通技术细化与候选参数登记（2026-10-17）
 
@@ -317,6 +421,68 @@ PR #9 已合并，本轮 main 观察基准为 `9be5e006b4ca301b3eb6e1cc820efd189
 ---
 
 ## 来源：PROJECT_PROGRESS.md
+
+# 2026-10-17｜M0-03 补充设计确认与合并授权
+
+负责人针对“补充设计确认”和“PR #18 审查/合并”明确指令：“好，帮我把这两项做了吧。”本轮据此完成首页横幅的委托助手设计验收（accepted_by_delegated_assistant），App图标仍为用户暂定，不推断最终冻结或独立人工逐项批准。[审查/范围与合并停止条件](docs/reviews/M0-03-ACCEPTANCE/CLOSEOUT_REVIEW.md)、[本轮授权和审查记录](docs/reviews/M0-03-ACCEPTANCE/evidence/closeout/review_record.json)。
+
+PR #18已获检查通过后的明确合并授权，按精确审查HEAD普通Merge；此新授权替代下方旧“保持Draft/不得合并PR18”要求，实际执行结果以[GitHub PR18](https://github.com/wz901943-cmyk/campus-square/pull/18)回读为准，不提前声称已合并。横幅源PNG/提示词、47素材、38参考图和历史验收均保留；最新设计确认见横幅manifest及本轮记录。
+
+本轮结束后停止：M0-03原设计阶段验收保留，6APP待决/14风险及M0整体/运行设备/上线门禁不变，不启动M0-05/M1/Flutter业务开发。
+
+以下为本轮前历史正文，原始字节保留。旧待确认/未合并/禁止合并仅约束各自时点；当前以本轮明确授权和实时PR事实为准。
+
+---
+
+# 2026-10-17｜M0-03 首页欢迎横幅补充
+
+负责人“好，那你补一下吧”授权本轮补齐首页校园欢迎横幅。[交付目录与预览](docs/design/banners/home-welcome-v1/README.md)保存2172×724的透明PNG、实际提示词、来源/哈希与核验记录；左侧留给真实文字，右侧为黄色卫衣白兔及校园场景。当前为 generated_pending_user_visual_review，待负责人查看成品，不自批最终视觉。
+
+[补充记录](docs/reviews/M0-03-ACCEPTANCE/HOME_WELCOME_BANNER_ADDENDUM.md)区分文件交付、静态预览、实际实施和设备验收；原47素材、38原图、App图标暂选和历史验收保持。只补本横幅，6APP待决与14风险保持；现有PR #18保持Draft/未合并，不启动其他插画批量制作、图标平台导出或后续工程。
+
+以下保留本轮前的历史正文，原字节不改。
+
+---
+
+# 2026-10-17｜M0-03 App 图标用户暂选补充
+
+- 负责人查看圆角效果后明确：“可以，暂定这个了，是不是要写进M0-03”。当前暂选「右下探头兔」：奶白兔头、浅杏底、暖灰五官，折耳、斜向构图与简约纸片质感；状态仅为 user_provisionally_selected，非最终冻结。
+- [图标及来源](docs/design/app-icon/v0-provisional/README.md)保存方形设计源图、圆角效果 PNG、实际提示词和 SHA-256；[M0-03 补充记录](docs/reviews/M0-03-ACCEPTANCE/APP_ICON_ADDENDUM.md)说明确认范围。圆角图是 AI 编辑预览；正式平台尺寸、蒙版、安全区与设备效果留待实施时导出验证。
+- 原47素材、38原图、历史验收与 UIC-P01～03/D/SC/P 级保持；不引入专属吉祥物或互动功能。M0-03 原设计阶段委托验收结论保留，6 APP 待决与14风险仍开。本轮仅更新既有 PR #18 的设计记录，保持 Draft/未合并，不启动后续实施。
+
+<!-- M0_03_APP_ICON_PROVISIONAL_END -->
+
+以下为本次图标暂选补充前的历史正文，按原始字节保留；旧“本轮”检查与验收对应各自时点。
+
+---
+
+# 2026-10-17｜M0-03设计阶段委托验收通过
+
+- 负责人再次明确委托“M0-03你帮我验收了吧”。助手复查后给出**M0-03设计阶段 accepted_by_delegated_assistant**，见[最终验收报告](docs/reviews/M0-03-ACCEPTANCE/FINAL_ACCEPTANCE.md)和[验收记录](docs/reviews/M0-03-ACCEPTANCE/evidence/final_acceptance.json)。不是独立人工review或上线验收。
+- 原素材缺口已用46个独立图标和1张已认可示例的普通背包白兔补齐，共47张透明PNG；[素材清单](docs/design/assets/v1/manifest.json)逐项绑定用途、来源、哈希和实际提示词。来源为负责人ChatGPT声明及后续明确AI编辑授权，不打包未知字体/第三方素材库。
+- 38张原图及历史证据不改，36图最终确认保留；两主题各18角色、23参数与32色对结论保留。其余整页场景插画为参考，后续用到时再登记独立文件，不将全量装饰抠图或未来真机验证加作本阶段门槛。
+- UIC-P01～03原批准、D/SC/P级不回退，6APP待决和14风险仍开。M0-04 PR #17已合并；M0整体、M0-04独立人验和上线不因此通过。
+- 本轮在`docs/m0-03-acceptance`更新PR #18，保持Draft/未合并；不推送main、不强推、不启动M0-05/M1/Flutter业务开发。实际HEAD及PR状态以GitHub回读为准。
+
+<!-- M0_03_FINAL_ACCEPTANCE_CURRENT_END -->
+
+**以下保留本轮补齐素材前及更早的历史原文，原字节不变。旧“素材缺失/完整阶段未通过”描述当时；本轮47素材和最终委托验收结论以上节及所链证据为准，其余产品/隐私/平台/上线边界继续保留。**
+
+---
+
+# 2026-10-17｜M0-03委托验收最新状态
+
+- 负责人“你帮我验收了吧”授权本轮受托审查，随后明确这批图使用“ChatGPT 图片生成”。[验收报告](docs/reviews/M0-03-ACCEPTANCE/README.md)及[机器记录](docs/reviews/M0-03-ACCEPTANCE/evidence/acceptance_record.json)为当前叠加结论。
+- **设计规范及M0-03C具体视觉参数通过委托设计审查；完整M0-03仍未通过，待独立可复用插画/图标及对应来源用途记录补齐。** 接受两主题各18角色、23参数及指定配色数学结果，不把整页图当生产素材，不追加真机/独立人工通过。
+- 36图原最终确认、38图/源文件/历史记录与D/SC/P级不改；UIC-P01～03原批准保留，6项APP待决与14风险仍开。新查看9图，全部38图做文件完整性复查，不冒称本轮逐图全量视觉验收。
+- 当前main基准`6c8f401ce9a3282e1e3dc1e9d9988cab7d648f64`，M0-04 PR #17已合并。本轮独立分支`docs/m0-03-acceptance`，交付Draft PR；不自动合并或启动M0-05/M1/客户端开发。
+- 本次验收者为Codex助手；不是独立人工review，也不是负责人逐数值亲自确认。原候选/旧not_reviewed字段按当时保留，当前设计结论以本轮哈希绑定记录为准。
+
+<!-- M0_03_ACCEPTANCE_CURRENT_END -->
+
+**以下为基准main及更早时点的历史原文，原字节保留。旧“生成工具未知/参数未审查”由上方新来源与委托结论补充；完整阶段缺口及其他批准边界没有自动解除。**
+
+---
 
 # 2026-10-17｜M0-04技术版本与基础参数准备
 
@@ -687,6 +853,68 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：HANDOFF.md
+
+# 2026-10-17｜M0-03 补充设计确认与合并授权
+
+负责人针对“补充设计确认”和“PR #18 审查/合并”明确指令：“好，帮我把这两项做了吧。”本轮据此完成首页横幅的委托助手设计验收（accepted_by_delegated_assistant），App图标仍为用户暂定，不推断最终冻结或独立人工逐项批准。[审查/范围与合并停止条件](docs/reviews/M0-03-ACCEPTANCE/CLOSEOUT_REVIEW.md)、[本轮授权和审查记录](docs/reviews/M0-03-ACCEPTANCE/evidence/closeout/review_record.json)。
+
+PR #18已获检查通过后的明确合并授权，按精确审查HEAD普通Merge；此新授权替代下方旧“保持Draft/不得合并PR18”要求，实际执行结果以[GitHub PR18](https://github.com/wz901943-cmyk/campus-square/pull/18)回读为准，不提前声称已合并。横幅源PNG/提示词、47素材、38参考图和历史验收均保留；最新设计确认见横幅manifest及本轮记录。
+
+本轮结束后停止：M0-03原设计阶段验收保留，6APP待决/14风险及M0整体/运行设备/上线门禁不变，不启动M0-05/M1/Flutter业务开发。
+
+以下为本轮前历史正文，原始字节保留。旧待确认/未合并/禁止合并仅约束各自时点；当前以本轮明确授权和实时PR事实为准。
+
+---
+
+# 2026-10-17｜M0-03 首页欢迎横幅补充
+
+负责人“好，那你补一下吧”授权本轮补齐首页校园欢迎横幅。[交付目录与预览](docs/design/banners/home-welcome-v1/README.md)保存2172×724的透明PNG、实际提示词、来源/哈希与核验记录；左侧留给真实文字，右侧为黄色卫衣白兔及校园场景。当前为 generated_pending_user_visual_review，待负责人查看成品，不自批最终视觉。
+
+[补充记录](docs/reviews/M0-03-ACCEPTANCE/HOME_WELCOME_BANNER_ADDENDUM.md)区分文件交付、静态预览、实际实施和设备验收；原47素材、38原图、App图标暂选和历史验收保持。只补本横幅，6APP待决与14风险保持；现有PR #18保持Draft/未合并，不启动其他插画批量制作、图标平台导出或后续工程。
+
+以下保留本轮前的历史正文，原字节不改。
+
+---
+
+# 2026-10-17｜M0-03 App 图标用户暂选补充
+
+- 负责人查看圆角效果后明确：“可以，暂定这个了，是不是要写进M0-03”。当前暂选「右下探头兔」：奶白兔头、浅杏底、暖灰五官，折耳、斜向构图与简约纸片质感；状态仅为 user_provisionally_selected，非最终冻结。
+- [图标及来源](docs/design/app-icon/v0-provisional/README.md)保存方形设计源图、圆角效果 PNG、实际提示词和 SHA-256；[M0-03 补充记录](docs/reviews/M0-03-ACCEPTANCE/APP_ICON_ADDENDUM.md)说明确认范围。圆角图是 AI 编辑预览；正式平台尺寸、蒙版、安全区与设备效果留待实施时导出验证。
+- 原47素材、38原图、历史验收与 UIC-P01～03/D/SC/P 级保持；不引入专属吉祥物或互动功能。M0-03 原设计阶段委托验收结论保留，6 APP 待决与14风险仍开。本轮仅更新既有 PR #18 的设计记录，保持 Draft/未合并，不启动后续实施。
+
+<!-- M0_03_APP_ICON_PROVISIONAL_END -->
+
+以下为本次图标暂选补充前的历史正文，按原始字节保留；旧“本轮”检查与验收对应各自时点。
+
+---
+
+# 2026-10-17｜M0-03设计阶段委托验收通过
+
+- 负责人再次明确委托“M0-03你帮我验收了吧”。助手复查后给出**M0-03设计阶段 accepted_by_delegated_assistant**，见[最终验收报告](docs/reviews/M0-03-ACCEPTANCE/FINAL_ACCEPTANCE.md)和[验收记录](docs/reviews/M0-03-ACCEPTANCE/evidence/final_acceptance.json)。不是独立人工review或上线验收。
+- 原素材缺口已用46个独立图标和1张已认可示例的普通背包白兔补齐，共47张透明PNG；[素材清单](docs/design/assets/v1/manifest.json)逐项绑定用途、来源、哈希和实际提示词。来源为负责人ChatGPT声明及后续明确AI编辑授权，不打包未知字体/第三方素材库。
+- 38张原图及历史证据不改，36图最终确认保留；两主题各18角色、23参数与32色对结论保留。其余整页场景插画为参考，后续用到时再登记独立文件，不将全量装饰抠图或未来真机验证加作本阶段门槛。
+- UIC-P01～03原批准、D/SC/P级不回退，6APP待决和14风险仍开。M0-04 PR #17已合并；M0整体、M0-04独立人验和上线不因此通过。
+- 本轮在`docs/m0-03-acceptance`更新PR #18，保持Draft/未合并；不推送main、不强推、不启动M0-05/M1/Flutter业务开发。实际HEAD及PR状态以GitHub回读为准。
+
+<!-- M0_03_FINAL_ACCEPTANCE_CURRENT_END -->
+
+**以下保留本轮补齐素材前及更早的历史原文，原字节不变。旧“素材缺失/完整阶段未通过”描述当时；本轮47素材和最终委托验收结论以上节及所链证据为准，其余产品/隐私/平台/上线边界继续保留。**
+
+---
+
+# 2026-10-17｜M0-03委托验收最新状态
+
+- 负责人“你帮我验收了吧”授权本轮受托审查，随后明确这批图使用“ChatGPT 图片生成”。[验收报告](docs/reviews/M0-03-ACCEPTANCE/README.md)及[机器记录](docs/reviews/M0-03-ACCEPTANCE/evidence/acceptance_record.json)为当前叠加结论。
+- **设计规范及M0-03C具体视觉参数通过委托设计审查；完整M0-03仍未通过，待独立可复用插画/图标及对应来源用途记录补齐。** 接受两主题各18角色、23参数及指定配色数学结果，不把整页图当生产素材，不追加真机/独立人工通过。
+- 36图原最终确认、38图/源文件/历史记录与D/SC/P级不改；UIC-P01～03原批准保留，6项APP待决与14风险仍开。新查看9图，全部38图做文件完整性复查，不冒称本轮逐图全量视觉验收。
+- 当前main基准`6c8f401ce9a3282e1e3dc1e9d9988cab7d648f64`，M0-04 PR #17已合并。本轮独立分支`docs/m0-03-acceptance`，交付Draft PR；不自动合并或启动M0-05/M1/客户端开发。
+- 本次验收者为Codex助手；不是独立人工review，也不是负责人逐数值亲自确认。原候选/旧not_reviewed字段按当时保留，当前设计结论以本轮哈希绑定记录为准。
+
+<!-- M0_03_ACCEPTANCE_CURRENT_END -->
+
+**以下为基准main及更早时点的历史原文，原字节保留。旧“生成工具未知/参数未审查”由上方新来源与委托结论补充；完整阶段缺口及其他批准边界没有自动解除。**
+
+---
 
 # 2026-10-17｜M0-04技术版本与基础参数准备
 
@@ -1084,6 +1312,46 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：AGENTS.md
+
+# 2026-10-17｜M0-03 补充设计确认与合并授权
+
+负责人针对“补充设计确认”和“PR #18 审查/合并”明确指令：“好，帮我把这两项做了吧。”本轮据此完成首页横幅的委托助手设计验收（accepted_by_delegated_assistant），App图标仍为用户暂定，不推断最终冻结或独立人工逐项批准。[审查/范围与合并停止条件](docs/reviews/M0-03-ACCEPTANCE/CLOSEOUT_REVIEW.md)、[本轮授权和审查记录](docs/reviews/M0-03-ACCEPTANCE/evidence/closeout/review_record.json)。
+
+PR #18已获检查通过后的明确合并授权，按精确审查HEAD普通Merge；此新授权替代下方旧“保持Draft/不得合并PR18”要求，实际执行结果以[GitHub PR18](https://github.com/wz901943-cmyk/campus-square/pull/18)回读为准，不提前声称已合并。横幅源PNG/提示词、47素材、38参考图和历史验收均保留；最新设计确认见横幅manifest及本轮记录。
+
+本轮结束后停止：M0-03原设计阶段验收保留，6APP待决/14风险及M0整体/运行设备/上线门禁不变，不启动M0-05/M1/Flutter业务开发。
+
+以下为本轮前历史正文，原始字节保留。旧待确认/未合并/禁止合并仅约束各自时点；当前以本轮明确授权和实时PR事实为准。
+
+---
+
+# 2026-10-17｜M0-03设计阶段委托验收通过
+
+- 负责人再次明确委托“M0-03你帮我验收了吧”。助手复查后给出**M0-03设计阶段 accepted_by_delegated_assistant**，见[最终验收报告](docs/reviews/M0-03-ACCEPTANCE/FINAL_ACCEPTANCE.md)和[验收记录](docs/reviews/M0-03-ACCEPTANCE/evidence/final_acceptance.json)。不是独立人工review或上线验收。
+- 原素材缺口已用46个独立图标和1张已认可示例的普通背包白兔补齐，共47张透明PNG；[素材清单](docs/design/assets/v1/manifest.json)逐项绑定用途、来源、哈希和实际提示词。来源为负责人ChatGPT声明及后续明确AI编辑授权，不打包未知字体/第三方素材库。
+- 38张原图及历史证据不改，36图最终确认保留；两主题各18角色、23参数与32色对结论保留。其余整页场景插画为参考，后续用到时再登记独立文件，不将全量装饰抠图或未来真机验证加作本阶段门槛。
+- UIC-P01～03原批准、D/SC/P级不回退，6APP待决和14风险仍开。M0-04 PR #17已合并；M0整体、M0-04独立人验和上线不因此通过。
+- 本轮在`docs/m0-03-acceptance`更新PR #18，保持Draft/未合并；不推送main、不强推、不启动M0-05/M1/Flutter业务开发。实际HEAD及PR状态以GitHub回读为准。
+
+<!-- M0_03_FINAL_ACCEPTANCE_CURRENT_END -->
+
+**以下保留本轮补齐素材前及更早的历史原文，原字节不变。旧“素材缺失/完整阶段未通过”描述当时；本轮47素材和最终委托验收结论以上节及所链证据为准，其余产品/隐私/平台/上线边界继续保留。**
+
+---
+
+# 2026-10-17｜M0-03委托验收最新状态
+
+- 负责人“你帮我验收了吧”授权本轮受托审查，随后明确这批图使用“ChatGPT 图片生成”。[验收报告](docs/reviews/M0-03-ACCEPTANCE/README.md)及[机器记录](docs/reviews/M0-03-ACCEPTANCE/evidence/acceptance_record.json)为当前叠加结论。
+- **设计规范及M0-03C具体视觉参数通过委托设计审查；完整M0-03仍未通过，待独立可复用插画/图标及对应来源用途记录补齐。** 接受两主题各18角色、23参数及指定配色数学结果，不把整页图当生产素材，不追加真机/独立人工通过。
+- 36图原最终确认、38图/源文件/历史记录与D/SC/P级不改；UIC-P01～03原批准保留，6项APP待决与14风险仍开。新查看9图，全部38图做文件完整性复查，不冒称本轮逐图全量视觉验收。
+- 当前main基准`6c8f401ce9a3282e1e3dc1e9d9988cab7d648f64`，M0-04 PR #17已合并。本轮独立分支`docs/m0-03-acceptance`，交付Draft PR；不自动合并或启动M0-05/M1/客户端开发。
+- 本次验收者为Codex助手；不是独立人工review，也不是负责人逐数值亲自确认。原候选/旧not_reviewed字段按当时保留，当前设计结论以本轮哈希绑定记录为准。
+
+<!-- M0_03_ACCEPTANCE_CURRENT_END -->
+
+**以下为基准main及更早时点的历史原文，原字节保留。旧“生成工具未知/参数未审查”由上方新来源与委托结论补充；完整阶段缺口及其他批准边界没有自动解除。**
+
+---
 
 # 2026-10-17｜M0-04技术版本与基础参数准备
 
@@ -2133,6 +2401,30 @@ D099 确定顺序：M0 工程准备 → M1 账号认证 → M2 信息广场 → 
 ---
 
 ## 来源：docs/design/UI_DESIGN_SYSTEM.md
+
+# 2026-10-17｜首页横幅委托设计审查通过
+
+负责人“好，帮我把这两项做了吧。”明确授权补充设计确认及PR18审查/合并。首页横幅现为 **accepted_by_delegated_assistant**，由Codex按委托完成设计审查，未伪造负责人逐项亲审或独立人工review；PNG与提示词字节不变。[横幅当前清单](banners/home-welcome-v1/manifest.json)、[本轮审查](../reviews/M0-03-ACCEPTANCE/CLOSEOUT_REVIEW.md)。App图标保留user_provisionally_selected，未最终冻结。
+
+以下历史规范与原检查记录保留，旧待确认/未合并描述其原时点。
+
+---
+
+# 2026-10-17｜首页欢迎横幅独立素材
+
+[横幅、文字排版预览及来源](banners/home-welcome-v1/README.md)已交付：2172×724透明PNG，左侧留给真实文字，右侧为黄色卫衣白兔与校园场景。状态为 **generated_pending_user_visual_review**，尚待用户对成品确认；原首页参考图、47素材、App图标暂选与历史验收不变。使用范围仅UIB-P01首页普通局部装饰，非全页背景、专属吉祥物或新增互动。[本轮补充记录](../reviews/M0-03-ACCEPTANCE/HOME_WELCOME_BANNER_ADDENDUM.md)。
+
+以下原规范与历史状态按原始字节保留。
+
+---
+
+# 2026-10-17｜App 启动图标暂选
+
+负责人已暂选奶白/浅杏「右下探头兔」圆角效果，状态 **user_provisionally_selected**，未最终冻结。[源图、效果、来源与提示词](app-icon/v0-provisional/README.md)，[M0-03 补充记录](../reviews/M0-03-ACCEPTANCE/APP_ICON_ADDENDUM.md)。本选择只增加 App 启动图标设计参考，不替换页面内既有手绘图标、主题或白兔插画规范，不增加角色互动或专属吉祥物功能。AI 编辑的圆角效果仅供预览，正式资源导出和平台遮罩/安全区另行验证。
+
+以下原规范与历史状态按原始字节保留。
+
+---
 
 # 2026-10-17｜PR #12 合并后当前状态
 

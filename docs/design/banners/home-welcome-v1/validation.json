@@ -1,0 +1,211 @@
+{
+  "checked_at_utc": "2026-10-17T15:17:54.536373+00:00",
+  "checked_out_head": "f34c32b3e42f1ae6a9dca60472261c46f1209f70",
+  "baseline_head": "f34c32b3e42f1ae6a9dca60472261c46f1209f70",
+  "passed": true,
+  "groups_passed": 8,
+  "groups_total": 8,
+  "checks": [
+    {
+      "name": "historical_sources_originals_and_prior_assets",
+      "passed": true,
+      "unchanged_files": 455,
+      "historical_byte_suffixes": [
+        "PROJECT_PROGRESS.md",
+        "HANDOFF.md",
+        "CHANGELOG.md",
+        "docs/design/UI_DESIGN_SYSTEM.md"
+      ],
+      "derived_snapshot": "CHATGPT_KNOWLEDGE_PACK.md"
+    },
+    {
+      "name": "image_decode_alpha_aspect_ratio_and_source_hashes",
+      "passed": true,
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGBA",
+      "sha256": "4e4ffb7bedd2f6103ce87e6c257dfed6c55556a6cf697de55c91e09939d1fd87",
+      "left_40_percent_alpha_max": 1,
+      "original_generated_bytes_preserved": true
+    },
+    {
+      "name": "authored_scope_and_truthful_acceptance_status",
+      "passed": true,
+      "selection_status": "generated_pending_user_visual_review",
+      "runtime": "not_implemented",
+      "real_device": "not_run"
+    },
+    {
+      "name": "local_browser_layout_and_loaded_image",
+      "passed": true,
+      "report": "browser-validation.json",
+      "actual_checks": [
+        {
+          "requestedWidth": "320",
+          "heroWidth": 318,
+          "heroHeight": 106,
+          "copyWithinHero": true,
+          "pageOverflow": false
+        },
+        {
+          "requestedWidth": "390",
+          "heroWidth": 388,
+          "heroHeight": 129.328125,
+          "copyWithinHero": true,
+          "pageOverflow": false
+        },
+        {
+          "requestedWidth": "430",
+          "heroWidth": 428,
+          "heroHeight": 142.65625,
+          "copyWithinHero": true,
+          "pageOverflow": false
+        }
+      ],
+      "screenshot_inspection": "Desktop and mobile screenshot views inspected by assistant",
+      "limitation": "Static local HTML only; not Flutter, physical devices or full-theme accessibility"
+    },
+    {
+      "name": "new_file_scope_and_branch",
+      "passed": true,
+      "new_files": [
+        "docs/design/banners/home-welcome-v1/README.md",
+        "docs/design/banners/home-welcome-v1/browser-validation.json",
+        "docs/design/banners/home-welcome-v1/campus-welcome.png",
+        "docs/design/banners/home-welcome-v1/manifest.json",
+        "docs/design/banners/home-welcome-v1/preview.html",
+        "docs/design/banners/home-welcome-v1/prompt.txt",
+        "docs/design/banners/home-welcome-v1/validation.json",
+        "docs/reviews/M0-03-ACCEPTANCE/HOME_WELCOME_BANNER_ADDENDUM.md"
+      ],
+      "branch": "docs/m0-03-acceptance"
+    },
+    {
+      "name": "markdown_local_links",
+      "passed": true,
+      "errors": [],
+      "markdown_files": 104,
+      "local_targets_checked": 2478,
+      "local_anchors_checked": 1290,
+      "external_url_occurrences_not_probed": 174,
+      "parser_scope": "Inline/reference links outside code; GFM headings/HTML IDs/line anchors; snapshot uses original source directories."
+    },
+    {
+      "name": "18_source_knowledge_snapshot",
+      "passed": true,
+      "errors": [],
+      "source_count": 18,
+      "sources": [
+        {
+          "path": "PROJECT_CONTEXT.md",
+          "normalized_utf8_sha256": "ea6c139c2c893fbf7611aa3a69c22767fc53d63de45e57330a0c040899a9ea54",
+          "index_hash_prefix": "ea6c139c2c893fbf"
+        },
+        {
+          "path": "DECISION_LOG.md",
+          "normalized_utf8_sha256": "206b0792dec2b880a3484b4c1040259eaadcd52cb80a2c4d1fb8d2b088ce7e09",
+          "index_hash_prefix": "206b0792dec2b880"
+        },
+        {
+          "path": "PROJECT_PROGRESS.md",
+          "normalized_utf8_sha256": "c856f54474810ea34ca0c555a26866dada1565b54692b8f23d0f0f05dd0cd9a3",
+          "index_hash_prefix": "c856f54474810ea3"
+        },
+        {
+          "path": "HANDOFF.md",
+          "normalized_utf8_sha256": "daa3077860afe170973c87dc6aabc1b7002aec79edba55910b6b253c62d7609c",
+          "index_hash_prefix": "daa3077860afe170"
+        },
+        {
+          "path": "SYNC_POLICY.md",
+          "normalized_utf8_sha256": "4406be6800c896abbb70cb0e2f59b8432d7b15ab19fbd20fd0f482bfb520fbad",
+          "index_hash_prefix": "4406be6800c896ab"
+        },
+        {
+          "path": "AGENTS.md",
+          "normalized_utf8_sha256": "78b4093a685fafc116ee0729fb13caeed527cfaac16bc47c98d3a48b5d42cd0d",
+          "index_hash_prefix": "78b4093a685fafc1"
+        },
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "normalized_utf8_sha256": "620d3abb153b826ee6ebea184a74681d9af88a27976c4de629f7228ffee11528",
+          "index_hash_prefix": "620d3abb153b826e"
+        },
+        {
+          "path": "docs/requirements/PRIORITY_SCOPE.md",
+          "normalized_utf8_sha256": "adee5eaaf2449a889a48991155779a63aca81c1805a4cb3d849c30abb7c12a19",
+          "index_hash_prefix": "adee5eaaf2449a88"
+        },
+        {
+          "path": "docs/PRD.md",
+          "normalized_utf8_sha256": "27ca9705119e30bee6c3eba49468662941bb5b43e563cc5116e90473d973de94",
+          "index_hash_prefix": "27ca9705119e30be"
+        },
+        {
+          "path": "docs/TECHNICAL_ARCHITECTURE.md",
+          "normalized_utf8_sha256": "f6d1a4a0580e86fd482924c74822f4bdcea1e573e1b4747b820f888ba28e18e9",
+          "index_hash_prefix": "f6d1a4a0580e86fd"
+        },
+        {
+          "path": "docs/DATABASE_DESIGN.md",
+          "normalized_utf8_sha256": "177e613997fd342eea8a2cfbd1862f8c8c6063126e05fbe917c4c233e72d1982",
+          "index_hash_prefix": "177e613997fd342e"
+        },
+        {
+          "path": "docs/ENGINEERING_STANDARDS.md",
+          "normalized_utf8_sha256": "61d60aaeadf34877863d6e60526c859539a8e392f537e44dfbd2bccde877c03b",
+          "index_hash_prefix": "61d60aaeadf34877"
+        },
+        {
+          "path": "docs/CODEX_DEVELOPMENT_PLAN.md",
+          "normalized_utf8_sha256": "c0edb92d58a1128c3c6b24ed143bbcf7b7f03f543830506b617940271ed40ac2",
+          "index_hash_prefix": "c0edb92d58a1128c"
+        },
+        {
+          "path": "docs/design/UI_DESIGN_SYSTEM.md",
+          "normalized_utf8_sha256": "1ecc65c2335352fd0abc39cf9b13129be10d93733e6386bc6eaace230b2ed62e",
+          "index_hash_prefix": "1ecc65c2335352fd"
+        },
+        {
+          "path": "docs/design/UI_AND_INTERACTION.md",
+          "normalized_utf8_sha256": "fa83c8bfe13ae94495f59e511aaba20088995715b1260408fab2e62d216d5c3c",
+          "index_hash_prefix": "fa83c8bfe13ae944"
+        },
+        {
+          "path": "docs/design/PUBLISH_FORM_COMMON_SPEC.md",
+          "normalized_utf8_sha256": "bcd64ae7ff9231869d65118f5902b3758f562c1bb32ee25aaada294f5fa4af36",
+          "index_hash_prefix": "bcd64ae7ff923186"
+        },
+        {
+          "path": "docs/testing/TEST_PLAN.md",
+          "normalized_utf8_sha256": "9918e3c46b2700c7d0f95bc5cc7e21b5599959f7d511e8a02433f13e74ed274c",
+          "index_hash_prefix": "9918e3c46b2700c7"
+        },
+        {
+          "path": "docs/decisions/CHANGE_CONTROL.md",
+          "normalized_utf8_sha256": "e63a525ce04fecf66a9725997d0abca7b6f0c75f368fc382aafb7121ecd5221b",
+          "index_hash_prefix": "e63a525ce04fecf6"
+        }
+      ],
+      "generation_head": "f34c32b3e42f1ae6a9dca60472261c46f1209f70",
+      "hash_convention": "Universal-newline text re-encoded UTF-8; distinct from raw byte SHA-256."
+    },
+    {
+      "name": "sensitive_pattern_scan",
+      "passed": true,
+      "errors": [],
+      "files_scanned": 380,
+      "word_xml_members_scanned": 70,
+      "findings": [],
+      "limitation": "Pattern scan cannot prove absence of every private fact or secret; no matched content emitted."
+    }
+  ],
+  "recovered_tooling_failure": "First local preview runner used a Windows path instead of a file URL in ESM import and failed before launching browser; corrected file URL, then browser checks passed.",
+  "limitations": [
+    "One homepage illustration only",
+    "No new user visual approval inferred",
+    "No Flutter implementation, physical-device tests or merge approval"
+  ]
+}
