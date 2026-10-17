@@ -1,0 +1,3584 @@
+{
+  "task_id": "M0-03B",
+  "baseline_main": "41a9c6fec5ac2f050f4a5779e4da5557c0ccc05c",
+  "identifier_notice": "UIB-*只为本次文档交叉索引，不新增/替换原D/REQ或产品决策编号",
+  "sources_register": "docs/reviews/M0-03A/evidence/source_register.json",
+  "status": "draft_documentation_not_implementation_approval",
+  "states": [
+    {
+      "id": "UIB-S01",
+      "name": "ready",
+      "trigger": "已获得当前身份可见数据",
+      "copy": "展示已核验内容及服务端允许动作",
+      "controls": "仅开放当前角色/对象/业务状态允许的动作",
+      "recovery": "用户主动刷新或操作后重取状态",
+      "privacy": "只消费已过滤展示数据，不隐藏真实字段冒充隔离"
+    },
+    {
+      "id": "UIB-S02",
+      "name": "pristine",
+      "trigger": "尚未输入/选择",
+      "copy": "表单标签及必填/可选说明",
+      "controls": "可编辑；提交前校验，不默认代选隐私同意",
+      "recovery": "填写内容进入dirty状态；退出只允许明确放弃",
+      "privacy": "仅当前编辑会话暂存，不生成草稿箱或重启恢复队列"
+    },
+    {
+      "id": "UIB-S03",
+      "name": "loading",
+      "trigger": "首次读取未完成",
+      "copy": "正在加载",
+      "controls": "保留返回；未知权限动作不可用，不闪现敏感旧数据",
+      "recovery": "失败进入network_error，成功进入ready/empty",
+      "privacy": "切账号先清前账号数据，再读取"
+    },
+    {
+      "id": "UIB-S04",
+      "name": "refreshing",
+      "trigger": "已显示数据时主动刷新",
+      "copy": "正在刷新",
+      "controls": "只读可留可见旧内容并标记；写动作依赖新鲜状态",
+      "recovery": "失败保留可安全缓存及重试入口，不伪报新数据",
+      "privacy": "撤权/注销/身份变化时不留私密旧内容"
+    },
+    {
+      "id": "UIB-S05",
+      "name": "paging",
+      "trigger": "获取下一页",
+      "copy": "正在加载更多",
+      "controls": "防重复请求；保留已展示内容",
+      "recovery": "失败在列表尾部重试同一游标，成功合并并去重",
+      "privacy": "游标不含可公开反查匿名真实身份的信息"
+    },
+    {
+      "id": "UIB-S06",
+      "name": "empty",
+      "trigger": "读取成功且可见结果为零",
+      "copy": "暂无相关内容",
+      "controls": "提供适用的清除筛选/返回/去发布入口",
+      "recovery": "空态不自动放宽筛选或伪造内容",
+      "privacy": "无权限、未登录、失败不展示成成功空列表"
+    },
+    {
+      "id": "UIB-S07",
+      "name": "invalid",
+      "trigger": "本地或服务端字段校验不通过",
+      "copy": "请检查标记的内容",
+      "controls": "保留输入；定位首个错误，错误字段可修改",
+      "recovery": "修正后重新校验；服务端约束为准",
+      "privacy": "错误信息不回显认证材料、私信正文或内部字段"
+    },
+    {
+      "id": "UIB-S08",
+      "name": "submitting",
+      "trigger": "写操作已发出，结果未返回",
+      "copy": "正在提交，请稍候",
+      "controls": "相同动作防重复；返回行为不能取消已发出的事实",
+      "recovery": "结果成功重取对象；明确失败可恢复编辑",
+      "privacy": "传输与日志不包含不必要身份/敏感内容"
+    },
+    {
+      "id": "UIB-S09",
+      "name": "uncertain",
+      "trigger": "写请求超时或ACK丢失，结果未知",
+      "copy": "正在确认结果，请勿重复提交",
+      "controls": "禁止生成新的同义业务请求",
+      "recovery": "使用同一操作标识查询/幂等重试；未核实不得显示失败后新发一条",
+      "privacy": "不为重试复制私密附件到公开位置"
+    },
+    {
+      "id": "UIB-S10",
+      "name": "success",
+      "trigger": "服务端明确确认相应业务事实",
+      "copy": "已提交/已保存，按具体操作说明",
+      "controls": "可查看结果；发布成功进入详情，意向成功仍等待确认",
+      "recovery": "重取当前对象显示真实状态",
+      "privacy": "成功不推断人工审核通过、双方完成或互评资格"
+    },
+    {
+      "id": "UIB-S11",
+      "name": "review_pending",
+      "trigger": "内容/认证/附件正在审核",
+      "copy": "正在审核",
+      "controls": "作者只见获准预览和说明；公众不见待审内容",
+      "recovery": "状态更新后重取；编辑重审另按合同",
+      "privacy": "认证材料和私信文件始终不公开"
+    },
+    {
+      "id": "UIB-S12",
+      "name": "review_rejected",
+      "trigger": "服务端判定未通过审核",
+      "copy": "未通过，请按提示调整",
+      "controls": "仅对象本人/任务授权处理者见必要理由",
+      "recovery": "合法编辑后重新提交审核；不保留绕过入口",
+      "privacy": "不给普通访客暴露内部审核详情/原始材料"
+    },
+    {
+      "id": "UIB-S13",
+      "name": "forbidden",
+      "trigger": "对象或动作无访问权",
+      "copy": "暂时无法访问此内容",
+      "controls": "隐藏敏感内容和受限动作；提供返回",
+      "recovery": "权限确有变化后重取；不循环试探",
+      "privacy": "对无权者不区分对象存在/删除/私有及认证详情"
+    },
+    {
+      "id": "UIB-S14",
+      "name": "session_expired",
+      "trigger": "登录失效/换账号/授权被撤销",
+      "copy": "登录已失效，请重新登录",
+      "controls": "停止受保护读写，清理当前会话敏感显示",
+      "recovery": "经选定登录流程重新验证再取数据；不自动重放写操作",
+      "privacy": "登录提供方仍由APP-DEC-01控制"
+    },
+    {
+      "id": "UIB-S15",
+      "name": "network_error",
+      "trigger": "读取或确定未提交成功的请求失败",
+      "copy": "连接失败，请重试",
+      "controls": "读取可重试；写入结果不明转uncertain",
+      "recovery": "显式重试；不报成功、不建立离线发布队列",
+      "privacy": "不展示堆栈、内部账号或原始接口错误"
+    },
+    {
+      "id": "UIB-S16",
+      "name": "upload_failed",
+      "trigger": "图片上传/真实格式检查/审核失败",
+      "copy": "图片未能处理，请重试或移除",
+      "controls": "仅失败项重试/移除；未合格文件不能发布/送达",
+      "recovery": "复用上传关联，提交前检查每个附件资格",
+      "privacy": "EXIF/GPS及私有鉴权处理不因重试而绕过"
+    },
+    {
+      "id": "UIB-S17",
+      "name": "unavailable_content",
+      "trigger": "对访客不可公开访问的对象",
+      "copy": "内容暂不可用",
+      "controls": "不显示缓存正文/附件和可绕过链接",
+      "recovery": "返回来源列表并按权限刷新",
+      "privacy": "无权者统一提示；不将隐藏内容公开到分享快照"
+    },
+    {
+      "id": "UIB-S18",
+      "name": "completed",
+      "trigger": "普通帖/场景已完成，由服务端确认",
+      "copy": "已完成",
+      "controls": "关闭新的响应/报名；保留被允许的历史查看",
+      "recovery": "重取状态；不提供重新上架/重发",
+      "privacy": "不由普通帖完成推断双方互评资格"
+    },
+    {
+      "id": "UIB-S19",
+      "name": "expired",
+      "trigger": "服务端确认已超过截止或到期",
+      "copy": "已到期",
+      "controls": "停止新响应/报名/写入；只保留允许操作",
+      "recovery": "重取状态；过期不得被重试重新激活",
+      "privacy": "历史能否看全文仍由对象权限判断"
+    },
+    {
+      "id": "UIB-S20",
+      "name": "deleted",
+      "trigger": "作者或授权人员已删除",
+      "copy": "内容已删除（仅对有权获知者）",
+      "controls": "显示合适占位，移除正文/附件和新增操作",
+      "recovery": "返回列表；对旧引用保持安全占位",
+      "privacy": "访客统一unavailable_content；不暴露残存图片地址"
+    },
+    {
+      "id": "UIB-S21",
+      "name": "full",
+      "trigger": "容量已满且服务端确认",
+      "copy": "名额已满",
+      "controls": "拒绝新增占额；既有成员查看/退出按当前合同",
+      "recovery": "刷新取最新名额；不在本轮增加候补队列",
+      "privacy": "只显示授权聚合/成员名单，不公开匿名真名"
+    },
+    {
+      "id": "UIB-S22",
+      "name": "intent_pending",
+      "trigger": "意向/审核申请已提交但未选定",
+      "copy": "已提交，等待发布者确认",
+      "controls": "避免重复申请；联系和撤回按相应合同",
+      "recovery": "重取本人申请状态",
+      "privacy": "不显示已参加/已完成；待审核活动申请不占正式名额"
+    },
+    {
+      "id": "UIB-S23",
+      "name": "intent_rejected",
+      "trigger": "发布者/组织者拒绝当前申请",
+      "copy": "本次申请未通过",
+      "controls": "不能据旧成功页继续占额或发起受限会话",
+      "recovery": "返回详情；重新申请资格未定义时保持待合同",
+      "privacy": "只本人及有权管理者可见申请结果"
+    },
+    {
+      "id": "UIB-S24",
+      "name": "application_confirmed",
+      "trigger": "发布者选定响应/活动正式加入",
+      "copy": "已确认参与",
+      "controls": "展示获准成员/沟通操作",
+      "recovery": "重取名单与聚合名额；取消/释放按对应场景合同",
+      "privacy": "选定参与不等于双方确认完成，更不等于自动评价资格"
+    },
+    {
+      "id": "UIB-S25",
+      "name": "blocked",
+      "trigger": "服务端确认拉黑/冻结限制发送",
+      "copy": "当前无法发送消息",
+      "controls": "发送及附件入口不可用，不绕路创建另一会话",
+      "recovery": "解除限制后重新验证；不自动补发旧失败写入",
+      "privacy": "不向对方暴露敏感处罚内部细节"
+    },
+    {
+      "id": "UIB-S26",
+      "name": "reconnecting",
+      "trigger": "消息连接中断或恢复中",
+      "copy": "连接中，正在同步消息",
+      "controls": "未获服务端确认的发送保持pending；不得标送达/已读",
+      "recovery": "按游标补拉、去重、幂等重试",
+      "privacy": "会话成员和匿名上下文重新鉴权"
+    },
+    {
+      "id": "UIB-S27",
+      "name": "msg_pending_ack",
+      "trigger": "消息尚未获服务端接收确认",
+      "copy": "发送中/待确认",
+      "controls": "同一消息防重复；允许安全查看状态",
+      "recovery": "ACK丢失转uncertain并补拉核对",
+      "privacy": "本地显示不代表对方已收到或阅读"
+    },
+    {
+      "id": "UIB-S28",
+      "name": "msg_server_received",
+      "trigger": "服务端确认持久接收",
+      "copy": "已发送",
+      "controls": "仅表示服务端接收，不提供首版已读回执",
+      "recovery": "重连补拉核对同一消息，不生成第二条",
+      "privacy": "禁止冒充对方已读，图片仍需授权读取"
+    },
+    {
+      "id": "UIB-S29",
+      "name": "frozen",
+      "trigger": "账号被限制或冻结",
+      "copy": "当前账号部分功能受限",
+      "controls": "按服务端限制拒绝动作；展示合法申诉入口",
+      "recovery": "会话撤销及限制变化后重新鉴权",
+      "privacy": "不向其他用户暴露真实处罚原因或认证资料"
+    },
+    {
+      "id": "UIB-S30",
+      "name": "policy_pending",
+      "trigger": "决定/参数/平台资格尚未确定",
+      "copy": "该功能规则尚待确定（规范占位）",
+      "controls": "此状态只用于设计交接，不编入产品常规流程",
+      "recovery": "后续受控任务落实参数/政策后才可实现相应分支",
+      "privacy": "不能将待决能力静默删掉、默认开启或写成上线可用"
+    }
+  ],
+  "components": [
+    {
+      "id": "UIB-C01",
+      "name": "五栏导航",
+      "inputs": "当前栏、可见性、未读标记",
+      "behavior": "广场/关注/发布/消息/我的；发布打开面板；返回恢复有权页面上下文，不增加重复消息入口",
+      "states": [
+        "UIB-S01",
+        "UIB-S13",
+        "UIB-S14"
+      ],
+      "accessibility": "宣告标签/选中态；未读不只靠颜色；安全区内独立触控区域",
+      "refs": [
+        "D030",
+        "UI:structure"
+      ]
+    },
+    {
+      "id": "UIB-C02",
+      "name": "搜索/分类/公告",
+      "inputs": "关键词、固定分类、来源标记、折叠态",
+      "behavior": "综合为筛选；失物/活动为专区；筛选成功才替换结果；公告区分平台/校园来源",
+      "states": [
+        "UIB-S01",
+        "UIB-S03",
+        "UIB-S05",
+        "UIB-S06",
+        "UIB-S15"
+      ],
+      "accessibility": "横向分类可滚动/读出；搜索有标签；折叠状态可感知",
+      "refs": [
+        "D025",
+        "D031",
+        "D033"
+      ]
+    },
+    {
+      "id": "UIB-C03",
+      "name": "七类信息卡",
+      "inputs": "过滤后的作者展示、业务字段、状态、allowed actions",
+      "behavior": "综合单列；图片分类布局不由截图强行定；卡片联系进入会话，详情参与进入意向，两者各自命名",
+      "states": [
+        "UIB-S01",
+        "UIB-S11",
+        "UIB-S17",
+        "UIB-S18",
+        "UIB-S19"
+      ],
+      "accessibility": "整体浏览与内部按钮分别命名，避免嵌套误触；匿名作者无真实主页入口",
+      "refs": [
+        "D032",
+        "D038",
+        "UI:cards",
+        "UI:privacy"
+      ]
+    },
+    {
+      "id": "UIB-C04",
+      "name": "作者与匿名标识",
+      "inputs": "context display identity、公开身份标签",
+      "behavior": "匿名帖/请求/会话/作者回复只读匿名展示；普通评论者仍正常身份；不缓存真实映射",
+      "states": [
+        "UIB-S01",
+        "UIB-S13",
+        "UIB-S17"
+      ],
+      "accessibility": "读出匿名作者身份标记；装饰头像不重复朗读",
+      "refs": [
+        "D011",
+        "D043",
+        "REQ-D011-01",
+        "REQ-D017-03"
+      ]
+    },
+    {
+      "id": "UIB-C05",
+      "name": "七类发布面板",
+      "inputs": "固定七主类、当前认证状态",
+      "behavior": "选类后进入对应表单；关闭返回触发点；未完成认证进入认证说明，不创建草稿",
+      "states": [
+        "UIB-S01",
+        "UIB-S13",
+        "UIB-S14"
+      ],
+      "accessibility": "焦点进入标题、按固定顺序移动、关闭后回到发布按钮",
+      "refs": [
+        "D005",
+        "D022",
+        "D037"
+      ]
+    },
+    {
+      "id": "UIB-C06",
+      "name": "字段/校验",
+      "inputs": "label、值、必填规则来源、单位、参数标识",
+      "behavior": "标签不由placeholder代替；服务端和前端统一校验；提交后错误定位首项；未定规则显式留待决",
+      "states": [
+        "UIB-S02",
+        "UIB-S07",
+        "UIB-S08",
+        "UIB-S30"
+      ],
+      "accessibility": "读出标签/必填/错误关系；大字体允许换行和滚动",
+      "refs": [
+        "D006",
+        "PRD:fields",
+        "FORM:fields"
+      ]
+    },
+    {
+      "id": "UIB-C07",
+      "name": "图片上传/预览",
+      "inputs": "附件用途/归属、处理状态、权限",
+      "behavior": "帖子/私信/认证附件隔离；发布需完成安全处理；015添加图仅授权编辑上下文；不从截图裁出生产素材",
+      "states": [
+        "UIB-S03",
+        "UIB-S11",
+        "UIB-S12",
+        "UIB-S16",
+        "UIB-S13"
+      ],
+      "accessibility": "明确图片序号/用途与移除操作；不能只用加号表达上传",
+      "refs": [
+        "D028",
+        "D081",
+        "D084",
+        "REQ-D017-05"
+      ]
+    },
+    {
+      "id": "UIB-C08",
+      "name": "主次按钮及危险确认",
+      "inputs": "动作、目标、角色、提交状态",
+      "behavior": "可用性来自身份/对象/状态；重复点击复用操作标识；删除/注销列后果并要求明确确认，不代勾选",
+      "states": [
+        "UIB-S01",
+        "UIB-S07",
+        "UIB-S08",
+        "UIB-S09",
+        "UIB-S13"
+      ],
+      "accessibility": "文字说明禁用原因；不靠颜色表达危险/选择；焦点可见",
+      "refs": [
+        "D028",
+        "D044",
+        "D088"
+      ]
+    },
+    {
+      "id": "UIB-C09",
+      "name": "列表/分页/通用反馈",
+      "inputs": "当前查询、可见数据、游标、请求身份",
+      "behavior": "成功空列表与失败/无权限分开；刷新/分页失败保留有权数据；切账号清理；不伪造计数",
+      "states": [
+        "UIB-S03",
+        "UIB-S04",
+        "UIB-S05",
+        "UIB-S06",
+        "UIB-S15",
+        "UIB-S13"
+      ],
+      "accessibility": "状态变化适度宣告；骨架不作真实条目朗读；重试有明确对象",
+      "refs": [
+        "D025",
+        "UI:privacy",
+        "D088"
+      ]
+    },
+    {
+      "id": "UIB-C10",
+      "name": "详情与生命周期",
+      "inputs": "帖子类型、作者角色、审核/完成/到期状态",
+      "behavior": "角色动作分离；旧链接重新鉴权；完成/到期停止新意向；作者编辑可进入审核，不增加重发",
+      "states": [
+        "UIB-S01",
+        "UIB-S11",
+        "UIB-S12",
+        "UIB-S17",
+        "UIB-S18",
+        "UIB-S19",
+        "UIB-S20"
+      ],
+      "accessibility": "标题/状态/作者/正文/动作顺序清晰；长文和图片不遮挡底栏",
+      "refs": [
+        "D007",
+        "D012",
+        "D026",
+        "D028",
+        "D038"
+      ]
+    },
+    {
+      "id": "UIB-C11",
+      "name": "意向与名额",
+      "inputs": "本人申请状态、模式、服务端容量",
+      "behavior": "意向提交与选定分开；活动直接报名/审核报名分别处理，待审不占额；拼车多人代申等待政策，不套用活动规则",
+      "states": [
+        "UIB-S08",
+        "UIB-S09",
+        "UIB-S21",
+        "UIB-S22",
+        "UIB-S23",
+        "UIB-S24",
+        "UIB-S30"
+      ],
+      "accessibility": "名额文字给分子/分母及口径；成功反馈不宣布已完成",
+      "refs": [
+        "D013",
+        "D050",
+        "D051"
+      ]
+    },
+    {
+      "id": "UIB-C12",
+      "name": "评论/回复/点赞",
+      "inputs": "同帖父评论、过滤后作者、稳定游标",
+      "behavior": "P1楼中楼文本、点赞/取消、至少一种稳定排序、本人/授权删除及必要举报审核；@/图评/高级排序P2",
+      "states": [
+        "UIB-S01",
+        "UIB-S05",
+        "UIB-S07",
+        "UIB-S08",
+        "UIB-S09",
+        "UIB-S11",
+        "UIB-S20"
+      ],
+      "accessibility": "回复指向可理解；删除后保留安全引用占位；匿名作者标识可读",
+      "refs": [
+        "REQ-D024-01",
+        "REQ-D024-02",
+        "REQ-D024-05",
+        "REQ-D024-06",
+        "REQ-D024-07",
+        "REQ-D024-08"
+      ]
+    },
+    {
+      "id": "UIB-C13",
+      "name": "消息请求与会话",
+      "inputs": "当前成员/匿名上下文、请求状态、消息/附件ACK",
+      "behavior": "未接受请求收发按服务端合同；文本/图片可靠保存和补拉；拉黑举报有效；已发送不表示已读",
+      "states": [
+        "UIB-S22",
+        "UIB-S25",
+        "UIB-S26",
+        "UIB-S27",
+        "UIB-S28",
+        "UIB-S13"
+      ],
+      "accessibility": "聊天输入不被键盘挡；新消息可感知且不强行打断阅读；匿名提示可读",
+      "refs": [
+        "REQ-D017-01",
+        "REQ-D017-02",
+        "REQ-D017-03",
+        "REQ-D017-04",
+        "REQ-D017-05",
+        "REQ-D017-06"
+      ]
+    },
+    {
+      "id": "UIB-C14",
+      "name": "个人资料/完成与评价",
+      "inputs": "允许公开资料、真实完成数、有效评价数",
+      "behavior": "默认关注/点赞轨迹私密；好评率只按已批准有效条数；零样本暂无评价；不显示4.9平均分作为已定规则",
+      "states": [
+        "UIB-S01",
+        "UIB-S06",
+        "UIB-S13",
+        "UIB-S17"
+      ],
+      "accessibility": "统计有文字含义；不凭头像/颜色表达认证；匿名关联不可经统计推断",
+      "refs": [
+        "D014",
+        "D043",
+        "REQ-D014-01",
+        "REQ-D014-05",
+        "REQ-D014-06",
+        "REQ-D035-01"
+      ]
+    },
+    {
+      "id": "UIB-C15",
+      "name": "分享产物",
+      "inputs": "访问权、匿名输出、产物类别与平台资格",
+      "behavior": "卡片/小程序码/海报P1保留；APP-DEC-02替代待批；关闭/删除/审核内容不经分享绕过权限",
+      "states": [
+        "UIB-S03",
+        "UIB-S08",
+        "UIB-S13",
+        "UIB-S17",
+        "UIB-S30"
+      ],
+      "accessibility": "分享按钮有明确产物说明；生成失败可返回；不展示私密token",
+      "refs": [
+        "D020",
+        "REQ-D020-01",
+        "REQ-D020-02",
+        "REQ-D020-03",
+        "APP:pending"
+      ]
+    },
+    {
+      "id": "UIB-C16",
+      "name": "反馈/申诉/必要后台",
+      "inputs": "本人对象/处理任务、文本及受限证据",
+      "behavior": "基础反馈私密提交与回复；申诉和审核仅按对象任务授权；不新增公开投票或完整组织后台",
+      "states": [
+        "UIB-S02",
+        "UIB-S07",
+        "UIB-S08",
+        "UIB-S09",
+        "UIB-S11",
+        "UIB-S12",
+        "UIB-S13"
+      ],
+      "accessibility": "状态和回复使用文字；表格/表单键盘可用；不朗读隐藏敏感材料",
+      "refs": [
+        "D046",
+        "D058",
+        "D084",
+        "REQ-D058-01",
+        "REQ-D058-02"
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "id": "UIB-A01",
+      "name": "浏览/筛选/返回",
+      "guard": "按当前读取权限；登录状态及APP-DEC-01未定部分不擅定游客权限",
+      "target": "对应列表/详情，回退到有权来源",
+      "success": "读成功显示当前可见数据；不发写请求",
+      "failure": "UIB-S13 UIB-S14 UIB-S15 UIB-S17",
+      "refs": [
+        "D004",
+        "D008",
+        "D025"
+      ]
+    },
+    {
+      "id": "UIB-A02",
+      "name": "选类/发布",
+      "guard": "完成所需校园认证；输入有效；文件处理完成；相关待决已落实",
+      "target": "选类→专属表单→服务端校验/审核",
+      "success": "已发布进详情；待审核显示审核状态",
+      "failure": "UIB-S07 UIB-S08 UIB-S09 UIB-S11 UIB-S12 UIB-S16",
+      "refs": [
+        "D004",
+        "D006",
+        "D012",
+        "D037"
+      ]
+    },
+    {
+      "id": "UIB-A03",
+      "name": "编辑帖子/添加图片",
+      "guard": "作者或相应任务授权者；对象允许编辑；不是访客上传",
+      "target": "详情→授权编辑表单",
+      "success": "保存后重取内容/审核状态，不生成编辑历史或重发",
+      "failure": "UIB-S07 UIB-S09 UIB-S11 UIB-S13 UIB-S17",
+      "refs": [
+        "D028",
+        "D084"
+      ]
+    },
+    {
+      "id": "UIB-A04",
+      "name": "删除帖子/评论",
+      "guard": "本人或相应对象/任务授权管理员；明确危险确认",
+      "target": "目标详情/评论→确认→服务端删除",
+      "success": "安全占位及相关列表刷新；不增加重发",
+      "failure": "UIB-S09 UIB-S13 UIB-S15 UIB-S20",
+      "refs": [
+        "D028",
+        "REQ-D024-07"
+      ]
+    },
+    {
+      "id": "UIB-A05",
+      "name": "普通帖标记完成",
+      "guard": "作者及服务端业务状态允许",
+      "target": "管理/详情→确认完成",
+      "success": "关闭新意向；互评资格另核双方同一完成事实",
+      "failure": "UIB-S09 UIB-S13 UIB-S18",
+      "refs": [
+        "D007",
+        "D013",
+        "REQ-D014-01"
+      ]
+    },
+    {
+      "id": "UIB-A06",
+      "name": "提交意向",
+      "guard": "当前合格参与者、活跃对象；非作者自响应规则由M0-05/06细化；不确定者不可默认通过",
+      "target": "详情→意向面板→提交",
+      "success": "仅本人意向已提交，等待发布者确认",
+      "failure": "UIB-S09 UIB-S13 UIB-S17 UIB-S18 UIB-S19 UIB-S21 UIB-S22 UIB-S30",
+      "refs": [
+        "D013",
+        "D038",
+        "D088"
+      ]
+    },
+    {
+      "id": "UIB-A07",
+      "name": "确认/拒绝申请",
+      "guard": "发布者/组织者且对象/申请有效；服务端复核容量与权限",
+      "target": "申请管理→具体申请",
+      "success": "已选定或拒绝；既有关系重取，不能推断完成",
+      "failure": "UIB-S09 UIB-S13 UIB-S21 UIB-S23 UIB-S24 UIB-S30",
+      "refs": [
+        "D013",
+        "D050",
+        "D051"
+      ]
+    },
+    {
+      "id": "UIB-A08",
+      "name": "活动报名/退出",
+      "guard": "服务端确认的认证、活动资格、模式和当前容量；退出按后续合同",
+      "target": "活动详情→直接报名或审核申请；本人报名→退出",
+      "success": "直接报名成功才加入；审核待批不占名额；退出成功才更新名额",
+      "failure": "UIB-S09 UIB-S13 UIB-S19 UIB-S21 UIB-S22 UIB-S23 UIB-S24",
+      "refs": [
+        "D050",
+        "D051"
+      ]
+    },
+    {
+      "id": "UIB-A09",
+      "name": "联系TA/发私信",
+      "guard": "完成必要认证；授权会话；请求、拉黑及匿名上下文均有效",
+      "target": "卡片/详情→帖子绑定会话或消息请求",
+      "success": "进入允许的会话；不提交参与意向或确认完成",
+      "failure": "UIB-S13 UIB-S14 UIB-S22 UIB-S25 UIB-S26",
+      "refs": [
+        "D004",
+        "D011",
+        "D017"
+      ]
+    },
+    {
+      "id": "UIB-A10",
+      "name": "接受/忽略请求",
+      "guard": "请求接收方；当前请求未被撤销/处理；服务端约束",
+      "target": "消息请求→处理",
+      "success": "成功后取当前请求/会话状态；失败不假装已接受",
+      "failure": "UIB-S09 UIB-S13 UIB-S22 UIB-S25",
+      "refs": [
+        "REQ-D017-01",
+        "REQ-D017-04"
+      ]
+    },
+    {
+      "id": "UIB-A11",
+      "name": "发送文本/图片",
+      "guard": "认证、会话成员、请求状态与拉黑校验；图片安全处理完成",
+      "target": "授权会话→发送",
+      "success": "服务端接收后仅显示已发送；ACK丢失同消息标识重试/补拉",
+      "failure": "UIB-S09 UIB-S16 UIB-S25 UIB-S26 UIB-S27 UIB-S28",
+      "refs": [
+        "REQ-D017-02",
+        "REQ-D017-05",
+        "REQ-D017-06"
+      ]
+    },
+    {
+      "id": "UIB-A12",
+      "name": "评论/回复/点赞/收藏/关注",
+      "guard": "按已批准身份与对象权限；匿名作者回复保持匿名；可见性和重复写校验",
+      "target": "相应内容/关系端点的文档占位，不定义实际URL",
+      "success": "持久确认后更新文本/计数；分页稳定；失败回退或等待核对",
+      "failure": "UIB-S07 UIB-S09 UIB-S11 UIB-S13 UIB-S15",
+      "refs": [
+        "D015",
+        "D024",
+        "REQ-D024-01",
+        "REQ-D024-02"
+      ]
+    },
+    {
+      "id": "UIB-A13",
+      "name": "提交/查看评价",
+      "guard": "双方分别确认同一合格完成记录；当前真实参与者；每人每记录至多一条有效对方评价",
+      "target": "我的评价→有资格记录→1至5星→提交",
+      "success": "4/5星好评，按有效评价条数分母；零样本暂无评价；不新增平均分",
+      "failure": "UIB-S07 UIB-S09 UIB-S13 UIB-S30",
+      "refs": [
+        "REQ-D014-02",
+        "REQ-D014-03",
+        "REQ-D014-05",
+        "REQ-D014-06"
+      ]
+    },
+    {
+      "id": "UIB-A14",
+      "name": "分享",
+      "guard": "内容当前可访问；匿名输出/素材许可/相应平台能力已核验；APP-DEC-02替代未批",
+      "target": "分享卡片/码/海报（具体替代不在本轮选择）",
+      "success": "生成与打开均重验可见性；不含私密令牌",
+      "failure": "UIB-S09 UIB-S13 UIB-S17 UIB-S30",
+      "refs": [
+        "REQ-D020-01",
+        "REQ-D020-02",
+        "REQ-D020-03",
+        "APP:pending"
+      ]
+    },
+    {
+      "id": "UIB-A15",
+      "name": "提交反馈/申诉/举报",
+      "guard": "本人或有权主体；附件限授权用途，不使敏感内容公开",
+      "target": "私密表单→提交→本人状态",
+      "success": "真实受理后显示状态；不把举报已提交说成处罚已生效",
+      "failure": "UIB-S07 UIB-S09 UIB-S11 UIB-S13",
+      "refs": [
+        "D046",
+        "D058",
+        "REQ-D058-01",
+        "REQ-D024-08"
+      ]
+    },
+    {
+      "id": "UIB-A16",
+      "name": "注销账号",
+      "guard": "用户本人明确选择公开内容处理；再次验证；相关数据政策已落实",
+      "target": "设置→后果/两种公开内容选择→确认",
+      "success": "仅服务端确认后结束会话；保留/清理按授权政策",
+      "failure": "UIB-S09 UIB-S13 UIB-S14 UIB-S30",
+      "refs": [
+        "D044",
+        "D084"
+      ]
+    },
+    {
+      "id": "UIB-A17",
+      "name": "后台审核/反馈处理",
+      "guard": "最小职责、当前任务和对象授权；敏感访问再次验证/审计",
+      "target": "必要后台任务列表→对象→决定/回复",
+      "success": "只更新授权对象状态；不形成无限匿名映射/私信读取权",
+      "failure": "UIB-S09 UIB-S11 UIB-S12 UIB-S13",
+      "refs": [
+        "D010",
+        "D058",
+        "D084",
+        "REQ-D058-02"
+      ]
+    }
+  ],
+  "forms": [
+    {
+      "id": "UIB-F01",
+      "key": "errand",
+      "name": "跑腿发布",
+      "category": "校园跑腿",
+      "images": [
+        "ARCHIVE-THREE-PANEL-V1"
+      ],
+      "fields": [
+        [
+          "pickup",
+          "起取地点",
+          "业务所需，具体必填表待确认"
+        ],
+        [
+          "dropoff",
+          "送达地点",
+          "业务所需"
+        ],
+        [
+          "reward",
+          "报酬/费用说明",
+          "信息字段，不收款"
+        ],
+        [
+          "finish_time",
+          "期望完成时间",
+          "时区、截止关系后续合同"
+        ]
+      ],
+      "title_rule": "原则必填，沿用公共初稿的待确认提议；未视为冻结",
+      "title_rule_status": "draft_proposal_not_product_approval",
+      "specific_validation": "起终点、报酬和时效的单位/上限引用待决参数；无红星不能作允许空标题的依据。",
+      "refs": [
+        "D006",
+        "D013",
+        "D018",
+        "FORM:fields"
+      ],
+      "shared_fields": [
+        "category",
+        "title",
+        "body",
+        "images",
+        "anonymous",
+        "location",
+        "deadline",
+        "contact"
+      ],
+      "states": [
+        "UIB-S02",
+        "UIB-S07",
+        "UIB-S08",
+        "UIB-S09",
+        "UIB-S10",
+        "UIB-S11",
+        "UIB-S12",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15",
+        "UIB-S16",
+        "UIB-S30"
+      ]
+    },
+    {
+      "id": "UIB-F02",
+      "key": "idle",
+      "name": "闲置发布",
+      "category": "闲置交易",
+      "images": [
+        "ARCHIVE-THREE-PANEL-V1"
+      ],
+      "fields": [
+        [
+          "price",
+          "价格",
+          "明确金额单位，非支付请求"
+        ],
+        [
+          "condition",
+          "成色/物品状态",
+          "固定选项是否必填待确认"
+        ],
+        [
+          "handover",
+          "交接地点/方式",
+          "不默认公开联系方式"
+        ],
+        [
+          "item_images",
+          "物品图",
+          "必填/数量待配置"
+        ]
+      ],
+      "title_rule": "原则必填，沿用公共初稿的待确认提议；未视为冻结",
+      "title_rule_status": "draft_proposal_not_product_approval",
+      "specific_validation": "金额非负等边界及允许零价格由后续参数合同明确，不能自行批准免费/议价新功能；不加担保支付或重新上架。",
+      "refs": [
+        "D006",
+        "D013",
+        "D023",
+        "FORM:fields"
+      ],
+      "shared_fields": [
+        "category",
+        "title",
+        "body",
+        "images",
+        "anonymous",
+        "location",
+        "deadline",
+        "contact"
+      ],
+      "states": [
+        "UIB-S02",
+        "UIB-S07",
+        "UIB-S08",
+        "UIB-S09",
+        "UIB-S10",
+        "UIB-S11",
+        "UIB-S12",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15",
+        "UIB-S16",
+        "UIB-S30"
+      ]
+    },
+    {
+      "id": "UIB-F03",
+      "key": "carpool",
+      "name": "拼车发布",
+      "category": "拼车出行",
+      "images": [
+        "UI-REF-001"
+      ],
+      "fields": [
+        [
+          "origin",
+          "出发地",
+          "业务所需"
+        ],
+        [
+          "destination",
+          "目的地",
+          "业务所需"
+        ],
+        [
+          "departure",
+          "出发时间",
+          "时区及截止关系待合同"
+        ],
+        [
+          "capacity",
+          "计划总人数/余量",
+          "截图含发起人，但跨场景口径未冻结"
+        ],
+        [
+          "cost",
+          "费用/AA说明",
+          "仅信息"
+        ]
+      ],
+      "title_rule": "原则必填，沿用公共初稿的待确认提议；未视为冻结",
+      "title_rule_status": "draft_proposal_not_product_approval",
+      "specific_validation": "代申请人数、陪同身份、名额下限及取消规则均待决；不套用活动报名审核合同。",
+      "refs": [
+        "D006",
+        "D013",
+        "D018",
+        "FORM:fields"
+      ],
+      "shared_fields": [
+        "category",
+        "title",
+        "body",
+        "images",
+        "anonymous",
+        "location",
+        "deadline",
+        "contact"
+      ],
+      "states": [
+        "UIB-S02",
+        "UIB-S07",
+        "UIB-S08",
+        "UIB-S09",
+        "UIB-S10",
+        "UIB-S11",
+        "UIB-S12",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15",
+        "UIB-S16",
+        "UIB-S30"
+      ]
+    },
+    {
+      "id": "UIB-F04",
+      "key": "proxy",
+      "name": "求代买/帮带发布",
+      "category": "代购拼单",
+      "images": [
+        "UI-REF-032"
+      ],
+      "fields": [
+        [
+          "subtype",
+          "求代买/我可以帮带",
+          "固定子场景，不新建主类"
+        ],
+        [
+          "goods",
+          "物品及数量",
+          "业务所需"
+        ],
+        [
+          "purchase_place",
+          "购买/送达地点",
+          "按子场景"
+        ],
+        [
+          "deadline",
+          "截止时间",
+          "有时效才出现"
+        ],
+        [
+          "cost",
+          "预算/报酬说明",
+          "不收款"
+        ]
+      ],
+      "title_rule": "原则必填，沿用公共初稿的待确认提议；未视为冻结",
+      "title_rule_status": "draft_proposal_not_product_approval",
+      "specific_validation": "帮带完整字段图未给出，按同一类别合同补子场景表；切换只保留语义一致公共字段，放弃已填写专属字段须明确确认，不存草稿。",
+      "refs": [
+        "D006",
+        "D013",
+        "D018",
+        "FORM:fields"
+      ],
+      "shared_fields": [
+        "category",
+        "title",
+        "body",
+        "images",
+        "anonymous",
+        "location",
+        "deadline",
+        "contact"
+      ],
+      "states": [
+        "UIB-S02",
+        "UIB-S07",
+        "UIB-S08",
+        "UIB-S09",
+        "UIB-S10",
+        "UIB-S11",
+        "UIB-S12",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15",
+        "UIB-S16",
+        "UIB-S30"
+      ]
+    },
+    {
+      "id": "UIB-F05",
+      "key": "group_order",
+      "name": "拼单发布",
+      "category": "代购拼单",
+      "images": [
+        "UI-REF-029"
+      ],
+      "fields": [
+        [
+          "goods",
+          "拼单物品",
+          "业务所需"
+        ],
+        [
+          "target_count",
+          "目标参与人数",
+          "计量单位/发起人计入待决"
+        ],
+        [
+          "cost",
+          "价格/费用分摊",
+          "仅信息"
+        ],
+        [
+          "deadline",
+          "截止时间",
+          "有时效"
+        ],
+        [
+          "handover",
+          "交接说明",
+          "必要"
+        ]
+      ],
+      "title_rule": "原则必填，沿用公共初稿的待确认提议；未视为冻结",
+      "title_rule_status": "draft_proposal_not_product_approval",
+      "specific_validation": "目标数量与人数不能混算；达到目标后的状态、取消/人数回退待合同，不承诺平台代购履约。",
+      "refs": [
+        "D006",
+        "D013",
+        "D018",
+        "FORM:fields"
+      ],
+      "shared_fields": [
+        "category",
+        "title",
+        "body",
+        "images",
+        "anonymous",
+        "location",
+        "deadline",
+        "contact"
+      ],
+      "states": [
+        "UIB-S02",
+        "UIB-S07",
+        "UIB-S08",
+        "UIB-S09",
+        "UIB-S10",
+        "UIB-S11",
+        "UIB-S12",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15",
+        "UIB-S16",
+        "UIB-S30"
+      ]
+    },
+    {
+      "id": "UIB-F06",
+      "key": "buddy",
+      "name": "找搭子发布",
+      "category": "搭子组队",
+      "images": [
+        "UI-REF-009"
+      ],
+      "fields": [
+        [
+          "subtype",
+          "搭子类型",
+          "预设类型不等于自定义帖子标签"
+        ],
+        [
+          "activity",
+          "计划一起做的事",
+          "有效描述"
+        ],
+        [
+          "expected_count",
+          "希望人数",
+          "图示可不设；精确规则待决"
+        ],
+        [
+          "time_frequency",
+          "时间/频率",
+          "按场景"
+        ],
+        [
+          "location",
+          "地点",
+          "按需"
+        ]
+      ],
+      "title_rule": "原则必填，沿用公共初稿的待确认提议；未视为冻结",
+      "title_rule_status": "draft_proposal_not_product_approval",
+      "specific_validation": "普通搭子与在线活动报名分开；切换活动不沿用不兼容名额，用户明确确认后切换，不自动产生申请关系。",
+      "refs": [
+        "D006",
+        "D013",
+        "D050",
+        "FORM:fields"
+      ],
+      "shared_fields": [
+        "category",
+        "title",
+        "body",
+        "images",
+        "anonymous",
+        "location",
+        "deadline",
+        "contact"
+      ],
+      "states": [
+        "UIB-S02",
+        "UIB-S07",
+        "UIB-S08",
+        "UIB-S09",
+        "UIB-S10",
+        "UIB-S11",
+        "UIB-S12",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15",
+        "UIB-S16",
+        "UIB-S30"
+      ]
+    },
+    {
+      "id": "UIB-F07",
+      "key": "activity",
+      "name": "活动发布",
+      "category": "搭子组队",
+      "images": [
+        "UI-REF-024"
+      ],
+      "fields": [
+        [
+          "activity_name",
+          "活动名称",
+          "既有D050所需"
+        ],
+        [
+          "start_end",
+          "活动时间/时段",
+          "顺序/时区/结束必填待细化"
+        ],
+        [
+          "location",
+          "活动地点",
+          "D050所需"
+        ],
+        [
+          "capacity",
+          "人数上限",
+          "D050所需，具体边界待参数"
+        ],
+        [
+          "admission",
+          "直接报名/审核报名",
+          "已批准两种模式；默认仅历史建议"
+        ]
+      ],
+      "title_rule": "原则必填，沿用公共初稿的待确认提议；未视为冻结",
+      "title_rule_status": "draft_proposal_not_product_approval",
+      "specific_validation": "直接报名成功才入正式名单；审核申请待批不占正式名额；服务端判容量与状态；人数含发起人仍是图示口径需合同确认。",
+      "refs": [
+        "D050",
+        "D051",
+        "FORM:rules"
+      ],
+      "shared_fields": [
+        "category",
+        "title",
+        "body",
+        "images",
+        "anonymous",
+        "location",
+        "deadline",
+        "contact"
+      ],
+      "states": [
+        "UIB-S02",
+        "UIB-S07",
+        "UIB-S08",
+        "UIB-S09",
+        "UIB-S10",
+        "UIB-S11",
+        "UIB-S12",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15",
+        "UIB-S16",
+        "UIB-S30"
+      ]
+    },
+    {
+      "id": "UIB-F08",
+      "key": "help",
+      "name": "普通求助发布",
+      "category": "其他求助",
+      "images": [
+        "UI-REF-023"
+      ],
+      "fields": [
+        [
+          "help_type",
+          "求助类型",
+          "按预设子场景"
+        ],
+        [
+          "description",
+          "求助描述",
+          "必要有效内容"
+        ],
+        [
+          "location",
+          "地点",
+          "按需"
+        ],
+        [
+          "deadline",
+          "截止时间",
+          "有时效才出现"
+        ]
+      ],
+      "title_rule": "原则必填，沿用公共初稿的待确认提议；未视为冻结",
+      "title_rule_status": "draft_proposal_not_product_approval",
+      "specific_validation": "不新增紧急专区或付费置顶；敏感资料不公开；奖励若有仅为信息，不强制收集私有联系方式。",
+      "refs": [
+        "D006",
+        "D013",
+        "D018",
+        "FORM:rules"
+      ],
+      "shared_fields": [
+        "category",
+        "title",
+        "body",
+        "images",
+        "anonymous",
+        "location",
+        "deadline",
+        "contact"
+      ],
+      "states": [
+        "UIB-S02",
+        "UIB-S07",
+        "UIB-S08",
+        "UIB-S09",
+        "UIB-S10",
+        "UIB-S11",
+        "UIB-S12",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15",
+        "UIB-S16",
+        "UIB-S30"
+      ]
+    },
+    {
+      "id": "UIB-F09",
+      "key": "lost",
+      "name": "寻找失物发布",
+      "category": "其他求助",
+      "images": [
+        "UI-REF-036"
+      ],
+      "fields": [
+        [
+          "item_type",
+          "物品类别",
+          "预设类别"
+        ],
+        [
+          "lost_time",
+          "丢失时间",
+          "可表达已知范围，精确规则待合同"
+        ],
+        [
+          "lost_place",
+          "丢失地点",
+          "不公开过细敏感行踪"
+        ],
+        [
+          "traits",
+          "物品特征",
+          "保留部分私密核验特征"
+        ]
+      ],
+      "title_rule": "原则必填，沿用公共初稿的待确认提议；未视为冻结",
+      "title_rule_status": "draft_proposal_not_product_approval",
+      "specific_validation": "寻物/招领是专区子场景，不能成为第八主类；证件号/二维码/完整核验特征不得公开。",
+      "refs": [
+        "D049",
+        "D081",
+        "FORM:rules"
+      ],
+      "shared_fields": [
+        "category",
+        "title",
+        "body",
+        "images",
+        "anonymous",
+        "location",
+        "deadline",
+        "contact"
+      ],
+      "states": [
+        "UIB-S02",
+        "UIB-S07",
+        "UIB-S08",
+        "UIB-S09",
+        "UIB-S10",
+        "UIB-S11",
+        "UIB-S12",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15",
+        "UIB-S16",
+        "UIB-S30"
+      ]
+    },
+    {
+      "id": "UIB-F10",
+      "key": "found",
+      "name": "拾物招领发布",
+      "category": "其他求助",
+      "images": [
+        "UI-REF-013"
+      ],
+      "fields": [
+        [
+          "item_type",
+          "物品类别",
+          "预设类别"
+        ],
+        [
+          "found_time",
+          "拾得时间",
+          "按已知情况"
+        ],
+        [
+          "found_place",
+          "拾得地点",
+          "公开粒度受限"
+        ],
+        [
+          "custody",
+          "保管/领取说明",
+          "避免公开精确敏感核验信息"
+        ]
+      ],
+      "title_rule": "原则必填，沿用公共初稿的待确认提议；未视为冻结",
+      "title_rule_status": "draft_proposal_not_product_approval",
+      "specific_validation": "联系认领经私密会话核实；不在公开表单收集或展示他人完整身份号、手机号、校园卡号。",
+      "refs": [
+        "D049",
+        "D081",
+        "FORM:rules"
+      ],
+      "shared_fields": [
+        "category",
+        "title",
+        "body",
+        "images",
+        "anonymous",
+        "location",
+        "deadline",
+        "contact"
+      ],
+      "states": [
+        "UIB-S02",
+        "UIB-S07",
+        "UIB-S08",
+        "UIB-S09",
+        "UIB-S10",
+        "UIB-S11",
+        "UIB-S12",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15",
+        "UIB-S16",
+        "UIB-S30"
+      ]
+    },
+    {
+      "id": "UIB-F11",
+      "key": "life",
+      "name": "校园生活发布",
+      "category": "校园生活",
+      "images": [
+        "UI-REF-033"
+      ],
+      "fields": [
+        [
+          "title",
+          "标题",
+          "图示/初稿选填"
+        ],
+        [
+          "body",
+          "正文",
+          "必要有效内容"
+        ],
+        [
+          "topics",
+          "预设话题",
+          "固定字典、可编辑和P级待决，不能自由新增"
+        ]
+      ],
+      "title_rule": "校园生活标题选填（图示/公共初稿）",
+      "title_rule_status": "draft_proposal_not_product_approval",
+      "specific_validation": "保留图示预设话题观察；不得据此新增自由标签/自定义主页/推荐算法；话题名单未批准不得写成已冻结枚举。",
+      "refs": [
+        "D005",
+        "D022",
+        "D023",
+        "D024",
+        "FORM:fields"
+      ],
+      "shared_fields": [
+        "category",
+        "title",
+        "body",
+        "images",
+        "anonymous",
+        "location",
+        "deadline",
+        "contact"
+      ],
+      "states": [
+        "UIB-S02",
+        "UIB-S07",
+        "UIB-S08",
+        "UIB-S09",
+        "UIB-S10",
+        "UIB-S11",
+        "UIB-S12",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15",
+        "UIB-S16",
+        "UIB-S30"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "id": "UIB-P01",
+      "name": "广场首页",
+      "audit_families": [
+        "UIA-S01"
+      ],
+      "entry": "广场栏/安全返回",
+      "roles": "当前获准浏览者",
+      "content": "欢迎横幅、搜索、可折叠公告、失物/活动快捷、综合与七分类、单列流；学校名读取配置暂写本校",
+      "actions": [
+        "UIB-A01",
+        "UIB-A02",
+        "UIB-A09"
+      ],
+      "components": [
+        "UIB-C01",
+        "UIB-C02",
+        "UIB-C03",
+        "UIB-C04",
+        "UIB-C09"
+      ],
+      "images": [
+        "ARCHIVE-HOME-V2"
+      ],
+      "refs": [
+        "D004",
+        "D008",
+        "D025",
+        "D029",
+        "D030",
+        "D031",
+        "D032",
+        "D033"
+      ],
+      "edge_cases": "首次加载不闪假数据；折叠公告有展开/收起说明；校园信息标来源，不暗示学校官方",
+      "form": null,
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P02",
+      "name": "分类与失物/活动专区列表",
+      "audit_families": [
+        "UIA-S01",
+        "UIA-S16"
+      ],
+      "entry": "分类/两个场景快捷入口",
+      "roles": "当前获准浏览者",
+      "content": "分类字段筛选与可见结果；双列适用于图片展示的分类，具体名单不据图强定；寻物/招领、活动为专区",
+      "actions": [
+        "UIB-A01",
+        "UIB-A02",
+        "UIB-A09"
+      ],
+      "components": [
+        "UIB-C02",
+        "UIB-C03",
+        "UIB-C04",
+        "UIB-C09"
+      ],
+      "images": [
+        "ARCHIVE-HOME-V2",
+        "UI-REF-014"
+      ],
+      "refs": [
+        "D005",
+        "D022",
+        "D025",
+        "D031",
+        "D049",
+        "D050"
+      ],
+      "edge_cases": "空结果可清筛选；分页失败仅重试当前游标；丢失/招领核验细节不入列表",
+      "form": null,
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P03",
+      "name": "搜索与筛选结果",
+      "audit_families": [
+        "UIA-S16"
+      ],
+      "entry": "首页搜索→提交查询",
+      "roles": "当前获准浏览者",
+      "content": "关键词与分类/地点/价格/时间等既有组合条件，显示当前条件和结果",
+      "actions": [
+        "UIB-A01"
+      ],
+      "components": [
+        "UIB-C02",
+        "UIB-C03",
+        "UIB-C09"
+      ],
+      "images": [
+        "ARCHIVE-HOME-V2"
+      ],
+      "refs": [
+        "D025",
+        "D031"
+      ],
+      "edge_cases": "搜索取消返回原信息流；空/失败分开；变更查询令旧响应失效，不混入新结果；没有AI搜索",
+      "form": null,
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P04",
+      "name": "关注动态",
+      "audit_families": [
+        "UIA-S13"
+      ],
+      "entry": "关注栏→动态",
+      "roles": "本人且获准访问",
+      "content": "只展示关注关系允许的公开动态；匿名帖子不可从关注来源反查作者",
+      "actions": [
+        "UIB-A01",
+        "UIB-A12"
+      ],
+      "components": [
+        "UIB-C01",
+        "UIB-C03",
+        "UIB-C04",
+        "UIB-C09"
+      ],
+      "images": [
+        "UI-REF-021"
+      ],
+      "refs": [
+        "D015",
+        "D036",
+        "D043",
+        "REQ-D011-01"
+      ],
+      "edge_cases": "无关注与有关注无动态分别说明；删除/隐私改变重取后移除；不能用空态掩盖读取失败",
+      "form": null,
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P05",
+      "name": "关注的人",
+      "audit_families": [
+        "UIA-S13"
+      ],
+      "entry": "关注栏→关注的人",
+      "roles": "本人；他人列表需隐私授权",
+      "content": "过滤后公开资料及关注状态；兴趣标签不在本轮扩为可编辑系统",
+      "actions": [
+        "UIB-A01",
+        "UIB-A09",
+        "UIB-A12"
+      ],
+      "components": [
+        "UIB-C01",
+        "UIB-C04",
+        "UIB-C09"
+      ],
+      "images": [
+        "UI-REF-020"
+      ],
+      "refs": [
+        "D015",
+        "D016",
+        "D036",
+        "D043"
+      ],
+      "edge_cases": "取消关注失败保持真实状态并可重试；访问别人私密关注关系统一拒绝",
+      "form": null,
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P06",
+      "name": "七类发布面板",
+      "audit_families": [
+        "UIA-S02"
+      ],
+      "entry": "中央发布按钮",
+      "roles": "按认证状态说明可操作边界",
+      "content": "按已确认顺序列七主类；关闭后回到原页发布按钮",
+      "actions": [
+        "UIB-A02"
+      ],
+      "components": [
+        "UIB-C01",
+        "UIB-C05"
+      ],
+      "images": [
+        "UI-REF-014",
+        "ARCHIVE-THREE-PANEL-V1"
+      ],
+      "refs": [
+        "D004",
+        "D005",
+        "D022",
+        "D037"
+      ],
+      "edge_cases": "未认证转认证说明并可返回；登录提供方未定不硬编码微信入口；面板不会创建持久草稿",
+      "form": null,
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P07",
+      "name": "跑腿发布",
+      "audit_families": [
+        "UIA-S03"
+      ],
+      "entry": "七类面板或授权编辑返回",
+      "roles": "获准发布者/作者授权编辑",
+      "content": "公共字段与本页专属字段，具体见字段表；匿名默认关闭",
+      "actions": [
+        "UIB-A02",
+        "UIB-A03"
+      ],
+      "components": [
+        "UIB-C04",
+        "UIB-C06",
+        "UIB-C07",
+        "UIB-C08",
+        "UIB-C09"
+      ],
+      "images": [
+        "ARCHIVE-THREE-PANEL-V1"
+      ],
+      "refs": [
+        "D006",
+        "D013",
+        "D018",
+        "FORM:fields"
+      ],
+      "edge_cases": "起终点、报酬和时效的单位/上限引用待决参数；无红星不能作允许空标题的依据。",
+      "form": "UIB-F01",
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P08",
+      "name": "闲置发布",
+      "audit_families": [
+        "UIA-S03"
+      ],
+      "entry": "七类面板或授权编辑返回",
+      "roles": "获准发布者/作者授权编辑",
+      "content": "公共字段与本页专属字段，具体见字段表；匿名默认关闭",
+      "actions": [
+        "UIB-A02",
+        "UIB-A03"
+      ],
+      "components": [
+        "UIB-C04",
+        "UIB-C06",
+        "UIB-C07",
+        "UIB-C08",
+        "UIB-C09"
+      ],
+      "images": [
+        "ARCHIVE-THREE-PANEL-V1"
+      ],
+      "refs": [
+        "D006",
+        "D013",
+        "D023",
+        "FORM:fields"
+      ],
+      "edge_cases": "金额非负等边界及允许零价格由后续参数合同明确，不能自行批准免费/议价新功能；不加担保支付或重新上架。",
+      "form": "UIB-F02",
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P09",
+      "name": "拼车发布",
+      "audit_families": [
+        "UIA-S04"
+      ],
+      "entry": "七类面板或授权编辑返回",
+      "roles": "获准发布者/作者授权编辑",
+      "content": "公共字段与本页专属字段，具体见字段表；匿名默认关闭",
+      "actions": [
+        "UIB-A02",
+        "UIB-A03"
+      ],
+      "components": [
+        "UIB-C04",
+        "UIB-C06",
+        "UIB-C07",
+        "UIB-C08",
+        "UIB-C09"
+      ],
+      "images": [
+        "UI-REF-001"
+      ],
+      "refs": [
+        "D006",
+        "D013",
+        "D018",
+        "FORM:fields"
+      ],
+      "edge_cases": "代申请人数、陪同身份、名额下限及取消规则均待决；不套用活动报名审核合同。",
+      "form": "UIB-F03",
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P10",
+      "name": "求代买/帮带发布",
+      "audit_families": [
+        "UIA-S05"
+      ],
+      "entry": "七类面板或授权编辑返回",
+      "roles": "获准发布者/作者授权编辑",
+      "content": "公共字段与本页专属字段，具体见字段表；匿名默认关闭",
+      "actions": [
+        "UIB-A02",
+        "UIB-A03"
+      ],
+      "components": [
+        "UIB-C04",
+        "UIB-C06",
+        "UIB-C07",
+        "UIB-C08",
+        "UIB-C09"
+      ],
+      "images": [
+        "UI-REF-032"
+      ],
+      "refs": [
+        "D006",
+        "D013",
+        "D018",
+        "FORM:fields"
+      ],
+      "edge_cases": "帮带完整字段图未给出，按同一类别合同补子场景表；切换只保留语义一致公共字段，放弃已填写专属字段须明确确认，不存草稿。",
+      "form": "UIB-F04",
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P11",
+      "name": "拼单发布",
+      "audit_families": [
+        "UIA-S05"
+      ],
+      "entry": "七类面板或授权编辑返回",
+      "roles": "获准发布者/作者授权编辑",
+      "content": "公共字段与本页专属字段，具体见字段表；匿名默认关闭",
+      "actions": [
+        "UIB-A02",
+        "UIB-A03"
+      ],
+      "components": [
+        "UIB-C04",
+        "UIB-C06",
+        "UIB-C07",
+        "UIB-C08",
+        "UIB-C09"
+      ],
+      "images": [
+        "UI-REF-029"
+      ],
+      "refs": [
+        "D006",
+        "D013",
+        "D018",
+        "FORM:fields"
+      ],
+      "edge_cases": "目标数量与人数不能混算；达到目标后的状态、取消/人数回退待合同，不承诺平台代购履约。",
+      "form": "UIB-F05",
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P12",
+      "name": "找搭子发布",
+      "audit_families": [
+        "UIA-S06"
+      ],
+      "entry": "七类面板或授权编辑返回",
+      "roles": "获准发布者/作者授权编辑",
+      "content": "公共字段与本页专属字段，具体见字段表；匿名默认关闭",
+      "actions": [
+        "UIB-A02",
+        "UIB-A03"
+      ],
+      "components": [
+        "UIB-C04",
+        "UIB-C06",
+        "UIB-C07",
+        "UIB-C08",
+        "UIB-C09"
+      ],
+      "images": [
+        "UI-REF-009"
+      ],
+      "refs": [
+        "D006",
+        "D013",
+        "D050",
+        "FORM:fields"
+      ],
+      "edge_cases": "普通搭子与在线活动报名分开；切换活动不沿用不兼容名额，用户明确确认后切换，不自动产生申请关系。",
+      "form": "UIB-F06",
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P13",
+      "name": "活动发布",
+      "audit_families": [
+        "UIA-S06"
+      ],
+      "entry": "七类面板或授权编辑返回",
+      "roles": "获准发布者/作者授权编辑",
+      "content": "公共字段与本页专属字段，具体见字段表；匿名默认关闭",
+      "actions": [
+        "UIB-A02",
+        "UIB-A03"
+      ],
+      "components": [
+        "UIB-C04",
+        "UIB-C06",
+        "UIB-C07",
+        "UIB-C08",
+        "UIB-C09"
+      ],
+      "images": [
+        "UI-REF-024"
+      ],
+      "refs": [
+        "D050",
+        "D051",
+        "FORM:rules"
+      ],
+      "edge_cases": "直接报名成功才入正式名单；审核申请待批不占正式名额；服务端判容量与状态；人数含发起人仍是图示口径需合同确认。",
+      "form": "UIB-F07",
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P14",
+      "name": "普通求助发布",
+      "audit_families": [
+        "UIA-S07"
+      ],
+      "entry": "七类面板或授权编辑返回",
+      "roles": "获准发布者/作者授权编辑",
+      "content": "公共字段与本页专属字段，具体见字段表；匿名默认关闭",
+      "actions": [
+        "UIB-A02",
+        "UIB-A03"
+      ],
+      "components": [
+        "UIB-C04",
+        "UIB-C06",
+        "UIB-C07",
+        "UIB-C08",
+        "UIB-C09"
+      ],
+      "images": [
+        "UI-REF-023"
+      ],
+      "refs": [
+        "D006",
+        "D013",
+        "D018",
+        "FORM:rules"
+      ],
+      "edge_cases": "不新增紧急专区或付费置顶；敏感资料不公开；奖励若有仅为信息，不强制收集私有联系方式。",
+      "form": "UIB-F08",
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P15",
+      "name": "寻找失物发布",
+      "audit_families": [
+        "UIA-S07"
+      ],
+      "entry": "七类面板或授权编辑返回",
+      "roles": "获准发布者/作者授权编辑",
+      "content": "公共字段与本页专属字段，具体见字段表；匿名默认关闭",
+      "actions": [
+        "UIB-A02",
+        "UIB-A03"
+      ],
+      "components": [
+        "UIB-C04",
+        "UIB-C06",
+        "UIB-C07",
+        "UIB-C08",
+        "UIB-C09"
+      ],
+      "images": [
+        "UI-REF-036"
+      ],
+      "refs": [
+        "D049",
+        "D081",
+        "FORM:rules"
+      ],
+      "edge_cases": "寻物/招领是专区子场景，不能成为第八主类；证件号/二维码/完整核验特征不得公开。",
+      "form": "UIB-F09",
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P16",
+      "name": "拾物招领发布",
+      "audit_families": [
+        "UIA-S07"
+      ],
+      "entry": "七类面板或授权编辑返回",
+      "roles": "获准发布者/作者授权编辑",
+      "content": "公共字段与本页专属字段，具体见字段表；匿名默认关闭",
+      "actions": [
+        "UIB-A02",
+        "UIB-A03"
+      ],
+      "components": [
+        "UIB-C04",
+        "UIB-C06",
+        "UIB-C07",
+        "UIB-C08",
+        "UIB-C09"
+      ],
+      "images": [
+        "UI-REF-013"
+      ],
+      "refs": [
+        "D049",
+        "D081",
+        "FORM:rules"
+      ],
+      "edge_cases": "联系认领经私密会话核实；不在公开表单收集或展示他人完整身份号、手机号、校园卡号。",
+      "form": "UIB-F10",
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P17",
+      "name": "校园生活发布",
+      "audit_families": [
+        "UIA-S08"
+      ],
+      "entry": "七类面板或授权编辑返回",
+      "roles": "获准发布者/作者授权编辑",
+      "content": "公共字段与本页专属字段，具体见字段表；匿名默认关闭",
+      "actions": [
+        "UIB-A02",
+        "UIB-A03"
+      ],
+      "components": [
+        "UIB-C04",
+        "UIB-C06",
+        "UIB-C07",
+        "UIB-C08",
+        "UIB-C09"
+      ],
+      "images": [
+        "UI-REF-033"
+      ],
+      "refs": [
+        "D005",
+        "D022",
+        "D023",
+        "D024",
+        "FORM:fields"
+      ],
+      "edge_cases": "保留图示预设话题观察；不得据此新增自由标签/自定义主页/推荐算法；话题名单未批准不得写成已冻结枚举。",
+      "form": "UIB-F11",
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P18",
+      "name": "七类详情及子场景变体",
+      "audit_families": [
+        "UIA-S09"
+      ],
+      "entry": "卡片/搜索/分享/历史受权入口",
+      "roles": "有权访客、本人作者、任务授权处理者分离",
+      "content": "按七主类/子场景展示；跑腿地点/时效/报酬，闲置价格/成色，拼车行程/名额，代购/拼单物品/人数，搭子/活动时间/容量，求助/失物状态，校园生活内容；评论/联系及必要动作",
+      "actions": [
+        "UIB-A01",
+        "UIB-A03",
+        "UIB-A04",
+        "UIB-A05",
+        "UIB-A06",
+        "UIB-A08",
+        "UIB-A09",
+        "UIB-A12",
+        "UIB-A14"
+      ],
+      "components": [
+        "UIB-C03",
+        "UIB-C04",
+        "UIB-C07",
+        "UIB-C08",
+        "UIB-C10",
+        "UIB-C11",
+        "UIB-C12",
+        "UIB-C15"
+      ],
+      "images": [
+        "UI-REF-005",
+        "UI-REF-007",
+        "UI-REF-010",
+        "UI-REF-011",
+        "UI-REF-012",
+        "UI-REF-015",
+        "UI-REF-017",
+        "UI-REF-018",
+        "UI-REF-019",
+        "UI-REF-022",
+        "UI-REF-026",
+        "UI-REF-030",
+        "UI-REF-031"
+      ],
+      "refs": [
+        "D007",
+        "D012",
+        "D013",
+        "D026",
+        "D028",
+        "D038",
+        "D049",
+        "D050",
+        "D051"
+      ],
+      "edge_cases": "生命周期与匿名限制优先于旧缓存；015添加图只在作者/授权编辑流程可用，访客详情只读图片；不判断原图角色一定是什么",
+      "form": null,
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P19",
+      "name": "意向提交面板",
+      "audit_families": [
+        "UIA-S10"
+      ],
+      "entry": "活跃详情→参与/我能帮忙",
+      "roles": "具备相应资格的当前用户",
+      "content": "展示目标摘要、当前意向输入及规则；拼车本次人数按未决口径标注",
+      "actions": [
+        "UIB-A06"
+      ],
+      "components": [
+        "UIB-C04",
+        "UIB-C06",
+        "UIB-C08",
+        "UIB-C11"
+      ],
+      "images": [
+        "UI-REF-025",
+        "UI-REF-034"
+      ],
+      "refs": [
+        "D013",
+        "D038",
+        "D088"
+      ],
+      "edge_cases": "提交前再验对象状态；超时同操作核对；拒绝/已关闭/满员不沿用旧成功；代申请未定分支不能固化",
+      "form": null,
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P20",
+      "name": "意向结果与本人申请状态",
+      "audit_families": [
+        "UIA-S10"
+      ],
+      "entry": "意向提交后的确认结果",
+      "roles": "本人申请者",
+      "content": "仅显示对应申请/意向事实、等待确认及安全返回详情/联系入口",
+      "actions": [
+        "UIB-A01",
+        "UIB-A09"
+      ],
+      "components": [
+        "UIB-C08",
+        "UIB-C09",
+        "UIB-C11"
+      ],
+      "images": [
+        "UI-REF-002",
+        "UI-REF-006"
+      ],
+      "refs": [
+        "D013",
+        "D038",
+        "D088"
+      ],
+      "edge_cases": "关闭弹层不撤销已提交事实；确认参与、拒绝、完成分别重取；静态成功插画不当真实动效证据",
+      "form": null,
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P21",
+      "name": "申请/报名管理",
+      "audit_families": [
+        "UIA-S11"
+      ],
+      "entry": "本人发布内容→管理",
+      "roles": "发布者/活动组织者；名单按对象授权",
+      "content": "待处理/已确认、服务端容量、确认/拒绝及本人已报名状态；活动两种模式分开",
+      "actions": [
+        "UIB-A07",
+        "UIB-A08"
+      ],
+      "components": [
+        "UIB-C04",
+        "UIB-C08",
+        "UIB-C09",
+        "UIB-C11"
+      ],
+      "images": [
+        "UI-REF-004",
+        "UI-REF-005",
+        "UI-REF-024"
+      ],
+      "refs": [
+        "D013",
+        "D050",
+        "D051",
+        "D084"
+      ],
+      "edge_cases": "成员请求失败不显示空名单；并发名额冲突重取；审核活动待审不占额；拼车代申请身份/占额仍待决",
+      "form": null,
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P22",
+      "name": "消息中心与通知列表",
+      "audit_families": [
+        "UIA-S14"
+      ],
+      "entry": "消息栏",
+      "roles": "当前账号获准会话/通知",
+      "content": "站内系统、评论、赞等分类及聊天列表；未读只表示本人未查看的站内状态",
+      "actions": [
+        "UIB-A01",
+        "UIB-A09",
+        "UIB-A10"
+      ],
+      "components": [
+        "UIB-C01",
+        "UIB-C04",
+        "UIB-C09",
+        "UIB-C13"
+      ],
+      "images": [
+        "UI-REF-016"
+      ],
+      "refs": [
+        "D009",
+        "D017",
+        "D034"
+      ],
+      "edge_cases": "通知点击重新鉴权；拒绝系统通知不影响站内已持久化事实；列表不能泄漏匿名作者身份",
+      "form": null,
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P23",
+      "name": "陌生人/匿名消息请求",
+      "audit_families": [
+        "UIA-S14"
+      ],
+      "entry": "消息请求条目",
+      "roles": "请求接收者；发送者只读自己允许状态",
+      "content": "帖子上下文、过滤后预览、忽略/接受及必要举报拉黑入口",
+      "actions": [
+        "UIB-A10",
+        "UIB-A15"
+      ],
+      "components": [
+        "UIB-C04",
+        "UIB-C08",
+        "UIB-C09",
+        "UIB-C13"
+      ],
+      "images": [
+        "UI-REF-008"
+      ],
+      "refs": [
+        "D011",
+        "D017",
+        "REQ-D017-01",
+        "REQ-D017-04"
+      ],
+      "edge_cases": "接受前能发多少/预览多少由M0-05/06合同细化，不由截图推定不限次；拒绝失败不伪装成功",
+      "form": null,
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P24",
+      "name": "普通与匿名帖子会话",
+      "audit_families": [
+        "UIA-S15"
+      ],
+      "entry": "有权消息条目/联系TA",
+      "roles": "真实会话成员；匿名上下文独立",
+      "content": "文本、P1私信图片、关联帖子卡、发送状态、请求/拉黑/举报；匿名作者显示匿名身份，普通参与者不自动匿名",
+      "actions": [
+        "UIB-A09",
+        "UIB-A11",
+        "UIB-A15"
+      ],
+      "components": [
+        "UIB-C04",
+        "UIB-C07",
+        "UIB-C08",
+        "UIB-C09",
+        "UIB-C13"
+      ],
+      "images": [
+        "UI-REF-027",
+        "UI-REF-028"
+      ],
+      "refs": [
+        "D011",
+        "D017",
+        "D063",
+        "D088",
+        "REQ-D017-05",
+        "REQ-D017-06"
+      ],
+      "edge_cases": "断网补拉/去重；已发送只为服务端接收；图片处理失败不可送达；不加P2已读/引用/置顶/免打扰/自动消失",
+      "form": null,
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P25",
+      "name": "我的与本人内容管理",
+      "audit_families": [
+        "UIA-S12"
+      ],
+      "entry": "我的栏",
+      "roles": "当前账号本人",
+      "content": "认证、本人发布/收藏/评价/反馈/隐私/设置入口及有依据统计；入口状态与实际能力一致",
+      "actions": [
+        "UIB-A01",
+        "UIB-A03",
+        "UIB-A04",
+        "UIB-A05",
+        "UIB-A13",
+        "UIB-A15",
+        "UIB-A16"
+      ],
+      "components": [
+        "UIB-C01",
+        "UIB-C04",
+        "UIB-C09",
+        "UIB-C14"
+      ],
+      "images": [
+        "UI-REF-035"
+      ],
+      "refs": [
+        "D014",
+        "D035",
+        "D043",
+        "D058",
+        "REQ-D035-01"
+      ],
+      "edge_cases": "未认证/审核中/失败分别显示；未实现目标流程不展示假详情/假评价；只读当前本人受权记录",
+      "form": null,
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P26",
+      "name": "他人公开主页",
+      "audit_families": [
+        "UIA-S12"
+      ],
+      "entry": "非匿名的公开作者入口",
+      "roles": "当前有权浏览者",
+      "content": "公开资料/公开动态及有依据统计；关注/点赞轨迹默认隐藏；兴趣标签只有现有允许展示范围",
+      "actions": [
+        "UIB-A01",
+        "UIB-A09",
+        "UIB-A12"
+      ],
+      "components": [
+        "UIB-C04",
+        "UIB-C09",
+        "UIB-C14"
+      ],
+      "images": [
+        "UI-REF-003"
+      ],
+      "refs": [
+        "D014",
+        "D016",
+        "D043",
+        "REQ-D014-05",
+        "REQ-D014-06"
+      ],
+      "edge_cases": "匿名上下文无真实主页入口；私密列表不返回；4.9不作为平均分批准，评价显示沿用SC-06",
+      "form": null,
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P27",
+      "name": "登录与首次引导",
+      "audit_families": [
+        "UIA-S17"
+      ],
+      "entry": "登录失效/保护动作/首次进入",
+      "roles": "待登录者",
+      "content": "说明登录/校园认证分层；首次渐进引导可跳过，不反复索取非必要授权；真实提供方待APP-DEC-01",
+      "actions": [
+        "UIB-A01"
+      ],
+      "components": [
+        "UIB-C06",
+        "UIB-C08",
+        "UIB-C09"
+      ],
+      "images": [],
+      "refs": [
+        "D004",
+        "D010",
+        "D039",
+        "APP:pending"
+      ],
+      "edge_cases": "取消/提供方失败/网络失败可返回安全入口；不把拒绝可选权限说成账号故障；不擅定匿名游客读取权限",
+      "form": null,
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P28",
+      "name": "学生/校友认证",
+      "audit_families": [
+        "UIA-S12",
+        "UIA-S17"
+      ],
+      "entry": "我的认证/写入前说明",
+      "roles": "本人申请者、被任务授权审核者分离",
+      "content": "最少必要证明及用途告知；未提交/审核中/通过/拒绝状态；校友保留按既定范围资格",
+      "actions": [
+        "UIB-A01"
+      ],
+      "components": [
+        "UIB-C06",
+        "UIB-C07",
+        "UIB-C08",
+        "UIB-C09"
+      ],
+      "images": [
+        "UI-REF-035"
+      ],
+      "refs": [
+        "D010",
+        "D048",
+        "D081",
+        "D084"
+      ],
+      "edge_cases": "材料私有隔离，不进公共日志/相册列表；精确材料/期限由M0-05/07决定；不一律禁止校友全部现场能力",
+      "form": null,
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P29",
+      "name": "设置/隐私/主题",
+      "audit_families": [
+        "UIA-S17",
+        "UIA-S19"
+      ],
+      "entry": "我的设置/隐私入口",
+      "roles": "本人",
+      "content": "跟随系统/浅色/深色；已定隐私默认值与权限说明；提供系统授权拒绝后的替代路径",
+      "actions": [
+        "UIB-A01"
+      ],
+      "components": [
+        "UIB-C06",
+        "UIB-C08",
+        "UIB-C09"
+      ],
+      "images": [
+        "UI-REF-035"
+      ],
+      "refs": [
+        "D041",
+        "D043",
+        "D089",
+        "UI:theme"
+      ],
+      "edge_cases": "主题变化保持信息和动作语义；精确持久化范围、推送渠道不在本轮定；权限撤销重验而非读取旧敏感缓存",
+      "form": null,
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P30",
+      "name": "注销说明与公开内容选择",
+      "audit_families": [
+        "UIA-S17"
+      ],
+      "entry": "设置→注销",
+      "roles": "本人，经敏感再次验证",
+      "content": "列影响与自主选择：删除公开内容，或明确同意保留去身份化公开内容；不把选择默认勾上",
+      "actions": [
+        "UIB-A16"
+      ],
+      "components": [
+        "UIB-C06",
+        "UIB-C08",
+        "UIB-C09"
+      ],
+      "images": [],
+      "refs": [
+        "D044",
+        "D084"
+      ],
+      "edge_cases": "服务端未知结果不能说已注销；保留记录/备份处理和期限待M0-07；本任务不执行删除",
+      "form": null,
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P31",
+      "name": "评价资格、提交与记录",
+      "audit_families": [
+        "UIA-S18"
+      ],
+      "entry": "我的评价/符合资格完成记录",
+      "roles": "真实参与双方，仅各自允许范围",
+      "content": "普通帖完成与合格互评记录分开；双方分别确认同一完成事实后可评价；1至5星、有效好评率、零样本",
+      "actions": [
+        "UIB-A13"
+      ],
+      "components": [
+        "UIB-C04",
+        "UIB-C06",
+        "UIB-C08",
+        "UIB-C09",
+        "UIB-C14"
+      ],
+      "images": [
+        "UI-REF-003",
+        "UI-REF-035"
+      ],
+      "refs": [
+        "REQ-D014-01",
+        "REQ-D014-02",
+        "REQ-D014-03",
+        "REQ-D014-04",
+        "REQ-D014-05",
+        "REQ-D014-06",
+        "REQ-D035-01"
+      ],
+      "edge_cases": "每参与者每合格记录至多一条有效对方评价；正式无效排除、未决争议不擅判；精度/撤销/重评待合同；匿名聚合不泄漏",
+      "form": null,
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P32",
+      "name": "私密反馈与处理回复",
+      "audit_families": [
+        "UIA-S17"
+      ],
+      "entry": "我的反馈",
+      "roles": "本人反馈及任务授权人员",
+      "content": "基础反馈文本/类型、本人状态与授权回复；Bug截图仅继承项，附件边界待合同，不自动加公开建议广场",
+      "actions": [
+        "UIB-A15",
+        "UIB-A17"
+      ],
+      "components": [
+        "UIB-C06",
+        "UIB-C07",
+        "UIB-C08",
+        "UIB-C09",
+        "UIB-C16"
+      ],
+      "images": [
+        "UI-REF-035"
+      ],
+      "refs": [
+        "D058",
+        "REQ-D058-01",
+        "REQ-D058-02",
+        "REQ-D058-03"
+      ],
+      "edge_cases": "敏感反馈仅本人和按任务处理人员可读；提交超时核对；保存/受理/回复不同事实；M4开发/M6运营阶段不变",
+      "form": null,
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P33",
+      "name": "分享选择、结果与访问",
+      "audit_families": [
+        "UIA-S18"
+      ],
+      "entry": "详情分享入口",
+      "roles": "当前有权公开分享者及访问者",
+      "content": "保留卡片/小程序码/海报三P1产物要求；App替代候选仍待APP-DEC-02，不生成私密token",
+      "actions": [
+        "UIB-A14"
+      ],
+      "components": [
+        "UIB-C04",
+        "UIB-C08",
+        "UIB-C09",
+        "UIB-C15"
+      ],
+      "images": [],
+      "refs": [
+        "D020",
+        "REQ-D020-01",
+        "REQ-D020-02",
+        "REQ-D020-03",
+        "APP:pending"
+      ],
+      "edge_cases": "生成失败明确提示；接收方重新鉴权；审核/删除/到期不绕过详情权限；不用截图当已获许可海报",
+      "form": null,
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P34",
+      "name": "失物联系认领/找回状态",
+      "audit_families": [
+        "UIA-S16"
+      ],
+      "entry": "失物专区/详情→联系认领",
+      "roles": "有权当事人",
+      "content": "私信核实部分隐藏关键特征；公开只保留必要物品描述和当前状态；不新增公开证件上传或独立担保流程",
+      "actions": [
+        "UIB-A09",
+        "UIB-A05"
+      ],
+      "components": [
+        "UIB-C04",
+        "UIB-C08",
+        "UIB-C09",
+        "UIB-C10",
+        "UIB-C13"
+      ],
+      "images": [
+        "UI-REF-007",
+        "UI-REF-011"
+      ],
+      "refs": [
+        "D049",
+        "D081"
+      ],
+      "edge_cases": "陌生人看不到核验细节；认领/找回最终状态由授权对象事实更新；不凭按钮猜测已找回",
+      "form": null,
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-P35",
+      "name": "举报、申诉及必要后台",
+      "audit_families": [
+        "UIA-S17"
+      ],
+      "entry": "内容举报/本人处罚申诉/授权后台任务",
+      "roles": "本人/举报者/相应审核任务角色分别授权",
+      "content": "必要举报受理/审核/反馈回复；身份材料、匿名映射和私信不能由普通管理员任意读取",
+      "actions": [
+        "UIB-A15",
+        "UIB-A17"
+      ],
+      "components": [
+        "UIB-C04",
+        "UIB-C06",
+        "UIB-C07",
+        "UIB-C08",
+        "UIB-C09",
+        "UIB-C16"
+      ],
+      "images": [],
+      "refs": [
+        "D046",
+        "D052",
+        "D058",
+        "D084",
+        "REQ-D024-08",
+        "REQ-D058-02"
+      ],
+      "edge_cases": "最小对象/任务授权、敏感操作再次验证及审计；组织全功能P2，不因出现管理入口扩展首版",
+      "form": null,
+      "common_states": [
+        "UIB-S03",
+        "UIB-S13",
+        "UIB-S14",
+        "UIB-S15"
+      ],
+      "spec_status": "draft_engineering_detail",
+      "runtime_validation": "not_run"
+    }
+  ],
+  "roles": [
+    {
+      "id": "UIB-R01",
+      "name": "待登录/会话失效",
+      "read": "只保留当前政策允许的安全入口；是否游客可浏览不新增决定",
+      "write": "受保护写入拒绝并引导登录；不重放旧账号请求",
+      "privacy": "清理旧账号私密显示和附件",
+      "refs": [
+        "D004",
+        "APP:pending"
+      ]
+    },
+    {
+      "id": "UIB-R02",
+      "name": "已登录未完成校园认证",
+      "read": "允许按既定浏览规则查看公开内容",
+      "write": "发布/评论/私信拒绝并说明认证；其他写入不擅定默认权限",
+      "privacy": "本人认证状态不公开给第三方错误页",
+      "refs": [
+        "D004",
+        "D010"
+      ]
+    },
+    {
+      "id": "UIB-R03",
+      "name": "已认证在校生/合格校友",
+      "read": "按公开/对象权限",
+      "write": "仅在对应对象/业务状态允许时写入；校友能力按原合同",
+      "privacy": "不获得他人私信/材料/匿名映射权",
+      "refs": [
+        "D004",
+        "D048",
+        "D084"
+      ]
+    },
+    {
+      "id": "UIB-R04",
+      "name": "本人作者/活动组织者",
+      "read": "本人发布及所需申请名单，仍限制成员敏感字段",
+      "write": "编辑/删除/普通帖完成；活动或响应管理均需服务端核验",
+      "privacy": "不能因作者身份读取匿名作者真实关联或无关私信",
+      "refs": [
+        "D013",
+        "D028",
+        "D050",
+        "D051",
+        "D084"
+      ]
+    },
+    {
+      "id": "UIB-R05",
+      "name": "匿名帖作者上下文",
+      "read": "帖子/回复/会话仅匿名展示信息",
+      "write": "匿名作者回复和帖子绑定会话保持匿名；普通参与者不伪装作者",
+      "privacy": "无真实头像/昵称/主页/可稳定反查内部身份字段",
+      "refs": [
+        "D011",
+        "D043",
+        "REQ-D011-01"
+      ]
+    },
+    {
+      "id": "UIB-R06",
+      "name": "会话成员/消息请求双方",
+      "read": "只读本人获准上下文，接受前预览/次数由合同",
+      "write": "按请求状态、认证、拉黑规则；附件同等约束",
+      "privacy": "非成员拒绝；匿名/真实上下文不能混用",
+      "refs": [
+        "REQ-D017-01",
+        "REQ-D017-03",
+        "REQ-D017-04",
+        "REQ-D017-05"
+      ]
+    },
+    {
+      "id": "UIB-R07",
+      "name": "审核/身份审核/反馈处理任务角色",
+      "read": "仅有当前对象/任务必要字段，材料与私信另分权",
+      "write": "必要审核、处理、回复和授权删除并审计",
+      "privacy": "身份审核员/超级管理员MFA；敏感访问再次验证；普通管理员无无限权",
+      "refs": [
+        "D010",
+        "D084",
+        "REQ-D058-02"
+      ]
+    },
+    {
+      "id": "UIB-R08",
+      "name": "冻结/注销/被撤销会话",
+      "read": "按最新限制和合法申诉范围；注销不读旧私密缓存",
+      "write": "拒绝失效会话；冻结按服务端限制，不能自动新建会话绕过",
+      "privacy": "不公开处罚内因；会话撤销并隔离账号缓存",
+      "refs": [
+        "D044",
+        "D046",
+        "D084"
+      ]
+    }
+  ],
+  "image_to_pages": {
+    "UI-REF-001": [
+      "UIB-P09"
+    ],
+    "UI-REF-002": [
+      "UIB-P20"
+    ],
+    "UI-REF-003": [
+      "UIB-P26",
+      "UIB-P31"
+    ],
+    "UI-REF-004": [
+      "UIB-P21"
+    ],
+    "UI-REF-005": [
+      "UIB-P18",
+      "UIB-P21"
+    ],
+    "UI-REF-006": [
+      "UIB-P20"
+    ],
+    "UI-REF-007": [
+      "UIB-P18",
+      "UIB-P34"
+    ],
+    "UI-REF-008": [
+      "UIB-P23"
+    ],
+    "UI-REF-009": [
+      "UIB-P12"
+    ],
+    "UI-REF-010": [
+      "UIB-P18"
+    ],
+    "UI-REF-011": [
+      "UIB-P18",
+      "UIB-P34"
+    ],
+    "UI-REF-012": [
+      "UIB-P18"
+    ],
+    "UI-REF-013": [
+      "UIB-P16"
+    ],
+    "UI-REF-014": [
+      "UIB-P02",
+      "UIB-P06"
+    ],
+    "UI-REF-015": [
+      "UIB-P18"
+    ],
+    "UI-REF-016": [
+      "UIB-P22"
+    ],
+    "UI-REF-017": [
+      "UIB-P18"
+    ],
+    "UI-REF-018": [
+      "UIB-P18"
+    ],
+    "UI-REF-019": [
+      "UIB-P18"
+    ],
+    "UI-REF-020": [
+      "UIB-P05"
+    ],
+    "UI-REF-021": [
+      "UIB-P04"
+    ],
+    "UI-REF-022": [
+      "UIB-P18"
+    ],
+    "UI-REF-023": [
+      "UIB-P14"
+    ],
+    "UI-REF-024": [
+      "UIB-P13",
+      "UIB-P21"
+    ],
+    "UI-REF-025": [
+      "UIB-P19"
+    ],
+    "UI-REF-026": [
+      "UIB-P18"
+    ],
+    "UI-REF-027": [
+      "UIB-P24"
+    ],
+    "UI-REF-028": [
+      "UIB-P24"
+    ],
+    "UI-REF-029": [
+      "UIB-P11"
+    ],
+    "UI-REF-030": [
+      "UIB-P18"
+    ],
+    "UI-REF-031": [
+      "UIB-P18"
+    ],
+    "UI-REF-032": [
+      "UIB-P10"
+    ],
+    "UI-REF-033": [
+      "UIB-P17"
+    ],
+    "UI-REF-034": [
+      "UIB-P19"
+    ],
+    "UI-REF-035": [
+      "UIB-P25",
+      "UIB-P28",
+      "UIB-P29",
+      "UIB-P31",
+      "UIB-P32"
+    ],
+    "UI-REF-036": [
+      "UIB-P15"
+    ],
+    "ARCHIVE-HOME-V2": [
+      "UIB-P01",
+      "UIB-P02",
+      "UIB-P03"
+    ],
+    "ARCHIVE-THREE-PANEL-V1": [
+      "UIB-P06",
+      "UIB-P07",
+      "UIB-P08"
+    ]
+  },
+  "audit_family_to_pages": {
+    "UIA-S01": [
+      "UIB-P01",
+      "UIB-P02"
+    ],
+    "UIA-S02": [
+      "UIB-P06"
+    ],
+    "UIA-S03": [
+      "UIB-P07",
+      "UIB-P08"
+    ],
+    "UIA-S04": [
+      "UIB-P09"
+    ],
+    "UIA-S05": [
+      "UIB-P10",
+      "UIB-P11"
+    ],
+    "UIA-S06": [
+      "UIB-P12",
+      "UIB-P13"
+    ],
+    "UIA-S07": [
+      "UIB-P14",
+      "UIB-P15",
+      "UIB-P16"
+    ],
+    "UIA-S08": [
+      "UIB-P17"
+    ],
+    "UIA-S09": [
+      "UIB-P18"
+    ],
+    "UIA-S10": [
+      "UIB-P19",
+      "UIB-P20"
+    ],
+    "UIA-S11": [
+      "UIB-P21"
+    ],
+    "UIA-S12": [
+      "UIB-P25",
+      "UIB-P26",
+      "UIB-P28"
+    ],
+    "UIA-S13": [
+      "UIB-P04",
+      "UIB-P05"
+    ],
+    "UIA-S14": [
+      "UIB-P22",
+      "UIB-P23"
+    ],
+    "UIA-S15": [
+      "UIB-P24"
+    ],
+    "UIA-S16": [
+      "UIB-P02",
+      "UIB-P03",
+      "UIB-P34"
+    ],
+    "UIA-S17": [
+      "UIB-P27",
+      "UIB-P28",
+      "UIB-P29",
+      "UIB-P30",
+      "UIB-P32",
+      "UIB-P35"
+    ],
+    "UIA-S18": [
+      "UIB-P31",
+      "UIB-P33"
+    ],
+    "UIA-S19": [
+      "UIB-P29"
+    ]
+  },
+  "finding_dispositions": [
+    {
+      "id": "UIB-D01",
+      "source_finding": "UIA-F01",
+      "original_finding_status": "open",
+      "documentation_disposition": "existing_rule_text_supplied",
+      "documents": [
+        "docs/design/M0_03B_PAGE_AND_COMPONENT_SPEC.md",
+        "docs/design/M0_03B_STATE_AND_ROLE_SPEC.md"
+      ],
+      "written": "评价沿用SC-01/06：1至5星、有效条数好评率、零样本暂无评价；未将4.9解释为新平均分。",
+      "remaining": "4.9图示原意、显示精度/争议流程与真实匿名安全仍未验证。",
+      "product_approval_added": false,
+      "risk_closed": false,
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-D02",
+      "source_finding": "UIA-F02",
+      "original_finding_status": "open",
+      "documentation_disposition": "boundary_text_supplied_policy_pending",
+      "documents": [
+        "docs/design/M0_03B_FORM_FIELD_SPEC.md",
+        "docs/design/M0_03B_PAGE_AND_COMPONENT_SPEC.md"
+      ],
+      "written": "不增加自由帖子标签；预设话题/个人兴趣只保留观察，不批准字典或新增编辑能力。",
+      "remaining": "字典、可编辑范围与P级仍需负责人决定，不能据合并默许。",
+      "product_approval_added": false,
+      "risk_closed": false,
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-D03",
+      "source_finding": "UIA-F03",
+      "original_finding_status": "open",
+      "documentation_disposition": "draft_field_proposal_supplied",
+      "documents": [
+        "docs/design/M0_03B_FORM_FIELD_SPEC.md"
+      ],
+      "written": "非校园生活标题原则必填、生活选填，明确是公共初稿延续的待确认提议。",
+      "remaining": "最终字段必填批准未新增；三联图不改，不能从无星号断言可空。",
+      "product_approval_added": false,
+      "risk_closed": false,
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-D04",
+      "source_finding": "UIA-F04",
+      "original_finding_status": "open",
+      "documentation_disposition": "role_constraint_supplied",
+      "documents": [
+        "docs/design/M0_03B_PAGE_AND_COMPONENT_SPEC.md",
+        "docs/design/M0_03B_STATE_AND_ROLE_SPEC.md"
+      ],
+      "written": "015添加图仅允许作者/任务授权编辑上下文；访客详情不提供上传。",
+      "remaining": "原图角色未核实；后续接口/对象权限及文件安全需要真实测试。",
+      "product_approval_added": false,
+      "risk_closed": false,
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-D05",
+      "source_finding": "UIA-F05",
+      "original_finding_status": "open",
+      "documentation_disposition": "action_separation_supplied",
+      "documents": [
+        "docs/design/M0_03B_PAGE_AND_COMPONENT_SPEC.md",
+        "docs/design/M0_03B_STATE_AND_ROLE_SPEC.md"
+      ],
+      "written": "联系TA进入会话；我想一起进入意向并等待确认；卡片和详情不强行同一按钮。",
+      "remaining": "实际导航与服务端合同未实施/未验证。",
+      "product_approval_added": false,
+      "risk_closed": false,
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-D06",
+      "source_finding": "UIA-F06",
+      "original_finding_status": "open",
+      "documentation_disposition": "scenario_contract_boundary_pending",
+      "documents": [
+        "docs/design/M0_03B_FORM_FIELD_SPEC.md",
+        "docs/design/M0_03B_STATE_AND_ROLE_SPEC.md"
+      ],
+      "written": "活动两模式/审核待批不占额采用已有规则；拼车代申、普通搭子、拼单人数不复用活动容量。",
+      "remaining": "陪同身份、重复/取消/占额计数及发起人是否计入仍待决。",
+      "product_approval_added": false,
+      "risk_closed": false,
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-D07",
+      "source_finding": "UIA-F07",
+      "original_finding_status": "open",
+      "documentation_disposition": "parameter_references_supplied",
+      "documents": [
+        "docs/design/M0_03B_FORM_FIELD_SPEC.md"
+      ],
+      "written": "长度/数量/金额/时间、单位与上下限使用参数台账占位，样例数字不冻结。",
+      "remaining": "M0-04/06参数、单位及前后端校验合同未批准/未执行。",
+      "product_approval_added": false,
+      "risk_closed": false,
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-D08",
+      "source_finding": "UIA-F08",
+      "original_finding_status": "open",
+      "documentation_disposition": "privacy_states_supplied",
+      "documents": [
+        "docs/design/M0_03B_PAGE_AND_COMPONENT_SPEC.md",
+        "docs/design/M0_03B_STATE_AND_ROLE_SPEC.md"
+      ],
+      "written": "七类匿名、评论/主页/关注/私信/分享/附件的显示及拒绝边界均写入。",
+      "remaining": "匿名DTO、文件元数据、聚合推断及真实越权测试仍未运行。",
+      "product_approval_added": false,
+      "risk_closed": false,
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-D09",
+      "source_finding": "UIA-F09",
+      "original_finding_status": "open",
+      "documentation_disposition": "written_state_contract_supplied",
+      "documents": [
+        "docs/design/M0_03B_STATE_AND_ROLE_SPEC.md",
+        "docs/design/M0_03B_PAGE_AND_COMPONENT_SPEC.md"
+      ],
+      "written": "补齐加载/空/失败/重试/审核/拒绝/完成/到期/删除等状态及恢复动作。",
+      "remaining": "没有补画新UI或运行应用，视觉/业务状态验收不宣称通过。",
+      "product_approval_added": false,
+      "risk_closed": false,
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-D10",
+      "source_finding": "UIA-F10",
+      "original_finding_status": "open",
+      "documentation_disposition": "theme_and_accessibility_contract_supplied",
+      "documents": [
+        "docs/design/M0_03B_THEME_ACCESSIBILITY_SPEC.md"
+      ],
+      "written": "补主题选择/语义token、字体/触控/键盘/减少动态效果规则，并计算旧候选配色对比度。",
+      "remaining": "深色色值、具体触控/字体/动效数值仍待明确；未真机/屏幕阅读验证，不称无障碍合规。",
+      "product_approval_added": false,
+      "risk_closed": false,
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-D11",
+      "source_finding": "UIA-F11",
+      "original_finding_status": "open",
+      "documentation_disposition": "target_flow_text_supplied",
+      "documents": [
+        "docs/design/M0_03B_PAGE_AND_COMPONENT_SPEC.md"
+      ],
+      "written": "补搜索、登录认证、评价、反馈、注销、分享、认领联系及必要后台的文字路径。",
+      "remaining": "无原图页面只记文字规范覆盖；不冒充已有视觉稿、实现或许可。",
+      "product_approval_added": false,
+      "risk_closed": false,
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-D12",
+      "source_finding": "UIA-F12",
+      "original_finding_status": "open",
+      "documentation_disposition": "platform_dependencies_preserved",
+      "documents": [
+        "docs/design/M0_03B_PAGE_AND_COMPONENT_SPEC.md",
+        "docs/design/M0_03B_THEME_ACCESSIBILITY_SPEC.md"
+      ],
+      "written": "当前Flutter Android/iOS方向与历史小程序外观区分，相关平台入口标APP待决。",
+      "remaining": "APP-DEC-01～06仍待批准，未选提供方/推送/分享替代/渠道/预算。",
+      "product_approval_added": false,
+      "risk_closed": false,
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "UIB-D13",
+      "source_finding": "UIA-F13",
+      "original_finding_status": "open",
+      "documentation_disposition": "asset_provenance_gate_preserved",
+      "documents": [
+        "docs/design/M0_03B_THEME_ACCESSIBILITY_SPEC.md"
+      ],
+      "written": "局部普通兔子和授权素材使用边界写清，截图不裁切成生产资源。",
+      "remaining": "独立素材与字体许可凭据仍未提供，不能关闭素材风险或宣告完整M0-03结束。",
+      "product_approval_added": false,
+      "risk_closed": false,
+      "runtime_validation": "not_run"
+    }
+  ],
+  "parameters": [
+    {
+      "id": "PAR-TITLE",
+      "name": "标题长度",
+      "unit": "字符/计数口径待定",
+      "next_stage": "M0-04/06",
+      "value": null,
+      "status": "not_frozen",
+      "note": "UI-REF-001等0/30不是批准值"
+    },
+    {
+      "id": "PAR-BODY",
+      "name": "正文长度",
+      "unit": "字符/计数口径待定",
+      "next_stage": "M0-04/06",
+      "value": null,
+      "status": "not_frozen",
+      "note": "0/500仅样例"
+    },
+    {
+      "id": "PAR-INTENT",
+      "name": "意向留言长度",
+      "unit": "字符/计数口径待定",
+      "next_stage": "M0-04/06",
+      "value": null,
+      "status": "not_frozen",
+      "note": "0/200仅样例"
+    },
+    {
+      "id": "PAR-IMAGES",
+      "name": "图片数量与文件限制",
+      "unit": "每帖/消息数、字节、像素、类型分别定",
+      "next_stage": "M0-04/06/07",
+      "value": null,
+      "status": "not_frozen",
+      "note": "最多9张为旧建议，不当已批准上限"
+    },
+    {
+      "id": "PAR-TIME",
+      "name": "时间/时区/截止关系",
+      "unit": "明确时区、精度、允许范围",
+      "next_stage": "M0-04/06",
+      "value": null,
+      "status": "not_frozen",
+      "note": "不从截图示例锁定默认日期"
+    },
+    {
+      "id": "PAR-MONEY",
+      "name": "金额/报酬/分摊",
+      "unit": "货币、精度、范围、是否允许零另定",
+      "next_stage": "M0-04/06",
+      "value": null,
+      "status": "not_frozen",
+      "note": "仅信息不收款，不从样例定上下限"
+    },
+    {
+      "id": "PAR-CAPACITY",
+      "name": "人数/代申请占额",
+      "unit": "人/份/组及是否含发起人分场景",
+      "next_stage": "M0-05/06/08",
+      "value": null,
+      "status": "not_frozen",
+      "note": "活动已有规则保留，跨场景仍待决"
+    },
+    {
+      "id": "PAR-RETRY",
+      "name": "超时/退避/重试窗口",
+      "unit": "毫秒/秒及上限",
+      "next_stage": "M0-04/06",
+      "value": null,
+      "status": "not_frozen",
+      "note": "写入结果未知始终用同一幂等标识核对"
+    },
+    {
+      "id": "PAR-RATING",
+      "name": "好评率显示精度",
+      "unit": "百分数显示精度，公式不变",
+      "next_stage": "M0-06/08",
+      "value": null,
+      "status": "not_frozen",
+      "note": "不自定四舍五入或新分母"
+    },
+    {
+      "id": "PAR-ACCESS",
+      "name": "触控/字体/动效预算",
+      "unit": "逻辑尺寸、缩放档、时长分别定",
+      "next_stage": "M0-03后续/M0-04/10",
+      "value": null,
+      "status": "not_frozen",
+      "note": "旧px不是Flutter逻辑像素；APP-DEC-05仍待批"
+    }
+  ],
+  "official_sources": [
+    {
+      "id": "EXT-WCAG-TEXT",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+      "checked_date": "2026-10-17",
+      "scope": "普通文本4.5:1、大文本3:1；阈值比较不得先四舍五入；Web标准作为本项目校核参考，不声明App合规"
+    },
+    {
+      "id": "EXT-WCAG-NONTEXT",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html",
+      "checked_date": "2026-10-17",
+      "scope": "必要非文本组件/状态信息与相邻色3:1，按适用条件；装饰不等于交互线索"
+    },
+    {
+      "id": "EXT-WCAG-FORMULA",
+      "url": "https://www.w3.org/TR/WCAG22/#dfn-relative-luminance",
+      "checked_date": "2026-10-17",
+      "scope": "sRGB分量阈值0.04045，亮度加权及(L亮+0.05)/(L暗+0.05)"
+    },
+    {
+      "id": "EXT-ANDROID",
+      "url": "https://developer.android.com/guide/topics/ui/accessibility/apps",
+      "checked_date": "2026-10-17",
+      "scope": "Android触控区域至少48dp建议及元素说明；仅平台参考，不自动冻结Flutter双端阈值"
+    }
+  ]
+}
