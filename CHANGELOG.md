@@ -1,8 +1,25 @@
+# 2026-10-17｜PR #11 合并后，PR #12 安全同步 main
+
+- [PR #11](https://github.com/wz901943-cmyk/campus-square/pull/11) 已于北京时间 2026-10-17 13:44:25 合并；最新 main 核验基准 `06ac761c3df32dac52b62e9958427d4878e2cbdf`。本次只把该 main 通过普通双父 Merge 整合到既有 [PR #12](https://github.com/wz901943-cmyk/campus-square/pull/12) 分支 `docs/ui-reference-batch-20261017`；未修改本地或远端 main，也未合并 PR #12。
+- PR #12 原 HEAD `1057ee12baecb17c79f382aa83f74db24f4fe15c`；五份重叠文档逐份协调：四份源文档保留双方新增正文与共同旧正文，知识包用未修改的原脚本重新生成。过程、精确基准与检查见 [同步报告](docs/sync/PR12_UI_ARCHIVE_RECONCILIATION_20261017.md)；最终交付 SHA 以 PR 实际 HEAD 为准。
+- 36 张批量原图、UI-REF-001～036、逐图 `user_confirmed_final` 及用户最终确认依据继续有效；PR #11 的 `homepage-v2.png` 和 `ui-three-panel-v1.png` 同时保留，合计 38 张原图。原图、两个来源清单与批量索引不改写。图片最终确认、归档交付人验、PR 合并分别记录，不互相推断。
+- 本次交付人工验收仍 `not_reviewed`，PR #12 保持 Open / Draft / 未合并，不改 Ready、不自批。APP-DEC-01～06 仍 `pending_user_approval`，十四风险门禁仍 open；不启动 M0-03A、完整 M0-03、Flutter/HarmonyOS 或业务开发、构建、迁移、部署，不替换外部 ChatGPT 附件。完成本次交付后停止。
+
+**下方两次归档内容保留各自交付时点的原文。旧“PR #11 未合并”“尚不导入另一分支”“缺图/待确认”只属历史，不覆盖本节及36图的 user_confirmed_final；既定产品与工程约束继续有效。**
+
+---
+
 # 2026-10-17｜36张最终确认 UI 参考图批量归档
 
 原样归档 `picture.zip` 的全部36张图（31PNG/5JPEG），保留原名和 `picture/` 层级，建立 [UI_REFERENCE_INDEX.md](docs/design/references/UI_REFERENCE_INDEX.md) 及 [机器清单](docs/design/references/UI_REFERENCE_MANIFEST.json)，逐图登记 UI-REF-001～036、页面/交互状态、尺寸、SHA-256 和 user_confirmed_final；本次用户最终确认单独记录于决策日志。包内完全相同重复组及与 PR #11 两图的完全相同匹配均为0，不删原图；37个ZIP条目全部核对，临时ZIP不提交。同步设计入口、进度、交接及原脚本知识包，冻结原件/历史证据保留；独立素材和许可不推定具备。交付独立 Draft PR 待审，不修改/合并 main 或 PR #11，不启动 M0-03A/完整 M0-03，不生成新图或编写客户端代码。
 
 以下保留此前事件及其时点陈述，本批36图的最终确认状态以上方和本次来源登记为准。
+
+# 2026-10-17｜用户提供的两张 UI 原图原样归档
+
+在独立分支原样新增 `homepage-v2.png`、`ui-three-panel-v1.png`，以 [来源登记](docs/design/references/README.md) 和 [机器清单](docs/design/references/sources.json) 登记原始字节 SHA-256、尺寸、来源、归档标签及未知信息；只为现有 UI 初稿补参考链接，同步进度/交接并用原生成器刷新知识包。历史缺图记录、原件和冻结需求不改写；许可及具体视觉确认仍待核，完整 M0-03 未启动，六待决/十四开放门禁不变。交付独立 Draft PR、人工验收 not_reviewed；不生成新 UI、不开发客户端、不合并、不部署。
+
+以下为此前事件及其原时点状态。
 
 # 2026-10-17｜PR #9 合并后权威状态同步与知识包刷新
 

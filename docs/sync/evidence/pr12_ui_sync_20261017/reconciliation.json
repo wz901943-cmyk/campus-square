@@ -1,0 +1,110 @@
+{
+  "task": "PR12-UI-ARCHIVE-SYNC-20261017",
+  "recorded_at_utc": "2026-10-17T05:49:30.602014+00:00",
+  "authority": "Current explicit user request: synchronize PR12 to latest main; preserve both archives; regenerate and check; keep Draft; no main modification/PR12 merge/M0-03A/Flutter.",
+  "user_message_timestamp": null,
+  "user_message_permalink": null,
+  "base": "c2e420a0822468d8786f09c004ded55fbcc3d003",
+  "pr12_start": "1057ee12baecb17c79f382aa83f74db24f4fe15c",
+  "main": "06ac761c3df32dac52b62e9958427d4878e2cbdf",
+  "main_parents": [
+    "c2e420a0822468d8786f09c004ded55fbcc3d003",
+    "9b5a9fa6b65d6753d3c7a6f19c7835c85222b0ec"
+  ],
+  "pr11": {
+    "url": "https://github.com/wz901943-cmyk/campus-square/pull/11",
+    "state": "closed",
+    "merged": true,
+    "merge_commit": "06ac761c3df32dac52b62e9958427d4878e2cbdf",
+    "merged_at_utc": "2026-10-17T05:44:25Z"
+  },
+  "pr12": {
+    "url": "https://github.com/wz901943-cmyk/campus-square/pull/12",
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "start_head": "1057ee12baecb17c79f382aa83f74db24f4fe15c"
+  },
+  "merge_method": "ordinary merge, first parent PR12 original HEAD, second parent latest main; no rebase/force push/main update",
+  "observed_unmerged_files": [
+    "CHANGELOG.md",
+    "CHATGPT_KNOWLEDGE_PACK.md",
+    "HANDOFF.md",
+    "PROJECT_PROGRESS.md",
+    "docs/design/UI_DESIGN_SYSTEM.md"
+  ],
+  "resolutions": [
+    {
+      "path": "CHANGELOG.md",
+      "base_sha256": "f63e1aea9148a427397b11fff126fcb77f538ec594c954523167c626cb10da8e",
+      "pr12_sha256": "763f699a89e3bffdc02e38fba4e13ac5fb416dc8a449fab43e9ce57abbcdc0ce",
+      "main_sha256": "95b4290129e9ecf8e26de1cb20d2893b6702f8db87b1d80be3ca434c707ccc17",
+      "pr12_prefix_sha256": "268051f16ea8ab0c8c1f098210c6589716e8fa5ad16abb2efc8a1e8023073806",
+      "main_prefix_sha256": "e9da18787e95f65452e2a10e4659d565eaede93ab17005d04bb314652b473e4a",
+      "pr12_prefix_bytes": 1002,
+      "main_prefix_bytes": 740,
+      "coordinated_sha256": "8422a3a5d01c0545358ee6e6e28ec79ea2dbf79ebc0a69eb340352205c8fb4c0",
+      "common_body_preserved": true,
+      "both_addition_blocks_preserved": true,
+      "resolution": "Current-status preface + exact PR12 addition bytes + exact main/PR11 addition bytes + one exact common body."
+    },
+    {
+      "path": "CHATGPT_KNOWLEDGE_PACK.md",
+      "base_sha256": "6bf925b593feff8ecdedebfe1211564be316adf98c7ae209b41cff7e8d9b6ed8",
+      "pr12_sha256": "a9852624adab9243e8dd55eed3facfac9ed46bee9211b92eacc116a0202d07df",
+      "main_sha256": "469ad565f1f49e30ce49efdc91ddaf433038dd6124936ea6c25c4ad9a21bc1ed",
+      "resolution": "Regenerate using unchanged scripts/build_chatgpt_pack.py after both source deltas are preserved; never select a parent snapshot."
+    },
+    {
+      "path": "HANDOFF.md",
+      "base_sha256": "89bb7611e1c3709cd72e0b63c607bed7675b5fb4c369ecda2ec6ff7bc2cfd32a",
+      "pr12_sha256": "cfdf79283fc638b07da63b1b78606663ce0754e5184b953f551955c5f8713d80",
+      "main_sha256": "f815c13da8936cdf520332457b2bc945e41fa35b18bc799bd4d801e5a682ddce",
+      "pr12_prefix_sha256": "d914f7438a4e6ef3d4074ab2117b10bf3beb7554318698f3cd36a6ab1aea836f",
+      "main_prefix_sha256": "417249ba9fe29a5652b3c5275557dcfdea8f3a68cef84f97d965a2ffa9df9541",
+      "pr12_prefix_bytes": 2279,
+      "main_prefix_bytes": 1800,
+      "coordinated_sha256": "4105cebf5b641eba60624ef7a2e860c8ee960a3851b7eb5f0d4762c8fad8f2cd",
+      "common_body_preserved": true,
+      "both_addition_blocks_preserved": true,
+      "resolution": "Current-status preface + exact PR12 addition bytes + exact main/PR11 addition bytes + one exact common body."
+    },
+    {
+      "path": "PROJECT_PROGRESS.md",
+      "base_sha256": "fa801ec1e8bbac70e0ac089e3b85406ed66fbbbe1b40c36034b29d28614ac8e9",
+      "pr12_sha256": "db3d051db10a8522c25877d42f4474013e4c44d9c56fd50c38ddeb57ec013275",
+      "main_sha256": "3d8c298b62c0278f209156f59a4a2a70b608c23c14d1271c6f7c3abd3136c626",
+      "pr12_prefix_sha256": "ea37934d746dc197718b3cc0625779d1c89fa99451c9a2230a1ac670bed55518",
+      "main_prefix_sha256": "66c5db3d3814e99645e7bf1ae412b80bc934c5da190924510f77ef697ed26c90",
+      "pr12_prefix_bytes": 2268,
+      "main_prefix_bytes": 1788,
+      "coordinated_sha256": "ef4772e45d537a6dca74a70311326940a154e23e17b9dc1857fe19b825132a5c",
+      "common_body_preserved": true,
+      "both_addition_blocks_preserved": true,
+      "resolution": "Current-status preface + exact PR12 addition bytes + exact main/PR11 addition bytes + one exact common body."
+    },
+    {
+      "path": "docs/design/UI_DESIGN_SYSTEM.md",
+      "base_sha256": "7639471181b0b5ef3436b91ea5f25505c0eab45dbe3bf2ea746814500d1dfb9a",
+      "pr12_sha256": "53bcaf38e43511a267e0f3ff415655b968511f2fd443b4f2d27f71fcc35f6896",
+      "main_sha256": "ba05b2872096816d8c20e4ff972b1c870963f9eb40c8238e7f4c766963a169a2",
+      "pr12_prefix_sha256": "b10189a3d8db580c79d51e8a092a1dcc7318c71a68923adbafd5eaa53592af4c",
+      "main_prefix_sha256": "8a0c7028368fdb6b0b521792aff3a664065ee1de15b5ed1a4b1a803025752876",
+      "pr12_prefix_bytes": 1022,
+      "main_prefix_bytes": 914,
+      "coordinated_sha256": "7c94340e7cde2f9c8b516ce81799a7ab333d14d5a018c62b3ab7bbe83f31c18c",
+      "common_body_preserved": true,
+      "both_addition_blocks_preserved": true,
+      "resolution": "Current-status preface + exact PR12 addition bytes + exact main/PR11 addition bytes + one exact common body."
+    }
+  ],
+  "archive_image_count": 38,
+  "batch_user_confirmed_final": 36,
+  "human_acceptance_status": "not_reviewed",
+  "accepted_by": null,
+  "accepted_at": null,
+  "acceptance_evidence": null,
+  "m0_03a_started": false,
+  "flutter_started": false,
+  "external_chatgpt_attachments_updated": false
+}
