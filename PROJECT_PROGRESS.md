@@ -1,3 +1,7 @@
+# 2026-10-17｜CR-APP-001 AGENTS 客户端基线澄清
+
+仅在 AGENTS.md「架构与工程」原 D062/D068 技术段旁追加历史/当前基线说明，引用既有 CR-APP-001 / APP-DEC-07；原句、冻结需求、待决状态与历史证据不变。本次文档/知识检查及提交结果见 PR #6 本次补充说明；未开发、未启动 M0-03，人工验收仍 not_reviewed。
+
 # APP-DEC-07｜HarmonyOS 后续适配决策补充（2026-10-17 登记）
 
 项目负责人于 2026-10-16 正式确认：**Flutter 是 V1.0 的主客户端技术，首期开发 Android + iOS；HarmonyOS 作为第三客户端，纳入后续适配目标，但当前不启动 HarmonyOS 开发。** HarmonyOS 不属于当前 Android/iOS 首期实施范围；后续启动须另建实施任务、技术评估、测试和人工验收。[APP-DEC-07 登记](docs/reviews/CR-APP-001/HARMONYOS_DECISION.md)；批准来源为本次用户明确指令，精确时刻/原消息永久链接未知留空。

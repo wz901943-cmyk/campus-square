@@ -1,7 +1,7 @@
 # 校园信息广场 · ChatGPT × Codex 知识快照 V1.0
 
-- 生成时间（UTC）：2026-10-16T16:32:20+00:00
-- Git HEAD：e69aa991fbd5d55562c3781dd1146536804caae3
+- 生成时间（UTC）：2026-10-17T00:13:40+00:00
+- Git HEAD：30020e8cf08246762f8fa777b337528027f0ab03
 - 设计基线：D100，V1.0 冻结、受控变更，M0–M6 阶段交付
 - 注意：这是静态快照；不自动更新 ChatGPT 项目附件，不证明最新 GitHub 仓库状态或业务测试
 
@@ -9,10 +9,10 @@
 
 - PROJECT_CONTEXT.md SHA256 前16位: 90eb8a4408532126
 - DECISION_LOG.md SHA256 前16位: 095fe25e9909c62f
-- PROJECT_PROGRESS.md SHA256 前16位: 8b0cadab9ae3d067
-- HANDOFF.md SHA256 前16位: e319bf1e9f9c42f0
+- PROJECT_PROGRESS.md SHA256 前16位: c9e6b2b876c643c5
+- HANDOFF.md SHA256 前16位: e53442b8d7887ce1
 - SYNC_POLICY.md SHA256 前16位: f2912d88c52b2b5a
-- AGENTS.md SHA256 前16位: a8ffb8464a10236a
+- AGENTS.md SHA256 前16位: 339f2ba70ad44708
 - docs/requirements/DECISION_MATRIX.md SHA256 前16位: 620d3abb153b826e
 - docs/requirements/PRIORITY_SCOPE.md SHA256 前16位: adee5eaaf2449a88
 - docs/PRD.md SHA256 前16位: 27ca9705119e30be
@@ -200,6 +200,10 @@ GitHub 仓库经审批合并后的代码、文档与实际测试为权威事实�
 ---
 
 ## 来源：PROJECT_PROGRESS.md
+
+# 2026-10-17｜CR-APP-001 AGENTS 客户端基线澄清
+
+仅在 AGENTS.md「架构与工程」原 D062/D068 技术段旁追加历史/当前基线说明，引用既有 CR-APP-001 / APP-DEC-07；原句、冻结需求、待决状态与历史证据不变。本次文档/知识检查及提交结果见 PR #6 本次补充说明；未开发、未启动 M0-03，人工验收仍 not_reviewed。
 
 # APP-DEC-07｜HarmonyOS 后续适配决策补充（2026-10-17 登记）
 
@@ -421,6 +425,10 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：HANDOFF.md
+
+# 2026-10-17｜CR-APP-001 AGENTS 客户端基线澄清
+
+读取 AGENTS.md「架构与工程」的就地说明：原微信小程序段为历史基线；当前 Flutter + Dart 首期 Android/iOS，HarmonyOS 后续适配、当前不开发。仅澄清既有决策并按规则同步进度/日志/知识包；PR #6 保持 Draft/未合并，人工验收 not_reviewed，完成后停止等负责人审查。
 
 # APP-DEC-07｜HarmonyOS 后续适配决策补充（2026-10-17 登记）
 
@@ -685,6 +693,8 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ## 架构与工程
 
 D062、D068：微信原生小程序、FastAPI、Vue 3；PostgreSQL、Redis、对象存储按阶段接入；模块化 Monorepo。遵守模块边界、统一契约和服务端权限。D069 使用功能分支、PR、合并前测试、代码审核、版本标签和更新日志；正式发布另行批准。D070–D071、D092 关联需求、Issue、PR、代码、测试、文档和版本，同步更新进度及相关说明。
+
+> **当前客户端基线说明：** 上段 D062、D068 中的微信原生小程序技术记录属于历史基线，原始冻结选择与来源保留；当前受控客户端方向以 [CR-APP-001](docs/reviews/CR-APP-001/README.md) 和 [APP-DEC-07](docs/reviews/CR-APP-001/HARMONYOS_DECISION.md) 为准：**Flutter + Dart 首期支持 Android 与 iOS；HarmonyOS 为后续适配目标，当前不开发**。FastAPI、Vue 3、PostgreSQL、Redis、对象存储及既定产品需求不变；本说明不增加业务实现范围。
 
 ## Codex 权限
 
