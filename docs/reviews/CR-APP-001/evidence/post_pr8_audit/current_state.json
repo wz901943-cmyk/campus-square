@@ -1,0 +1,226 @@
+{
+  "task": "post_PR8_governance_audit",
+  "baseline_main": "16c060f7b626d6d8a78d030742943c9a9ed145a4",
+  "branch": "docs/post-pr8-state-consistency",
+  "verified_at_utc": "2026-10-17T01:11:08.829726+00:00",
+  "PRs": [
+    {
+      "number": 5,
+      "state": "closed",
+      "merged": true,
+      "merge_commit_sha": "428dd210df0db06ce7f272b3194b8dfb66925d88",
+      "head_sha": "7be4fdc8ca96d570d4e0eca7e2e0888e9c5dfc3a",
+      "merged_at": "2026-10-16T14:09:56Z",
+      "url": "https://github.com/wz901943-cmyk/campus-square/pull/5"
+    },
+    {
+      "number": 6,
+      "state": "closed",
+      "merged": true,
+      "merge_commit_sha": "b11817290ed7d665cea0a676fcaca0a29582a9de",
+      "head_sha": "203c5462071f643ab4e5950ddf63757acb145bae",
+      "merged_at": "2026-10-17T00:36:58Z",
+      "url": "https://github.com/wz901943-cmyk/campus-square/pull/6"
+    },
+    {
+      "number": 7,
+      "state": "closed",
+      "merged": true,
+      "merge_commit_sha": "7f732908a1e54cba6c7bb08c8bd803f2a672b2f3",
+      "head_sha": "2323e6f3270a6ab3028bbf4215cff991c868b6c0",
+      "merged_at": "2026-10-17T00:51:45Z",
+      "url": "https://github.com/wz901943-cmyk/campus-square/pull/7"
+    },
+    {
+      "number": 8,
+      "state": "closed",
+      "merged": true,
+      "merge_commit_sha": "16c060f7b626d6d8a78d030742943c9a9ed145a4",
+      "head_sha": "5bf0d02bfa7ac04f273d7f900920382a23d8468b",
+      "merged_at": "2026-10-17T00:59:23Z",
+      "url": "https://github.com/wz901943-cmyk/campus-square/pull/8"
+    }
+  ],
+  "assessment": {
+    "id": "CR-APP-001",
+    "human_acceptance_status": "accepted",
+    "acceptance_source": "Project owner explicit objective; merged POST_MERGE_STATUS_SYNC.md at baseline main",
+    "original_message_permalink": null,
+    "original_exact_accepted_at": null,
+    "merge_authorization": "Project owner explicitly authorized PR6 merge; already executed before this task",
+    "native_APPROVE_review_created": false,
+    "native_review_evidence": "PR6 review list read as []; prior 422 reason recorded in merged POST_MERGE_STATUS_SYNC.md, not re-executed"
+  },
+  "M0_02_status": "accepted",
+  "PR5_merged": true,
+  "SC_01_06_status": "approved",
+  "stable_REQ_count": 35,
+  "former_candidates": {
+    "P1": 11,
+    "P2": 3,
+    "pending": 0
+  },
+  "pending_decisions": [
+    {
+      "id": "APP-DEC-01",
+      "topic": "主账号登录/实名与校园认证分层/iOS等价登录",
+      "status": "pending_user_approval",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null
+    },
+    {
+      "id": "APP-DEC-02",
+      "topic": "SC-04小程序码受控替代",
+      "status": "pending_user_approval",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null
+    },
+    {
+      "id": "APP-DEC-03",
+      "topic": "地域/主体/渠道和iOS分发",
+      "status": "pending_user_approval",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null
+    },
+    {
+      "id": "APP-DEC-04",
+      "topic": "推送通道/覆盖/隐私与费用",
+      "status": "pending_user_approval",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null
+    },
+    {
+      "id": "APP-DEC-05",
+      "topic": "最低OS/设备/Mac/性能及预算",
+      "status": "pending_user_approval",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null
+    },
+    {
+      "id": "APP-DEC-06",
+      "topic": "Apple匿名用途风险与签署顺序",
+      "status": "pending_user_approval",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null
+    }
+  ],
+  "risk_gates": [
+    {
+      "id": "B01",
+      "status": "open"
+    },
+    {
+      "id": "B02",
+      "status": "open"
+    },
+    {
+      "id": "B03",
+      "status": "open"
+    },
+    {
+      "id": "B04",
+      "status": "open"
+    },
+    {
+      "id": "B05",
+      "status": "open"
+    },
+    {
+      "id": "B06",
+      "status": "open"
+    },
+    {
+      "id": "B07",
+      "status": "open"
+    },
+    {
+      "id": "R08",
+      "status": "open"
+    },
+    {
+      "id": "R09",
+      "status": "open"
+    },
+    {
+      "id": "R10",
+      "status": "open"
+    },
+    {
+      "id": "R11",
+      "status": "open"
+    },
+    {
+      "id": "R12",
+      "status": "open"
+    },
+    {
+      "id": "R13",
+      "status": "open"
+    },
+    {
+      "id": "R14",
+      "status": "open"
+    }
+  ],
+  "SC04_replacement_approved": false,
+  "distribution_channels_selected": [],
+  "client_direction": {
+    "primary": "Flutter + Dart",
+    "initial": [
+      "Android",
+      "iOS"
+    ],
+    "future_third_client": "HarmonyOS",
+    "HarmonyOS_development": "not_started"
+  },
+  "preserved_stack": [
+    "FastAPI",
+    "Vue 3",
+    "PostgreSQL",
+    "Redis",
+    "object storage",
+    "modular Monorepo"
+  ],
+  "M0_03_started": false,
+  "client_implementation": "not_started",
+  "business_tests": "not_run",
+  "device_profile": "not_run",
+  "deployment": "not_run",
+  "this_task": {
+    "approval_scope": "governance audit, necessary documentation repairs, real checks and one independent Draft PR",
+    "human_acceptance_status": "not_reviewed",
+    "human_reviewer": null,
+    "human_accepted_at": null,
+    "human_acceptance_evidence": null,
+    "new_PR_merge_authorization": null,
+    "new_PR_ready_authorization": null,
+    "next_stage_authorization": null,
+    "documentation_status": "completed",
+    "validation_evidence": "docs/reviews/CR-APP-001/evidence/post_pr8_audit/validation_results.json",
+    "remote_publication_authorization": {
+      "status": "approved",
+      "approved_by": "project_owner_current_user",
+      "source": "Explicit reply to the current chat authorization question",
+      "verbatim_reply": "授权提交并创建新 Draft PR",
+      "scope": "Commit the prepared 30 documentation/audit files to docs/post-pr8-state-consistency and create exactly one new Draft PR targeting main",
+      "supersedes": "Earlier only-PR6 minimal-clarification/no-new-PR scope restriction for this post-PR8 audit task",
+      "approved_at": null,
+      "source_message_permalink": null,
+      "recorded_at_utc": "2026-10-17T01:22:36.774747+00:00",
+      "excluded": [
+        "merge",
+        "mark ready",
+        "human acceptance",
+        "M0-03",
+        "client development"
+      ]
+    }
+  },
+  "preserved_historical_context": "Existing evidence/reconcile/context.json and task_record.json describe their original pre-merge event only; do not rewrite them to match this later state."
+}

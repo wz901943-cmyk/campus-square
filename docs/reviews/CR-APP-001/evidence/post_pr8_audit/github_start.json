@@ -1,0 +1,43 @@
+{
+  "main": "16c060f7b626d6d8a78d030742943c9a9ed145a4",
+  "prs": [
+    {
+      "number": 5,
+      "state": "closed",
+      "merged": true,
+      "merge_commit_sha": "428dd210df0db06ce7f272b3194b8dfb66925d88",
+      "head_sha": "7be4fdc8ca96d570d4e0eca7e2e0888e9c5dfc3a",
+      "merged_at": "2026-10-16T14:09:56Z",
+      "url": "https://github.com/wz901943-cmyk/campus-square/pull/5"
+    },
+    {
+      "number": 6,
+      "state": "closed",
+      "merged": true,
+      "merge_commit_sha": "b11817290ed7d665cea0a676fcaca0a29582a9de",
+      "head_sha": "203c5462071f643ab4e5950ddf63757acb145bae",
+      "merged_at": "2026-10-17T00:36:58Z",
+      "url": "https://github.com/wz901943-cmyk/campus-square/pull/6"
+    },
+    {
+      "number": 7,
+      "state": "closed",
+      "merged": true,
+      "merge_commit_sha": "7f732908a1e54cba6c7bb08c8bd803f2a672b2f3",
+      "head_sha": "2323e6f3270a6ab3028bbf4215cff991c868b6c0",
+      "merged_at": "2026-10-17T00:51:45Z",
+      "url": "https://github.com/wz901943-cmyk/campus-square/pull/7"
+    },
+    {
+      "number": 8,
+      "state": "closed",
+      "merged": true,
+      "merge_commit_sha": "16c060f7b626d6d8a78d030742943c9a9ed145a4",
+      "head_sha": "5bf0d02bfa7ac04f273d7f900920382a23d8468b",
+      "merged_at": "2026-10-17T00:59:23Z",
+      "url": "https://github.com/wz901943-cmyk/campus-square/pull/8"
+    }
+  ],
+  "PR6_reviews": [],
+  "acceptance_source": "Current project-owner objective and merged docs/reviews/CR-APP-001/POST_MERGE_STATUS_SYNC.md at 16c060f7b626d6d8a78d030742943c9a9ed145a4; original conversation permalink and exact acceptance time unavailable"
+}

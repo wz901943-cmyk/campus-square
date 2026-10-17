@@ -1,0 +1,1282 @@
+{
+  "baseline_commit": "16c060f7b626d6d8a78d030742943c9a9ed145a4",
+  "searched_at_utc": "2026-10-17T01:16:25.441982+00:00",
+  "command": [
+    "rg",
+    "--json",
+    "--hidden",
+    "--no-ignore",
+    "PR\\s*#?\\s*[5-8](?:[^0-9]|$)|PR[5-8](?:_[A-Za-z]+)*|not_reviewed|pending_user_approval|未合并|等待.{0,18}(?:合并|审查)|微信(?:原生)?小程序|(?:baseline|current|latest|base)_main(?:_sha)?|main_head|main.{0,35}(?:HEAD|当前|核验)|(?:当前|最新).{0,35}main|当前.{0,12}(?:任务|阶段)",
+    "."
+  ],
+  "working_directory": "byte-exact git archive of baseline main; no new audit outputs included",
+  "scope": "All tracked repository text including JSON status keys, generated snapshot, original/frozen source and validator assertions; binary originals protected by hashes",
+  "classes": {
+    "A": "Current authority to repair",
+    "B": "History to retain and delimit",
+    "C": "Protected original/frozen/audit record",
+    "D": "Unrelated or correct statement"
+  },
+  "counts": {
+    "D": 109,
+    "B": 179,
+    "A": 148,
+    "C": 527
+  },
+  "total_hits": 963,
+  "columns": [
+    "line",
+    "classification",
+    "reason_id",
+    "full_line_sha256"
+  ],
+  "reasons": {
+    "1": "Correct or procedural statement; outside this status repair",
+    "2": "Earlier event or explicitly historical text; retain and delimit from current authority",
+    "3": "PR7 delivery is now merged, but current preface describes its PR as still pending",
+    "4": "Frozen V1.0 design/source body; current CR direction takes precedence without rewriting original choices",
+    "5": "Active startup guidance still declares mini-program implementation baseline",
+    "6": "Existing version-scoped validator or generator; preserve its assertions",
+    "7": "Current derived snapshot was not regenerated after source updates; regenerate, preserving frozen source bodies",
+    "8": "Original source, frozen decision, machine evidence or previous audit; do not modify",
+    "9": "Active CR authority contradicts merged/accepted PR6 or merged PR7/8/current main",
+    "10": "Old integration baseline/task is still described as current authority",
+    "11": "Retain historical event or unchanged planning constraint; no product change",
+    "12": "Initial assessment or recorded original choice; retain as history",
+    "13": "Dated historical audit or external-source report; current-status index identifies its historical scope"
+  },
+  "note": "One classification per matching baseline line, including PR6_state/PR6_draft/PR6_merged keys; exact content can be recovered at baseline Git SHA and verified with the stored line hash. Earlier 845-line discovery retained locally.",
+  "files": {
+    "CR_TEMPLATE.md": [
+      [5, "D", 1, "80911f07e03d7194efd1b6c024eefd328fdc7d738492ee26b715bcc61894057d"]
+    ],
+    "CHATGPT_PROJECT_INSTRUCTIONS.md": [
+      [3, "D", 1, "fb650fcceb9f2fd59b1937e8a6a2751fc9865580b2966c046f9d9ad23b31828d"]
+    ],
+    "DECISION_LOG.md": [
+      [1, "D", 1, "7a5368699b7ecb72da54256eb42337f1587f4453c31f8e480b952c9ff3efdf4e"],
+      [3, "B", 2, "7041262bad6aad3f53263662bff6ee4a2d9262006a0bafbbed2b620d81637b2f"],
+      [5, "D", 1, "6932d265dc8515ea542cb7bde6c2fb96cb2b4b165e9801b1da42a174132af4d8"],
+      [7, "B", 2, "0d763f3879f06696b97dfcbe8a7d184b94b3d1380c6c43e5054e3fdcc304d907"],
+      [8, "D", 1, "1b75c159cac9d1f8fb789f8f07a61cb44cd00b898b3fde74efa682cc0fcddb8b"],
+      [9, "D", 1, "aa3144096fd40883d07a66c652e76d18abdbfc1cee0c527f30fa2a6fc2fd21bd"],
+      [10, "A", 3, "c91a05cec5d68986a8453e1339cadbd8e46d1a5e1cf5422c39e1d6945cd3fe24"],
+      [18, "B", 2, "ded29717123f9f15a1537e95952801b65c4b972c65284c8e01e87ef52fd4df0a"],
+      [26, "B", 2, "7909885a4efc6674f9e1d7ddf88bc74bacc9f8a4998264ac4e4f8465d7bc7dc7"],
+      [30, "B", 2, "f78ec9947ac5eb8158ca165d48ce5943fae59a03c544040f2d23afe2e252f026"],
+      [32, "B", 2, "9363a78b2af13fbd004788424e86f8e9085d733f88871d33bedd6f385a40d912"],
+      [34, "B", 2, "6eeacfcc09c24265f8b20997620afcbe344711e2ee8a013f4b727a90687a18bd"],
+      [36, "B", 2, "bee372aac8211a79ecd21ddd6c58f65253b9ec108a9dccc67f22f1152bb650d7"],
+      [40, "B", 2, "5497d9456e25321e52243b33e97de699f8fd25e6d93a669a60a73d5484fe8ec4"],
+      [53, "B", 2, "fa61aec0b0eac35cc25e534e145f546a6b2557ccc812b863c4db94eeee5e7ff4"],
+      [91, "B", 2, "bb0b0aeda26537da746db0dcb024c2e00c59761b954b0e474febcc3ff1307caf"],
+      [97, "B", 2, "a9f22e0073e1c714008e6b0ea93fbc1e0dacecacd5d9c1684641d43e4a3b116e"],
+      [99, "B", 2, "6ed73820dcd7b73bf62df06ffc16c413a80e03f31998430ea9461ed26be45a94"],
+      [100, "B", 2, "cc35461be25a41a30ea4c40aafd0ab7ca4db298845bc4ef79cf8089dfe78a483"]
+    ],
+    "CHANGELOG.md": [
+      [1, "D", 1, "1b129bb2b764de25d6c04d235ed1bf622a68fa14230e3a553c04b11efbcfa4bb"],
+      [3, "B", 2, "892bcb8acd3d83360335d6bc4327e6931b3d3f5b6130419bc2a9d27bc550a01a"],
+      [9, "B", 2, "21778a26536a1fb2f1a90bf18d7300cd8f3fa43ddf61cd5aa17b8eb6191d4d30"],
+      [15, "B", 2, "ded29717123f9f15a1537e95952801b65c4b972c65284c8e01e87ef52fd4df0a"],
+      [21, "B", 2, "f78ec9947ac5eb8158ca165d48ce5943fae59a03c544040f2d23afe2e252f026"],
+      [23, "B", 2, "9363a78b2af13fbd004788424e86f8e9085d733f88871d33bedd6f385a40d912"],
+      [25, "B", 2, "6eeacfcc09c24265f8b20997620afcbe344711e2ee8a013f4b727a90687a18bd"],
+      [27, "B", 2, "bee372aac8211a79ecd21ddd6c58f65253b9ec108a9dccc67f22f1152bb650d7"],
+      [31, "B", 2, "5497d9456e25321e52243b33e97de699f8fd25e6d93a669a60a73d5484fe8ec4"],
+      [33, "B", 2, "df94901d6486553e30fb35b19a7c07619f8e3c700af22e1334ebc8d938a019d1"],
+      [37, "B", 2, "35a25c91083ea7cdadd42ae938cf8b5225c6323e569dde8fdcf08dfbda2689f8"],
+      [40, "B", 2, "81faab9d20911c83f3e7f164997d9078f3fe71effc57fd73431b3532fcdf0f4d"],
+      [41, "B", 2, "45df1414452864750897b2fb6a107fa8773bb270cb269aed69851615c4957454"],
+      [52, "B", 2, "d0a886a0f7b4b0d368117bee7fe227aee50944517858f7521613cde9edc4402c"],
+      [53, "B", 2, "e2d1f935f6a5716cad8524389d649cdaaa437a06f54e571c389cdac105628a13"],
+      [54, "B", 2, "3b296b3d3178f477bf2ff1cc655dfa1e8bce30684cac7313ccbbfdbcb8215e23"],
+      [56, "B", 2, "e58a44f8c5dcb34fb5a0f7cad024f32e30ad9f30bf9aaefc9c238c010456a299"],
+      [64, "B", 2, "884f83b1db19621798d61f2e623262ca1e4deef2d4dd02923b2093f2dc4c90e2"],
+      [66, "B", 2, "c96eca7c63fb94128f8b465994951b4138e662ae9d71e2d95f166db8264eceeb"],
+      [79, "B", 2, "ffae5d229b1cbc4ccdb8ff9d7c8f86b7ff417eb82801795a11c2a427cb2c9fd6"],
+      [84, "B", 2, "a94624a71a934497bc0fad52515a95448455bc7f1b360f723ac3e3420ed7af17"],
+      [99, "B", 2, "8a65ddfd1c970795a4d20ec534349077166913330550075c3ce59a91732e28d6"],
+      [103, "B", 2, "581412241788346929e7674f1b0599bf9203bbd4c4b05b2c82cf8535bb8cd528"],
+      [111, "B", 2, "1f060fde3d192abda40eb8f25bd9700766ff4c1e8881dcbbf2dfcfae9a112fce"]
+    ],
+    "AGENTS.md": [
+      [1, "D", 1, "7a5368699b7ecb72da54256eb42337f1587f4453c31f8e480b952c9ff3efdf4e"],
+      [3, "B", 2, "7041262bad6aad3f53263662bff6ee4a2d9262006a0bafbbed2b620d81637b2f"],
+      [5, "D", 1, "6932d265dc8515ea542cb7bde6c2fb96cb2b4b165e9801b1da42a174132af4d8"],
+      [7, "B", 2, "0d763f3879f06696b97dfcbe8a7d184b94b3d1380c6c43e5054e3fdcc304d907"],
+      [8, "D", 1, "1b75c159cac9d1f8fb789f8f07a61cb44cd00b898b3fde74efa682cc0fcddb8b"],
+      [9, "D", 1, "aa3144096fd40883d07a66c652e76d18abdbfc1cee0c527f30fa2a6fc2fd21bd"],
+      [10, "A", 3, "c91a05cec5d68986a8453e1339cadbd8e46d1a5e1cf5422c39e1d6945cd3fe24"],
+      [18, "B", 2, "ded29717123f9f15a1537e95952801b65c4b972c65284c8e01e87ef52fd4df0a"],
+      [22, "B", 2, "f78ec9947ac5eb8158ca165d48ce5943fae59a03c544040f2d23afe2e252f026"],
+      [24, "B", 2, "9363a78b2af13fbd004788424e86f8e9085d733f88871d33bedd6f385a40d912"],
+      [26, "B", 2, "6eeacfcc09c24265f8b20997620afcbe344711e2ee8a013f4b727a90687a18bd"],
+      [28, "B", 2, "bee372aac8211a79ecd21ddd6c58f65253b9ec108a9dccc67f22f1152bb650d7"],
+      [32, "B", 2, "5497d9456e25321e52243b33e97de699f8fd25e6d93a669a60a73d5484fe8ec4"],
+      [34, "B", 2, "79c57fe9c9ec331adeaf786e247fa3d1ec7e5dd1c5c2a14eab811a9f3c0e43dd"],
+      [36, "B", 2, "e492b5060d88d26eb828191353a44d4f5b8acfcf747753d829d54b7fe56d5cd6"],
+      [38, "B", 2, "49545269c90776693b657e99eb1486a16596a618f83fadb9910c27c01769748c"],
+      [50, "B", 2, "b905402711b6b61fabf1948e5e1b52c3d8e445de3cb0af82c89921ebd4f37531"],
+      [62, "B", 2, "b929cd3f4028deb6cb728093fe2816e957bc69ce340abbbbe0bd881b892f87fa"],
+      [64, "B", 2, "72e761775c5838daf67ebae9a7b4ec8504ed8fd27939c5e51167cde1dc476dbe"],
+      [100, "B", 2, "002d2a05952689495925124e3f1abc6c38614196e2fc9ef15e2e2105f97df470"],
+      [101, "B", 2, "372e6ae5b721528484f06c7d2c1a5a1b7b062e4cbc91ad7a97ee7895e18998fd"],
+      [102, "B", 2, "94dafcf48a7f5fd82d27b39276bdba4b04d9c3b618e2ed389e997a703770c8af"]
+    ],
+    "PROJECT_CONTEXT.md": [
+      [1, "D", 1, "7a5368699b7ecb72da54256eb42337f1587f4453c31f8e480b952c9ff3efdf4e"],
+      [3, "B", 2, "7041262bad6aad3f53263662bff6ee4a2d9262006a0bafbbed2b620d81637b2f"],
+      [5, "D", 1, "6932d265dc8515ea542cb7bde6c2fb96cb2b4b165e9801b1da42a174132af4d8"],
+      [7, "B", 2, "0d763f3879f06696b97dfcbe8a7d184b94b3d1380c6c43e5054e3fdcc304d907"],
+      [8, "D", 1, "1b75c159cac9d1f8fb789f8f07a61cb44cd00b898b3fde74efa682cc0fcddb8b"],
+      [9, "D", 1, "aa3144096fd40883d07a66c652e76d18abdbfc1cee0c527f30fa2a6fc2fd21bd"],
+      [10, "A", 3, "c91a05cec5d68986a8453e1339cadbd8e46d1a5e1cf5422c39e1d6945cd3fe24"],
+      [18, "B", 2, "ded29717123f9f15a1537e95952801b65c4b972c65284c8e01e87ef52fd4df0a"],
+      [22, "B", 2, "f78ec9947ac5eb8158ca165d48ce5943fae59a03c544040f2d23afe2e252f026"],
+      [24, "B", 2, "9363a78b2af13fbd004788424e86f8e9085d733f88871d33bedd6f385a40d912"],
+      [26, "B", 2, "6eeacfcc09c24265f8b20997620afcbe344711e2ee8a013f4b727a90687a18bd"],
+      [28, "B", 2, "bee372aac8211a79ecd21ddd6c58f65253b9ec108a9dccc67f22f1152bb650d7"],
+      [32, "B", 2, "5497d9456e25321e52243b33e97de699f8fd25e6d93a669a60a73d5484fe8ec4"],
+      [34, "B", 2, "79c57fe9c9ec331adeaf786e247fa3d1ec7e5dd1c5c2a14eab811a9f3c0e43dd"],
+      [36, "B", 2, "e492b5060d88d26eb828191353a44d4f5b8acfcf747753d829d54b7fe56d5cd6"],
+      [38, "B", 2, "49545269c90776693b657e99eb1486a16596a618f83fadb9910c27c01769748c"],
+      [50, "B", 2, "79827f9c10e7e9e2a4d7241f41fb98a47eb3b58c9d9497bd2f287708d55795e3"],
+      [79, "B", 2, "40eb55a4a16ef897549b6d31df3514d9e84a1e3f73beae7112763c7e84b3be49"]
+    ],
+    "README.md": [
+      [1, "D", 1, "7a5368699b7ecb72da54256eb42337f1587f4453c31f8e480b952c9ff3efdf4e"],
+      [3, "B", 2, "7041262bad6aad3f53263662bff6ee4a2d9262006a0bafbbed2b620d81637b2f"],
+      [5, "D", 1, "6932d265dc8515ea542cb7bde6c2fb96cb2b4b165e9801b1da42a174132af4d8"],
+      [7, "B", 2, "0d763f3879f06696b97dfcbe8a7d184b94b3d1380c6c43e5054e3fdcc304d907"],
+      [8, "D", 1, "1b75c159cac9d1f8fb789f8f07a61cb44cd00b898b3fde74efa682cc0fcddb8b"],
+      [9, "D", 1, "aa3144096fd40883d07a66c652e76d18abdbfc1cee0c527f30fa2a6fc2fd21bd"],
+      [10, "A", 3, "c91a05cec5d68986a8453e1339cadbd8e46d1a5e1cf5422c39e1d6945cd3fe24"],
+      [18, "B", 2, "ded29717123f9f15a1537e95952801b65c4b972c65284c8e01e87ef52fd4df0a"],
+      [22, "B", 2, "f78ec9947ac5eb8158ca165d48ce5943fae59a03c544040f2d23afe2e252f026"],
+      [24, "B", 2, "9363a78b2af13fbd004788424e86f8e9085d733f88871d33bedd6f385a40d912"],
+      [26, "B", 2, "6eeacfcc09c24265f8b20997620afcbe344711e2ee8a013f4b727a90687a18bd"],
+      [28, "B", 2, "bee372aac8211a79ecd21ddd6c58f65253b9ec108a9dccc67f22f1152bb650d7"],
+      [32, "B", 2, "5497d9456e25321e52243b33e97de699f8fd25e6d93a669a60a73d5484fe8ec4"],
+      [34, "B", 2, "79c57fe9c9ec331adeaf786e247fa3d1ec7e5dd1c5c2a14eab811a9f3c0e43dd"],
+      [36, "B", 2, "e492b5060d88d26eb828191353a44d4f5b8acfcf747753d829d54b7fe56d5cd6"],
+      [38, "B", 2, "49545269c90776693b657e99eb1486a16596a618f83fadb9910c27c01769748c"],
+      [46, "B", 2, "db5b5f800fc13705c291f71b9119a5eaf5eb6e335fe880b114928f55aa5bc92f"],
+      [52, "B", 2, "da3bd314bde743eecfe1033202e1bcabf350d7fef719eb9b8e52db42c4c1645e"]
+    ],
+    "HANDOFF.md": [
+      [1, "D", 1, "7a5368699b7ecb72da54256eb42337f1587f4453c31f8e480b952c9ff3efdf4e"],
+      [3, "B", 2, "7041262bad6aad3f53263662bff6ee4a2d9262006a0bafbbed2b620d81637b2f"],
+      [5, "D", 1, "6932d265dc8515ea542cb7bde6c2fb96cb2b4b165e9801b1da42a174132af4d8"],
+      [7, "B", 2, "0d763f3879f06696b97dfcbe8a7d184b94b3d1380c6c43e5054e3fdcc304d907"],
+      [8, "D", 1, "1b75c159cac9d1f8fb789f8f07a61cb44cd00b898b3fde74efa682cc0fcddb8b"],
+      [9, "D", 1, "aa3144096fd40883d07a66c652e76d18abdbfc1cee0c527f30fa2a6fc2fd21bd"],
+      [10, "A", 3, "c91a05cec5d68986a8453e1339cadbd8e46d1a5e1cf5422c39e1d6945cd3fe24"],
+      [16, "B", 2, "81caf3ba33f3c9b8ae2ebb48b0f1b886bd01c429f48648ab6d549057913270e1"],
+      [22, "B", 2, "ded29717123f9f15a1537e95952801b65c4b972c65284c8e01e87ef52fd4df0a"],
+      [24, "B", 2, "0418928ac79c47aff47dc8d438ab9c97392fa029091b40710ebe8081e3a7e4d0"],
+      [28, "B", 2, "f78ec9947ac5eb8158ca165d48ce5943fae59a03c544040f2d23afe2e252f026"],
+      [30, "B", 2, "9363a78b2af13fbd004788424e86f8e9085d733f88871d33bedd6f385a40d912"],
+      [32, "B", 2, "6eeacfcc09c24265f8b20997620afcbe344711e2ee8a013f4b727a90687a18bd"],
+      [34, "B", 2, "bee372aac8211a79ecd21ddd6c58f65253b9ec108a9dccc67f22f1152bb650d7"],
+      [38, "B", 2, "5497d9456e25321e52243b33e97de699f8fd25e6d93a669a60a73d5484fe8ec4"],
+      [40, "B", 2, "df94901d6486553e30fb35b19a7c07619f8e3c700af22e1334ebc8d938a019d1"],
+      [46, "B", 2, "a3dce6a85f1dc503b5063a1bf697cae24dc122cf0d2f28a3888c4de9bd4ca9b6"],
+      [48, "B", 2, "e492b5060d88d26eb828191353a44d4f5b8acfcf747753d829d54b7fe56d5cd6"],
+      [50, "B", 2, "49545269c90776693b657e99eb1486a16596a618f83fadb9910c27c01769748c"],
+      [52, "B", 2, "f3127f01e7b5b91c4c5775258bc81ba4875bb71233b0e4b84fd303d209888e60"],
+      [73, "B", 2, "d0a886a0f7b4b0d368117bee7fe227aee50944517858f7521613cde9edc4402c"],
+      [74, "B", 2, "e2d1f935f6a5716cad8524389d649cdaaa437a06f54e571c389cdac105628a13"],
+      [75, "B", 2, "3b296b3d3178f477bf2ff1cc655dfa1e8bce30684cac7313ccbbfdbcb8215e23"],
+      [77, "B", 2, "e58a44f8c5dcb34fb5a0f7cad024f32e30ad9f30bf9aaefc9c238c010456a299"],
+      [85, "B", 2, "7c363adaee0f16513178bda513383a29eeba5ee6f8c472b9dc21b8dea3b52ccc"],
+      [87, "B", 2, "840f719a1adeb1fa21cbec763e65fd3ec6fab289dbd74fd78de37464e560dc8e"],
+      [95, "B", 2, "4425fa4d04db0d8fb7b3f45af0992a3c4acde890376e16952c2a1a4c2a3cdb93"],
+      [102, "B", 2, "0aacc1c378c947104ebb84e3d41af1322679014ce4303250cd661be79cc32afd"],
+      [112, "B", 2, "b124ca93bc3d299362edba7e8c85214cf16b2f05a616c339a2c4922c9fa82af1"],
+      [115, "B", 2, "cc22bd466fa7bc55355f8a8df12610b48e6085c2de72e7e83e8c627852be0040"],
+      [117, "B", 2, "4f2c7a65d330398a5305dfcae3c62ba8b2430349853d0c64e52d73b743f29b5f"],
+      [127, "B", 2, "0ce7fb04cb5a8511957aebba3f636610ddfcf39ec5b7c99964e6375a81fd8557"],
+      [135, "B", 2, "ad18ff1b8fa3e113f8e3677a1ee4cf396fedc5a326d6398ae8811ec9521b9d5a"],
+      [142, "B", 2, "f09a3a6dc75063eada8cb037e382408ebb0457da8eba3a8741c07495eecb3df5"]
+    ],
+    "docs/ENGINEERING_STANDARDS.md": [
+      [19, "C", 4, "c92be3e41dc8ea4a30288f1a2c6f9af7ea560b0a1bc8cb0fef5ce6da274b2709"]
+    ],
+    "docs/decisions/CHANGE_CONTROL.md": [
+      [53, "C", 4, "cd4d859e5783c80a73d00f148fffc867e45d3faea36815f7a364bddf7ce95e97"]
+    ],
+    "prompts/CODEX_NEW_SESSION.md": [
+      [1, "A", 5, "1b2ff78f15c6097c4f1d95aa953112f12b5c5a844d6708b70c047fde0f25553c"],
+      [5, "D", 1, "562b44c4dbe2ea0bab4d1b00bc47cc595d6129d203ba13538df21b60dfa3026f"],
+      [8, "D", 1, "2607fbb6d4141abf7303e92eeb865e9f5f6a61f86999da3d6aaf7e09721cd453"]
+    ],
+    "prompts/CHATGPT_REVIEW_SESSION.md": [
+      [1, "D", 1, "00a817a5a24d4b3c0cad72cd0bc578fd7417ce8ce34032363a02997885f560f9"]
+    ],
+    "prompts/CODEX_M0_START.md": [
+      [4, "A", 5, "1d38bccf21ff8b005c41e6cf9fe64d7420d89c826a7a008df5faa790fe9d22e0"]
+    ],
+    "SYNC_POLICY.md": [
+      [1, "D", 1, "7a5368699b7ecb72da54256eb42337f1587f4453c31f8e480b952c9ff3efdf4e"],
+      [3, "B", 2, "7041262bad6aad3f53263662bff6ee4a2d9262006a0bafbbed2b620d81637b2f"],
+      [5, "D", 1, "6932d265dc8515ea542cb7bde6c2fb96cb2b4b165e9801b1da42a174132af4d8"],
+      [7, "B", 2, "0d763f3879f06696b97dfcbe8a7d184b94b3d1380c6c43e5054e3fdcc304d907"],
+      [8, "D", 1, "1b75c159cac9d1f8fb789f8f07a61cb44cd00b898b3fde74efa682cc0fcddb8b"],
+      [9, "D", 1, "aa3144096fd40883d07a66c652e76d18abdbfc1cee0c527f30fa2a6fc2fd21bd"],
+      [10, "A", 3, "c91a05cec5d68986a8453e1339cadbd8e46d1a5e1cf5422c39e1d6945cd3fe24"],
+      [18, "B", 2, "ded29717123f9f15a1537e95952801b65c4b972c65284c8e01e87ef52fd4df0a"],
+      [22, "B", 2, "f78ec9947ac5eb8158ca165d48ce5943fae59a03c544040f2d23afe2e252f026"],
+      [24, "B", 2, "9363a78b2af13fbd004788424e86f8e9085d733f88871d33bedd6f385a40d912"],
+      [26, "B", 2, "6eeacfcc09c24265f8b20997620afcbe344711e2ee8a013f4b727a90687a18bd"],
+      [28, "B", 2, "bee372aac8211a79ecd21ddd6c58f65253b9ec108a9dccc67f22f1152bb650d7"],
+      [32, "B", 2, "5497d9456e25321e52243b33e97de699f8fd25e6d93a669a60a73d5484fe8ec4"],
+      [34, "B", 2, "79c57fe9c9ec331adeaf786e247fa3d1ec7e5dd1c5c2a14eab811a9f3c0e43dd"],
+      [36, "B", 2, "e492b5060d88d26eb828191353a44d4f5b8acfcf747753d829d54b7fe56d5cd6"],
+      [38, "B", 2, "49545269c90776693b657e99eb1486a16596a618f83fadb9910c27c01769748c"],
+      [70, "B", 2, "87a1c9a90e0ff93498e17fac1c2ec9419b99d06e1d0e66a9d3c6572a31da43e3"]
+    ],
+    "docs/PRD.md": [
+      [7, "C", 4, "108da3018e49ad2460bea59ace592c67a825c82432d2e59406566d10d8735d03"],
+      [265, "C", 4, "307af02a737ad9c57d94534ccd982365831d6324fc76e83f45b24928698c95c5"]
+    ],
+    "PROJECT_PROGRESS.md": [
+      [1, "D", 1, "7a5368699b7ecb72da54256eb42337f1587f4453c31f8e480b952c9ff3efdf4e"],
+      [3, "B", 2, "7041262bad6aad3f53263662bff6ee4a2d9262006a0bafbbed2b620d81637b2f"],
+      [5, "D", 1, "6932d265dc8515ea542cb7bde6c2fb96cb2b4b165e9801b1da42a174132af4d8"],
+      [7, "B", 2, "0d763f3879f06696b97dfcbe8a7d184b94b3d1380c6c43e5054e3fdcc304d907"],
+      [8, "D", 1, "1b75c159cac9d1f8fb789f8f07a61cb44cd00b898b3fde74efa682cc0fcddb8b"],
+      [9, "D", 1, "aa3144096fd40883d07a66c652e76d18abdbfc1cee0c527f30fa2a6fc2fd21bd"],
+      [10, "A", 3, "c91a05cec5d68986a8453e1339cadbd8e46d1a5e1cf5422c39e1d6945cd3fe24"],
+      [16, "B", 2, "ed7e9d82343a30345effccdb620a5e011a94f5be65a4d129b77cf0925b3346e5"],
+      [22, "B", 2, "ded29717123f9f15a1537e95952801b65c4b972c65284c8e01e87ef52fd4df0a"],
+      [24, "B", 2, "eb661f409b99ec5a352484293a0a74608ed1441d842f2710d7ab1e2eddb23c7f"],
+      [28, "B", 2, "f78ec9947ac5eb8158ca165d48ce5943fae59a03c544040f2d23afe2e252f026"],
+      [30, "B", 2, "9363a78b2af13fbd004788424e86f8e9085d733f88871d33bedd6f385a40d912"],
+      [32, "B", 2, "6eeacfcc09c24265f8b20997620afcbe344711e2ee8a013f4b727a90687a18bd"],
+      [34, "B", 2, "bee372aac8211a79ecd21ddd6c58f65253b9ec108a9dccc67f22f1152bb650d7"],
+      [38, "B", 2, "5497d9456e25321e52243b33e97de699f8fd25e6d93a669a60a73d5484fe8ec4"],
+      [40, "B", 2, "df94901d6486553e30fb35b19a7c07619f8e3c700af22e1334ebc8d938a019d1"],
+      [46, "B", 2, "83455a987f678a603705b4d537fe1a38a5b6dcf819e6aea840785fbdd5d55466"],
+      [48, "B", 2, "e492b5060d88d26eb828191353a44d4f5b8acfcf747753d829d54b7fe56d5cd6"],
+      [50, "B", 2, "49545269c90776693b657e99eb1486a16596a618f83fadb9910c27c01769748c"],
+      [54, "B", 2, "184fb442c94f763a129051eb2e1ac71fc8ffb74b5424497f405117e63a73fd86"],
+      [56, "B", 2, "a47504e45d53a0c34b0a50e975e8644bdb89fc4a460bce026b2b50c57dcd3078"],
+      [73, "B", 2, "d0a886a0f7b4b0d368117bee7fe227aee50944517858f7521613cde9edc4402c"],
+      [74, "B", 2, "e2d1f935f6a5716cad8524389d649cdaaa437a06f54e571c389cdac105628a13"],
+      [75, "B", 2, "3b296b3d3178f477bf2ff1cc655dfa1e8bce30684cac7313ccbbfdbcb8215e23"],
+      [77, "B", 2, "e58a44f8c5dcb34fb5a0f7cad024f32e30ad9f30bf9aaefc9c238c010456a299"],
+      [85, "B", 2, "c91810e016ee7702362805ab7aa280ade9096de6e4b8c643366832a777401646"],
+      [86, "B", 2, "c7bf5e0551b7e5d48ffbf528851e03c2278697e27c45a9ceddf417b46ec5335c"],
+      [87, "B", 2, "c0ac271c0c77dd306df3d1d9f01b4094f0c422372cc6f121fb370d27119bcf8c"],
+      [98, "B", 2, "6ff266a933c279734c2ef84ad37633ecc76aaed5ac21cd59c8d21157ca11e9db"],
+      [103, "B", 2, "1bf1bcd1d947ba477709a1b88291e62e0423b524850e50eaacde6a5e87a9a0c2"],
+      [115, "B", 2, "9039cabbd2f7252754b0c839a4492d32de1cf7b72a406543cedf9ba2e7b2b0f4"],
+      [116, "B", 2, "1a8b620bed7084dbb9267069425509945bf7c3a7b864b4fc864b18c815cb3caf"],
+      [120, "B", 2, "b640ad7ce48794e72150f765a711d555d7e7e40989126d2fc237c49f9d99eff7"],
+      [124, "B", 2, "bec3cf48d551be7fd363e8b0df5fc9e6930731cc056f2468e2874f1aa8b0b58e"],
+      [129, "B", 2, "b7ad488a8fe398dc39f7362982ad9160ecb571fe35acc44b9b9c32f9e49fe628"],
+      [136, "B", 2, "2b8eec28bd6d0481b9e5d4c8b1989faf2a27c7f35db667bb29a79f0a5cfd684f"],
+      [169, "B", 2, "1d705630c8de443737e8d2d30e1184fd2254a89af628850d05db6312202e9bce"],
+      [201, "B", 2, "c120294f792996556ecc55da0111e87b72e7b933d44c8ed9153914842c18f214"],
+      [232, "B", 2, "2a899cbe09320074943e036a870d535b95e893f34656014c0edca5c941a1221f"]
+    ],
+    "scripts/check_cr_app_001.py": [
+      [14, "D", 6, "5c6a4c3958672fd39fc656fa89080bcc3c10abc202fdc4222c976ade1afd2832"],
+      [74, "D", 6, "28825285cafa08dc1ced43d54bddd40e3d11817e7d991958fd0dc2d6550520b7"],
+      [81, "D", 6, "81949a1d8e98726bfd1438168ebf78abc3f5565372fd89bca28fdeb5751a71d8"],
+      [83, "D", 6, "bf1ea9a8723b0362d8273400f5a804e221650c875b9045760063eafb274c5058"],
+      [84, "D", 6, "8face2ffe6ebf2a6e5a8963ba768ce7dbd2ad0c9ca05f472530990f9aa9bab92"],
+      [100, "D", 6, "c856fdd71856945c20b7227335763f4db64d6e7040f30128e0be1ab2dfc77059"],
+      [102, "D", 6, "76553b2524126f93f0d87de22427cc884a617c825e87702b52cbabc350a15be1"],
+      [110, "D", 6, "709e207e23a35bbc62918e5449bec32e41a597c89c8285502829ebf1fb44aecb"],
+      [116, "D", 6, "5ebb4abe75787fc2f033f3af70f386f4446981b5b1c0dc942c74b15e83ad7a69"],
+      [157, "D", 6, "799dfb37b1b416e1f25de08ea2b6bb841a530059bf889121647ff6ad2b1fdaec"],
+      [163, "D", 6, "154f17ed586eace796cf11fad40c51b3eb0b6f9dc5cb61f5d4dd5b8eaa1d043f"],
+      [164, "D", 6, "10a3db752d899becaa439910287e528f8108ae32166d5d2f1a628ec0a2b850f0"]
+    ],
+    "scripts/build_m0_01_register.py": [
+      [201, "D", 6, "7bc9cdfb3e30128075f2ebe5c0bdfb9aaba4537f7b9a498e6844337e33d40e3d"],
+      [210, "D", 6, "a23931e53245bdf134bb72f1ae6959a658549c48b3ffdee91e0753b8d9333811"],
+      [214, "D", 6, "cc33bcbc484994d889736f0b549744d839aec27479f34b3208f8aca67da8a89c"]
+    ],
+    "docs/design/UI_DESIGN_SYSTEM.md": [
+      [40, "C", 4, "fd140c4675217c446b372fe385a21b99ca5911e41c327671d9fdf31f9c148073"],
+      [165, "C", 4, "25ca07359d7e31e7d90b18103db567ed9657911b87ee8c06be90d8e7493b36cc"]
+    ],
+    "CHATGPT_KNOWLEDGE_PACK.md": [
+      [1, "A", 7, "7a5368699b7ecb72da54256eb42337f1587f4453c31f8e480b952c9ff3efdf4e"],
+      [3, "A", 7, "7041262bad6aad3f53263662bff6ee4a2d9262006a0bafbbed2b620d81637b2f"],
+      [5, "A", 7, "6932d265dc8515ea542cb7bde6c2fb96cb2b4b165e9801b1da42a174132af4d8"],
+      [7, "A", 7, "0d763f3879f06696b97dfcbe8a7d184b94b3d1380c6c43e5054e3fdcc304d907"],
+      [8, "A", 7, "1b75c159cac9d1f8fb789f8f07a61cb44cd00b898b3fde74efa682cc0fcddb8b"],
+      [9, "A", 7, "aa3144096fd40883d07a66c652e76d18abdbfc1cee0c527f30fa2a6fc2fd21bd"],
+      [10, "A", 7, "c91a05cec5d68986a8453e1339cadbd8e46d1a5e1cf5422c39e1d6945cd3fe24"],
+      [52, "A", 7, "ded29717123f9f15a1537e95952801b65c4b972c65284c8e01e87ef52fd4df0a"],
+      [56, "A", 7, "f78ec9947ac5eb8158ca165d48ce5943fae59a03c544040f2d23afe2e252f026"],
+      [58, "A", 7, "9363a78b2af13fbd004788424e86f8e9085d733f88871d33bedd6f385a40d912"],
+      [60, "A", 7, "6eeacfcc09c24265f8b20997620afcbe344711e2ee8a013f4b727a90687a18bd"],
+      [62, "A", 7, "bee372aac8211a79ecd21ddd6c58f65253b9ec108a9dccc67f22f1152bb650d7"],
+      [66, "A", 7, "5497d9456e25321e52243b33e97de699f8fd25e6d93a669a60a73d5484fe8ec4"],
+      [68, "A", 7, "79c57fe9c9ec331adeaf786e247fa3d1ec7e5dd1c5c2a14eab811a9f3c0e43dd"],
+      [70, "A", 7, "e492b5060d88d26eb828191353a44d4f5b8acfcf747753d829d54b7fe56d5cd6"],
+      [72, "A", 7, "49545269c90776693b657e99eb1486a16596a618f83fadb9910c27c01769748c"],
+      [84, "A", 7, "79827f9c10e7e9e2a4d7241f41fb98a47eb3b58c9d9497bd2f287708d55795e3"],
+      [113, "A", 7, "40eb55a4a16ef897549b6d31df3514d9e84a1e3f73beae7112763c7e84b3be49"],
+      [129, "A", 7, "ded29717123f9f15a1537e95952801b65c4b972c65284c8e01e87ef52fd4df0a"],
+      [137, "A", 7, "7909885a4efc6674f9e1d7ddf88bc74bacc9f8a4998264ac4e4f8465d7bc7dc7"],
+      [141, "A", 7, "f78ec9947ac5eb8158ca165d48ce5943fae59a03c544040f2d23afe2e252f026"],
+      [143, "A", 7, "9363a78b2af13fbd004788424e86f8e9085d733f88871d33bedd6f385a40d912"],
+      [145, "A", 7, "6eeacfcc09c24265f8b20997620afcbe344711e2ee8a013f4b727a90687a18bd"],
+      [147, "A", 7, "bee372aac8211a79ecd21ddd6c58f65253b9ec108a9dccc67f22f1152bb650d7"],
+      [151, "A", 7, "5497d9456e25321e52243b33e97de699f8fd25e6d93a669a60a73d5484fe8ec4"],
+      [164, "A", 7, "fa61aec0b0eac35cc25e534e145f546a6b2557ccc812b863c4db94eeee5e7ff4"],
+      [202, "A", 7, "bb0b0aeda26537da746db0dcb024c2e00c59761b954b0e474febcc3ff1307caf"],
+      [208, "A", 7, "a9f22e0073e1c714008e6b0ea93fbc1e0dacecacd5d9c1684641d43e4a3b116e"],
+      [210, "A", 7, "6ed73820dcd7b73bf62df06ffc16c413a80e03f31998430ea9461ed26be45a94"],
+      [211, "A", 7, "cc35461be25a41a30ea4c40aafd0ab7ca4db298845bc4ef79cf8089dfe78a483"],
+      [221, "A", 7, "ed7e9d82343a30345effccdb620a5e011a94f5be65a4d129b77cf0925b3346e5"],
+      [227, "A", 7, "ded29717123f9f15a1537e95952801b65c4b972c65284c8e01e87ef52fd4df0a"],
+      [229, "A", 7, "eb661f409b99ec5a352484293a0a74608ed1441d842f2710d7ab1e2eddb23c7f"],
+      [233, "A", 7, "f78ec9947ac5eb8158ca165d48ce5943fae59a03c544040f2d23afe2e252f026"],
+      [235, "A", 7, "9363a78b2af13fbd004788424e86f8e9085d733f88871d33bedd6f385a40d912"],
+      [237, "A", 7, "6eeacfcc09c24265f8b20997620afcbe344711e2ee8a013f4b727a90687a18bd"],
+      [239, "A", 7, "bee372aac8211a79ecd21ddd6c58f65253b9ec108a9dccc67f22f1152bb650d7"],
+      [243, "A", 7, "5497d9456e25321e52243b33e97de699f8fd25e6d93a669a60a73d5484fe8ec4"],
+      [245, "A", 7, "df94901d6486553e30fb35b19a7c07619f8e3c700af22e1334ebc8d938a019d1"],
+      [251, "A", 7, "83455a987f678a603705b4d537fe1a38a5b6dcf819e6aea840785fbdd5d55466"],
+      [253, "A", 7, "e492b5060d88d26eb828191353a44d4f5b8acfcf747753d829d54b7fe56d5cd6"],
+      [255, "A", 7, "49545269c90776693b657e99eb1486a16596a618f83fadb9910c27c01769748c"],
+      [259, "A", 7, "184fb442c94f763a129051eb2e1ac71fc8ffb74b5424497f405117e63a73fd86"],
+      [261, "A", 7, "a47504e45d53a0c34b0a50e975e8644bdb89fc4a460bce026b2b50c57dcd3078"],
+      [278, "A", 7, "d0a886a0f7b4b0d368117bee7fe227aee50944517858f7521613cde9edc4402c"],
+      [279, "A", 7, "e2d1f935f6a5716cad8524389d649cdaaa437a06f54e571c389cdac105628a13"],
+      [280, "A", 7, "3b296b3d3178f477bf2ff1cc655dfa1e8bce30684cac7313ccbbfdbcb8215e23"],
+      [282, "A", 7, "e58a44f8c5dcb34fb5a0f7cad024f32e30ad9f30bf9aaefc9c238c010456a299"],
+      [290, "A", 7, "c91810e016ee7702362805ab7aa280ade9096de6e4b8c643366832a777401646"],
+      [291, "A", 7, "c7bf5e0551b7e5d48ffbf528851e03c2278697e27c45a9ceddf417b46ec5335c"],
+      [292, "A", 7, "c0ac271c0c77dd306df3d1d9f01b4094f0c422372cc6f121fb370d27119bcf8c"],
+      [303, "A", 7, "6ff266a933c279734c2ef84ad37633ecc76aaed5ac21cd59c8d21157ca11e9db"],
+      [308, "A", 7, "1bf1bcd1d947ba477709a1b88291e62e0423b524850e50eaacde6a5e87a9a0c2"],
+      [320, "A", 7, "9039cabbd2f7252754b0c839a4492d32de1cf7b72a406543cedf9ba2e7b2b0f4"],
+      [321, "A", 7, "1a8b620bed7084dbb9267069425509945bf7c3a7b864b4fc864b18c815cb3caf"],
+      [325, "A", 7, "b640ad7ce48794e72150f765a711d555d7e7e40989126d2fc237c49f9d99eff7"],
+      [329, "A", 7, "bec3cf48d551be7fd363e8b0df5fc9e6930731cc056f2468e2874f1aa8b0b58e"],
+      [334, "A", 7, "b7ad488a8fe398dc39f7362982ad9160ecb571fe35acc44b9b9c32f9e49fe628"],
+      [341, "A", 7, "2b8eec28bd6d0481b9e5d4c8b1989faf2a27c7f35db667bb29a79f0a5cfd684f"],
+      [374, "A", 7, "1d705630c8de443737e8d2d30e1184fd2254a89af628850d05db6312202e9bce"],
+      [406, "A", 7, "c120294f792996556ecc55da0111e87b72e7b933d44c8ed9153914842c18f214"],
+      [437, "A", 7, "2a899cbe09320074943e036a870d535b95e893f34656014c0edca5c941a1221f"],
+      [446, "A", 7, "81caf3ba33f3c9b8ae2ebb48b0f1b886bd01c429f48648ab6d549057913270e1"],
+      [452, "A", 7, "ded29717123f9f15a1537e95952801b65c4b972c65284c8e01e87ef52fd4df0a"],
+      [454, "A", 7, "0418928ac79c47aff47dc8d438ab9c97392fa029091b40710ebe8081e3a7e4d0"],
+      [458, "A", 7, "f78ec9947ac5eb8158ca165d48ce5943fae59a03c544040f2d23afe2e252f026"],
+      [460, "A", 7, "9363a78b2af13fbd004788424e86f8e9085d733f88871d33bedd6f385a40d912"],
+      [462, "A", 7, "6eeacfcc09c24265f8b20997620afcbe344711e2ee8a013f4b727a90687a18bd"],
+      [464, "A", 7, "bee372aac8211a79ecd21ddd6c58f65253b9ec108a9dccc67f22f1152bb650d7"],
+      [468, "A", 7, "5497d9456e25321e52243b33e97de699f8fd25e6d93a669a60a73d5484fe8ec4"],
+      [470, "A", 7, "df94901d6486553e30fb35b19a7c07619f8e3c700af22e1334ebc8d938a019d1"],
+      [476, "A", 7, "a3dce6a85f1dc503b5063a1bf697cae24dc122cf0d2f28a3888c4de9bd4ca9b6"],
+      [478, "A", 7, "e492b5060d88d26eb828191353a44d4f5b8acfcf747753d829d54b7fe56d5cd6"],
+      [480, "A", 7, "49545269c90776693b657e99eb1486a16596a618f83fadb9910c27c01769748c"],
+      [482, "A", 7, "f3127f01e7b5b91c4c5775258bc81ba4875bb71233b0e4b84fd303d209888e60"],
+      [503, "A", 7, "d0a886a0f7b4b0d368117bee7fe227aee50944517858f7521613cde9edc4402c"],
+      [504, "A", 7, "e2d1f935f6a5716cad8524389d649cdaaa437a06f54e571c389cdac105628a13"],
+      [505, "A", 7, "3b296b3d3178f477bf2ff1cc655dfa1e8bce30684cac7313ccbbfdbcb8215e23"],
+      [507, "A", 7, "e58a44f8c5dcb34fb5a0f7cad024f32e30ad9f30bf9aaefc9c238c010456a299"],
+      [515, "A", 7, "7c363adaee0f16513178bda513383a29eeba5ee6f8c472b9dc21b8dea3b52ccc"],
+      [517, "A", 7, "840f719a1adeb1fa21cbec763e65fd3ec6fab289dbd74fd78de37464e560dc8e"],
+      [525, "A", 7, "4425fa4d04db0d8fb7b3f45af0992a3c4acde890376e16952c2a1a4c2a3cdb93"],
+      [532, "A", 7, "0aacc1c378c947104ebb84e3d41af1322679014ce4303250cd661be79cc32afd"],
+      [542, "A", 7, "b124ca93bc3d299362edba7e8c85214cf16b2f05a616c339a2c4922c9fa82af1"],
+      [545, "A", 7, "cc22bd466fa7bc55355f8a8df12610b48e6085c2de72e7e83e8c627852be0040"],
+      [547, "A", 7, "4f2c7a65d330398a5305dfcae3c62ba8b2430349853d0c64e52d73b743f29b5f"],
+      [557, "A", 7, "0ce7fb04cb5a8511957aebba3f636610ddfcf39ec5b7c99964e6375a81fd8557"],
+      [565, "A", 7, "ad18ff1b8fa3e113f8e3677a1ee4cf396fedc5a326d6398ae8811ec9521b9d5a"],
+      [572, "A", 7, "f09a3a6dc75063eada8cb037e382408ebb0457da8eba3a8741c07495eecb3df5"],
+      [597, "A", 7, "ded29717123f9f15a1537e95952801b65c4b972c65284c8e01e87ef52fd4df0a"],
+      [601, "A", 7, "f78ec9947ac5eb8158ca165d48ce5943fae59a03c544040f2d23afe2e252f026"],
+      [603, "A", 7, "9363a78b2af13fbd004788424e86f8e9085d733f88871d33bedd6f385a40d912"],
+      [605, "A", 7, "6eeacfcc09c24265f8b20997620afcbe344711e2ee8a013f4b727a90687a18bd"],
+      [607, "A", 7, "bee372aac8211a79ecd21ddd6c58f65253b9ec108a9dccc67f22f1152bb650d7"],
+      [611, "A", 7, "5497d9456e25321e52243b33e97de699f8fd25e6d93a669a60a73d5484fe8ec4"],
+      [613, "A", 7, "79c57fe9c9ec331adeaf786e247fa3d1ec7e5dd1c5c2a14eab811a9f3c0e43dd"],
+      [615, "A", 7, "e492b5060d88d26eb828191353a44d4f5b8acfcf747753d829d54b7fe56d5cd6"],
+      [617, "A", 7, "49545269c90776693b657e99eb1486a16596a618f83fadb9910c27c01769748c"],
+      [649, "A", 7, "87a1c9a90e0ff93498e17fac1c2ec9419b99d06e1d0e66a9d3c6572a31da43e3"],
+      [666, "A", 7, "ded29717123f9f15a1537e95952801b65c4b972c65284c8e01e87ef52fd4df0a"],
+      [670, "A", 7, "f78ec9947ac5eb8158ca165d48ce5943fae59a03c544040f2d23afe2e252f026"],
+      [672, "A", 7, "9363a78b2af13fbd004788424e86f8e9085d733f88871d33bedd6f385a40d912"],
+      [674, "A", 7, "6eeacfcc09c24265f8b20997620afcbe344711e2ee8a013f4b727a90687a18bd"],
+      [676, "A", 7, "bee372aac8211a79ecd21ddd6c58f65253b9ec108a9dccc67f22f1152bb650d7"],
+      [680, "A", 7, "5497d9456e25321e52243b33e97de699f8fd25e6d93a669a60a73d5484fe8ec4"],
+      [682, "A", 7, "79c57fe9c9ec331adeaf786e247fa3d1ec7e5dd1c5c2a14eab811a9f3c0e43dd"],
+      [684, "A", 7, "e492b5060d88d26eb828191353a44d4f5b8acfcf747753d829d54b7fe56d5cd6"],
+      [686, "A", 7, "49545269c90776693b657e99eb1486a16596a618f83fadb9910c27c01769748c"],
+      [698, "A", 7, "b905402711b6b61fabf1948e5e1b52c3d8e445de3cb0af82c89921ebd4f37531"],
+      [710, "A", 7, "b929cd3f4028deb6cb728093fe2816e957bc69ce340abbbbe0bd881b892f87fa"],
+      [712, "A", 7, "72e761775c5838daf67ebae9a7b4ec8504ed8fd27939c5e51167cde1dc476dbe"],
+      [748, "A", 7, "002d2a05952689495925124e3f1abc6c38614196e2fc9ef15e2e2105f97df470"],
+      [749, "A", 7, "372e6ae5b721528484f06c7d2c1a5a1b7b062e4cbc91ad7a97ee7895e18998fd"],
+      [750, "A", 7, "94dafcf48a7f5fd82d27b39276bdba4b04d9c3b618e2ed389e997a703770c8af"],
+      [892, "A", 7, "f5a2ffbdee0d281efb13977131b1e037b5b428c2ad3c67f742e64b4741f58532"],
+      [906, "A", 7, "3a92f593817ad67fa3b056ddcb4f8e9f6222fb020ec3e138349b39d0963dd48e"],
+      [919, "A", 7, "108da3018e49ad2460bea59ace592c67a825c82432d2e59406566d10d8735d03"],
+      [1177, "A", 7, "307af02a737ad9c57d94534ccd982365831d6324fc76e83f45b24928698c95c5"],
+      [1198, "A", 7, "ee8cecd930e33167d3a1bdbdcd9d55ae9684d050a7b0f630eadcf6e1ac57f6d3"],
+      [1437, "A", 7, "c92be3e41dc8ea4a30288f1a2c6f9af7ea560b0a1bc8cb0fef5ce6da274b2709"],
+      [1637, "A", 7, "fd140c4675217c446b372fe385a21b99ca5911e41c327671d9fdf31f9c148073"],
+      [1762, "A", 7, "25ca07359d7e31e7d90b18103db567ed9657911b87ee8c06be90d8e7493b36cc"],
+      [1962, "A", 7, "cd4d859e5783c80a73d00f148fffc867e45d3faea36815f7a364bddf7ce95e97"]
+    ],
+    "scripts/check_cr_app_001_reconcile.py": [
+      [66, "D", 6, "8c555365be9792518bff355f70a5dbd8323b65ee0f2ce07ca39a5718fe408866"],
+      [74, "D", 6, "256a7fcbcaf0dc78a75cb36b4e90db3fb7c2e46fd5c87fb02602b0daaf194288"],
+      [78, "D", 6, "a9620c79dde3d55e9339a7854e59661403ae606a8cda97ed1361370346abcf73"],
+      [81, "D", 6, "93d01dcf2dacc6b7b5990a2264bffce176000d790b307ada0c095c050733598b"],
+      [87, "D", 6, "f2edab30a4fb8de4f929fc3fca01c67061c7717a3aeeb1b7072610adb294a704"],
+      [89, "D", 6, "f77a16dc11265ee223d6067569cc5c52054453fdacb0813cb2d946b5818123e1"],
+      [90, "D", 6, "7676eb3575a46d1e045bc9e9c4d65dd3c4519766effabd47a89540b4c6e8717a"],
+      [101, "D", 6, "a0a219c93db6c0c6872ddfaf3d2ff837e23c2ec479bafb192632b278e5e59bf1"],
+      [108, "D", 6, "8833cec1d8adfabdfff7c977390593bb7bbbfe780aa6eb39dc1e55232f211587"],
+      [110, "D", 6, "59e9feaaa224551209a0164bf90a998701a3f4006b2e43a94c494397f2a649fb"],
+      [119, "D", 6, "180641ece5f3954522fb1ff806ebe6807fda269dcba498bf9dede1ed5f98f132"],
+      [122, "D", 6, "b3a6c5af6bed474e1e65d28085722ac82b360020e08726756233ea90e17baafb"],
+      [123, "D", 6, "596b4b501f19f0bbd6eddb53ad005145f8e886f6189b399d331e4a721346fa9e"],
+      [127, "D", 6, "d8f2118743abf7703d0265c9f5419f30b0ee31a4d72ee0cb3748ed92b6c52a4e"],
+      [155, "D", 6, "cc1d6b761b6ab14e817b57cffe98ac25898b9ba1e2f9529f29ce7822fd9baab2"],
+      [208, "D", 6, "17801cce55fe87c8fb121ac171f99cb19b4f1599e2cc699de3bec8ce1e2b8ea6"],
+      [243, "D", 6, "9d964799a1ac4ed82680128ba1daafb1a58ce02656ba4909703ffb5c65fba5dc"],
+      [244, "D", 6, "35826791aeeb96284e6fe026edce6d529243133dbc3c388481c27d8537b1c10c"],
+      [256, "D", 6, "7383144fd0507df86b5191d0f03394254f336aba1d289d741b849cb313634835"],
+      [259, "D", 6, "ebf811dc26594ff78c9b5eb6c23b39060f02e25fddd39af3d35ecd2aea4f6398"],
+      [287, "D", 6, "9b4b19da101a60189b8c500668c4209010db2b9cba6d3d3f3a0c1065cec450d5"]
+    ],
+    "scripts/check_m0_01.py": [
+      [227, "D", 6, "5caffa00c9c3fa02d8fcccbc29025449f9605cb4cb0d22ae793bf1d164e2c74c"],
+      [711, "D", 6, "4e47cd24c3e8c58ca67de6834cbf47fc551f0b992b35e73183243698e335c86e"],
+      [722, "D", 6, "f567dea89802a6ce9acb1f001ecaf1467a63db724bf30e9ebaa29850ac53db34"],
+      [773, "D", 6, "54504a820a44113beb55473a725fe79bf7371fb3018262d2a1bdde49af8d467a"]
+    ],
+    "scripts/check_m0_02.py": [
+      [98, "D", 6, "f4bcabbbbb28de2ff644e8cc3edbbe1aca88893873aaa4ff54d56219874cd68e"],
+      [229, "D", 6, "8009f8f6a141b7a7873f7f8619b75941268a93382fec908c76ee538d5bff394b"],
+      [353, "D", 6, "fbf2e3b05de5ad859e6deb45a0ef8723fea9a7ce752dd69cb93e73bb2e0f6af5"],
+      [371, "D", 6, "f66d442c3e92be87ee55bfcb4bb38061f23140aa1c204ba02ce714f35bb32377"],
+      [422, "D", 6, "e1a2d98f24ec552343fd5064ff5503d24ca1e7ccece246ccef33f4d10177cd01"]
+    ],
+    "docs/requirements/PRIORITY_SCOPE.md": [
+      [15, "C", 8, "f5a2ffbdee0d281efb13977131b1e037b5b428c2ad3c67f742e64b4741f58532"],
+      [29, "C", 8, "3a92f593817ad67fa3b056ddcb4f8e9f6222fb020ec3e138349b39d0963dd48e"]
+    ],
+    "docs/requirements/SOURCE_EVIDENCE.md": [
+      [2824, "C", 8, "5f1265492218edf0c0cfe648d84f27f588555b01995beb167db1ef91e0886634"],
+      [3503, "C", 8, "fd3e65d12e879416d94643e8508aea43b0aabbd58c5cc0a6bfaba89bba4fc403"],
+      [3986, "C", 8, "fee96f054d5a3e412f0a5fc48816783f738eef59f2c6522872f8385e0b114aeb"]
+    ],
+    "docs/TECHNICAL_ARCHITECTURE.md": [
+      [15, "C", 4, "ee8cecd930e33167d3a1bdbdcd9d55ae9684d050a7b0f630eadcf6e1ac57f6d3"]
+    ],
+    "docs/sync/PR3_MANAGEMENT_INTEGRATION.md": [
+      [6, "C", 8, "eeb8e934d52fd503bdc12c2c12682e04b872483a94e31f78c0757b5b058141ba"],
+      [14, "C", 8, "b7dd8b9557e60847689f0ca22b601fce4dc6de0ad774f170ae1da4ccc61334b8"],
+      [15, "C", 8, "c7f3aaf700197460f210e76b6ae43584ac49fbdbab6e13cfa99883f6455b04f3"]
+    ],
+    "docs/reviews/M0-02/ACCEPTANCE_MATRIX.md": [
+      [3, "C", 8, "57b25d07a1b67715eeee4c7749ad72fbb760de7da7c4143d3463721e0d4d12d4"],
+      [7, "C", 8, "0919d62f759dbd312c4f8408e25fba0df8458ed63a7ae10b6cd9bdda3edbd7cb"],
+      [24, "C", 8, "d521cca4980641192fb189eb276aee809e9d6820b9d78cf43fec0577e0080556"]
+    ],
+    "docs/reviews/M0-02/APPROVED_TASK_MAPPING.md": [
+      [3, "C", 8, "a418f1b91e45136df2abc6ddc6c850a852748c4e84d70ebcbde225543528c862"]
+    ],
+    "docs/reviews/M0-00/REVIEW_REPORT.md": [
+      [201, "C", 8, "b375722f9b83cb3a48ca69ab4a0ccd14618dafa4c98dce7f693f974d40d4dc4a"]
+    ],
+    "docs/reviews/M0-00/TASK_EXECUTION_ORDER.md": [
+      [5, "C", 8, "777bf83e4151482ac04254e4c6eb3d1d80ebc5117f99aa7db515537195ca6418"]
+    ],
+    "docs/reviews/M0-00/evidence/input_PROJECT_PROGRESS.md": [
+      [35, "C", 8, "1d705630c8de443737e8d2d30e1184fd2254a89af628850d05db6312202e9bce"]
+    ],
+    "docs/reviews/M0-01/REQUIREMENT_TRACEABILITY.md": [
+      [3, "C", 8, "b721188cbddd0033c8438052f7525c14b454f3ee01804d25dc0611c323439823"],
+      [30, "C", 8, "129e0f401290c4baf3e9db306b7fd316df0fd53d9d1beb4c07151fdc16ef6fd3"]
+    ],
+    "docs/reviews/M0-02/CODEX_HANDOFF.md": [
+      [3, "C", 8, "4f704d56a2380efecc9b0ea4bc2301a3fdd544bfb3cd61351dbf117c581c7cc4"],
+      [5, "C", 8, "a739fed377e672b8904dac5e7a770e3a7c2afb615e2c7a82134cab51aac55b4d"],
+      [9, "C", 8, "3ce6c2eb691dc68753fd6c9689a59726efc1e9b1136cf33699d5472c2fb36751"],
+      [17, "C", 8, "dc6daf76d0cc632bf31c789fdbc1f1aa9d47849819af4f030f3835046a7500b5"],
+      [23, "C", 8, "28d5546e8d874e6356a24851b321dbd1055183b720f0db796d0006e2b8bacd75"],
+      [35, "C", 8, "457a5179a9d25dbc62440a8ad3111eaf2de053dc5f4d8426927190817fc58c12"]
+    ],
+    "docs/reviews/M0-01/CONFLICT_REGISTER.md": [
+      [408, "C", 8, "c76d2b7522bcbc2f6b4a2552768c716598e8515f68d7dda7710ff7eb643741a8"],
+      [630, "C", 8, "230281ab9923a8c8a967bc141333f067895bea36e590b2b1ba78fbaf5c0fb360"],
+      [634, "C", 8, "c30c60a1a04ce52ca1d63d46d4bea3653c2af9761c71fe2386789f3b72e928a3"],
+      [702, "C", 8, "44356c02d94d8cbf7ea91ebdc81865ee57aad3bb8c2d429a5d8c958462783a71"]
+    ],
+    "docs/reviews/M0-00/evidence/verification_results.json": [
+      [167, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"]
+    ],
+    "docs/reviews/M0-01/STATUS_RECORD_RULES.md": [
+      [14, "C", 8, "7370b9ba568963c44513ce3d6845a5d8c58e6dc4fd91b04363fd1f25b1fe9f26"],
+      [17, "C", 8, "b99734597ea4f8abf4f8ba8966d48c1be79222be547eb849b65f2579f9400c44"],
+      [39, "C", 8, "bd4bd389547343b42b337c87e917a80b16a1fde2ee9f999504f231318b0bb5b7"],
+      [46, "C", 8, "136e92931c13e0d6812b0bc73a094440bc7facc773b5e9b7762b5eb7e45781b4"],
+      [47, "C", 8, "fc7692a134dfd4934b6755f4ba032e9e30237c6de5a6ff5fece5e6b3522bd58b"]
+    ],
+    "docs/reviews/M0-00/evidence/input_snapshot.json": [
+      [175, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"]
+    ],
+    "docs/reviews/CR-APP-001/ARCHITECTURE_AND_DEPENDENCIES.md": [
+      [27, "A", 9, "b4a70e569eeeef8477d938ce5c7f1932c838425ab3907a73b599653e44e81608"],
+      [29, "A", 10, "f0eb43e2c21fb360c22c4bc9a0d3b142191a8b63899be95ea10e38e2e3132622"],
+      [33, "D", 11, "cee86e276d149409a77cff44248cbb20aca0172a78a0d201ca079295b8a10f92"],
+      [108, "B", 12, "c6c317646e8f4c0033612eff2181cb167f5cba672fb50b82645c68a0b88c2f82"],
+      [131, "B", 12, "6628000a2f6158d96e367f9ebb060ee1f65c50ca3afb936024a5aa49fe6310cd"]
+    ],
+    "docs/reviews/M0-01/BASELINE_SOURCE_REGISTER.md": [
+      [3, "C", 8, "88aa74901654e56858c2393d213d23d14f0df4a743d3e7ce25631e754542008e"],
+      [12, "C", 8, "498a7ff844d4bd4db5eea85875c4148baa5517e78efa4f26966953206bbaa2c6"],
+      [16, "C", 8, "cc33bcbc484994d889736f0b549744d839aec27479f34b3208f8aca67da8a89c"]
+    ],
+    "docs/reviews/M0-01/VALIDATION_REPORT.md": [
+      [3, "C", 8, "158889b167c57445e2774d54e34dd37a209312d6aa71dfae316ab4967e905ff1"],
+      [38, "C", 8, "342efdeda4eef8f3b176a1d37fa34f9307441239bb17ffa8a07f24ed1c03b2aa"],
+      [66, "C", 8, "1c524485216b48f70b58942f5ec850b8f03d86834a1561660ca78cd50add41af"]
+    ],
+    "docs/reviews/M0-02/evidence/command_runs.json": [
+      [86, "C", 8, "d683da728e76039b46f32339b18ecaa17bc70b58d8441aac569ad1db6b78d782"]
+    ],
+    "docs/reviews/M0-02/evidence/final_diff_review.json": [
+      [48, "C", 8, "f2b7245682291be36302283eef59afc80ef9710d8f52fbb60eaedff1176253a9"],
+      [75, "C", 8, "f2b7245682291be36302283eef59afc80ef9710d8f52fbb60eaedff1176253a9"],
+      [125, "C", 8, "f2b7245682291be36302283eef59afc80ef9710d8f52fbb60eaedff1176253a9"],
+      [151, "C", 8, "279f1fc788e263c976de36ccd7c4e774703ac50c610a15d7fbefbf753629acb1"],
+      [162, "C", 8, "395aa62778972dd18fd6a7e85d23c55a255207cdbfb029674aade81ef76e9b0a"],
+      [165, "C", 8, "fdc92925c634bf22b9a5aaca18ecedb02441a72ce424f2d426c865022f0fe8b3"]
+    ],
+    "docs/reviews/M0-01/evidence/command_runs.json": [
+      [183, "C", 8, "d136c4807bec232b01ffb4ff53587838b0387855de0fb73e40c9e1385debca57"]
+    ],
+    "docs/reviews/M0-02/evidence/human_acceptance_20261016.json": [
+      [7, "C", 8, "8fc39014059dcf17c02e83e664d578f4efda3f377d5f9fc2e64c1b8d3c0b6675"],
+      [26, "C", 8, "991c888f30d66f4d69a23f82114f0b96d1f14b50596bb28cc2063cc1378ee97d"]
+    ],
+    "docs/reviews/M0-02/evidence/git_transport.json": [
+      [15, "C", 8, "9d9541f1b09431cec1464fd4489ac3484519777940e7baf520717f75e62ec9f7"]
+    ],
+    "docs/reviews/CR-APP-001/HARMONYOS_DECISION.md": [
+      [3, "B", 11, "d5dcf549e6e97699607aca339a69512da0654a9e97dba1f879513c6fdc8e252c"],
+      [9, "B", 11, "c59065c81eea51c534d9aa856cfa2cf8a9233ac33666bce9e993041ee913da86"],
+      [15, "D", 11, "47445e9d22b4fc32bebec4290aa5772dca6c45e6f627bd1c4e6e476a2392e379"],
+      [20, "D", 11, "e28bf3e26b132603ca1877adb40ed7a3e6dcc9cf2c42417b630289d73ae4c44c"],
+      [25, "D", 11, "6038b73de11ff334ac8d66a201aff246ccacf6dc2b776ace6630dc79a41c707e"],
+      [40, "A", 9, "ac093fbbe6f65c4ff9870a98aa614c16190d77cda0d43c019d1725333f0a9b18"]
+    ],
+    "docs/reviews/CR-APP-001/HARMONYOS_VALIDATION.md": [
+      [3, "C", 13, "a7333a6d1de758aac7c82952e669ad0218e2bbf3a631f6c6faefdf727102fb93"],
+      [27, "C", 13, "94af5184997da7300303767a5b795ecab71ab245540afd63e0b51b1b15831749"],
+      [30, "C", 13, "f4c308d6fd6495623926562ad01a5247f0756832e024d110103f218d362f6d6b"],
+      [42, "C", 13, "a437f0f44b4cd335011eff8fc0e7e6fdbb47307958d538d08b2fd8bf520a2e2d"],
+      [46, "C", 13, "439fc85a200a42ecaa4b3e94ded4def92d5fc71e99e8a828598f352663d6d651"],
+      [48, "C", 13, "9b9a508d05f27b3b58404cf6611f8ca9f93c23a966254d031747078dce3fb5cc"]
+    ],
+    "docs/reviews/M0-02/evidence/independent_review.json": [
+      [76, "C", 8, "fdc92925c634bf22b9a5aaca18ecedb02441a72ce424f2d426c865022f0fe8b3"],
+      [1840, "C", 8, "e51f5a33a4c7c58d64e1a1fd8ff6eed87c58fbc339215c3b60118491e17485af"]
+    ],
+    "docs/reviews/CR-APP-001/MILESTONE_AND_DOCUMENT_PLAN.md": [
+      [3, "A", 9, "b4a70e569eeeef8477d938ce5c7f1932c838425ab3907a73b599653e44e81608"],
+      [5, "A", 10, "f0eb43e2c21fb360c22c4bc9a0d3b142191a8b63899be95ea10e38e2e3132622"],
+      [9, "D", 11, "cee86e276d149409a77cff44248cbb20aca0172a78a0d201ca079295b8a10f92"],
+      [25, "B", 12, "2d99e1ee6320e951832bcb39f8ea4a119d238064c5c4a1a302b52813b1b8fc4c"],
+      [65, "B", 12, "a97c11ff121266fb3ff1e2d4035190a319a447fa59fd918a80a24574ed9abc2b"],
+      [66, "B", 12, "9ab72a693fb5b8ccd0a384a8492e4da02476a5cda67fa3e2e59cf44a81e5fa56"],
+      [75, "B", 12, "9aba508e93764e1d8a3b0f573b5725d235bfb696a6a70d4eb443883cb1c89d6a"]
+    ],
+    "docs/reviews/M0-02/IMPACT_ANALYSIS.md": [
+      [23, "C", 8, "35681d75fa99a56341208a10c38ede01130c5920051a5af7928b6e2fe8c5ecae"],
+      [33, "C", 8, "5b033616b123ba5546b6ab3f5efebcbab2f8ab3b2ea010c099db2fde6fec0b77"]
+    ],
+    "docs/reviews/M0-01/evidence/conflicts.json": [
+      [840, "C", 8, "b32285860634eed849e84f190d46e63205b71bbfe3af62897a90326a961dac16"],
+      [1358, "C", 8, "1e0dc5ace3bdfa13d790d4ee25936440863d6e00cc87e6109411759ec1424612"],
+      [1365, "C", 8, "408c630a5525bbaf6ff57844bb4f2d469f28254480f543c91cf461cb5cc7a777"]
+    ],
+    "docs/reviews/M0-02/VALIDATION_REPORT.md": [
+      [3, "C", 8, "cbc1b0669bd56d3c986ee55af003077472118dec25210be75dfc76676b1b6013"],
+      [11, "C", 8, "8aafbc6120ae3f155cfd9faf5a5f4b167bfa8b10a57004822f0cb145147e8ae1"],
+      [13, "C", 8, "aa69cce293085afb4ffa26f7ca32c6aa94e3c0a77c71051265b5cbbd623166db"],
+      [48, "C", 8, "5d71697a64da0199a603dd94b580444d266215ba419064e7b85f1f3c8f2b83cc"],
+      [55, "C", 8, "96e714187e5ad7f2c21c40faffee6ee81c713910e51d10fe875f030c3212de40"],
+      [63, "C", 8, "aa06fe5d44a1c0e86c2fa9239f42333b9fc137b211d9d6206b9142826730f032"],
+      [122, "C", 8, "396c4c9ac406712e7409c46acfabfd1aa242d2250f51eb47a6da3dce78faf9be"],
+      [132, "C", 8, "4c2f834acec80c300b16d3bdb6a20574356de40624c152b6bcb2c8afc0fc2069"],
+      [163, "C", 8, "33c1c5ef9c7d84259ca5f986fb657e5192c565836d205bd0d7153fac8bcd6ec9"]
+    ],
+    "docs/reviews/M0-02/HUMAN_ACCEPTANCE_20261016.md": [
+      [3, "C", 8, "b2dc8a568bd221a7074b23166d3e20dccdb3e7c05d83e5cb027d5a0f93bafeec"],
+      [7, "C", 8, "95ec300b6c51eea743e9fa95890b91c8c35db0ff320691d737097147a7868933"],
+      [9, "C", 8, "8ec00bc7fe5175e9cc4729e2277079af3a83173ed511d7a477dee9988ee4d447"],
+      [15, "C", 8, "6753b2e6aacc9295c69f07deea855459d80284c2567c3fa2e955dc99923a0465"],
+      [17, "C", 8, "ee6bc5f11476bf9dde4fabbf2d8d31762ed50786ef490b674d183b2bd33f26bd"]
+    ],
+    "docs/reviews/M0-02/evidence/legacy_before_first_output_exists.json": [
+      [1131, "C", 8, "a93b548d38245241957c1e31cbde7a76c3de1326811ca5756e244d4a9ef2ab16"],
+      [1145, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"]
+    ],
+    "docs/reviews/CR-APP-001/PENDING_DECISIONS.md": [
+      [1, "D", 11, "efdde12d62cb324f65e9685db5348c44ca23973008ced99748006cd65e3d6851"],
+      [3, "D", 11, "007b04afd33eb0eaa9bd50860d577ca8eed2175d28f512a85a7728f03bb4e8aa"],
+      [5, "D", 11, "1e3ef84f61309f4474d2eda043511a828c66f9cb70c6e1235d1b0698ec003242"],
+      [6, "A", 9, "9f96dc1a1c0850cc6a38e936c475df2e6432be1c67870835e4125ebb4b1b8427"],
+      [7, "D", 11, "7de1a021b67c3761ba2ba88f78900d7112d52a965bbf827d14993ad7a21846f1"],
+      [8, "D", 11, "abcb91665d55be256e0b60d187d29eb514dbb4666d87175c083312ec1c04a7ff"],
+      [9, "D", 11, "fa2b18a676a37505ccb19bc3181526e4173bfdc12aaa480be1a1272f8db15f11"],
+      [17, "B", 11, "4d11185cf6d4c4560239c419a862677f10dbf92aebb1447a3cad1e5df6345878"],
+      [21, "D", 11, "edde32cf58840830355cccc2b5c1f68c4e51585703a80f2914399f1322f06778"],
+      [25, "D", 11, "4d17666bbc30fca7997697140e2420ef0b5518fd5a04b47c5b4dbc63583a2c01"],
+      [26, "D", 11, "4fecf9e3fb54924fbfb486b9c704b501aca93cd18e3a88c5bee3a58c2cff6618"],
+      [27, "D", 11, "48f055ba19943a92717f8eccfd182e0f393c7cd7c512c33d44ad73f3986c7e77"],
+      [28, "D", 11, "65c08eb1ad07da760b2fc34b21e750814dd506fd4e810b8efb2d78ed4d286aca"],
+      [29, "D", 11, "aba07092a75e684789eaef4c27734095cc905ea7c4ea422b01bb32c6e2bc7bf4"],
+      [30, "D", 11, "82402400c10065608c3532a024251ef4f569887fb6fbf9dcaab326ea788aa905"],
+      [36, "B", 12, "93b0c961e2354f8208322bbe0f7a1f9bf962e8e13926a13061413c2fbb752033"]
+    ],
+    "docs/reviews/CR-APP-001/POST_MERGE_STATUS_SYNC.md": [
+      [1, "D", 11, "e7e23f76b23bff8398a606d694d7ce5e79778c90db471f9e10a7309c02ecf9f0"],
+      [6, "D", 11, "c140cb27f23d0b8c934a3839b72b8d3dc9cbbea9826d78980b3f11056d4983b5"],
+      [9, "D", 11, "4125091cd831b5faa0f28274a1c610b06f372a98ff0d9a68f706fba85572d080"],
+      [11, "D", 11, "8b71261f4880b2158f65b9adbb1339a55d8ac78cb785c31875d75643226bc661"],
+      [19, "D", 11, "d980d57f06ad64aba4ab6a0d1d485f231c37818f741c0438aefd093ede4034b3"],
+      [21, "D", 11, "1f225cb0612d2560c91519f0e3ba239bfd4ecbe117b64ab3f7e434759bd665b0"],
+      [23, "A", 9, "3113da0488b18101e0e965916fc40ec2fb76cae990e8abb95d2c6d3d4dcdaa94"],
+      [27, "D", 11, "c38f9874cd716ffdd6b64686903524b774bfb6d2ffca2c636ced5177367862a2"],
+      [28, "D", 11, "a94e6a6d141dd440be4a1d83f5585fe6f0eeca339f60cc6aaa84464a7a9540f7"],
+      [35, "A", 9, "8b0857a574c23d3a7662503fc6cb10e74f303de8298dbbd93ed3f942c8099c88"]
+    ],
+    "docs/reviews/M0-02/PREMERGE_VERIFY_20261016.md": [
+      [1, "C", 8, "e09dac4dbab45aabb6b9577f7b1311fe353866cfa30aa32bcf95a7cc791a9a1c"],
+      [9, "C", 8, "f9f73d5875fae06c4c991b64d1fc549e258e0e584151a5622e53d096bc623069"],
+      [11, "C", 8, "1e5f373d2b1ae11b3c3dd6c66045d1fc2cbda184788a752434d23807e44a84f8"],
+      [17, "C", 8, "8f45d3088dcc386fc3128d43342f4b0a19cf910667875dd1a7b6958ab3178fab"],
+      [18, "C", 8, "b25a71b03916a746028e93ef5d627125fa3c1fb17465e1d2ee9a2418112fbabc"],
+      [24, "C", 8, "817bd09309783c0f924285686471bff7156adfcb32e50c552719627a9f715f3e"],
+      [27, "C", 8, "5a6f41331e94302a7405f5892b00676a836f1cba2463922134a5cc6e28f19697"],
+      [44, "C", 8, "7e86086bcee7a1cc8eb3e435c806c440298b83bacf992a306177a6d10ff620e6"],
+      [49, "C", 8, "73a7a154c11c985595dfd70578aa27c135b86a1e701f0181284753f5ed63e394"],
+      [64, "C", 8, "c79a98c6ecbfde7e14e15e14791f25ebea056412223f837bf84d9f9a2520bd4f"],
+      [65, "C", 8, "5c0c9d0edd60d4bf33922c15f2325c0742ee5fd7a330c46d12a9420501c1edf0"],
+      [78, "C", 8, "a4353acbc0d0a06abe70e62ff105ab748b9dac465afd75994e0fe69b688b33fb"],
+      [82, "C", 8, "54deda8fc2f533fa7156b1b9a4ce11d688d502ccd2b7de34e7dab1dff174f9e0"],
+      [84, "C", 8, "412026b649becb6c2af99846a45a925339fc68a6de0319add905b97309960e13"],
+      [86, "C", 8, "cd66773f6b9abcdaad7ab376b9412a07885ffbf376a0fcac9e6c579a200a70a7"],
+      [94, "C", 8, "7e826172955a720cb17f1eeeef1cd05b9bed5fcf45da69879aa448c95676f431"],
+      [96, "C", 8, "b2def5e66b5068908d5970824e01cdf11cea0b2bf37df524540c6ce0eea8a40d"]
+    ],
+    "docs/reviews/M0-02/INDEPENDENT_REVIEW.md": [
+      [93, "C", 8, "3b50e12ca8aa0bab012ff5e913c77dea541ff0185e2cd826cb1e400f2c5e704f"]
+    ],
+    "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md": [
+      [5, "C", 8, "c3503aafd79c6db9984f34f20df85b53c6f5cda8a99409689ca1407692189328"],
+      [7, "C", 8, "f2998a2e974367bfc350fc167fca17802aeea7359c9bf94b9006cb2b407bc55a"]
+    ],
+    "docs/reviews/M0-01/evidence/preflight_checks.json": [
+      [12, "C", 8, "edf01f533f0c796da3ffa15244daba3e00c568dba85e0ddc19b5fe189d5cbd37"]
+    ],
+    "docs/reviews/M0-02/evidence/legacy_validation.json": [
+      [1117, "C", 8, "a93b548d38245241957c1e31cbde7a76c3de1326811ca5756e244d4a9ef2ab16"],
+      [1131, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"]
+    ],
+    "docs/reviews/M0-02/evidence/legacy_validation_final.json": [
+      [1136, "C", 8, "a93b548d38245241957c1e31cbde7a76c3de1326811ca5756e244d4a9ef2ab16"],
+      [1149, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"]
+    ],
+    "docs/reviews/M0-02/SCOPE_DECISION_REGISTER.md": [
+      [3, "C", 8, "320bce4b35bd3c1213de877228e0fde97e5bcedf94fc9835e19441a4ccfc9dce"],
+      [25, "C", 8, "da6482a1f0ff502c9b2d004699cb572cbb8905b870b87deb8343d7c79b05ab7c"]
+    ],
+    "docs/reviews/M0-02/SCOPE_APPROVAL_REVIEW.md": [
+      [12, "C", 8, "cf8c6fd280a9d44995e97b3b370b5bf6687f2e32c52265471ade90813c9820ab"]
+    ],
+    "docs/reviews/CR-APP-001/README.md": [
+      [3, "B", 11, "19e99db385d9e20356c539f90d74890ccef03fb7a87564211a8a89a83fc70879"],
+      [9, "A", 9, "b4a70e569eeeef8477d938ce5c7f1932c838425ab3907a73b599653e44e81608"],
+      [11, "A", 10, "f0eb43e2c21fb360c22c4bc9a0d3b142191a8b63899be95ea10e38e2e3132622"],
+      [15, "D", 11, "cee86e276d149409a77cff44248cbb20aca0172a78a0d201ca079295b8a10f92"],
+      [17, "B", 12, "e8bbfff03fc1ca731e16897f34d220d73b6d0bdefd154dba2cee736ec6bf7127"],
+      [27, "B", 12, "346fc1d8cdced4f41f4f0eec1928a29989754f49bcea39353764dacfba8e45fc"],
+      [32, "B", 12, "d5da2c6d351e7207891a0b1eb0322b7ee5d20e69b250bbe9ecb84e5218bc0d32"],
+      [33, "B", 12, "01cd3e4ae2c31818467615a8515a51cf42589d35a746b688325ea4ce8210810a"],
+      [34, "B", 12, "a21b6bcf19e9f9e910fe88100fa86c74250378b0f6f62a8d75e84c2af4ed910f"],
+      [35, "B", 12, "2bd507cb489a6b4df5ab78eec1a492032cb5c422b120bb38f0926a2be0bdd1b3"],
+      [43, "B", 12, "6abd2b5da02dfe4eb18d6172e2bff0dfbcad82695ff12265234c459bc27fe8f1"],
+      [50, "B", 12, "02ee561854a93f3f151373e5a270a3bc6c5b6f7fd815a70b49a0d7c607267835"],
+      [52, "B", 12, "472762322b6e24c8fa60230957ade7ad109547525d435832a5a89433b65174bf"]
+    ],
+    "docs/reviews/M0-02/SCOPE_APPROVAL_CHANGE.md": [
+      [4, "C", 8, "bfd979e2558c0b5accf2a010b07f517a5e1c088cdccd22d9e52b3ec5d3e5b1c2"],
+      [16, "C", 8, "f50c7ec82dd4a42c050d17ef552314805c4946052630f2bd9e49e42149f1391f"]
+    ],
+    "docs/reviews/CR-APP-001/UI_PERFORMANCE_ACCEPTANCE.md": [
+      [3, "A", 9, "b4a70e569eeeef8477d938ce5c7f1932c838425ab3907a73b599653e44e81608"],
+      [5, "A", 10, "f0eb43e2c21fb360c22c4bc9a0d3b142191a8b63899be95ea10e38e2e3132622"],
+      [9, "D", 11, "cee86e276d149409a77cff44248cbb20aca0172a78a0d201ca079295b8a10f92"]
+    ],
+    "docs/reviews/CR-APP-001/RISK_AND_COMPLIANCE.md": [
+      [3, "A", 9, "b4a70e569eeeef8477d938ce5c7f1932c838425ab3907a73b599653e44e81608"],
+      [5, "A", 10, "f0eb43e2c21fb360c22c4bc9a0d3b142191a8b63899be95ea10e38e2e3132622"],
+      [9, "D", 11, "cee86e276d149409a77cff44248cbb20aca0172a78a0d201ca079295b8a10f92"],
+      [59, "B", 12, "c80cbff99c5a587158b2abecc5a625647f1606de9a102291e25cacd27132def6"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/decision_impacts.json": [
+      [3, "C", 8, "db04ec6813d9aa906c4ee4ebe2fd06ff83bff871191aa2a3189c3010b5f138c2"],
+      [110, "C", 8, "9f09b11bf691400e84e75a1cf0b1d5d4661cb8859e9108d34587b072d646a3b2"],
+      [1550, "C", 8, "31252e63a136bc8aa6ef10e30d85fd3542fa897446e9df8ceb54a5e36155303b"],
+      [2711, "C", 8, "51f6faee55e7517a37f90649fa01fba4ae70014ce4adb04915854e2abd8ace0f"]
+    ],
+    "docs/reviews/M0-01/evidence/task_record.json": [
+      [25, "C", 8, "fdc92925c634bf22b9a5aaca18ecedb02441a72ce424f2d426c865022f0fe8b3"],
+      [36, "C", 8, "21b5a73979ba38fd9e3ac9eb51e12b993c498d26fbf87f9498e49b7c0eac62be"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/authorization_record.json": [
+      [11, "C", 8, "c569370afd9be2c5030e1da159d4a51519b98ed295c85be2f15ba396b3315b04"],
+      [12, "C", 8, "68fed3a73dcff10b56e58d9b92dc36a7a3cd227884705f05fb5d68e5edf68485"]
+    ],
+    "docs/reviews/M0-01/evidence/requirement_traceability.json": [
+      [70, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [144, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [206, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [288, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [358, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [428, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [506, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [576, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [647, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [726, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [822, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [909, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [995, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [1073, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [1147, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [1217, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [1322, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [1394, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [1473, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [1550, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [1613, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [1676, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [1749, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [1843, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [1923, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [2001, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [2070, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [2150, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [2219, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [2291, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [2370, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [2447, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [2532, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [2610, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [2695, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [2775, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [2844, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [2915, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [2986, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [3057, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [3128, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [3200, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [3289, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [3367, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [3429, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [3510, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [3588, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [3666, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [3744, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [3822, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [3908, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [3993, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [4071, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [4149, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [4211, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [4275, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [4339, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [4420, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [4509, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [4579, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [4657, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [4745, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [4831, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [4917, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [5004, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [5082, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [5176, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [5278, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [5371, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [5449, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [5550, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [5644, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [5748, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [5833, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [5903, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [5983, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [6077, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [6163, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [6249, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [6343, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [6438, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [6532, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [6619, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [6722, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [6809, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [6895, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [6989, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [7091, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [7185, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [7247, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [7320, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [7441, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [7535, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [7621, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [7699, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [7769, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [7839, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [7936, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [8046, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"],
+      [8152, "C", 8, "6d25b2595349e8c9bceaa9df1a4a37b437d40c12a19176fb89b1713b9559536f"]
+    ],
+    "docs/reviews/CR-APP-001/DECISION_IMPACT_MATRIX.md": [
+      [3, "A", 9, "b4a70e569eeeef8477d938ce5c7f1932c838425ab3907a73b599653e44e81608"],
+      [5, "A", 10, "f0eb43e2c21fb360c22c4bc9a0d3b142191a8b63899be95ea10e38e2e3132622"],
+      [9, "D", 11, "cee86e276d149409a77cff44248cbb20aca0172a78a0d201ca079295b8a10f92"],
+      [24, "B", 12, "460dfc121f58eb25512acaf0b43cad10634bc106112b849f7fe016790bcab4ea"],
+      [74, "B", 12, "2b48e397c5c2a81a284d80dd84115ee8957856c99d0be667fdf09fa4d5f57bc3"],
+      [114, "B", 12, "19def8053f4260cd07aae97aa5ba82f87c6883a4a8b5dd8a34fcc22e99808705"]
+    ],
+    "docs/reviews/M0-01/evidence/validation_attempt_01.json": [
+      [1163, "C", 8, "a93b548d38245241957c1e31cbde7a76c3de1326811ca5756e244d4a9ef2ab16"],
+      [1179, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/legacy_validation_after_refresh.json": [
+      [1138, "C", 8, "a93b548d38245241957c1e31cbde7a76c3de1326811ca5756e244d4a9ef2ab16"],
+      [1152, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"]
+    ],
+    "docs/reviews/M0-01/evidence/validation_results.json": [
+      [1082, "C", 8, "a93b548d38245241957c1e31cbde7a76c3de1326811ca5756e244d4a9ef2ab16"],
+      [1093, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"]
+    ],
+    "docs/reviews/CR-APP-001/VALIDATION_REPORT.md": [
+      [3, "C", 13, "b4a70e569eeeef8477d938ce5c7f1932c838425ab3907a73b599653e44e81608"],
+      [5, "C", 13, "f0eb43e2c21fb360c22c4bc9a0d3b142191a8b63899be95ea10e38e2e3132622"],
+      [9, "C", 13, "cee86e276d149409a77cff44248cbb20aca0172a78a0d201ca079295b8a10f92"],
+      [21, "C", 13, "e6d981c321ed724728cb10afd0d6078a3cde3ef0e62090221112f00ca40e878c"],
+      [22, "C", 13, "d7dbe259f89f896ea0c017ddd25fa8eda39aa8d91bb5e2290094c745f9692276"],
+      [24, "C", 13, "8cee2ea5299cc5122bcf8645f11223c1738c0ed354e02062df745dac761580e2"],
+      [35, "C", 13, "e0f58334414d57928075a3c22a660b822d0ed04f58b22415d3ed77239af23aab"],
+      [37, "C", 13, "26c9e573f10f705cc63e22f2144844b3f30741cb10d195cfa09b4edc53a1d9b6"],
+      [38, "C", 13, "3a82368a7939e8c81b97144c281a1dd9f6defe1915973525010602a7d5c844d0"],
+      [47, "C", 13, "f65e6982775b7777e6a4b61bd06f13be57a759c9301ca2c81f9fd4f700aba0b2"],
+      [53, "C", 13, "ba634be6b3b0685f81adb16c096ded8ba1e43fcaedd505ac888db0dc8fa3ea78"],
+      [57, "C", 13, "a68ce26ea62439e5cc325247672b762b1ff9307b6ebfad701742d37fcec16789"],
+      [59, "C", 13, "fecdf0ae744cc07dc1f5eca2787818b61bcb054c43aea3c22e0ba870c0fdbdf0"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/command_runs.json": [
+      [112, "C", 8, "f0d399ced9bd4a57dbcd9d5fcd0caea2e6f06cddc73d242d1b774bf7115c3e09"],
+      [198, "C", 8, "ca9eeedd2f0e83096baab6b195554597833df3fc37798a3806c63920dfa8fefa"],
+      [416, "C", 8, "459ac65f59bb5ac7899a7451e62ab64adcc16e8130988f46ca644441c39fa9bc"]
+    ],
+    "docs/reviews/M0-01/evidence/word_markdown_mapping.json": [
+      [15, "C", 8, "30a71f782a088e1eefa7d628716560d3adc63975ed702357b0a108eb9aa802b4"]
+    ],
+    "docs/reviews/CR-APP-001/RECONCILE_REPORT.md": [
+      [3, "C", 13, "65ea65590c1c2ba8844782ebdeccd9896bec9e3fac26282ffbd8880049123130"],
+      [9, "C", 13, "19b3cde5036094e5d9445fb6819be17f65baddcb5a66f75ad9d4f9cd01061287"],
+      [10, "C", 13, "dc07c2649b031d638914756fec58930e2c275d3554b47a08e79bcdd16adb4b94"],
+      [11, "C", 13, "744f9e3bdc71d0825c1e376fd36fd652ab07863fa6cb910848c80ab945f2f92b"],
+      [12, "C", 13, "4eab635dbd2d13fba88bae07ab4f14f61869f6a26ced6cc040fd5dbdc543619f"],
+      [19, "C", 13, "e22175b78260f4100c1b2c413222577318c45ddb5c2a20aee6a1034819256d2b"],
+      [20, "C", 13, "fe3b927c2503fa1c8b6e70ced5cec5003df319d6a8a457d0ef482f36e12be839"],
+      [21, "C", 13, "a9456d38513a7f74a1693b182e6918cfb80b47d5b4398e1f518d15ce351bf9aa"],
+      [22, "C", 13, "565adbff4d108557b55116896080aa38db38bbb31199e5d3c5510d1e73da7a53"],
+      [25, "C", 13, "f60ddbd9db4f27d726b6d0da738666ba302215bdc191f5245143fd71608cb1b0"],
+      [29, "C", 13, "7fc9730bd36f196bdb76b2ced17e35c7ae6ff83a4ff11583dc109c38b220618d"],
+      [31, "C", 13, "2a6e6a5104cc028066416b79b0f4910e0b2ef233e704b1580436755fcf373de4"],
+      [33, "C", 13, "ed701e8a0af5bcd8b0eaf020784aed72464566ec85af50f96c7a8bfb711ffb40"],
+      [37, "C", 13, "f54047212655fe05c3bd2e8ae6af2616ccd97a154b53828ca7acc132f8fb1fa6"],
+      [45, "C", 13, "33c498c53b6ce04b113fe13cfde49e94965d49c036813f82d119c34007140ade"],
+      [46, "C", 13, "b9ec3e1268293213aa00ca554dce4cbd8d6e60d704ed49bc11e19644107e3037"],
+      [47, "C", 13, "5dd0fdf258164151865d50e512707338ad78a7d70f6c6718b1a6c9a32475627c"],
+      [54, "C", 13, "dbb390f847d6f3d419bf671fc3e32f3589453a5a2ea2633fc09b7b2d5cd56d7e"],
+      [60, "C", 13, "26f70e91c0e3b751a4715638a9a90007723719cd3d7a90fdbbfc01711f135d9a"],
+      [61, "C", 13, "fb1b4be1d64659ac4d4176bd8e30f8d6dd2bdbca44fec483a787efa2ded0f988"],
+      [65, "C", 13, "6e08b358586ae106f9424c92bae68070a068c65f02a0d83a109f6a5c344ed5a3"],
+      [66, "C", 13, "b0b636f67f47205cb37dfbb87e9f8ae30ab710444bce816692435f07591da5ec"],
+      [69, "C", 13, "2b312b74b93b60cd843ce409998c61e8ad56b9ccc07083df744828e3547f49bd"],
+      [73, "C", 13, "5d518fbf3b021f4691d1aa823eddc3020d224a651cf80e88dcb5d0db565e848a"],
+      [79, "C", 13, "9a1baddf782da54f9f7f74b161e37dc8aa7716768295518603a264ff682e1295"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/document_review.json": [
+      [23, "C", 8, "fd16d555a8ff82fad54067ac855a54b8057b0b2baa87995fac6832527724b45a"],
+      [38, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"],
+      [81, "C", 8, "f11d4b4b51f0a5b5f1d3d09da5cfb4f6bfe86307bb94eaf12d1e04112fb3f4f2"]
+    ],
+    "docs/reviews/M0-02/evidence/premerge_legacy_validation_20261016.json": [
+      [1210, "C", 8, "a93b548d38245241957c1e31cbde7a76c3de1326811ca5756e244d4a9ef2ab16"],
+      [1223, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"]
+    ],
+    "docs/reviews/M0-02/evidence/premerge_github_start_20261016.json": [
+      [53, "C", 8, "38a24ac129d5851f3c8c93f1eef0cbd0be765cd82eb387534b9f8e0ab5f366d0"],
+      [90, "C", 8, "9691c9b06b9105141c83c8e061a0df81d4b602e2deee3fdc1345906085eb4b90"],
+      [108, "C", 8, "6668e368b9e8f8b7bf27ae6c6ca6b0a8cc2b8aef26390df739ede92be7c1f30e"],
+      [124, "C", 8, "9b8778ab6f97ea4d09a94e9af8d85200d46c133ae015e6eabcbd06e9a2f49db9"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/legacy_validation.json": [
+      [1147, "C", 8, "a93b548d38245241957c1e31cbde7a76c3de1326811ca5756e244d4a9ef2ab16"],
+      [1163, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/m0_02_scope_approval.json": [
+      [10, "C", 8, "6a6c37b945d492fcdb3cb05934ffa4ca99b74461a178f06238a6abbd82021727"],
+      [12, "C", 8, "ac655faa172f69cb7b2fd1c8e86d05ff05ad4b030d7e22363d2a2131d2b2b5bf"],
+      [57, "C", 8, "fdc92925c634bf22b9a5aaca18ecedb02441a72ce424f2d426c865022f0fe8b3"]
+    ],
+    "docs/reviews/M0-02/evidence/premerge_command_runs_20261016.json": [
+      [311, "C", 8, "66a32a2c1ace077b8e5329f688a93946a1c1950128da4b4813868022d970f1cc"],
+      [329, "C", 8, "5ea7cbaeb7298c6b31df4c033475a19a08364d4debcd150d3f42a7328415d79a"],
+      [347, "C", 8, "b87f71729e84e16ab61b188b41eac711092c0a684b28bc61da67ba41d8f0d357"],
+      [363, "C", 8, "32ccaf0da90259e88670692cd18f9f5d5b49f9ff4d8d801cd5bad60f6e993716"],
+      [381, "C", 8, "0a22e8a18b79454cd2a79a19e5f7ad335b30eca93d64c8ebe222302d8fcd13c6"],
+      [399, "C", 8, "18a9cc78adc96ba140a62494e7df9c18a8dd55c5c26f387f3616c01795441043"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/harmonyos/decision_record.json": [
+      [72, "C", 8, "f9f8f8e3df98eb9119a8e2d354925bd8366d943518d7907f14fac1b899b48d0f"],
+      [85, "C", 8, "fdc92925c634bf22b9a5aaca18ecedb02441a72ce424f2d426c865022f0fe8b3"],
+      [94, "C", 8, "16cfdf3a00783166baaafb8d82f5f6e1914b6cb2d5af57ff4a9c0fe2b793a506"],
+      [95, "C", 8, "2e81dc37a96252e129579cfd5c20301f478e3c68b8743fafbed2d00c3df1c939"],
+      [96, "C", 8, "34e4863a9eee4c94d4412f74b217b176cbff584f49f002f462b9d2180dde7eba"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/harmonyos/validation_results.json": [
+      [226, "C", 8, "6caf58ae2f7b92e3e51c1ca7d8516f549291705e1763b295e4b05fa850c3e26b"],
+      [234, "C", 8, "82335ca18885ea8310e51575a9580e15a932c29f30c608bdf1f3a3f6cc537293"],
+      [254, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"],
+      [297, "C", 8, "22b5feb91f410ab439ff8794fc578075da6410932318c265bf9c5d434809f5df"],
+      [306, "C", 8, "dc9755e9d6ecdc61e72ea69cb88d53a78ec41fdf4007d1b7d4dfcb518d61b5f1"],
+      [314, "C", 8, "b3593997b258cea0d1e2c83c7c4f26b786366b94608e7b832fa4dcb581411e99"],
+      [373, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"],
+      [482, "C", 8, "fdc92925c634bf22b9a5aaca18ecedb02441a72ce424f2d426c865022f0fe8b3"]
+    ],
+    "docs/reviews/M0-02/evidence/premerge_pr6_overlap_20261016.json": [
+      [19, "C", 8, "ae787bc131a823e3be386bd7821b53448c73719d0678056e3521db29c8044040"],
+      [21, "C", 8, "bdfdd6c2f23179a17953eca3fa83c51478c7611b2f118f7c431e4a7ccca3984e"],
+      [30, "C", 8, "3d9df908888927f65c97fc48ea3f062e064156f38381bdfc7ed16446ce5b07cd"],
+      [32, "C", 8, "497f122901f5cc0da9c9782d98adae78a534589125319cef90de659929cff75e"],
+      [41, "C", 8, "2f948fc84b34ee15e1b58eb01a427db9908ef80bae8df26ee3a548954c606c6b"],
+      [43, "C", 8, "d097306cf57ccbcc3c3b014a03fdb947b6c830cf304daad91a89bf5900f538d9"],
+      [52, "C", 8, "9af523809c8dd489cda2e5c26e56ebff5609e7eba9c1606ce7d500238c0a8e8c"],
+      [54, "C", 8, "13f6d0a77afe7114e848d4afacd9de64b208c2745c147dad4c76bb8c0a2419ed"],
+      [63, "C", 8, "081db2ac3801693a2a3b57b17afca3b118ed6820d71056ed1438f426907713c5"],
+      [65, "C", 8, "49201665b62d083b7b5829819a0e01413429e0a5b465e7eeb3cf91ac353303f2"],
+      [69, "C", 8, "f10424dba4db17bcc81ad5dc2849e1b0a25dd0c05da8adc82796f33f4dc4fda8"],
+      [71, "C", 8, "6e9e763979f83c4fae4f2b9aea816c1539c00dcc7347ac61dba94f846cd338d1"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/repository_snapshot.json": [
+      [6, "C", 8, "65c6a1bb63a7e8e7e6c5ebf0f71c13575caac62abe93b4618693f0a4ebfb3c43"],
+      [14, "C", 8, "13c1809cdadd58d88a2a45d9535fbae2270287898a474eb886f445cfc7123c5a"]
+    ],
+    "docs/reviews/M0-02/evidence/premerge_protection_before_20261016.json": [
+      [503, "C", 8, "3b58447dfa23211982359a9923a3e0bd362103cd0632b8c7a2022b79eb4053ee"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/reconcile/conflict_resolution.json": [
+      [13, "C", 8, "2dd2a943f5064eba7d8cd173a44fa2918b7b34d043568390882b3c6f3853c54b"],
+      [16, "C", 8, "f655c37876b616f97fa1d3b17ff36f1b052f8cfc5649b3ede1a2dbc4ccd4ee3a"],
+      [18, "C", 8, "dae53ed08ae767b36902048b1ddc8f4551e403d6ac0e412c745d7240a8aab062"],
+      [19, "C", 8, "be74b0b809fbe70512a5eff297e5282c965b302927eaff1ee3e638e495b90cef"],
+      [20, "C", 8, "a655af2ff0007c32c4e03537774d384c5bddf720b9083b1610abb82267f92305"],
+      [21, "C", 8, "ece3b218196af4c9713a75880b46a60b9b105b4d9cb9a9263e6da41ac7f0cf05"],
+      [27, "C", 8, "fb01ef270e7c3a980a62d2d7c4be1f688e73386a817f2ee4f5e193864c6dbf19"],
+      [36, "C", 8, "d6dde736f3ed2f8d2973c123d921be13b6d1da7090533d14c812789e023c6e85"],
+      [39, "C", 8, "f655c37876b616f97fa1d3b17ff36f1b052f8cfc5649b3ede1a2dbc4ccd4ee3a"],
+      [41, "C", 8, "d32d7ee2ece85a0ed1eaf683ab23ba9c464524e08fc9a3f707a47040774e7801"],
+      [42, "C", 8, "b7f5d0ba741e1f34a456b0606393b29ad389220710c82315ae16787c54a21f0c"],
+      [43, "C", 8, "26579694f7be768b688a6f5d2cbfe0563ce999ca915e7c0edd23375a05255895"],
+      [44, "C", 8, "871c49d23268accc279d7481efbba9d5861ca39bf5d045cf603108cc342a3770"],
+      [50, "C", 8, "405377ade889f1349ef251481263a822f6dcd9e6a2471671621e865d6e2ae2dd"],
+      [53, "C", 8, "f655c37876b616f97fa1d3b17ff36f1b052f8cfc5649b3ede1a2dbc4ccd4ee3a"],
+      [55, "C", 8, "73e8a6d7ddfee1915065f3d4b13160b715047eac850a4335e1d5efeb7dfa6787"],
+      [56, "C", 8, "be74b0b809fbe70512a5eff297e5282c965b302927eaff1ee3e638e495b90cef"],
+      [57, "C", 8, "0eed3d53516ccb9a33ac3fdf424ac5b03dde2e00e0d6f32895ec89e608e1cf53"],
+      [58, "C", 8, "ece3b218196af4c9713a75880b46a60b9b105b4d9cb9a9263e6da41ac7f0cf05"],
+      [64, "C", 8, "0e9f2ed9c9689e3737878d3bb8ca86acea3bfc063783a3562465da91631a9f5e"],
+      [67, "C", 8, "f655c37876b616f97fa1d3b17ff36f1b052f8cfc5649b3ede1a2dbc4ccd4ee3a"],
+      [69, "C", 8, "0ab0a4dc294821c5a214b287f438b3f8a3771d8d58c3adde64fa636e340d4f9a"],
+      [70, "C", 8, "be74b0b809fbe70512a5eff297e5282c965b302927eaff1ee3e638e495b90cef"],
+      [71, "C", 8, "201447ab2c0f7c4f6a2471b5c61463d9fdd790f5b11915e9722acab4c6d8b88c"],
+      [72, "C", 8, "ece3b218196af4c9713a75880b46a60b9b105b4d9cb9a9263e6da41ac7f0cf05"]
+    ],
+    "docs/reviews/M0-02/evidence/premerge_scope_protection_20261016.json": [
+      [724, "C", 8, "be8470e91680b2c589cd1700f19478fac9b48d93ae0dcc5c5a8f0e9c64f7284c"],
+      [725, "C", 8, "662e7af049e24beea47a481d3d221b7a0b3cfd76e59fe4c169a118c468e8bf46"]
+    ],
+    "docs/reviews/M0-02/evidence/premerge_validation_20261016.json": [
+      [1950, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/validation_results.json": [
+      [998, "C", 8, "cb796aa9ae6b82f5f6935ab285a770bec3ac42d0dfa6960520692ee982dbaec0"],
+      [1006, "C", 8, "70571e4650ea8c5e64f508e4c4d80a7c83981cd2fd68d43a2a2eeb6cdec83411"],
+      [1034, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"],
+      [1051, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/reconcile/context.json": [
+      [6, "C", 8, "027f4dcc53e2a2582ac840232c778740a32c403aed8b91b178dd74ed94afa506"],
+      [7, "C", 8, "d51e12c9b1a2e0319c9c9418495afc2815ce79717bebe1ca7e2ce62b33208ede"],
+      [8, "C", 8, "a13c534cf39bbe7f25bceb4af03e5f5722d00d536d582ca3c2589a2a3a170e3b"],
+      [9, "C", 8, "3fba9987dc089c1457ec0ede046f94493bcafb2bf7106ca3ea6e0d8ec7620dd1"],
+      [10, "C", 8, "c51a98384fbcb96c0666bcfa586d4a30428f87944e37299779934baa7c5cb605"],
+      [27, "C", 8, "16cfdf3a00783166baaafb8d82f5f6e1914b6cb2d5af57ff4a9c0fe2b793a506"],
+      [28, "C", 8, "2e81dc37a96252e129579cfd5c20301f478e3c68b8743fafbed2d00c3df1c939"],
+      [29, "C", 8, "34e4863a9eee4c94d4412f74b217b176cbff584f49f002f462b9d2180dde7eba"],
+      [37, "C", 8, "68fed3a73dcff10b56e58d9b92dc36a7a3cd227884705f05fb5d68e5edf68485"]
+    ],
+    "docs/reviews/M0-02/evidence/premerge_validation_20261016_final.json": [
+      [1961, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/reconcile/file_changes.json": [
+      [3, "C", 8, "8bb6e975918f72b7ad1531d2b1f7df85632ca93c3cac0a8564672b22db019bd4"],
+      [403, "C", 8, "83af526eb67f068f17c22b77759fe87938c9dadcd8d0691f298d1dfaa6d081a7"],
+      [1161, "C", 8, "027f4dcc53e2a2582ac840232c778740a32c403aed8b91b178dd74ed94afa506"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/reconcile/knowledge_sources.json": [
+      [4, "C", 8, "027f4dcc53e2a2582ac840232c778740a32c403aed8b91b178dd74ed94afa506"],
+      [98, "C", 8, "a30a36fdc2066df315f9dd96780d9ec90dcc3ee7ff0d04f9a90a732d486e16b6"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/task_record.json": [
+      [8, "C", 8, "db04ec6813d9aa906c4ee4ebe2fd06ff83bff871191aa2a3189c3010b5f138c2"],
+      [16, "C", 8, "fdc92925c634bf22b9a5aaca18ecedb02441a72ce424f2d426c865022f0fe8b3"],
+      [22, "C", 8, "2f2bf200355eb875d74f3a357f0b9143ed96342b664400ccdfa970ae27353a77"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/validation_repaired.json": [
+      [991, "C", 8, "cb796aa9ae6b82f5f6935ab285a770bec3ac42d0dfa6960520692ee982dbaec0"],
+      [999, "C", 8, "70571e4650ea8c5e64f508e4c4d80a7c83981cd2fd68d43a2a2eeb6cdec83411"],
+      [1027, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"],
+      [1044, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/validation_handoff.json": [
+      [998, "C", 8, "cb796aa9ae6b82f5f6935ab285a770bec3ac42d0dfa6960520692ee982dbaec0"],
+      [1006, "C", 8, "70571e4650ea8c5e64f508e4c4d80a7c83981cd2fd68d43a2a2eeb6cdec83411"],
+      [1034, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"],
+      [1051, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/reconcile/legacy_after_merge_validation.json": [
+      [1159, "C", 8, "cb796aa9ae6b82f5f6935ab285a770bec3ac42d0dfa6960520692ee982dbaec0"],
+      [1167, "C", 8, "70571e4650ea8c5e64f508e4c4d80a7c83981cd2fd68d43a2a2eeb6cdec83411"],
+      [1195, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"],
+      [1214, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/source_manifest.json": [
+      [4, "C", 8, "0a523e04ba6542b3b6ab3ed27d7e613ebe94e6adb8d0ddcd5ed02378d574150e"],
+      [663, "C", 8, "ed29de4e052dc4ee0da6f0e80fdb57cbd573e0c05f55c39876e52ea93a21c7a5"],
+      [671, "C", 8, "ae083f1284cee9b055b88505fe690b12e8f5a838d96fb769e8a4792fc8b33ef6"],
+      [679, "C", 8, "5122f4dc6193b3a88fc5fb4f8220305bcd7d44070f7d67ae9311bd3f36444870"],
+      [687, "C", 8, "e0b478cff3de40b6f018dae560a450d603d266c176b8804341f3726dd5a09b7b"],
+      [695, "C", 8, "ce5df1576161d5efdf3c874f2eea60b7a1ae98fa5e930445a61bcb51a16d28d9"]
+    ],
+    "docs/reviews/M0-02/evidence/premerge_validation_20261016_staged.json": [
+      [1964, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/validation_initial.json": [
+      [993, "C", 8, "cb796aa9ae6b82f5f6935ab285a770bec3ac42d0dfa6960520692ee982dbaec0"],
+      [1001, "C", 8, "70571e4650ea8c5e64f508e4c4d80a7c83981cd2fd68d43a2a2eeb6cdec83411"],
+      [1022, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"],
+      [1041, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"]
+    ],
+    "docs/reviews/M0-02/evidence/premerge_validation_20261016_repaired.json": [
+      [1952, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"]
+    ],
+    "docs/reviews/M0-02/evidence/premerge_validation_20261016_after_snapshot_commit.json": [
+      [1952, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/validation_prepublish.json": [
+      [995, "C", 8, "cb796aa9ae6b82f5f6935ab285a770bec3ac42d0dfa6960520692ee982dbaec0"],
+      [1003, "C", 8, "70571e4650ea8c5e64f508e4c4d80a7c83981cd2fd68d43a2a2eeb6cdec83411"],
+      [1031, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"],
+      [1048, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"]
+    ],
+    "docs/reviews/M0-02/evidence/scope_approval_independent_review.json": [
+      [205, "C", 8, "fdc92925c634bf22b9a5aaca18ecedb02441a72ce424f2d426c865022f0fe8b3"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/reconcile/legacy_premerge_validation.json": [
+      [999, "C", 8, "cb796aa9ae6b82f5f6935ab285a770bec3ac42d0dfa6960520692ee982dbaec0"],
+      [1007, "C", 8, "70571e4650ea8c5e64f508e4c4d80a7c83981cd2fd68d43a2a2eeb6cdec83411"],
+      [1035, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"],
+      [1052, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/reconcile/negative_final_staged.json": [
+      [14, "C", 8, "f129383e4a525c421d393e5b8a574c4a49433e85308cc726e1b516afff72ae47"],
+      [17, "C", 8, "5559488b741ceaf0d71baab8ecd34d6406e81b3cc8e113fff1a17ea1b029ce03"],
+      [98, "C", 8, "ae6676b194e0b456916bf976a5a1d8ded2122df1acd408cbd721fa3005af9439"],
+      [101, "C", 8, "b19810240ed03441af3b149eb505892c37607356870837d5e61ff95547c59c34"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/reconcile/negative_initial.json": [
+      [14, "C", 8, "f129383e4a525c421d393e5b8a574c4a49433e85308cc726e1b516afff72ae47"],
+      [17, "C", 8, "5559488b741ceaf0d71baab8ecd34d6406e81b3cc8e113fff1a17ea1b029ce03"],
+      [98, "C", 8, "ae6676b194e0b456916bf976a5a1d8ded2122df1acd408cbd721fa3005af9439"],
+      [101, "C", 8, "b19810240ed03441af3b149eb505892c37607356870837d5e61ff95547c59c34"]
+    ],
+    "docs/reviews/M0-02/evidence/scope_approval_initial_legacy_assumptions.json": [
+      [1880, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"],
+      [2052, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/reconcile/pending_decisions.json": [
+      [7, "C", 8, "a86e8cb028883d65be13f3526f4d3a21716f6bd0c5087fa10037d5a1be612244"],
+      [15, "C", 8, "a86e8cb028883d65be13f3526f4d3a21716f6bd0c5087fa10037d5a1be612244"],
+      [23, "C", 8, "a86e8cb028883d65be13f3526f4d3a21716f6bd0c5087fa10037d5a1be612244"],
+      [31, "C", 8, "a86e8cb028883d65be13f3526f4d3a21716f6bd0c5087fa10037d5a1be612244"],
+      [39, "C", 8, "a86e8cb028883d65be13f3526f4d3a21716f6bd0c5087fa10037d5a1be612244"],
+      [47, "C", 8, "a86e8cb028883d65be13f3526f4d3a21716f6bd0c5087fa10037d5a1be612244"]
+    ],
+    "docs/reviews/M0-02/evidence/scope_approval_legacy_final.json": [
+      [1192, "C", 8, "a93b548d38245241957c1e31cbde7a76c3de1326811ca5756e244d4a9ef2ab16"],
+      [1205, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/reconcile/protection_baseline.json": [
+      [5, "C", 8, "027f4dcc53e2a2582ac840232c778740a32c403aed8b91b178dd74ed94afa506"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/reconcile/task_record.json": [
+      [4, "C", 8, "b25577d8619306f16d6e6d55726579a7fe648794bd2c81b633cd69cd2337997f"],
+      [5, "C", 8, "027f4dcc53e2a2582ac840232c778740a32c403aed8b91b178dd74ed94afa506"],
+      [12, "C", 8, "fdc92925c634bf22b9a5aaca18ecedb02441a72ce424f2d426c865022f0fe8b3"],
+      [17, "C", 8, "a13c534cf39bbe7f25bceb4af03e5f5722d00d536d582ca3c2589a2a3a170e3b"],
+      [18, "C", 8, "16cfdf3a00783166baaafb8d82f5f6e1914b6cb2d5af57ff4a9c0fe2b793a506"],
+      [19, "C", 8, "2e81dc37a96252e129579cfd5c20301f478e3c68b8743fafbed2d00c3df1c939"],
+      [20, "C", 8, "34e4863a9eee4c94d4412f74b217b176cbff584f49f002f462b9d2180dde7eba"],
+      [40, "C", 8, "ce4605980f9fd4e44ad94c8e64285e6075b104ba926f3e4d775dc6631a5bd8e7"],
+      [49, "C", 8, "a8634a7440c2bd1f666d858740e7e3177e4b0b349f1047fe3142055f89c8cf00"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/reconcile/validation_final_staged.json": [
+      [1359, "C", 8, "094c38f91ca23c11c80f7cb811b4840b0915ca2c13f4ab17a18ab05ba6a58690"],
+      [1367, "C", 8, "82335ca18885ea8310e51575a9580e15a932c29f30c608bdf1f3a3f6cc537293"],
+      [1395, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"],
+      [1410, "C", 8, "10b78f89b4d87dae265d211239430d621595b0845f1327634727216eaf6be064"],
+      [1413, "C", 8, "19fb17246cd0bd1cb3c511170216a87ed208ea7eccae4f5d046d7bf50dc4c187"],
+      [2249, "C", 8, "22b5feb91f410ab439ff8794fc578075da6410932318c265bf9c5d434809f5df"],
+      [2258, "C", 8, "dc9755e9d6ecdc61e72ea69cb88d53a78ec41fdf4007d1b7d4dfcb518d61b5f1"],
+      [2266, "C", 8, "b3593997b258cea0d1e2c83c7c4f26b786366b94608e7b832fa4dcb581411e99"],
+      [3003, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"],
+      [3069, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"],
+      [3076, "C", 8, "b25577d8619306f16d6e6d55726579a7fe648794bd2c81b633cd69cd2337997f"],
+      [3077, "C", 8, "027f4dcc53e2a2582ac840232c778740a32c403aed8b91b178dd74ed94afa506"]
+    ],
+    "docs/reviews/CR-APP-001/evidence/reconcile/validation_initial.json": [
+      [1356, "C", 8, "094c38f91ca23c11c80f7cb811b4840b0915ca2c13f4ab17a18ab05ba6a58690"],
+      [1364, "C", 8, "82335ca18885ea8310e51575a9580e15a932c29f30c608bdf1f3a3f6cc537293"],
+      [1392, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"],
+      [1407, "C", 8, "10b78f89b4d87dae265d211239430d621595b0845f1327634727216eaf6be064"],
+      [1410, "C", 8, "19fb17246cd0bd1cb3c511170216a87ed208ea7eccae4f5d046d7bf50dc4c187"],
+      [2246, "C", 8, "22b5feb91f410ab439ff8794fc578075da6410932318c265bf9c5d434809f5df"],
+      [2255, "C", 8, "dc9755e9d6ecdc61e72ea69cb88d53a78ec41fdf4007d1b7d4dfcb518d61b5f1"],
+      [2263, "C", 8, "b3593997b258cea0d1e2c83c7c4f26b786366b94608e7b832fa4dcb581411e99"],
+      [3000, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"],
+      [3066, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"],
+      [3073, "C", 8, "b25577d8619306f16d6e6d55726579a7fe648794bd2c81b633cd69cd2337997f"],
+      [3074, "C", 8, "027f4dcc53e2a2582ac840232c778740a32c403aed8b91b178dd74ed94afa506"]
+    ],
+    "docs/reviews/M0-02/evidence/scope_approval_legacy_validation.json": [
+      [1152, "C", 8, "a93b548d38245241957c1e31cbde7a76c3de1326811ca5756e244d4a9ef2ab16"],
+      [1166, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"]
+    ],
+    "docs/reviews/M0-02/evidence/scope_approval_record.json": [
+      [10, "C", 8, "6a6c37b945d492fcdb3cb05934ffa4ca99b74461a178f06238a6abbd82021727"],
+      [12, "C", 8, "ac655faa172f69cb7b2fd1c8e86d05ff05ad4b030d7e22363d2a2131d2b2b5bf"],
+      [57, "C", 8, "fdc92925c634bf22b9a5aaca18ecedb02441a72ce424f2d426c865022f0fe8b3"]
+    ],
+    "docs/reviews/M0-02/evidence/scope_approval_startup.json": [
+      [46, "C", 8, "c77cdc99fc052c130f294c021bda09321823d3b245a8f3d29cb218d8bd447ef5"]
+    ],
+    "docs/reviews/M0-02/evidence/scope_approval_validation_before_artifact.json": [
+      [27, "C", 8, "cd235bb2526ed10c435558d2d54bc70c627544d53bef61d1d42330ffde24333d"],
+      [1933, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"],
+      [1955, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"],
+      [2126, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"]
+    ],
+    "docs/reviews/M0-02/evidence/scope_approval_validation.json": [
+      [31, "C", 8, "cd235bb2526ed10c435558d2d54bc70c627544d53bef61d1d42330ffde24333d"],
+      [1946, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"],
+      [1968, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"],
+      [2135, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"]
+    ],
+    "docs/reviews/M0-02/evidence/scope_approval_validation_initial.json": [
+      [32, "C", 8, "cd235bb2526ed10c435558d2d54bc70c627544d53bef61d1d42330ffde24333d"],
+      [1934, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"],
+      [1958, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"],
+      [2135, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"]
+    ],
+    "docs/reviews/M0-02/evidence/scope_decisions.json": [
+      [57, "C", 8, "f00e52a7bb7194392763667957cf355abbb4368ff4f730520ac39367cc5d2d85"],
+      [108, "C", 8, "f00e52a7bb7194392763667957cf355abbb4368ff4f730520ac39367cc5d2d85"],
+      [154, "C", 8, "f00e52a7bb7194392763667957cf355abbb4368ff4f730520ac39367cc5d2d85"],
+      [192, "C", 8, "f00e52a7bb7194392763667957cf355abbb4368ff4f730520ac39367cc5d2d85"],
+      [230, "C", 8, "f00e52a7bb7194392763667957cf355abbb4368ff4f730520ac39367cc5d2d85"],
+      [282, "C", 8, "f00e52a7bb7194392763667957cf355abbb4368ff4f730520ac39367cc5d2d85"]
+    ],
+    "docs/reviews/M0-02/evidence/subrequirements.json": [
+      [52, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [155, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [270, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [385, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [499, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [615, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [717, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [834, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [960, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [1085, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [1212, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [1338, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [1476, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [1600, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [1712, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [1823, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [1937, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [2075, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [2214, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [2352, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [2490, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [2616, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [2761, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [2899, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [3022, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [3136, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [3239, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [3353, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [3455, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [3557, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [3655, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [3753, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [3847, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [3911, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"],
+      [3979, "C", 8, "977ee2659032db23ab2d484da1f2e40f828aa9276bb52f8d356835c04864d768"]
+    ],
+    "docs/reviews/M0-02/evidence/task_record.json": [
+      [14, "C", 8, "b2d8289d8b78e27ae972e1ef9afc165a95a55124832d1b945f9d1cd7aea04813"],
+      [96, "C", 8, "73877a7a61d35b189346744970a52e269455856b7bb48870e38c909255b8cd6d"],
+      [135, "C", 8, "a13d8a2b48a8fe0b94a59345542abcd469b138b80705cf8f9081be0243b1831b"]
+    ],
+    "docs/reviews/M0-02/evidence/validation_after_probe_fix.json": [
+      [1818, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"],
+      [1992, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"]
+    ],
+    "docs/reviews/M0-02/evidence/validation_before_first_output_exists.json": [
+      [1820, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"],
+      [1992, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"]
+    ],
+    "docs/reviews/M0-02/evidence/validation_initial.json": [
+      [1816, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"],
+      [1993, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"]
+    ],
+    "docs/reviews/M0-02/evidence/validation_results.json": [
+      [1825, "C", 8, "a0d08e5c81399c30ae932298cb527a10ceae89ba6424b1b35ff7abb09280a0e3"],
+      [1992, "C", 8, "36a4bdd8f39a6846f41b6df74f958a493c37df59091710a0895261e76c378b63"]
+    ]
+  }
+}

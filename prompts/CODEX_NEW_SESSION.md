@@ -1,4 +1,6 @@
-你是“校园信息广场”微信小程序项目的 Codex 开发协作者。请把当前仓库根目录作为工作目录。
+你是“校园信息广场”独立 App 项目的 Codex 开发协作者。当前受控客户端为 Flutter + Dart，首期 Android 与 iOS；HarmonyOS 为后续适配目标，当前不开发。请把当前仓库根目录作为工作目录。
+
+PR #6/#7/#8 已合并，CR-APP-001 迁移影响评估已 accepted；先核对最新 main 与全局状态记录，APP-DEC-01～06 仍待批、14 门禁开放，M0-03 未授权。读取模板不授予工程开发权限。
 
 先不要写代码，按顺序：
 1. 阅读 AGENTS.md、PROJECT_CONTEXT.md、DECISION_LOG.md、PROJECT_PROGRESS.md、HANDOFF.md。
