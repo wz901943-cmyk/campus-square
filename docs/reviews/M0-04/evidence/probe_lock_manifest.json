@@ -1,0 +1,42 @@
+{
+  "files": [
+    {
+      "local_source": "D:\\suyin\\m0-04-tools-20261017\\backend-probe\\pyproject.toml",
+      "repository_path": "docs/reviews/M0-04/evidence/probe_pyproject.toml.txt",
+      "sha256": "97e0b0062009f37a89e920b8236b88326a07ee79d14cff4706e5fc226639bb8b",
+      "bytes": 411
+    },
+    {
+      "local_source": "D:\\suyin\\m0-04-tools-20261017\\backend-probe\\uv.lock",
+      "repository_path": "docs/reviews/M0-04/evidence/probe_uv.lock.txt",
+      "sha256": "422eca5e10c7a50274acca543ad3fa0775ccfd95d19bdfb991db06f4e966f683",
+      "bytes": 67132
+    },
+    {
+      "local_source": "D:\\suyin\\m0-04-tools-20261017\\admin-probe\\package.json",
+      "repository_path": "docs/reviews/M0-04/evidence/probe_package.json.txt",
+      "sha256": "82becffad743765291c24d7012fe6bb8c7295d66cbeebadaf7dfebdc03688c35",
+      "bytes": 433
+    },
+    {
+      "local_source": "D:\\suyin\\m0-04-tools-20261017\\admin-probe\\package-lock.json",
+      "repository_path": "docs/reviews/M0-04/evidence/probe_package-lock.json.txt",
+      "sha256": "07e257475dfaa1240dab16a07f4a1c339eed4165652f1738e81415c1c580a8b7",
+      "bytes": 56288
+    },
+    {
+      "local_source": "D:\\suyin\\m0-04-tools-20261017\\backend_probe.py",
+      "repository_path": "docs/reviews/M0-04/evidence/backend_probe_source.py.txt",
+      "sha256": "cc2ffc5c231bbb6ac9707f881db0302fd9ed8187498e2f0a470ce82edd0c4e31",
+      "bytes": 11335
+    },
+    {
+      "local_source": "D:\\suyin\\m0-04-tools-20261017\\admin_probe.mjs",
+      "repository_path": "docs/reviews/M0-04/evidence/admin_probe_source.mjs.txt",
+      "sha256": "7d999541b48ae1de8c59a7da8ebf01c558f88669545a9d1f08bd24b4e8bd3320",
+      "bytes": 2546
+    }
+  ],
+  "application_locks_created": false,
+  "notice": "Real isolated probe inputs, locks and source snapshots; .txt archives are not application-root locks or turnkey runtime scripts."
+}

@@ -1,0 +1,826 @@
+{
+  "checked_on": "2026-10-17",
+  "sources": [
+    {
+      "id": "pypi_fastapi",
+      "url": "https://pypi.org/pypi/fastapi/json",
+      "observed_at_utc": "2026-10-17T07:44:30.121500+00:00",
+      "raw_response_sha256": "dd4752a60f02d609dc2df8e482edfcb18cf95bafc6ba856fa7a92d5a4d73fed0",
+      "facts": {
+        "name": "fastapi",
+        "version": "0.143.3",
+        "requires_python": ">=3.10",
+        "requires_dist": [
+          "starlette>=0.46.0",
+          "pydantic>=2.9.0",
+          "typing-extensions>=4.8.0",
+          "typing-inspection>=0.4.2",
+          "annotated-doc>=0.0.2",
+          "opentelemetry-api>=1.44.0",
+          "opentelemetry-sdk>=1.44.0; extra == \"opentelemetry\"",
+          "opentelemetry-exporter-otlp-proto-http>=1.44.0; extra == \"opentelemetry\"",
+          "opentelemetry-sdk>=1.44.0; extra == \"standard\"",
+          "opentelemetry-exporter-otlp-proto-http>=1.44.0; extra == \"standard\"",
+          "fastapi-cli[standard]>=0.0.32; extra == \"standard\"",
+          "fastar>=0.9.0; extra == \"standard\"",
+          "httpx<1.0.0,>=0.23.0; extra == \"standard\"",
+          "jinja2>=3.1.5; extra == \"standard\"",
+          "python-multipart>=0.0.18; extra == \"standard\"",
+          "email-validator>=2.0.0; extra == \"standard\"",
+          "uvicorn[standard]>=0.12.0; extra == \"standard\"",
+          "pydantic-settings>=2.0.0; extra == \"standard\"",
+          "pydantic-extra-types>=2.0.0; extra == \"standard\"",
+          "opentelemetry-sdk>=1.44.0; extra == \"standard-no-fastapi-cloud-cli\"",
+          "opentelemetry-exporter-otlp-proto-http>=1.44.0; extra == \"standard-no-fastapi-cloud-cli\"",
+          "fastapi-cli[standard-no-fastapi-cloud-cli]>=0.0.32; extra == \"standard-no-fastapi-cloud-cli\"",
+          "httpx<1.0.0,>=0.23.0; extra == \"standard-no-fastapi-cloud-cli\"",
+          "jinja2>=3.1.5; extra == \"standard-no-fastapi-cloud-cli\"",
+          "python-multipart>=0.0.18; extra == \"standard-no-fastapi-cloud-cli\"",
+          "email-validator>=2.0.0; extra == \"standard-no-fastapi-cloud-cli\"",
+          "uvicorn[standard]>=0.12.0; extra == \"standard-no-fastapi-cloud-cli\"",
+          "pydantic-settings>=2.0.0; extra == \"standard-no-fastapi-cloud-cli\"",
+          "pydantic-extra-types>=2.0.0; extra == \"standard-no-fastapi-cloud-cli\"",
+          "opentelemetry-sdk>=1.44.0; extra == \"all\"",
+          "opentelemetry-exporter-otlp-proto-http>=1.44.0; extra == \"all\"",
+          "fastapi-cli[standard]>=0.0.32; extra == \"all\"",
+          "httpx<1.0.0,>=0.23.0; extra == \"all\"",
+          "jinja2>=3.1.5; extra == \"all\"",
+          "python-multipart>=0.0.18; extra == \"all\"",
+          "itsdangerous>=1.1.0; extra == \"all\"",
+          "pyyaml>=5.3.1; extra == \"all\"",
+          "email-validator>=2.0.0; extra == \"all\"",
+          "uvicorn[standard]>=0.12.0; extra == \"all\"",
+          "pydantic-settings>=2.0.0; extra == \"all\"",
+          "pydantic-extra-types>=2.0.0; extra == \"all\""
+        ],
+        "license_expression": "MIT"
+      }
+    },
+    {
+      "id": "pypi_pydantic",
+      "url": "https://pypi.org/pypi/pydantic/json",
+      "observed_at_utc": "2026-10-17T07:44:31.378665+00:00",
+      "raw_response_sha256": "1a4aab1e7e64c5f341717f2d3f3e863dcd7cc53cfe704addd053b738368e6b34",
+      "facts": {
+        "name": "pydantic",
+        "version": "2.14.1",
+        "requires_python": ">=3.10",
+        "requires_dist": [
+          "annotated-types>=0.6.0",
+          "pydantic-core==2.50.1",
+          "typing-extensions>=4.16.0",
+          "typing-inspection>=0.4.4",
+          "email-validator>=2.0.0; extra == \"email\"",
+          "tzdata; platform_system == \"Windows\" and extra == \"timezone\""
+        ],
+        "license_expression": "MIT"
+      }
+    },
+    {
+      "id": "pypi_sqlalchemy",
+      "url": "https://pypi.org/pypi/sqlalchemy/json",
+      "observed_at_utc": "2026-10-17T07:44:29.942015+00:00",
+      "raw_response_sha256": "8aeff4b2c8309bd7215973e109f2a9b3eba5db840aae8435cf0e4330bd44b304",
+      "facts": {
+        "name": "SQLAlchemy",
+        "version": "2.1.5",
+        "requires_python": ">=3.11",
+        "requires_dist": [
+          "typing-extensions>=4.6.0",
+          "greenlet>=1; extra == \"asyncio\"",
+          "mypy>=2.4; extra == \"mypy\"",
+          "types-greenlet>=2; extra == \"mypy\"",
+          "pyodbc; extra == \"mssql\"",
+          "pymssql; extra == \"mssql-pymssql\"",
+          "pyodbc; extra == \"mssql-pyodbc\"",
+          "mssql-python>=1.9.0; extra == \"mssql-python\"",
+          "mysqlclient>=1.4.0; extra == \"mysql\"",
+          "mysql-connector-python; extra == \"mysql-connector\"",
+          "mariadb!=1.1.10,!=1.1.2,!=1.1.5,>=1.0.1; extra == \"mariadb-connector\"",
+          "oracledb>=2.0.1; extra == \"oracle\"",
+          "cx_oracle>=8; extra == \"oracle-cxoracle\"",
+          "oracledb>=2.0.1; extra == \"oracle-oracledb\"",
+          "psycopg!=3.1.15,>=3.0.7; extra == \"postgresql\"",
+          "pg8000>=1.29.3; extra == \"postgresql-pg8000\"",
+          "sqlalchemy[asyncio]; extra == \"postgresql-asyncpg\"",
+          "asyncpg; extra == \"postgresql-asyncpg\"",
+          "psycopg2-binary; extra == \"postgresql-psycopg2binary\"",
+          "psycopg2cffi; extra == \"postgresql-psycopg2cffi\"",
+          "psycopg!=3.1.15,>=3.0.7; extra == \"postgresql-psycopg\"",
+          "psycopg[binary]!=3.1.15,>=3.0.7; extra == \"postgresql-psycopgbinary\"",
+          "pymysql; extra == \"pymysql\"",
+          "cymysql; extra == \"cymysql\"",
+          "sqlalchemy[asyncio]; extra == \"aiomysql\"",
+          "aiomysql; extra == \"aiomysql\"",
+          "sqlalchemy[asyncio]; extra == \"aioodbc\"",
+          "aioodbc; extra == \"aioodbc\"",
+          "sqlalchemy[asyncio]; extra == \"asyncmy\"",
+          "asyncmy>=0.2.12; extra == \"asyncmy\"",
+          "sqlalchemy[asyncio]; extra == \"aiosqlite\"",
+          "aiosqlite; extra == \"aiosqlite\"",
+          "sqlcipher3_binary; extra == \"sqlcipher\""
+        ],
+        "license_expression": "MIT"
+      }
+    },
+    {
+      "id": "pypi_alembic",
+      "url": "https://pypi.org/pypi/alembic/json",
+      "observed_at_utc": "2026-10-17T07:44:28.605674+00:00",
+      "raw_response_sha256": "2fc5722b46ffbfd43ee99311578984392322c44f204b68d3a63b3ca026e898eb",
+      "facts": {
+        "name": "alembic",
+        "version": "1.20.0",
+        "requires_python": ">=3.10",
+        "requires_dist": [
+          "SQLAlchemy>=2.0",
+          "Mako",
+          "typing-extensions>=4.12",
+          "tomli; python_version < \"3.11\"",
+          "tzdata; extra == \"tz\""
+        ],
+        "license_expression": "MIT"
+      }
+    },
+    {
+      "id": "pypi_psycopg",
+      "url": "https://pypi.org/pypi/psycopg/json",
+      "observed_at_utc": "2026-10-17T07:44:28.192997+00:00",
+      "raw_response_sha256": "a4806149d2b8bcfcd0ba7b96f202a79d7e02818dd8e3525105e53417fa120cfd",
+      "facts": {
+        "name": "psycopg",
+        "version": "3.3.6",
+        "requires_python": ">=3.10",
+        "requires_dist": [
+          "typing-extensions>=4.6; python_version < \"3.13\"",
+          "tzdata; sys_platform == \"win32\"",
+          "psycopg-c==3.3.6; implementation_name != \"pypy\" and extra == \"c\"",
+          "psycopg-binary==3.3.6; implementation_name != \"pypy\" and extra == \"binary\"",
+          "psycopg-pool; extra == \"pool\"",
+          "anyio>=4.0; extra == \"test\"",
+          "mypy>=2.1.0; implementation_name != \"pypy\" and extra == \"test\"",
+          "pproxy>=2.7; extra == \"test\"",
+          "pytest>=6.2.5; extra == \"test\"",
+          "pytest-cov>=3.0; extra == \"test\"",
+          "pytest-randomly>=3.5; extra == \"test\"",
+          "ast-comments>=1.1.2; extra == \"dev\"",
+          "black>=26.1.0; extra == \"dev\"",
+          "codespell>=2.2; extra == \"dev\"",
+          "cython-lint>=0.21; extra == \"dev\"",
+          "dnspython>=2.1; extra == \"dev\"",
+          "flake8>=4.0; extra == \"dev\"",
+          "isort[colors]>=6.0; extra == \"dev\"",
+          "isort-psycopg>=0.0.3; extra == \"dev\"",
+          "mypy>=2.1.0; extra == \"dev\"",
+          "pre-commit>=4.0.1; extra == \"dev\"",
+          "types-setuptools>=57.4; extra == \"dev\"",
+          "types-shapely>=2.0; extra == \"dev\"",
+          "wheel>=0.37; extra == \"dev\"",
+          "Sphinx>=9.1; extra == \"docs\"",
+          "furo==2025.12.19; extra == \"docs\"",
+          "sphinx-autobuild>=2025.8.25; extra == \"docs\"",
+          "sphinx-autodoc-typehints>=3.10.2; extra == \"docs\""
+        ],
+        "license_expression": "LGPL-3.0-only"
+      }
+    },
+    {
+      "id": "pypi_celery",
+      "url": "https://pypi.org/pypi/celery/json",
+      "observed_at_utc": "2026-10-17T07:44:29.171944+00:00",
+      "raw_response_sha256": "ab74c4c1dad3b6127c5f9ec8cbda270b76b90875b5453ed355e56668d2113a35",
+      "facts": {
+        "name": "celery",
+        "version": "5.6.3",
+        "requires_python": ">=3.9",
+        "requires_dist": [
+          "billiard<5.0,>=4.2.1",
+          "kombu>=5.6.0",
+          "vine<6.0,>=5.1.0",
+          "click<9.0,>=8.1.2",
+          "click-didyoumean>=0.3.0",
+          "click-repl>=0.2.0",
+          "click-plugins>=1.1.1",
+          "python-dateutil>=2.8.2",
+          "exceptiongroup>=1.3.0; python_version < \"3.11\"",
+          "tzlocal",
+          "pyArango>=2.0.2; extra == \"arangodb\"",
+          "cryptography==46.0.5; extra == \"auth\"",
+          "azure-storage-blob>=12.15.0; extra == \"azureblockblob\"",
+          "azure-identity>=1.19.0; extra == \"azureblockblob\"",
+          "brotlipy>=0.7.0; platform_python_implementation == \"PyPy\" and extra == \"brotli\"",
+          "brotli>=1.0.0; platform_python_implementation == \"CPython\" and extra == \"brotli\"",
+          "cassandra-driver<4,>=3.25.0; extra == \"cassandra\"",
+          "python-consul2==0.1.5; extra == \"consul\"",
+          "pydocumentdb==2.3.5; extra == \"cosmosdbsql\"",
+          "couchbase>=3.0.0; (platform_python_implementation != \"PyPy\" and (platform_system != \"Windows\" or python_version < \"3.10\")) and extra == \"couchbase\"",
+          "pycouchdb==1.16.0; extra == \"couchdb\"",
+          "Django>=2.2.28; extra == \"django\"",
+          "boto3>=1.26.143; extra == \"dynamodb\"",
+          "elasticsearch<=9.3.0; extra == \"elasticsearch\"",
+          "elastic-transport<=9.2.1; extra == \"elasticsearch\"",
+          "eventlet>=0.32.0; python_version < \"3.10\" and extra == \"eventlet\"",
+          "gevent>=1.5.0; extra == \"gevent\"",
+          "google-cloud-storage>=2.10.0; extra == \"gcs\"",
+          "grpcio==1.76.0; extra == \"gcs\"",
+          "google-cloud-firestore==2.23.0; extra == \"gcs\"",
+          "librabbitmq>=2.0.0; python_version < \"3.11\" and extra == \"librabbitmq\"",
+          "pylibmc==1.6.3; platform_system != \"Windows\" and extra == \"memcache\"",
+          "kombu[mongodb]; extra == \"mongodb\"",
+          "kombu[msgpack]; extra == \"msgpack\"",
+          "python-memcached>=1.61; extra == \"pymemcache\"",
+          "pydantic>=2.4; python_version < \"3.14\" and extra == \"pydantic\"",
+          "pydantic>=2.12.0a1; python_version >= \"3.14\" and extra == \"pydantic\"",
+          "pyro4==4.82; python_version < \"3.11\" and extra == \"pyro\"",
+          "pytest-celery[all]>=1.3.0; extra == \"pytest\"",
+          "kombu[redis]; extra == \"redis\"",
+          "boto3>=1.26.143; extra == \"s3\"",
+          "softlayer_messaging>=1.0.3; extra == \"slmq\"",
+          "ephem==4.2; platform_python_implementation != \"PyPy\" and extra == \"solar\"",
+          "kombu[sqlalchemy]; extra == \"sqlalchemy\"",
+          "boto3>=1.26.143; extra == \"sqs\"",
+          "pycurl<7.45.4,>=7.43.0.5; (sys_platform != \"win32\" and platform_python_implementation == \"CPython\" and python_version < \"3.9\") and extra == \"sqs\"",
+          "pycurl>=7.45.4; (sys_platform != \"win32\" and platform_python_implementation == \"CPython\" and python_version >= \"3.9\") and extra == \"sqs\"",
+          "urllib3>=1.26.16; extra == \"sqs\"",
+          "kombu[sqs]>=5.5.0; extra == \"sqs\"",
+          "tblib==3.2.2; extra == \"tblib\"",
+          "kombu[yaml]; extra == \"yaml\"",
+          "kazoo>=1.3.1; extra == \"zookeeper\"",
+          "zstandard==0.23.0; extra == \"zstd\""
+        ],
+        "license_expression": null
+      }
+    },
+    {
+      "id": "pypi_redis",
+      "url": "https://pypi.org/pypi/redis/json",
+      "observed_at_utc": "2026-10-17T07:44:29.804582+00:00",
+      "raw_response_sha256": "0f985f4651fc0f77bd1b2dcc3c2edb74c66ac8d3b8e8d9217be0c00c98a8afe3",
+      "facts": {
+        "name": "redis",
+        "version": "8.1.0",
+        "requires_python": ">=3.10",
+        "requires_dist": [
+          "async-timeout>=4.0.3; python_full_version < \"3.11.3\"",
+          "pybreaker>=1.4.0; extra == \"circuit-breaker\"",
+          "hiredis>=3.2.0; extra == \"hiredis\"",
+          "pyjwt>=2.13.0; extra == \"jwt\"",
+          "cryptography>=36.0.1; extra == \"ocsp\"",
+          "pyopenssl>=20.0.1; extra == \"ocsp\"",
+          "requests>=2.31.0; extra == \"ocsp\"",
+          "opentelemetry-api>=1.39.1; extra == \"otel\"",
+          "opentelemetry-exporter-otlp-proto-http>=1.39.1; extra == \"otel\"",
+          "opentelemetry-sdk>=1.39.1; extra == \"otel\"",
+          "xxhash~=3.6.0; extra == \"xxhash\""
+        ],
+        "license_expression": "MIT"
+      }
+    },
+    {
+      "id": "pypi_pytest",
+      "url": "https://pypi.org/pypi/pytest/json",
+      "observed_at_utc": "2026-10-17T07:44:30.060345+00:00",
+      "raw_response_sha256": "203f15ce63523ec5dbbf3462328c7e26d9903240a5f7b1782d36b8f9f388bfac",
+      "facts": {
+        "name": "pytest",
+        "version": "9.1.1",
+        "requires_python": ">=3.10",
+        "requires_dist": [
+          "colorama>=0.4; sys_platform == \"win32\"",
+          "exceptiongroup>=1; python_version < \"3.11\"",
+          "iniconfig>=1.0.1",
+          "packaging>=22",
+          "pluggy<2,>=1.5",
+          "pygments>=2.7.2",
+          "tomli>=1; python_version < \"3.11\"",
+          "argcomplete; extra == \"dev\"",
+          "attrs>=19.2; extra == \"dev\"",
+          "hypothesis>=3.56; extra == \"dev\"",
+          "mock; extra == \"dev\"",
+          "requests; extra == \"dev\"",
+          "setuptools; extra == \"dev\"",
+          "xmlschema; extra == \"dev\""
+        ],
+        "license_expression": "MIT"
+      }
+    },
+    {
+      "id": "pypi_httpx",
+      "url": "https://pypi.org/pypi/httpx/json",
+      "observed_at_utc": "2026-10-17T07:44:29.145472+00:00",
+      "raw_response_sha256": "bb69a37ba295d008ec1ae05b324c4f5e64fba48b7276189ebf2a2920dd2f1fc8",
+      "facts": {
+        "name": "httpx",
+        "version": "0.28.1",
+        "requires_python": ">=3.8",
+        "requires_dist": [
+          "anyio",
+          "certifi",
+          "httpcore==1.*",
+          "idna",
+          "brotli; platform_python_implementation == \"CPython\" and extra == \"brotli\"",
+          "brotlicffi; platform_python_implementation != \"CPython\" and extra == \"brotli\"",
+          "click==8.*; extra == \"cli\"",
+          "pygments==2.*; extra == \"cli\"",
+          "rich<14,>=10; extra == \"cli\"",
+          "h2<5,>=3; extra == \"http2\"",
+          "socksio==1.*; extra == \"socks\"",
+          "zstandard>=0.18.0; extra == \"zstd\""
+        ],
+        "license_expression": null
+      }
+    },
+    {
+      "id": "pypi_jsonschema",
+      "url": "https://pypi.org/pypi/jsonschema/json",
+      "observed_at_utc": "2026-10-17T07:44:29.657874+00:00",
+      "raw_response_sha256": "697a0d4384e479461a5c84357a5d0d495dd1aeec1f42ad13ae7209112faaaec9",
+      "facts": {
+        "name": "jsonschema",
+        "version": "4.26.0",
+        "requires_python": ">=3.10",
+        "requires_dist": [
+          "attrs>=22.2.0",
+          "jsonschema-specifications>=2023.03.6",
+          "referencing>=0.28.4",
+          "rpds-py>=0.25.0",
+          "fqdn; extra == \"format\"",
+          "idna; extra == \"format\"",
+          "isoduration; extra == \"format\"",
+          "jsonpointer>1.13; extra == \"format\"",
+          "rfc3339-validator; extra == \"format\"",
+          "rfc3987; extra == \"format\"",
+          "uri-template; extra == \"format\"",
+          "webcolors>=1.11; extra == \"format\"",
+          "fqdn; extra == \"format-nongpl\"",
+          "idna; extra == \"format-nongpl\"",
+          "isoduration; extra == \"format-nongpl\"",
+          "jsonpointer>1.13; extra == \"format-nongpl\"",
+          "rfc3339-validator; extra == \"format-nongpl\"",
+          "rfc3986-validator>0.1.0; extra == \"format-nongpl\"",
+          "rfc3987-syntax>=1.1.0; extra == \"format-nongpl\"",
+          "uri-template; extra == \"format-nongpl\"",
+          "webcolors>=24.6.0; extra == \"format-nongpl\""
+        ],
+        "license_expression": "MIT"
+      }
+    },
+    {
+      "id": "pypi_uv",
+      "url": "https://pypi.org/pypi/uv/json",
+      "observed_at_utc": "2026-10-17T07:44:33.118226+00:00",
+      "raw_response_sha256": "a3416b4aac158844c13e43e26412d47d8ac66f3ff324bfd4b9fa21b874ae6345",
+      "facts": {
+        "name": "uv",
+        "version": "0.13.1",
+        "requires_python": ">=3.8",
+        "requires_dist": null,
+        "license_expression": "MIT OR Apache-2.0"
+      }
+    },
+    {
+      "id": "pypi_ruff",
+      "url": "https://pypi.org/pypi/ruff/json",
+      "observed_at_utc": "2026-10-17T07:44:32.507591+00:00",
+      "raw_response_sha256": "e6dc027ec15da9577ba9261d3aebfd5edd0f29a67fd10c03258a9e169d4a794d",
+      "facts": {
+        "name": "ruff",
+        "version": "0.17.1",
+        "requires_python": ">=3.7",
+        "requires_dist": null,
+        "license_expression": "MIT"
+      }
+    },
+    {
+      "id": "pypi_mypy",
+      "url": "https://pypi.org/pypi/mypy/json",
+      "observed_at_utc": "2026-10-17T07:44:31.932202+00:00",
+      "raw_response_sha256": "cf63265f0d69012dc57d2efd3d39f45ba00e9ee2e36c70b11a71dd21a5967fea",
+      "facts": {
+        "name": "mypy",
+        "version": "2.4.0",
+        "requires_python": ">=3.10",
+        "requires_dist": [
+          "typing_extensions>=4.6.0; python_version < \"3.15\"",
+          "typing_extensions>=4.14.0; python_version >= \"3.15\"",
+          "mypy_extensions>=1.0.0",
+          "pathspec>=1.0.0",
+          "tomli>=1.1.0; python_version < \"3.11\"",
+          "librt>=0.16.0; platform_python_implementation != \"PyPy\"",
+          "ast-serialize<1.0.0,>=0.11.2",
+          "psutil>=4.0; extra == \"dmypy\"",
+          "setuptools>=50; extra == \"mypyc\"",
+          "lxml; extra == \"reports\"",
+          "pip; extra == \"install-types\"",
+          "orjson; extra == \"faster-cache\""
+        ],
+        "license_expression": "MIT"
+      }
+    },
+    {
+      "id": "pypi_uvicorn",
+      "url": "https://pypi.org/pypi/uvicorn/json",
+      "observed_at_utc": "2026-10-17T07:44:31.600026+00:00",
+      "raw_response_sha256": "f42e1a8b18d6a39d33ba83271d8de49cdb9ecab9d6f3276dbddf20a12e4b9eb4",
+      "facts": {
+        "name": "uvicorn",
+        "version": "0.54.0",
+        "requires_python": ">=3.10",
+        "requires_dist": [
+          "click>=7.0",
+          "h11>=0.8",
+          "typing-extensions>=4.0; python_version < \"3.11\"",
+          "httptools>=0.8.0; extra == \"standard\"",
+          "python-dotenv>=0.13; extra == \"standard\"",
+          "pyyaml>=5.1; extra == \"standard\"",
+          "uvloop>=0.15.1; (sys_platform != \"win32\" and (sys_platform != \"cygwin\" and platform_python_implementation != \"PyPy\")) and extra == \"standard\"",
+          "watchfiles>=0.20; extra == \"standard\"",
+          "websockets>=13.0; extra == \"standard\""
+        ],
+        "license_expression": "BSD-3-Clause"
+      }
+    },
+    {
+      "id": "npm_vue",
+      "url": "https://registry.npmjs.org/vue/latest",
+      "observed_at_utc": "2026-10-17T07:44:31.435296+00:00",
+      "raw_response_sha256": "4445932171c0f18d214daf4d615ea77dc5d916e718a3baeadc0f77f34d77aa24",
+      "facts": {
+        "name": "vue",
+        "version": "3.5.44",
+        "engines": null,
+        "peerDependencies": {
+          "typescript": "*"
+        },
+        "license": "MIT"
+      }
+    },
+    {
+      "id": "npm_vite",
+      "url": "https://registry.npmjs.org/vite/latest",
+      "observed_at_utc": "2026-10-17T07:44:31.649874+00:00",
+      "raw_response_sha256": "ae9186d2b69f66661dcc272f4b9a02e1eb858b92f63061af16ed981b29da2596",
+      "facts": {
+        "name": "vite",
+        "version": "8.3.4",
+        "engines": {
+          "node": "^20.19.0 || >=22.12.0"
+        },
+        "peerDependencies": {
+          "tsx": "^4.8.1",
+          "jiti": ">=1.21.0",
+          "less": "^4.0.0",
+          "sass": "^1.70.0",
+          "yaml": "^2.4.2",
+          "stylus": ">=0.54.8",
+          "terser": "^5.16.0",
+          "esbuild": "^0.27.0 || ^0.28.0",
+          "sugarss": "^5.0.0",
+          "@types/node": "^20.19.0 || >=22.12.0",
+          "sass-embedded": "^1.70.0",
+          "@vitejs/devtools": "^0.7.1"
+        },
+        "license": "MIT"
+      }
+    },
+    {
+      "id": "npm_vitejs_plugin-vue",
+      "url": "https://registry.npmjs.org/@vitejs/plugin-vue/latest",
+      "observed_at_utc": "2026-10-17T07:44:31.152527+00:00",
+      "raw_response_sha256": "059d17333a9885e7d5a854cbf869e990ed49c7a9f0b19e7b4bcee4e647f260ac",
+      "facts": {
+        "name": "@vitejs/plugin-vue",
+        "version": "6.0.10",
+        "engines": {
+          "node": "^20.19.0 || >=22.12.0"
+        },
+        "peerDependencies": {
+          "vue": "^3.2.25 || ^3.6.0-rc.10",
+          "vite": "^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0"
+        },
+        "license": "MIT"
+      }
+    },
+    {
+      "id": "npm_typescript",
+      "url": "https://registry.npmjs.org/typescript/latest",
+      "observed_at_utc": "2026-10-17T07:44:32.042963+00:00",
+      "raw_response_sha256": "28a8ef314c6bbc3fddb831088f80eb2fcac6351cb618c8ac029f7229f587b8aa",
+      "facts": {
+        "name": "typescript",
+        "version": "7.0.2",
+        "engines": {
+          "node": ">=16.20.0"
+        },
+        "peerDependencies": null,
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "id": "npm_vitest",
+      "url": "https://registry.npmjs.org/vitest/latest",
+      "observed_at_utc": "2026-10-17T07:44:32.921650+00:00",
+      "raw_response_sha256": "161da05d413b8aca31ebb7763625d66086cb47057057f00d24d69147a343ef62",
+      "facts": {
+        "name": "vitest",
+        "version": "5.0.5",
+        "engines": {
+          "node": "^22.12.0 || ^24.0.0 || >=26.0.0"
+        },
+        "peerDependencies": {
+          "vite": "^6.4.0 || ^7.0.0 || ^8.0.0",
+          "jsdom": "*",
+          "happy-dom": "*",
+          "@vitest/ui": "5.0.5",
+          "@types/node": "^22.0.0 || >=24.0.0",
+          "@edge-runtime/vm": "*",
+          "@opentelemetry/api": "^1.9.0",
+          "@vitest/coverage-v8": "5.0.5",
+          "@vitest/browser-preview": "5.0.5",
+          "@vitest/coverage-istanbul": "5.0.5",
+          "@vitest/browser-playwright": "5.0.5",
+          "@vitest/browser-webdriverio": "^5.0.0-beta.5 || >=5.0.0"
+        },
+        "license": "MIT"
+      }
+    },
+    {
+      "id": "npm_vue_test-utils",
+      "url": "https://registry.npmjs.org/@vue/test-utils/latest",
+      "observed_at_utc": "2026-10-17T07:44:32.396828+00:00",
+      "raw_response_sha256": "a5f61e5e3f550bade4e16a1f9ab562f7ab66dd43152fd77269d5234e13ff03ed",
+      "facts": {
+        "name": "@vue/test-utils",
+        "version": "2.5.1",
+        "engines": null,
+        "peerDependencies": {
+          "vue": "3.x",
+          "@vue/compiler-dom": "3.x",
+          "@vue/server-renderer": "3.x"
+        },
+        "license": "MIT"
+      }
+    },
+    {
+      "id": "npm_playwright_test",
+      "url": "https://registry.npmjs.org/@playwright/test/latest",
+      "observed_at_utc": "2026-10-17T07:44:32.518746+00:00",
+      "raw_response_sha256": "c25ebb098c5a7c88dc09e3e82ca58cdaa1d7ab217e1de99ff8c2b5537777fa24",
+      "facts": {
+        "name": "@playwright/test",
+        "version": "1.64.1",
+        "engines": {
+          "node": ">=20"
+        },
+        "peerDependencies": null,
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "id": "npm_pnpm",
+      "url": "https://registry.npmjs.org/pnpm/latest",
+      "observed_at_utc": "2026-10-17T07:44:32.917549+00:00",
+      "raw_response_sha256": "3780ebe8b6964fad26806b0dcc2227702da1925290cd26ac31894ae561e00c15",
+      "facts": {
+        "name": "pnpm",
+        "version": "12.14.0",
+        "engines": {
+          "node": ">=18.*"
+        },
+        "peerDependencies": null,
+        "license": "MIT"
+      }
+    },
+    {
+      "id": "node_releases",
+      "url": "https://nodejs.org/dist/index.json",
+      "observed_at_utc": "2026-10-17T07:44:34.170559+00:00",
+      "raw_response_sha256": "b52f521b8e24898364b74f03596afef1f97c1448014df7c2b5ebdcd2b69ca4a9",
+      "facts": {
+        "version": "v24.22.0",
+        "date": "2026-10-14",
+        "files": [
+          "aix-ppc64",
+          "headers",
+          "linux-arm64",
+          "linux-ppc64le",
+          "linux-s390x",
+          "linux-x64",
+          "linux-x64-musl",
+          "osx-arm64-tar",
+          "osx-x64-pkg",
+          "osx-x64-tar",
+          "src",
+          "win-arm64-7z",
+          "win-arm64-zip",
+          "win-x64-7z",
+          "win-x64-exe",
+          "win-x64-msi",
+          "win-x64-zip"
+        ],
+        "npm": "11.19.1",
+        "v8": "13.6.233.17",
+        "uv": "1.52.1",
+        "zlib": "1.3.2.1-motley",
+        "openssl": "3.5.8",
+        "modules": "137",
+        "lts": "Krypton",
+        "security": false
+      }
+    },
+    {
+      "id": "python",
+      "url": "https://www.python.org/downloads/release/python-31316/",
+      "facts": {
+        "version": "3.13.16",
+        "release_date": "2026-09-30",
+        "scope": "3.13 maintenance release; not latest feature series"
+      }
+    },
+    {
+      "id": "flutter_tag",
+      "url": "https://flutter.googlesource.com/mirrors/flutter/+/refs/tags/3.47.5",
+      "facts": {
+        "version": "3.47.5",
+        "commit": "6a19cca56475dbfba1478ee68d7bd0c2ef891da1",
+        "scope": "tag exists; paired Dart/SDK archive integrity not established by tag alone"
+      }
+    },
+    {
+      "id": "pg_support",
+      "url": "https://www.postgresql.org/support/versioning/",
+      "facts": {
+        "major": 17,
+        "current_minor_observed": "17.11",
+        "support_until": "2029-11-08"
+      }
+    },
+    {
+      "id": "pg_windows",
+      "url": "https://www.postgresql.org/download/windows/",
+      "facts": {
+        "binary_distributor": "EDB link provided by PostgreSQL project"
+      }
+    },
+    {
+      "id": "pg_binary",
+      "url": "https://www.enterprisedb.com/download-postgresql-binaries",
+      "facts": {
+        "version_observed": "17.11",
+        "revision_expected": "3",
+        "independent_vendor_checksum": "not_verified"
+      }
+    },
+    {
+      "id": "pg_trgm",
+      "url": "https://www.postgresql.org/docs/17/pgtrgm.html",
+      "facts": {
+        "ILIKE_indexes": "GIN/GiST opclasses available",
+        "short_pattern": "no extractable trigrams can cause full index scans"
+      }
+    },
+    {
+      "id": "sqlalchemy_psycopg",
+      "url": "https://docs.sqlalchemy.org/en/21/dialects/postgresql.html#module-sqlalchemy.dialects.postgresql.psycopg",
+      "facts": {
+        "driver": "psycopg supports sync and async; backend probe determines actual compatibility"
+      }
+    },
+    {
+      "id": "celery_platform",
+      "url": "https://docs.celeryq.dev/en/stable/getting-started/introduction.html",
+      "facts": {
+        "windows": "not officially supported",
+        "worker_execution": "deferred to authorized Linux environment"
+      }
+    },
+    {
+      "id": "celery_redis",
+      "url": "https://docs.celeryq.dev/en/stable/getting-started/backends-and-brokers/redis.html",
+      "facts": {
+        "delivery": "redelivery possible; long ETA and visibility timeout need deliberate design"
+      }
+    },
+    {
+      "id": "redis_release",
+      "url": "https://github.com/redis/redis/releases/tag/8.2.10",
+      "facts": {
+        "server_candidate": "8.2.10",
+        "client_package_version": "independent from server version"
+      }
+    },
+    {
+      "id": "redis_support",
+      "url": "https://redis.io/docs/latest/operate/oss_and_stack/install/version-mgmt/",
+      "facts": {
+        "8.2": "extended release; deployment/license review still required"
+      }
+    },
+    {
+      "id": "vite_node",
+      "url": "https://vite.dev/guide/",
+      "facts": {
+        "node_minimum": "20.19+ or 22.12+; Vitest 5 requires newer Node range too"
+      }
+    },
+    {
+      "id": "uv_lock",
+      "url": "https://docs.astral.sh/uv/concepts/projects/layout/#the-lockfile",
+      "facts": {
+        "lock": "uv.lock records exact resolutions; frozen sync at later engineering stage"
+      }
+    },
+    {
+      "id": "pnpm_lock",
+      "url": "https://pnpm.io/cli/install",
+      "facts": {
+        "frozen": "--frozen-lockfile rejects manifest/lock mismatch"
+      }
+    },
+    {
+      "id": "dart_lock",
+      "url": "https://dart.dev/tools/pub/dependencies",
+      "facts": {
+        "application_lock": "commit app pubspec.lock; revalidate on dependency changes"
+      }
+    },
+    {
+      "id": "flutter_ios",
+      "url": "https://docs.flutter.dev/deployment/ios",
+      "facts": {
+        "scope": "iOS build toolchain must be validated on macOS; Windows probe does not validate iOS"
+      }
+    },
+    {
+      "id": "redis_compatible_selection",
+      "url": "https://pypi.org/pypi/redis/6.4.0/json",
+      "raw_response_sha256": "e6568bf90f7f2b2b4c9995d98c803669b63a94ab3ff90be45fc391a0ece4d710",
+      "facts": {
+        "name": "redis",
+        "version": "6.4.0",
+        "requires_python": ">=3.9",
+        "requires_dist": [
+          "async-timeout>=4.0.3; python_full_version < \"3.11.3\"",
+          "hiredis>=3.2.0; extra == \"hiredis\"",
+          "pyjwt>=2.9.0; extra == \"jwt\"",
+          "cryptography>=36.0.1; extra == \"ocsp\"",
+          "pyopenssl>=20.0.1; extra == \"ocsp\"",
+          "requests>=2.31.0; extra == \"ocsp\""
+        ]
+      }
+    },
+    {
+      "id": "pg_locale",
+      "url": "https://www.postgresql.org/docs/17/locale.html",
+      "facts": {
+        "scope": "locale affects character classification; Chinese trgm extraction still failed in actual Windows probe"
+      }
+    },
+    {
+      "id": "pg_initdb",
+      "url": "https://www.postgresql.org/docs/17/app-initdb.html",
+      "facts": {
+        "scope": "isolated cluster initialization flags; not a production deployment"
+      }
+    },
+    {
+      "id": "psycopg_async_windows",
+      "url": "https://www.psycopg.org/psycopg3/docs/advanced/async.html",
+      "facts": {
+        "scope": "Windows Proactor is unsupported; actual selected psycopg3.3.6 tested with Selector loop; online docs may show development version"
+      }
+    },
+    {
+      "id": "typescript_selected",
+      "url": "https://registry.npmjs.org/typescript/5.9.3",
+      "facts": {
+        "scope": "selected legacy compiler API series for this verified Vue compiler probe"
+      }
+    },
+    {
+      "id": "npm_selected",
+      "url": "https://nodejs.org/dist/v24.22.0/",
+      "facts": {
+        "scope": "Node release bundles npm11.19.1; Node ZIP matches official HTTPS SHA-256 manifest; manifest signature not verified"
+      }
+    }
+  ],
+  "failed_requests": [
+    {
+      "name": "flutter_windows",
+      "url": "https://storage.googleapis.com/flutter_infra_release/flutter/releases/releases_windows.json",
+      "status": "failed",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "name": "flutter_windows_mirror.json",
+      "url": "https://storage.flutter-io.cn/flutter_infra_release/flutter/releases/releases_windows.json",
+      "status": "failed",
+      "error": "<HTTPError 404: 'Not Found'>"
+    }
+  ],
+  "limitations": [
+    "Raw registry files retained locally; only factual metadata and response hashes included here.",
+    "Release metadata is time-specific; rerun before M0-11 and security-sensitive releases."
+  ]
+}

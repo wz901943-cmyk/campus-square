@@ -1,0 +1,639 @@
+{
+  "counting": "NFC then Unicode scalar count, reject lone surrogates; not UTF-8 bytes, UTF-16 units or grapheme clusters",
+  "parameters": [
+    {
+      "id": "PAR-TITLE",
+      "key": "title_max",
+      "candidate_value": 80,
+      "unit": "Unicode scalar values after NFC",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Preserve readable titles; reject over-limit input rather than silently truncate.",
+      "downstream_dependencies": [
+        "M0-06",
+        "UIC-P01"
+      ]
+    },
+    {
+      "id": "PAR-BODY",
+      "key": "body_max",
+      "candidate_value": 5000,
+      "unit": "Unicode scalar values after NFC",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Concrete candidate replacing screenshot counters; every category needs nonblank body.",
+      "downstream_dependencies": [
+        "M0-06",
+        "UIC-P01"
+      ]
+    },
+    {
+      "id": "PAR-INTENT",
+      "key": "intent_max",
+      "candidate_value": 500,
+      "unit": "Unicode scalar values after NFC",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Bound request payload; no new conversation or participation semantics.",
+      "downstream_dependencies": [
+        "M0-06"
+      ]
+    },
+    {
+      "id": "PAR-MESSAGE",
+      "key": "message_text_max",
+      "candidate_value": 2000,
+      "unit": "Unicode scalar values after NFC",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Bound text payload; basic messaging remains P1.",
+      "downstream_dependencies": [
+        "M0-06",
+        "M3"
+      ]
+    },
+    {
+      "id": "PAR-SEARCH",
+      "key": "search_max",
+      "candidate_value": 64,
+      "unit": "Unicode scalar values after NFC",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Bound query work; parameterize SQL and escape wildcard syntax.",
+      "downstream_dependencies": [
+        "M0-06",
+        "M2"
+      ]
+    },
+    {
+      "id": "PAR-SEARCH-MIN",
+      "key": "search_min",
+      "candidate_value": 1,
+      "unit": "Unicode scalar value",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Keep one- and two-character Chinese searches possible; do not silently disable them to suit trigram indexes.",
+      "downstream_dependencies": [
+        "M0-06",
+        "M0-10"
+      ]
+    },
+    {
+      "id": "PAR-IMAGE-COUNT",
+      "key": "post_image_count",
+      "candidate_value": 9,
+      "unit": "files per post",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Candidate only; image requiredness remains a per-category contract question.",
+      "downstream_dependencies": [
+        "M0-06",
+        "M0-07"
+      ]
+    },
+    {
+      "id": "PAR-IMAGE-BYTES",
+      "key": "image_max_bytes",
+      "candidate_value": 10485760,
+      "unit": "bytes per file",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "10 MiB candidate; validate decoded size independently.",
+      "downstream_dependencies": [
+        "M0-06",
+        "M0-07"
+      ]
+    },
+    {
+      "id": "PAR-IMAGE-PIXELS",
+      "key": "image_max_pixels",
+      "candidate_value": 24000000,
+      "unit": "decoded pixels per file",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Reject decompression abuse before public use; not a safety guarantee by itself.",
+      "downstream_dependencies": [
+        "M0-07"
+      ]
+    },
+    {
+      "id": "PAR-IMAGE-EDGE",
+      "key": "image_max_edge",
+      "candidate_value": 8192,
+      "unit": "pixels per edge",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Bound decoder memory; EXIF/GPS cleanup and quarantine still mandatory.",
+      "downstream_dependencies": [
+        "M0-07"
+      ]
+    },
+    {
+      "id": "PAR-IMAGE-TYPES",
+      "key": "public_image_types",
+      "candidate_value": [
+        "image/jpeg",
+        "image/png",
+        "image/webp"
+      ],
+      "unit": "MIME allowlist",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Public-post candidate only; reject SVG/animated content unless separately specified; proof-file formats remain undecided.",
+      "downstream_dependencies": [
+        "M0-06",
+        "M0-07"
+      ]
+    },
+    {
+      "id": "PAR-UPLOAD-TOTAL",
+      "key": "upload_request_bytes",
+      "candidate_value": 104857600,
+      "unit": "bytes per request",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "100 MiB transport cap must still enforce per-file/count/decoded caps.",
+      "downstream_dependencies": [
+        "M0-06",
+        "M0-07"
+      ]
+    },
+    {
+      "id": "PAR-SESSION-ACCESS",
+      "key": "access_token_ttl",
+      "candidate_value": 900,
+      "unit": "seconds",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Security-sensitive candidate, not provider selection or session policy approval.",
+      "downstream_dependencies": [
+        "APP-DEC-01",
+        "M0-05",
+        "M0-07"
+      ]
+    },
+    {
+      "id": "PAR-SESSION-REFRESH",
+      "key": "refresh_absolute_ttl",
+      "candidate_value": 2592000,
+      "unit": "seconds",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "30-day candidate requires device/revocation/rotation/privacy contract; not a data-retention policy.",
+      "downstream_dependencies": [
+        "APP-DEC-01",
+        "M0-05",
+        "M0-07"
+      ]
+    },
+    {
+      "id": "PAR-MFA",
+      "key": "sensitive_reauth_window",
+      "candidate_value": 300,
+      "unit": "seconds",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Candidate re-verification freshness; protected-role MFA requirements unchanged.",
+      "downstream_dependencies": [
+        "M0-05"
+      ]
+    },
+    {
+      "id": "PAR-CONNECT",
+      "key": "http_connect_timeout",
+      "candidate_value": 5,
+      "unit": "seconds",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Connection setup limit; retries do not create a new write identity.",
+      "downstream_dependencies": [
+        "M0-06"
+      ]
+    },
+    {
+      "id": "PAR-READ",
+      "key": "http_read_timeout",
+      "candidate_value": 30,
+      "unit": "seconds",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Read inactivity timeout; no automatic inference that the business action failed.",
+      "downstream_dependencies": [
+        "M0-06"
+      ]
+    },
+    {
+      "id": "PAR-DEADLINE",
+      "key": "http_total_deadline",
+      "candidate_value": 45,
+      "unit": "seconds",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Total client budget; endpoint-specific server limits remain explicit.",
+      "downstream_dependencies": [
+        "M0-06"
+      ]
+    },
+    {
+      "id": "PAR-SERVER",
+      "key": "server_request_deadline",
+      "candidate_value": 25,
+      "unit": "seconds",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Server budget below client total; uploads and WS use separate budgets.",
+      "downstream_dependencies": [
+        "M0-06"
+      ]
+    },
+    {
+      "id": "PAR-RETRY",
+      "key": "retry_delays",
+      "candidate_value": [
+        1,
+        2,
+        4
+      ],
+      "unit": "seconds before bounded jitter",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Only retry safe operations or same-key writes; no offline publishing queue.",
+      "downstream_dependencies": [
+        "M0-06",
+        "D088"
+      ]
+    },
+    {
+      "id": "PAR-IDEMPOTENCY",
+      "key": "idempotency_window",
+      "candidate_value": 86400,
+      "unit": "seconds",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Candidate replay lifetime; database uniqueness/state must outlive cache loss; payload conflicts reject.",
+      "downstream_dependencies": [
+        "M0-06",
+        "M0-07",
+        "M0-08"
+      ]
+    },
+    {
+      "id": "PAR-DB-STATEMENT",
+      "key": "statement_timeout",
+      "candidate_value": 5000,
+      "unit": "milliseconds",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Guard unbounded queries; not a measured performance target.",
+      "downstream_dependencies": [
+        "M0-06",
+        "M0-08"
+      ]
+    },
+    {
+      "id": "PAR-DB-LOCK",
+      "key": "lock_timeout",
+      "candidate_value": 1000,
+      "unit": "milliseconds",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Fail bounded contention; replay semantics handled in contract.",
+      "downstream_dependencies": [
+        "M0-06",
+        "M0-08"
+      ]
+    },
+    {
+      "id": "PAR-DB-POOL",
+      "key": "connection_pool_size",
+      "candidate_value": 5,
+      "unit": "connections per API process",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Starting candidate; total connections = processes times pool/overflow plus workers and admin.",
+      "downstream_dependencies": [
+        "M0-09",
+        "M0-10"
+      ]
+    },
+    {
+      "id": "PAR-DB-OVERFLOW",
+      "key": "connection_pool_overflow",
+      "candidate_value": 5,
+      "unit": "connections per API process",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Bound burst pool and reserve database headroom.",
+      "downstream_dependencies": [
+        "M0-09",
+        "M0-10"
+      ]
+    },
+    {
+      "id": "PAR-PAGE",
+      "key": "page_default",
+      "candidate_value": 20,
+      "unit": "items per page",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Bounded cursor pagination candidate; deterministic tie-breaking required.",
+      "downstream_dependencies": [
+        "M0-06"
+      ]
+    },
+    {
+      "id": "PAR-PAGE-MAX",
+      "key": "page_max",
+      "candidate_value": 100,
+      "unit": "items per page",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Upper bound is endpoint-specific and remains subject to privacy filtering.",
+      "downstream_dependencies": [
+        "M0-06"
+      ]
+    },
+    {
+      "id": "PAR-WS-PING",
+      "key": "ws_ping_interval",
+      "candidate_value": 25,
+      "unit": "seconds",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Foreground heartbeat proposal; does not promise background sockets.",
+      "downstream_dependencies": [
+        "M0-06",
+        "M3"
+      ]
+    },
+    {
+      "id": "PAR-WS-PONG",
+      "key": "ws_pong_timeout",
+      "candidate_value": 10,
+      "unit": "seconds",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Reconnect and persistent cursor recovery still needed.",
+      "downstream_dependencies": [
+        "M0-06",
+        "M3"
+      ]
+    },
+    {
+      "id": "PAR-QUEUE-SOFT",
+      "key": "task_soft_limit",
+      "candidate_value": 60,
+      "unit": "seconds",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Linux worker candidate; task-class-specific limits needed.",
+      "downstream_dependencies": [
+        "M0-06",
+        "M0-09"
+      ]
+    },
+    {
+      "id": "PAR-QUEUE-HARD",
+      "key": "task_hard_limit",
+      "candidate_value": 90,
+      "unit": "seconds",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Hard limit exceeds soft; not safe for non-idempotent side effects by itself.",
+      "downstream_dependencies": [
+        "M0-06",
+        "M0-09"
+      ]
+    },
+    {
+      "id": "PAR-QUEUE-VISIBILITY",
+      "key": "broker_visibility_timeout",
+      "candidate_value": 300,
+      "unit": "seconds",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Greater than hard task time; no long countdown jobs; DB due-state plus singleton beat scans.",
+      "downstream_dependencies": [
+        "M0-06",
+        "M0-09"
+      ]
+    },
+    {
+      "id": "PAR-TIME",
+      "key": "display_timezone",
+      "candidate_value": "Asia/Shanghai",
+      "unit": "IANA timezone",
+      "status": "noncritical_engineering_selection",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Store UTC instants with timezone, accept RFC3339 offsets; server decides expiry at now >= deadline.",
+      "downstream_dependencies": [
+        "M0-06"
+      ]
+    },
+    {
+      "id": "PAR-MONEY",
+      "key": "money_minor_unit",
+      "candidate_value": 1,
+      "unit": "fen (CNY minor unit)",
+      "status": "engineering_candidate_pending_contract_review",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Integer storage/decimal parsing candidate; zero, upper bound and fee meaning remain pending; no payment.",
+      "downstream_dependencies": [
+        "M0-06"
+      ]
+    },
+    {
+      "id": "PAR-CAPACITY",
+      "key": "capacity_limits",
+      "candidate_value": null,
+      "unit": "people; item quantities separately",
+      "status": "pending_owner_or_contract_decision",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Approved include-initiator/whole-request rules preserved; maxima and authorization are not invented.",
+      "downstream_dependencies": [
+        "UIC-P03",
+        "M0-05",
+        "M0-06",
+        "M0-08"
+      ]
+    },
+    {
+      "id": "PAR-RATING",
+      "key": "rating_display_precision",
+      "candidate_value": null,
+      "unit": "percentage display digits",
+      "status": "pending_contract_decision",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "Existing formula/denominator unchanged; display rounding not self-approved.",
+      "downstream_dependencies": [
+        "SC-01",
+        "SC-06",
+        "M0-06",
+        "M0-08"
+      ]
+    },
+    {
+      "id": "PAR-ACCESS",
+      "key": "device_and_accessibility_budget",
+      "candidate_value": null,
+      "unit": "logical units; device matrix",
+      "status": "pending_owner_approval",
+      "decision_maker": "assistant_proposal",
+      "approved_by": null,
+      "approved_at": null,
+      "approval_evidence": null,
+      "source": "M0-04 engineering proposal; not inferred from screenshots",
+      "rationale": "M0-03C visual candidates and APP-DEC-05 remain pending; no approval implied by probe.",
+      "downstream_dependencies": [
+        "M0-03",
+        "APP-DEC-05",
+        "M0-10"
+      ]
+    }
+  ],
+  "production_policy_approved": false
+}

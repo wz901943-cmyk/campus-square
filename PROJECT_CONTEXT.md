@@ -1,3 +1,18 @@
+# 2026-10-17｜M0-04技术版本与基础参数准备
+
+- 最新核验基准main为`c6b03d4a213ec7a994672ce668189a6510178e47`，PR #16已合并；负责人“好，下一步吧”及“继续”授权本轮M0-04，独立分支`docs/m0-04-technical-baseline`。
+- [M0-04入口](docs/reviews/M0-04/README.md)：版本与锁定选择、依赖冲突修正、37项候选参数、单校设计schema、实际兼容/中文检索探针。28个配置负例与6个SQL查询通过；失败及受限条件单列，不冒充业务、设备、完整性能或上线通过。
+- 本轮普通工程选择有记录；字段/会话/幂等等数值是有单位/用途/来源的候选，涉及身份/数据/业务的合同仍待后续审查。APP-DEC-01～06仍待批，14风险open，UIC-P01～03原批准不回退；完整M0-03仍未验收。
+- Flutter SDK/Dart配对、Android/iOS及Linux Redis/Celery实际兼容未运行；中文trgm优化候选未选，基础参数化ILIKE与Windows Selector异步探针通过。[真实结果与限制](docs/reviews/M0-04/VALIDATION_REPORT.md)。
+- 本任务人工验收仍not_reviewed、人员/时刻/证据空。交付独立Draft PR；当前阶段启动授权不被解释为新PR合并批准，不自批、不修改main。实际PR/HEAD以GitHub回读为准。
+- 没有业务工程、业务迁移、Flutter/HarmonyOS开发、真实服务采购/生产访问/部署；探针仅仓库外隔离合成数据。完成交付后停止，不自动启动M0-05/M1。
+
+<!-- M0_04_CURRENT_END -->
+
+**以下为PR #16及更早时点的历史记录，原字节保留。旧“M0-04未启动”及旧任务停止文字仅描述当时；本轮M0-04已获单独启动授权，其他产品/视觉/素材/平台/人验门禁不因此改变。**
+
+---
+
 # 2026-10-17｜PR #9 合并后权威状态同步
 
 - GitHub 实时核验（UTC 2026-10-17T02:03:52.576Z）：**[PR #9](https://github.com/wz901943-cmyk/campus-square/pull/9) 已 closed / merged，目标 main**；北京时间 2026-10-17 09:53:49 合并。普通 Merge 提交及本轮基准 main HEAD 均为 `9be5e006b4ca301b3eb6e1cc820efd1890b0f1e8`；这是观察/生成基准，最终交付提交以新 PR 的实际 HEAD 为准。

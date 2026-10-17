@@ -1,3 +1,13 @@
+# M0-04｜普通技术细化与候选参数登记（2026-10-17）
+
+负责人“好，下一步吧”与“继续”授权M0-04技术准备。助手按D100登记普通非关键技术选择：Python3.13.16/uv0.13.1、FastAPI0.143.3/Pydantic2.14.1、SQLAlchemy2.1.5/psycopg3.3.6/Alembic1.20.0、PostgreSQL17.11、Node24.22.0/npm11.19.1/Vue3.5.44/TypeScript5.9.3；Celery5.6.3/Kombu5.6.2/redis-py6.4.0仅完成依赖/内存探针，真实Linux队列仍待验证。其他精确候选/性质见[技术台账](docs/reviews/M0-04/evidence/version_decisions.json)。这些是工程选择，不写成负责人产品批准。
+
+中文检索采用已实测参数化ILIKE基线；中文trgm候选因本机字符分类探针失败未选。Windows异步psycopg需要显式Selector事件循环，产品服务器组合另测。37项数值/政策候选、来源、责任与下游门禁见[参数台账](docs/reviews/M0-04/evidence/parameter_register.json)。没有批准安全/数据政策、最低OS、分发/登录/推送、预算或任何APP-DEC。
+
+UIC-P01～03、SC-01～06及APP-DEC-07既有批准保持；完整M0-03与M0-04人工验收未发生。本轮任务启动不自动批准PR合并或后续任务。下方历史来源/批准记录保持原字节。
+
+---
+
 # M0-03C｜UIC-P01～03三项产品规则明确批准（2026-10-17）
 
 负责人在已提供具体方案/影响分析的三项问题下明确回复“批准上述三项方案”。批准对象为UIC-P01标题、UIC-P02固定话题、UIC-P03各场景人数/代申请；批准者仅记current_user。原消息精确时刻/永久链接未知，保持null，不冒充独立GitHub APPROVE review。[原始批准记录](docs/reviews/M0-03C/evidence/product_approval.json)、[原提案字节/哈希](docs/reviews/M0-03C/evidence/product_proposal_before_approval.txt)、[当前方案与影响](docs/reviews/M0-03C/PRODUCT_DECISION_PROPOSALS.md)。

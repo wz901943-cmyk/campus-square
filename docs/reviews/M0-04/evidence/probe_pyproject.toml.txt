@@ -1,0 +1,18 @@
+[project]
+name = "m0-04-isolated-compatibility-probe"
+version = "0.0.0"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+  "fastapi==0.143.3",
+  "pydantic==2.14.1",
+  "SQLAlchemy[asyncio]==2.1.5",
+  "alembic==1.20.0",
+  "psycopg[binary]==3.3.6",
+  "celery[redis]==5.6.3",
+  "redis==6.4.0",
+  "kombu==5.6.2",
+  "pytest==9.1.1",
+  "httpx==0.28.1",
+  "jsonschema==4.26.0",
+  "uvicorn==0.54.0"
+]

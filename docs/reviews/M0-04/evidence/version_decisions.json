@@ -1,0 +1,300 @@
+{
+  "versions": [
+    {
+      "name": "fastapi",
+      "version": "0.143.3",
+      "source": "https://pypi.org/pypi/fastapi/json",
+      "status": "engineering_selection_for_isolated_probe",
+      "requires": ">=3.10",
+      "runtime_validation": "see_probe_results",
+      "decision_maker": "assistant_within_D100_noncritical_scope",
+      "owner_approval": null
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.1",
+      "source": "https://pypi.org/pypi/pydantic/json",
+      "status": "engineering_selection_for_isolated_probe",
+      "requires": ">=3.10",
+      "runtime_validation": "see_probe_results",
+      "decision_maker": "assistant_within_D100_noncritical_scope",
+      "owner_approval": null
+    },
+    {
+      "name": "SQLAlchemy",
+      "version": "2.1.5",
+      "source": "https://pypi.org/pypi/sqlalchemy/json",
+      "status": "engineering_selection_for_isolated_probe",
+      "requires": ">=3.11",
+      "runtime_validation": "see_probe_results",
+      "decision_maker": "assistant_within_D100_noncritical_scope",
+      "owner_approval": null
+    },
+    {
+      "name": "alembic",
+      "version": "1.20.0",
+      "source": "https://pypi.org/pypi/alembic/json",
+      "status": "engineering_selection_for_isolated_probe",
+      "requires": ">=3.10",
+      "runtime_validation": "see_probe_results",
+      "decision_maker": "assistant_within_D100_noncritical_scope",
+      "owner_approval": null
+    },
+    {
+      "name": "psycopg",
+      "version": "3.3.6",
+      "source": "https://pypi.org/pypi/psycopg/json",
+      "status": "engineering_selection_for_isolated_probe",
+      "requires": ">=3.10",
+      "runtime_validation": "see_probe_results",
+      "decision_maker": "assistant_within_D100_noncritical_scope",
+      "owner_approval": null
+    },
+    {
+      "name": "celery",
+      "version": "5.6.3",
+      "source": "https://pypi.org/pypi/celery/json",
+      "status": "engineering_selection_for_isolated_probe",
+      "requires": ">=3.9",
+      "runtime_validation": "see_probe_results",
+      "decision_maker": "assistant_within_D100_noncritical_scope",
+      "owner_approval": null
+    },
+    {
+      "name": "redis",
+      "version": "6.4.0",
+      "source": "https://pypi.org/pypi/redis/6.4.0/json",
+      "status": "engineering_selection_for_isolated_probe",
+      "requires": ">=3.10",
+      "runtime_validation": "see_probe_results",
+      "decision_maker": "assistant_within_D100_noncritical_scope",
+      "owner_approval": null,
+      "rejected_latest": "8.1.0",
+      "reason": "Kombu5.6.2 Redis extra requires redis<6.5; explicit stable prereleases-disallowed resolution."
+    },
+    {
+      "name": "pytest",
+      "version": "9.1.1",
+      "source": "https://pypi.org/pypi/pytest/json",
+      "status": "engineering_selection_for_isolated_probe",
+      "requires": ">=3.10",
+      "runtime_validation": "see_probe_results",
+      "decision_maker": "assistant_within_D100_noncritical_scope",
+      "owner_approval": null
+    },
+    {
+      "name": "httpx",
+      "version": "0.28.1",
+      "source": "https://pypi.org/pypi/httpx/json",
+      "status": "engineering_selection_for_isolated_probe",
+      "requires": ">=3.8",
+      "runtime_validation": "see_probe_results",
+      "decision_maker": "assistant_within_D100_noncritical_scope",
+      "owner_approval": null
+    },
+    {
+      "name": "jsonschema",
+      "version": "4.26.0",
+      "source": "https://pypi.org/pypi/jsonschema/json",
+      "status": "engineering_selection_for_isolated_probe",
+      "requires": ">=3.10",
+      "runtime_validation": "see_probe_results",
+      "decision_maker": "assistant_within_D100_noncritical_scope",
+      "owner_approval": null
+    },
+    {
+      "name": "uv",
+      "version": "0.13.1",
+      "source": "https://pypi.org/pypi/uv/json",
+      "status": "engineering_selection_for_isolated_probe",
+      "requires": ">=3.8",
+      "runtime_validation": "see_probe_results",
+      "decision_maker": "assistant_within_D100_noncritical_scope",
+      "owner_approval": null
+    },
+    {
+      "name": "ruff",
+      "version": "0.17.1",
+      "source": "https://pypi.org/pypi/ruff/json",
+      "status": "engineering_selection_for_isolated_probe",
+      "requires": ">=3.7",
+      "runtime_validation": "not_run_as_test_tool",
+      "decision_maker": "assistant_within_D100_noncritical_scope",
+      "owner_approval": null
+    },
+    {
+      "name": "mypy",
+      "version": "2.4.0",
+      "source": "https://pypi.org/pypi/mypy/json",
+      "status": "engineering_selection_for_isolated_probe",
+      "requires": ">=3.10",
+      "runtime_validation": "not_run_as_test_tool",
+      "decision_maker": "assistant_within_D100_noncritical_scope",
+      "owner_approval": null
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.54.0",
+      "source": "https://pypi.org/pypi/uvicorn/json",
+      "status": "engineering_selection_for_isolated_probe",
+      "requires": ">=3.10",
+      "runtime_validation": "see_probe_results",
+      "decision_maker": "assistant_within_D100_noncritical_scope",
+      "owner_approval": null
+    },
+    {
+      "name": "vue",
+      "version": "3.5.44",
+      "source": "https://registry.npmjs.org/vue/latest",
+      "status": "engineering_selection_for_isolated_probe",
+      "requires": null,
+      "runtime_validation": "see_probe_results",
+      "decision_maker": "assistant_within_D100_noncritical_scope",
+      "owner_approval": null
+    },
+    {
+      "name": "vite",
+      "version": "8.3.4",
+      "source": "https://registry.npmjs.org/vite/latest",
+      "status": "engineering_selection_for_isolated_probe",
+      "requires": {
+        "node": "^20.19.0 || >=22.12.0"
+      },
+      "runtime_validation": "see_probe_results",
+      "decision_maker": "assistant_within_D100_noncritical_scope",
+      "owner_approval": null
+    },
+    {
+      "name": "@vitejs/plugin-vue",
+      "version": "6.0.10",
+      "source": "https://registry.npmjs.org/@vitejs/plugin-vue/latest",
+      "status": "engineering_selection_for_isolated_probe",
+      "requires": {
+        "node": "^20.19.0 || >=22.12.0"
+      },
+      "runtime_validation": "see_probe_results",
+      "decision_maker": "assistant_within_D100_noncritical_scope",
+      "owner_approval": null
+    },
+    {
+      "name": "typescript",
+      "version": "5.9.3",
+      "source": "https://registry.npmjs.org/typescript/5.9.3",
+      "status": "engineering_selection_for_isolated_probe",
+      "requires": {
+        "node": ">=16.20.0"
+      },
+      "runtime_validation": "see_probe_results",
+      "decision_maker": "assistant_within_D100_noncritical_scope",
+      "owner_approval": null,
+      "reason": "Keep stable 5.9 compiler API for verified Vue SFC tooling; native TypeScript7 upgrade deferred."
+    },
+    {
+      "name": "vitest",
+      "version": "5.0.5",
+      "source": "https://registry.npmjs.org/vitest/latest",
+      "status": "engineering_selection_for_isolated_probe",
+      "requires": {
+        "node": "^22.12.0 || ^24.0.0 || >=26.0.0"
+      },
+      "runtime_validation": "see_probe_results",
+      "decision_maker": "assistant_within_D100_noncritical_scope",
+      "owner_approval": null
+    },
+    {
+      "name": "@vue/test-utils",
+      "version": "2.5.1",
+      "source": "https://registry.npmjs.org/@vue/test-utils/latest",
+      "status": "engineering_selection_for_isolated_probe",
+      "requires": null,
+      "runtime_validation": "not_run_as_test_tool",
+      "decision_maker": "assistant_within_D100_noncritical_scope",
+      "owner_approval": null
+    },
+    {
+      "name": "@playwright/test",
+      "version": "1.64.1",
+      "source": "https://registry.npmjs.org/@playwright/test/latest",
+      "status": "engineering_selection_for_isolated_probe",
+      "requires": {
+        "node": ">=20"
+      },
+      "runtime_validation": "not_run_as_test_tool",
+      "decision_maker": "assistant_within_D100_noncritical_scope",
+      "owner_approval": null
+    },
+    {
+      "name": "pnpm",
+      "version": "12.14.0",
+      "source": "https://registry.npmjs.org/pnpm/latest",
+      "status": "rejected_for_current_baseline",
+      "requires": {
+        "node": ">=18.*"
+      },
+      "runtime_validation": "see_probe_results",
+      "decision_maker": "assistant_within_D100_noncritical_scope",
+      "owner_approval": null,
+      "reason": "Native pnpm12.14.0 stack overflow during actual isolated dependency resolution; use bundled npm instead."
+    },
+    {
+      "name": "CPython",
+      "version": "3.13.16",
+      "source": "https://www.python.org/downloads/release/python-31316/",
+      "status": "engineering_selection_for_isolated_probe",
+      "runtime_validation": "see_probe_results"
+    },
+    {
+      "name": "Node.js",
+      "version": "24.22.0",
+      "source": "https://nodejs.org/dist/index.json",
+      "status": "engineering_selection_for_isolated_probe",
+      "runtime_validation": "see_probe_results"
+    },
+    {
+      "name": "PostgreSQL",
+      "version": "17.11",
+      "source": "https://www.postgresql.org/support/versioning/",
+      "status": "engineering_selection_for_isolated_probe",
+      "runtime_validation": "see_probe_results"
+    },
+    {
+      "name": "Redis server",
+      "version": "8.2.10",
+      "source": "https://github.com/redis/redis/releases/tag/8.2.10",
+      "status": "candidate_pending_Linux_broker_probe_and_license_review",
+      "runtime_validation": "not_run"
+    },
+    {
+      "name": "Flutter",
+      "version": "3.47.5",
+      "source": "https://flutter.googlesource.com/mirrors/flutter/+/refs/tags/3.47.5",
+      "status": "candidate_tag_verified_sdk_not_installed",
+      "dart_version": null,
+      "runtime_validation": "not_run"
+    },
+    {
+      "name": "kombu",
+      "version": "5.6.2",
+      "source": "https://pypi.org/pypi/kombu/5.6.2/json",
+      "status": "engineering_selection_for_isolated_probe",
+      "reason": "Pin stable version; prereleases rejected."
+    },
+    {
+      "name": "npm",
+      "version": "11.19.1",
+      "source": "https://nodejs.org/dist/v24.22.0/",
+      "status": "engineering_selection_for_isolated_probe",
+      "reason": "Bundled with checksum-verified Node24.22.0; avoid extra native package manager."
+    }
+  ],
+  "lock_status": "isolated_probe_locks_only_not_application_locks",
+  "notes": [
+    "Redis server and redis-py are different version streams.",
+    "No target minimum Android/iOS version, channel, SDK supplier, Xcode/JDK/Gradle combination or budget has been owner-approved.",
+    "Any failed dependency resolution remains in command_runs and must be corrected explicitly.",
+    "Latest redis-py8.1.0 required prerelease Kombu; final redis-py6.4.0 + Kombu5.6.2 resolves with prereleases disallowed.",
+    "Native pnpm12.14.0 crashed; selected bundled npm11.19.1 and TypeScript5.9.3.",
+    "PostgreSQL ILIKE Unicode/wildcard probes pass; Chinese pg_trgm candidate rejected for this environment after empty trigram extraction.",
+    "Windows psycopg async requires explicit SelectorEventLoop; no application-server or Linux async result claimed."
+  ]
+}

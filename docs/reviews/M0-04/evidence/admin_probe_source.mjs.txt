@@ -1,0 +1,32 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {createRequire} from 'node:module';
+import {fileURLToPath} from 'node:url';
+const root=path.dirname(fileURLToPath(import.meta.url));
+const require=createRequire(path.join(root,'admin-probe/package.json'));
+const vue=require('vue');
+const compiler=require('@vue/compiler-sfc');
+const ts=require('typescript');
+const results=[];
+function check(name,fn){try{results.push({name,status:'passed',details:fn()});}catch(e){results.push({name,status:'failed',error:String(e)});}}
+check('portable_node_runtime',()=>{if(process.version!=='v24.22.0')throw Error(process.version);return {node:process.version,platform:process.platform,arch:process.arch};});
+check('vue_sfc_typescript_compatibility',()=>{
+  const code='<script setup lang="ts">const label: string = "技术探针";</script><template><span>{{ label }}</span></template>';
+  const parsed=compiler.parse(code);if(parsed.errors.length)throw Error(JSON.stringify(parsed.errors));
+  const compiled=compiler.compileScript(parsed.descriptor,{id:'m004-probe'});
+  const tpl=compiler.compileTemplate({source:parsed.descriptor.template.content,filename:'technical-probe.vue',id:'m004-probe'});
+  if(tpl.errors.length)throw Error(JSON.stringify(tpl.errors));
+  const output=ts.transpileModule(compiled.content,{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.ESNext},reportDiagnostics:true});
+  const errors=output.diagnostics?.filter(d=>d.category===ts.DiagnosticCategory.Error)??[];
+  if(errors.length)throw Error(JSON.stringify(errors));
+  if(!vue.h('span',null,'技术探针'))throw Error('VNode construction failed');
+  return {vue:vue.version,typescript:ts.version,sfc_compiled:true,template_compiled:true,scope:'temporary compiler input only, no product page/build/E2E'};
+});
+check('unicode_scalar_count_examples',()=>{
+  const cases=[['图书馆',3],['😀',1],['e\u0301',1],['👩\u200d💻',3],['A_B',3],['100%',4]];
+  return cases.map(([input,expected])=>{const actual=Array.from(input.normalize('NFC')).length;if(actual!==expected)throw Error(input);return {input,expected,actual};});
+});
+const record={at_utc:new Date().toISOString(),results,limitations:['No browser/DOM/UI acceptance.','Vite/Vitest CLIs checked separately; no business tests.','Dart runtime not installed; no cross-language Dart parity claim.']};
+fs.writeFileSync(path.join(root,'admin_probe_results.json'),JSON.stringify(record,null,2)+'\n');
+console.log(JSON.stringify(record));
+if(results.some(x=>x.status==='failed'))process.exitCode=1;
