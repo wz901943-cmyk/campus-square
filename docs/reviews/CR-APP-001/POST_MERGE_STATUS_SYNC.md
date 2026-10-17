@@ -1,3 +1,11 @@
+# 2026-10-17｜PR #8 后当前状态
+
+本轮核验 main **`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6/#7/#8 均已合并，对应提交与来源见[全局审查记录](POST_PR8_STATE_AUDIT.md)。**CR-APP-001 迁移影响评估项目方接受状态为 accepted**，负责人明确授权的 PR #6 合并已完成；GitHub 原生 APPROVE review 因作者不能自批而未创建，不声称独立 reviewer approval。
+
+Flutter + Dart 首期 Android 与 iOS；HarmonyOS 后续第三客户端适配、当前不开发。M0-02 accepted / PR #5 merged；APP-DEC-01～06 全部 pending_user_approval，SC-04 小程序码替代未批，14 项 B01–B07/R08–R14 门禁仍 open；产品/优先级/架构合同不变。本轮仅独立 Draft 文档 PR 待审，人工验收 not_reviewed，不合并/不改 Ready/不启动 M0-03；文档合并不证明业务、Flutter 构建、真机/性能或部署通过。
+
+**以下为本文件原登记及设计/评估正文：旧“当前”、Open/Draft/未合并、评估 not_reviewed、旧 main/当前任务或“本 PR 待审”按各原时点保留。既定 APP-DEC-07 平台约束仍有效；历史机器台账只证明原事件，当前状态另见上述全局记录，不改写旧证据。**
+
 # CR-APP-001｜PR #6 合并后状态同步记录
 
 ## 当前事实

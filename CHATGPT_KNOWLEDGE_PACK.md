@@ -1,33 +1,18 @@
-# 2026-10-17｜PR #6 合并后当前权威状态
-
-> 本节是后于下方历史记录追加的当前状态覆盖层。遇到冲突时，以本节及最新合并的 main 为准；旧记录保留用于审计，不得把历史快照当成当前状态。
-
-- **PR #6（CR-APP-001）已合并。** GitHub 合并时间：2026-10-17T00:36:58Z；普通 Merge 提交：[`b11817290ed7d665cea0a676fcaca0a29582a9de`](https://github.com/wz901943-cmyk/campus-square/commit/b11817290ed7d665cea0a676fcaca0a29582a9de)。合并提交第一父节点为原 main `428dd210df0db06ce7f272b3194b8dfb66925d88`，第二父节点为已审查 PR HEAD `203c5462071f643ab4e5950ddf63757acb145bae`；本次合并覆盖 63 个文件。
-- 项目负责人于 2026-10-17 已审阅并接受该迁移影响评估，且明确授权合并；**当前项目方人工接受状态为 accepted**。GitHub 没有独立 APPROVE review：GitHub 拒绝 PR 作者批准自己的 PR（HTTP 422），因此不得声称存在独立 reviewer approval。
-- 下方历史记录中关于 PR #6 的 `Open / Draft / 未合并`、该评估的 `not_reviewed` 以及“等待负责人最终审查”的表述，均保留为合并前时点记录，**不再代表当前 PR #6 状态**。其它关于客户端实现、业务测试、设备/性能测试、部署或上架验收的 `not_run` / `not_reviewed` 状态仍然适用。
-- **APP-DEC-01～06 全部仍为 `pending_user_approval`**；SC-04 小程序码替代方案未获批准；B01–B07、R08–R14 共 14 项风险门禁仍为 open。M0-02 仍 accepted，PR #5 仍 merged；D001–D100、35 条稳定子 REQ 与既有优先级不因 PR #6 合并而改变。
-- PR #6 交付的是文档、迁移影响评估与治理证据，**不代表已实现或验收 Flutter 客户端**。没有启动 M0-03、客户端工程、业务实现、构建、真机/性能测试、数据库迁移或部署。
-- 当前后续状态同步工作仅更新文档权威状态；其独立 PR 将保持 Draft / 未合并，等待项目负责人审查。本次授权不包含批准或合并该后续 PR，也不授权启动客户端开发。
-
----
-
-> 注意：本覆盖层后追加于原静态快照。下方快照正文、生成时间、Git HEAD 和源文件哈希索引仍保留原生成时的历史值；本次没有声称重新运行生成器。遇到下方正文与本覆盖层冲突时，以本覆盖层为当前状态；下方源内容仅作为原快照留存。
-
 # 校园信息广场 · ChatGPT × Codex 知识快照 V1.0
 
-- 生成时间（UTC）：2026-10-17T00:13:40+00:00
-- Git HEAD：30020e8cf08246762f8fa777b337528027f0ab03
+- 生成时间（UTC）：2026-10-17T01:18:29+00:00
+- Git HEAD：16c060f7b626d6d8a78d030742943c9a9ed145a4
 - 设计基线：D100，V1.0 冻结、受控变更，M0–M6 阶段交付
 - 注意：这是静态快照；不自动更新 ChatGPT 项目附件，不证明最新 GitHub 仓库状态或业务测试
 
 ## 知识源索引
 
-- PROJECT_CONTEXT.md SHA256 前16位: 90eb8a4408532126
-- DECISION_LOG.md SHA256 前16位: 095fe25e9909c62f
-- PROJECT_PROGRESS.md SHA256 前16位: c9e6b2b876c643c5
-- HANDOFF.md SHA256 前16位: e53442b8d7887ce1
-- SYNC_POLICY.md SHA256 前16位: f2912d88c52b2b5a
-- AGENTS.md SHA256 前16位: 339f2ba70ad44708
+- PROJECT_CONTEXT.md SHA256 前16位: 56aa48537c3d7929
+- DECISION_LOG.md SHA256 前16位: 13e8ec4b035daa80
+- PROJECT_PROGRESS.md SHA256 前16位: 47018a5fc7ad21b0
+- HANDOFF.md SHA256 前16位: abc458a74d14e606
+- SYNC_POLICY.md SHA256 前16位: d96d99e466331d7b
+- AGENTS.md SHA256 前16位: cbff243ff7ed65fb
 - docs/requirements/DECISION_MATRIX.md SHA256 前16位: 620d3abb153b826e
 - docs/requirements/PRIORITY_SCOPE.md SHA256 前16位: adee5eaaf2449a88
 - docs/PRD.md SHA256 前16位: 27ca9705119e30be
@@ -44,6 +29,30 @@
 ---
 
 ## 来源：PROJECT_CONTEXT.md
+
+# 2026-10-17｜PR #8 后当前项目状态
+
+- 本轮核验的 **main HEAD：`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6 已合并 `b11817290ed7d665cea0a676fcaca0a29582a9de`，PR #7 已合并 `7f732908a1e54cba6c7bb08c8bd803f2a672b2f3`，PR #8 已合并 `16c060f7b626d6d8a78d030742943c9a9ed145a4`。这是本轮分支起点/观察基准，不冒充本分支最终提交。
+- **CR-APP-001 迁移影响评估已获项目负责人接受（accepted），PR #6 合并已获其明确授权并完成。** GitHub 原生 APPROVE review 因作者不能批准自己的 PR 而未创建；现有 review 列表为空，不声称有独立 reviewer approval。依据为负责人本次指令与已合并的合并后状态记录，原消息精确时刻/永久链接仍未知。
+- 当前客户端方向：**Flutter + Dart，首期 Android 与 iOS；HarmonyOS 为后续第三客户端适配目标，当前不开发**。FastAPI、Vue 3、PostgreSQL/Redis/对象存储及既定产品不变。原微信小程序技术文字只属历史基线，不是当前实施指令。
+- M0-02 accepted / PR #5 merged；SC-01～SC-06 approved，35 条稳定子 REQ，原14候选 11 P1 / 3 P2 / 0 pending。APP-DEC-01～06 全部 `pending_user_approval`；SC-04 小程序码替代未批准，B01–B07、R08–R14 全部 14 项风险门禁仍 open。D001–D100、P0/P1/P2、七类/五栏、奶油手绘 UI 与黄色卫衣白兔局部插画保持原约束。
+- 本次仅为 **PR #8 后全局状态一致性审查与必要文档修复**，独立分支和新 Draft PR 待负责人审查；本任务人工验收 `not_reviewed`，不授权批准、合并或改为 Ready。M0-03、Flutter/HarmonyOS 工程、业务实现、业务/真机/性能测试、迁移和部署均未启动；已合并文档不等于客户端实现或测试通过。
+- 本轮状态、逐条 A/B/C/D 分类、检查及局限见 [全局审查记录](docs/reviews/CR-APP-001/POST_PR8_STATE_AUDIT.md) 与 [当前机器状态](docs/reviews/CR-APP-001/evidence/post_pr8_audit/current_state.json)。知识包必须用既有生成器重建，并核对 18 源正文/哈希；源中冻结设计和历史记录按原时点阅读，不以覆盖说明代替生成。
+
+**下方是各早期交付时点的记录。旧标题中的“当前”、PR #6/#7/#8 待合并/待审及旧 main SHA 仅描述当时，不覆盖本节；仍有效的需求与工程约束继续保留。PR #7 的“后续状态同步 PR”即已合并的 PR #7，本轮新 Draft PR 是另一独立交付。**
+
+# 2026-10-17｜PR #6 合并后当前权威状态
+
+> 本节是后于下方历史记录追加的当前状态覆盖层。遇到冲突时，以本节及最新合并的 main 为准；旧记录保留用于审计，不得把历史快照当成当前状态。
+
+- **PR #6（CR-APP-001）已合并。** GitHub 合并时间：2026-10-17T00:36:58Z；普通 Merge 提交：[`b11817290ed7d665cea0a676fcaca0a29582a9de`](https://github.com/wz901943-cmyk/campus-square/commit/b11817290ed7d665cea0a676fcaca0a29582a9de)。合并提交第一父节点为原 main `428dd210df0db06ce7f272b3194b8dfb66925d88`，第二父节点为已审查 PR HEAD `203c5462071f643ab4e5950ddf63757acb145bae`；本次合并覆盖 63 个文件。
+- 项目负责人于 2026-10-17 已审阅并接受该迁移影响评估，且明确授权合并；**当前项目方人工接受状态为 accepted**。GitHub 没有独立 APPROVE review：GitHub 拒绝 PR 作者批准自己的 PR（HTTP 422），因此不得声称存在独立 reviewer approval。
+- 下方历史记录中关于 PR #6 的 `Open / Draft / 未合并`、该评估的 `not_reviewed` 以及“等待负责人最终审查”的表述，均保留为合并前时点记录，**不再代表当前 PR #6 状态**。其它关于客户端实现、业务测试、设备/性能测试、部署或上架验收的 `not_run` / `not_reviewed` 状态仍然适用。
+- **APP-DEC-01～06 全部仍为 `pending_user_approval`**；SC-04 小程序码替代方案未获批准；B01–B07、R08–R14 共 14 项风险门禁仍为 open。M0-02 仍 accepted，PR #5 仍 merged；D001–D100、35 条稳定子 REQ 与既有优先级不因 PR #6 合并而改变。
+- PR #6 交付的是文档、迁移影响评估与治理证据，**不代表已实现或验收 Flutter 客户端**。没有启动 M0-03、客户端工程、业务实现、构建、真机/性能测试、数据库迁移或部署。
+- 当前后续状态同步工作仅更新文档权威状态；其独立 PR 将保持 Draft / 未合并，等待项目负责人审查。本次授权不包含批准或合并该后续 PR，也不授权启动客户端开发。
+
+---
 
 # APP-DEC-07｜HarmonyOS 后续适配决策补充（2026-10-17 登记）
 
@@ -121,6 +130,30 @@ GitHub 仓库经审批合并后的代码、文档与实际测试为权威事实�
 ---
 
 ## 来源：DECISION_LOG.md
+
+# 2026-10-17｜PR #8 后当前项目状态
+
+- 本轮核验的 **main HEAD：`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6 已合并 `b11817290ed7d665cea0a676fcaca0a29582a9de`，PR #7 已合并 `7f732908a1e54cba6c7bb08c8bd803f2a672b2f3`，PR #8 已合并 `16c060f7b626d6d8a78d030742943c9a9ed145a4`。这是本轮分支起点/观察基准，不冒充本分支最终提交。
+- **CR-APP-001 迁移影响评估已获项目负责人接受（accepted），PR #6 合并已获其明确授权并完成。** GitHub 原生 APPROVE review 因作者不能批准自己的 PR 而未创建；现有 review 列表为空，不声称有独立 reviewer approval。依据为负责人本次指令与已合并的合并后状态记录，原消息精确时刻/永久链接仍未知。
+- 当前客户端方向：**Flutter + Dart，首期 Android 与 iOS；HarmonyOS 为后续第三客户端适配目标，当前不开发**。FastAPI、Vue 3、PostgreSQL/Redis/对象存储及既定产品不变。原微信小程序技术文字只属历史基线，不是当前实施指令。
+- M0-02 accepted / PR #5 merged；SC-01～SC-06 approved，35 条稳定子 REQ，原14候选 11 P1 / 3 P2 / 0 pending。APP-DEC-01～06 全部 `pending_user_approval`；SC-04 小程序码替代未批准，B01–B07、R08–R14 全部 14 项风险门禁仍 open。D001–D100、P0/P1/P2、七类/五栏、奶油手绘 UI 与黄色卫衣白兔局部插画保持原约束。
+- 本次仅为 **PR #8 后全局状态一致性审查与必要文档修复**，独立分支和新 Draft PR 待负责人审查；本任务人工验收 `not_reviewed`，不授权批准、合并或改为 Ready。M0-03、Flutter/HarmonyOS 工程、业务实现、业务/真机/性能测试、迁移和部署均未启动；已合并文档不等于客户端实现或测试通过。
+- 本轮状态、逐条 A/B/C/D 分类、检查及局限见 [全局审查记录](docs/reviews/CR-APP-001/POST_PR8_STATE_AUDIT.md) 与 [当前机器状态](docs/reviews/CR-APP-001/evidence/post_pr8_audit/current_state.json)。知识包必须用既有生成器重建，并核对 18 源正文/哈希；源中冻结设计和历史记录按原时点阅读，不以覆盖说明代替生成。
+
+**下方是各早期交付时点的记录。旧标题中的“当前”、PR #6/#7/#8 待合并/待审及旧 main SHA 仅描述当时，不覆盖本节；仍有效的需求与工程约束继续保留。PR #7 的“后续状态同步 PR”即已合并的 PR #7，本轮新 Draft PR 是另一独立交付。**
+
+# 2026-10-17｜PR #6 合并后当前权威状态
+
+> 本节是后于下方历史记录追加的当前状态覆盖层。遇到冲突时，以本节及最新合并的 main 为准；旧记录保留用于审计，不得把历史快照当成当前状态。
+
+- **PR #6（CR-APP-001）已合并。** GitHub 合并时间：2026-10-17T00:36:58Z；普通 Merge 提交：[`b11817290ed7d665cea0a676fcaca0a29582a9de`](https://github.com/wz901943-cmyk/campus-square/commit/b11817290ed7d665cea0a676fcaca0a29582a9de)。合并提交第一父节点为原 main `428dd210df0db06ce7f272b3194b8dfb66925d88`，第二父节点为已审查 PR HEAD `203c5462071f643ab4e5950ddf63757acb145bae`；本次合并覆盖 63 个文件。
+- 项目负责人于 2026-10-17 已审阅并接受该迁移影响评估，且明确授权合并；**当前项目方人工接受状态为 accepted**。GitHub 没有独立 APPROVE review：GitHub 拒绝 PR 作者批准自己的 PR（HTTP 422），因此不得声称存在独立 reviewer approval。
+- 下方历史记录中关于 PR #6 的 `Open / Draft / 未合并`、该评估的 `not_reviewed` 以及“等待负责人最终审查”的表述，均保留为合并前时点记录，**不再代表当前 PR #6 状态**。其它关于客户端实现、业务测试、设备/性能测试、部署或上架验收的 `not_run` / `not_reviewed` 状态仍然适用。
+- **APP-DEC-01～06 全部仍为 `pending_user_approval`**；SC-04 小程序码替代方案未获批准；B01–B07、R08–R14 共 14 项风险门禁仍为 open。M0-02 仍 accepted，PR #5 仍 merged；D001–D100、35 条稳定子 REQ 与既有优先级不因 PR #6 合并而改变。
+- PR #6 交付的是文档、迁移影响评估与治理证据，**不代表已实现或验收 Flutter 客户端**。没有启动 M0-03、客户端工程、业务实现、构建、真机/性能测试、数据库迁移或部署。
+- 当前后续状态同步工作仅更新文档权威状态；其独立 PR 将保持 Draft / 未合并，等待项目负责人审查。本次授权不包含批准或合并该后续 PR，也不授权启动客户端开发。
+
+---
 
 # APP-DEC-07｜HarmonyOS 后续适配决策补充（2026-10-17 登记）
 
@@ -215,6 +248,30 @@ GitHub 仓库经审批合并后的代码、文档与实际测试为权威事实�
 ---
 
 ## 来源：PROJECT_PROGRESS.md
+
+# 2026-10-17｜PR #8 后当前项目状态
+
+- 本轮核验的 **main HEAD：`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6 已合并 `b11817290ed7d665cea0a676fcaca0a29582a9de`，PR #7 已合并 `7f732908a1e54cba6c7bb08c8bd803f2a672b2f3`，PR #8 已合并 `16c060f7b626d6d8a78d030742943c9a9ed145a4`。这是本轮分支起点/观察基准，不冒充本分支最终提交。
+- **CR-APP-001 迁移影响评估已获项目负责人接受（accepted），PR #6 合并已获其明确授权并完成。** GitHub 原生 APPROVE review 因作者不能批准自己的 PR 而未创建；现有 review 列表为空，不声称有独立 reviewer approval。依据为负责人本次指令与已合并的合并后状态记录，原消息精确时刻/永久链接仍未知。
+- 当前客户端方向：**Flutter + Dart，首期 Android 与 iOS；HarmonyOS 为后续第三客户端适配目标，当前不开发**。FastAPI、Vue 3、PostgreSQL/Redis/对象存储及既定产品不变。原微信小程序技术文字只属历史基线，不是当前实施指令。
+- M0-02 accepted / PR #5 merged；SC-01～SC-06 approved，35 条稳定子 REQ，原14候选 11 P1 / 3 P2 / 0 pending。APP-DEC-01～06 全部 `pending_user_approval`；SC-04 小程序码替代未批准，B01–B07、R08–R14 全部 14 项风险门禁仍 open。D001–D100、P0/P1/P2、七类/五栏、奶油手绘 UI 与黄色卫衣白兔局部插画保持原约束。
+- 本次仅为 **PR #8 后全局状态一致性审查与必要文档修复**，独立分支和新 Draft PR 待负责人审查；本任务人工验收 `not_reviewed`，不授权批准、合并或改为 Ready。M0-03、Flutter/HarmonyOS 工程、业务实现、业务/真机/性能测试、迁移和部署均未启动；已合并文档不等于客户端实现或测试通过。
+- 本轮状态、逐条 A/B/C/D 分类、检查及局限见 [全局审查记录](docs/reviews/CR-APP-001/POST_PR8_STATE_AUDIT.md) 与 [当前机器状态](docs/reviews/CR-APP-001/evidence/post_pr8_audit/current_state.json)。知识包必须用既有生成器重建，并核对 18 源正文/哈希；源中冻结设计和历史记录按原时点阅读，不以覆盖说明代替生成。
+
+**下方是各早期交付时点的记录。旧标题中的“当前”、PR #6/#7/#8 待合并/待审及旧 main SHA 仅描述当时，不覆盖本节；仍有效的需求与工程约束继续保留。PR #7 的“后续状态同步 PR”即已合并的 PR #7，本轮新 Draft PR 是另一独立交付。**
+
+# 2026-10-17｜PR #6 合并后当前权威状态
+
+> 本节是后于下方历史记录追加的当前状态覆盖层。遇到冲突时，以本节及最新合并的 main 为准；旧记录保留用于审计，不得把历史快照当成当前状态。
+
+- **PR #6（CR-APP-001）已合并。** GitHub 合并时间：2026-10-17T00:36:58Z；普通 Merge 提交：[`b11817290ed7d665cea0a676fcaca0a29582a9de`](https://github.com/wz901943-cmyk/campus-square/commit/b11817290ed7d665cea0a676fcaca0a29582a9de)。合并提交第一父节点为原 main `428dd210df0db06ce7f272b3194b8dfb66925d88`，第二父节点为已审查 PR HEAD `203c5462071f643ab4e5950ddf63757acb145bae`；本次合并覆盖 63 个文件。
+- 项目负责人于 2026-10-17 已审阅并接受该迁移影响评估，且明确授权合并；**当前项目方人工接受状态为 accepted**。GitHub 没有独立 APPROVE review：GitHub 拒绝 PR 作者批准自己的 PR（HTTP 422），因此不得声称存在独立 reviewer approval。
+- 下方历史记录中关于 PR #6 的 `Open / Draft / 未合并`、该评估的 `not_reviewed` 以及“等待负责人最终审查”的表述，均保留为合并前时点记录，**不再代表当前 PR #6 状态**。其它关于客户端实现、业务测试、设备/性能测试、部署或上架验收的 `not_run` / `not_reviewed` 状态仍然适用。
+- **APP-DEC-01～06 全部仍为 `pending_user_approval`**；SC-04 小程序码替代方案未获批准；B01–B07、R08–R14 共 14 项风险门禁仍为 open。M0-02 仍 accepted，PR #5 仍 merged；D001–D100、35 条稳定子 REQ 与既有优先级不因 PR #6 合并而改变。
+- PR #6 交付的是文档、迁移影响评估与治理证据，**不代表已实现或验收 Flutter 客户端**。没有启动 M0-03、客户端工程、业务实现、构建、真机/性能测试、数据库迁移或部署。
+- 当前后续状态同步工作仅更新文档权威状态；其独立 PR 将保持 Draft / 未合并，等待项目负责人审查。本次授权不包含批准或合并该后续 PR，也不授权启动客户端开发。
+
+---
 
 # 2026-10-17｜CR-APP-001 AGENTS 客户端基线澄清
 
@@ -441,6 +498,30 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 
 ## 来源：HANDOFF.md
 
+# 2026-10-17｜PR #8 后当前项目状态
+
+- 本轮核验的 **main HEAD：`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6 已合并 `b11817290ed7d665cea0a676fcaca0a29582a9de`，PR #7 已合并 `7f732908a1e54cba6c7bb08c8bd803f2a672b2f3`，PR #8 已合并 `16c060f7b626d6d8a78d030742943c9a9ed145a4`。这是本轮分支起点/观察基准，不冒充本分支最终提交。
+- **CR-APP-001 迁移影响评估已获项目负责人接受（accepted），PR #6 合并已获其明确授权并完成。** GitHub 原生 APPROVE review 因作者不能批准自己的 PR 而未创建；现有 review 列表为空，不声称有独立 reviewer approval。依据为负责人本次指令与已合并的合并后状态记录，原消息精确时刻/永久链接仍未知。
+- 当前客户端方向：**Flutter + Dart，首期 Android 与 iOS；HarmonyOS 为后续第三客户端适配目标，当前不开发**。FastAPI、Vue 3、PostgreSQL/Redis/对象存储及既定产品不变。原微信小程序技术文字只属历史基线，不是当前实施指令。
+- M0-02 accepted / PR #5 merged；SC-01～SC-06 approved，35 条稳定子 REQ，原14候选 11 P1 / 3 P2 / 0 pending。APP-DEC-01～06 全部 `pending_user_approval`；SC-04 小程序码替代未批准，B01–B07、R08–R14 全部 14 项风险门禁仍 open。D001–D100、P0/P1/P2、七类/五栏、奶油手绘 UI 与黄色卫衣白兔局部插画保持原约束。
+- 本次仅为 **PR #8 后全局状态一致性审查与必要文档修复**，独立分支和新 Draft PR 待负责人审查；本任务人工验收 `not_reviewed`，不授权批准、合并或改为 Ready。M0-03、Flutter/HarmonyOS 工程、业务实现、业务/真机/性能测试、迁移和部署均未启动；已合并文档不等于客户端实现或测试通过。
+- 本轮状态、逐条 A/B/C/D 分类、检查及局限见 [全局审查记录](docs/reviews/CR-APP-001/POST_PR8_STATE_AUDIT.md) 与 [当前机器状态](docs/reviews/CR-APP-001/evidence/post_pr8_audit/current_state.json)。知识包必须用既有生成器重建，并核对 18 源正文/哈希；源中冻结设计和历史记录按原时点阅读，不以覆盖说明代替生成。
+
+**下方是各早期交付时点的记录。旧标题中的“当前”、PR #6/#7/#8 待合并/待审及旧 main SHA 仅描述当时，不覆盖本节；仍有效的需求与工程约束继续保留。PR #7 的“后续状态同步 PR”即已合并的 PR #7，本轮新 Draft PR 是另一独立交付。**
+
+# 2026-10-17｜PR #6 合并后当前权威状态
+
+> 本节是后于下方历史记录追加的当前状态覆盖层。遇到冲突时，以本节及最新合并的 main 为准；旧记录保留用于审计，不得把历史快照当成当前状态。
+
+- **PR #6（CR-APP-001）已合并。** GitHub 合并时间：2026-10-17T00:36:58Z；普通 Merge 提交：[`b11817290ed7d665cea0a676fcaca0a29582a9de`](https://github.com/wz901943-cmyk/campus-square/commit/b11817290ed7d665cea0a676fcaca0a29582a9de)。合并提交第一父节点为原 main `428dd210df0db06ce7f272b3194b8dfb66925d88`，第二父节点为已审查 PR HEAD `203c5462071f643ab4e5950ddf63757acb145bae`；本次合并覆盖 63 个文件。
+- 项目负责人于 2026-10-17 已审阅并接受该迁移影响评估，且明确授权合并；**当前项目方人工接受状态为 accepted**。GitHub 没有独立 APPROVE review：GitHub 拒绝 PR 作者批准自己的 PR（HTTP 422），因此不得声称存在独立 reviewer approval。
+- 下方历史记录中关于 PR #6 的 `Open / Draft / 未合并`、该评估的 `not_reviewed` 以及“等待负责人最终审查”的表述，均保留为合并前时点记录，**不再代表当前 PR #6 状态**。其它关于客户端实现、业务测试、设备/性能测试、部署或上架验收的 `not_run` / `not_reviewed` 状态仍然适用。
+- **APP-DEC-01～06 全部仍为 `pending_user_approval`**；SC-04 小程序码替代方案未获批准；B01–B07、R08–R14 共 14 项风险门禁仍为 open。M0-02 仍 accepted，PR #5 仍 merged；D001–D100、35 条稳定子 REQ 与既有优先级不因 PR #6 合并而改变。
+- PR #6 交付的是文档、迁移影响评估与治理证据，**不代表已实现或验收 Flutter 客户端**。没有启动 M0-03、客户端工程、业务实现、构建、真机/性能测试、数据库迁移或部署。
+- 当前后续状态同步工作仅更新文档权威状态；其独立 PR 将保持 Draft / 未合并，等待项目负责人审查。本次授权不包含批准或合并该后续 PR，也不授权启动客户端开发。
+
+---
+
 # 2026-10-17｜CR-APP-001 AGENTS 客户端基线澄清
 
 读取 AGENTS.md「架构与工程」的就地说明：原微信小程序段为历史基线；当前 Flutter + Dart 首期 Android/iOS，HarmonyOS 后续适配、当前不开发。仅澄清既有决策并按规则同步进度/日志/知识包；PR #6 保持 Draft/未合并，人工验收 not_reviewed，完成后停止等负责人审查。
@@ -590,6 +671,30 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 
 ## 来源：SYNC_POLICY.md
 
+# 2026-10-17｜PR #8 后当前项目状态
+
+- 本轮核验的 **main HEAD：`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6 已合并 `b11817290ed7d665cea0a676fcaca0a29582a9de`，PR #7 已合并 `7f732908a1e54cba6c7bb08c8bd803f2a672b2f3`，PR #8 已合并 `16c060f7b626d6d8a78d030742943c9a9ed145a4`。这是本轮分支起点/观察基准，不冒充本分支最终提交。
+- **CR-APP-001 迁移影响评估已获项目负责人接受（accepted），PR #6 合并已获其明确授权并完成。** GitHub 原生 APPROVE review 因作者不能批准自己的 PR 而未创建；现有 review 列表为空，不声称有独立 reviewer approval。依据为负责人本次指令与已合并的合并后状态记录，原消息精确时刻/永久链接仍未知。
+- 当前客户端方向：**Flutter + Dart，首期 Android 与 iOS；HarmonyOS 为后续第三客户端适配目标，当前不开发**。FastAPI、Vue 3、PostgreSQL/Redis/对象存储及既定产品不变。原微信小程序技术文字只属历史基线，不是当前实施指令。
+- M0-02 accepted / PR #5 merged；SC-01～SC-06 approved，35 条稳定子 REQ，原14候选 11 P1 / 3 P2 / 0 pending。APP-DEC-01～06 全部 `pending_user_approval`；SC-04 小程序码替代未批准，B01–B07、R08–R14 全部 14 项风险门禁仍 open。D001–D100、P0/P1/P2、七类/五栏、奶油手绘 UI 与黄色卫衣白兔局部插画保持原约束。
+- 本次仅为 **PR #8 后全局状态一致性审查与必要文档修复**，独立分支和新 Draft PR 待负责人审查；本任务人工验收 `not_reviewed`，不授权批准、合并或改为 Ready。M0-03、Flutter/HarmonyOS 工程、业务实现、业务/真机/性能测试、迁移和部署均未启动；已合并文档不等于客户端实现或测试通过。
+- 本轮状态、逐条 A/B/C/D 分类、检查及局限见 [全局审查记录](docs/reviews/CR-APP-001/POST_PR8_STATE_AUDIT.md) 与 [当前机器状态](docs/reviews/CR-APP-001/evidence/post_pr8_audit/current_state.json)。知识包必须用既有生成器重建，并核对 18 源正文/哈希；源中冻结设计和历史记录按原时点阅读，不以覆盖说明代替生成。
+
+**下方是各早期交付时点的记录。旧标题中的“当前”、PR #6/#7/#8 待合并/待审及旧 main SHA 仅描述当时，不覆盖本节；仍有效的需求与工程约束继续保留。PR #7 的“后续状态同步 PR”即已合并的 PR #7，本轮新 Draft PR 是另一独立交付。**
+
+# 2026-10-17｜PR #6 合并后当前权威状态
+
+> 本节是后于下方历史记录追加的当前状态覆盖层。遇到冲突时，以本节及最新合并的 main 为准；旧记录保留用于审计，不得把历史快照当成当前状态。
+
+- **PR #6（CR-APP-001）已合并。** GitHub 合并时间：2026-10-17T00:36:58Z；普通 Merge 提交：[`b11817290ed7d665cea0a676fcaca0a29582a9de`](https://github.com/wz901943-cmyk/campus-square/commit/b11817290ed7d665cea0a676fcaca0a29582a9de)。合并提交第一父节点为原 main `428dd210df0db06ce7f272b3194b8dfb66925d88`，第二父节点为已审查 PR HEAD `203c5462071f643ab4e5950ddf63757acb145bae`；本次合并覆盖 63 个文件。
+- 项目负责人于 2026-10-17 已审阅并接受该迁移影响评估，且明确授权合并；**当前项目方人工接受状态为 accepted**。GitHub 没有独立 APPROVE review：GitHub 拒绝 PR 作者批准自己的 PR（HTTP 422），因此不得声称存在独立 reviewer approval。
+- 下方历史记录中关于 PR #6 的 `Open / Draft / 未合并`、该评估的 `not_reviewed` 以及“等待负责人最终审查”的表述，均保留为合并前时点记录，**不再代表当前 PR #6 状态**。其它关于客户端实现、业务测试、设备/性能测试、部署或上架验收的 `not_run` / `not_reviewed` 状态仍然适用。
+- **APP-DEC-01～06 全部仍为 `pending_user_approval`**；SC-04 小程序码替代方案未获批准；B01–B07、R08–R14 共 14 项风险门禁仍为 open。M0-02 仍 accepted，PR #5 仍 merged；D001–D100、35 条稳定子 REQ 与既有优先级不因 PR #6 合并而改变。
+- PR #6 交付的是文档、迁移影响评估与治理证据，**不代表已实现或验收 Flutter 客户端**。没有启动 M0-03、客户端工程、业务实现、构建、真机/性能测试、数据库迁移或部署。
+- 当前后续状态同步工作仅更新文档权威状态；其独立 PR 将保持 Draft / 未合并，等待项目负责人审查。本次授权不包含批准或合并该后续 PR，也不授权启动客户端开发。
+
+---
+
 # APP-DEC-07｜HarmonyOS 后续适配决策补充（2026-10-17 登记）
 
 项目负责人于 2026-10-16 正式确认：**Flutter 是 V1.0 的主客户端技术，首期开发 Android + iOS；HarmonyOS 作为第三客户端，纳入后续适配目标，但当前不启动 HarmonyOS 开发。** HarmonyOS 不属于当前 Android/iOS 首期实施范围；后续启动须另建实施任务、技术评估、测试和人工验收。[APP-DEC-07 登记](docs/reviews/CR-APP-001/HARMONYOS_DECISION.md)；批准来源为本次用户明确指令，精确时刻/原消息永久链接未知留空。
@@ -658,6 +763,30 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：AGENTS.md
+
+# 2026-10-17｜PR #8 后当前项目状态
+
+- 本轮核验的 **main HEAD：`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6 已合并 `b11817290ed7d665cea0a676fcaca0a29582a9de`，PR #7 已合并 `7f732908a1e54cba6c7bb08c8bd803f2a672b2f3`，PR #8 已合并 `16c060f7b626d6d8a78d030742943c9a9ed145a4`。这是本轮分支起点/观察基准，不冒充本分支最终提交。
+- **CR-APP-001 迁移影响评估已获项目负责人接受（accepted），PR #6 合并已获其明确授权并完成。** GitHub 原生 APPROVE review 因作者不能批准自己的 PR 而未创建；现有 review 列表为空，不声称有独立 reviewer approval。依据为负责人本次指令与已合并的合并后状态记录，原消息精确时刻/永久链接仍未知。
+- 当前客户端方向：**Flutter + Dart，首期 Android 与 iOS；HarmonyOS 为后续第三客户端适配目标，当前不开发**。FastAPI、Vue 3、PostgreSQL/Redis/对象存储及既定产品不变。原微信小程序技术文字只属历史基线，不是当前实施指令。
+- M0-02 accepted / PR #5 merged；SC-01～SC-06 approved，35 条稳定子 REQ，原14候选 11 P1 / 3 P2 / 0 pending。APP-DEC-01～06 全部 `pending_user_approval`；SC-04 小程序码替代未批准，B01–B07、R08–R14 全部 14 项风险门禁仍 open。D001–D100、P0/P1/P2、七类/五栏、奶油手绘 UI 与黄色卫衣白兔局部插画保持原约束。
+- 本次仅为 **PR #8 后全局状态一致性审查与必要文档修复**，独立分支和新 Draft PR 待负责人审查；本任务人工验收 `not_reviewed`，不授权批准、合并或改为 Ready。M0-03、Flutter/HarmonyOS 工程、业务实现、业务/真机/性能测试、迁移和部署均未启动；已合并文档不等于客户端实现或测试通过。
+- 本轮状态、逐条 A/B/C/D 分类、检查及局限见 [全局审查记录](docs/reviews/CR-APP-001/POST_PR8_STATE_AUDIT.md) 与 [当前机器状态](docs/reviews/CR-APP-001/evidence/post_pr8_audit/current_state.json)。知识包必须用既有生成器重建，并核对 18 源正文/哈希；源中冻结设计和历史记录按原时点阅读，不以覆盖说明代替生成。
+
+**下方是各早期交付时点的记录。旧标题中的“当前”、PR #6/#7/#8 待合并/待审及旧 main SHA 仅描述当时，不覆盖本节；仍有效的需求与工程约束继续保留。PR #7 的“后续状态同步 PR”即已合并的 PR #7，本轮新 Draft PR 是另一独立交付。**
+
+# 2026-10-17｜PR #6 合并后当前权威状态
+
+> 本节是后于下方历史记录追加的当前状态覆盖层。遇到冲突时，以本节及最新合并的 main 为准；旧记录保留用于审计，不得把历史快照当成当前状态。
+
+- **PR #6（CR-APP-001）已合并。** GitHub 合并时间：2026-10-17T00:36:58Z；普通 Merge 提交：[`b11817290ed7d665cea0a676fcaca0a29582a9de`](https://github.com/wz901943-cmyk/campus-square/commit/b11817290ed7d665cea0a676fcaca0a29582a9de)。合并提交第一父节点为原 main `428dd210df0db06ce7f272b3194b8dfb66925d88`，第二父节点为已审查 PR HEAD `203c5462071f643ab4e5950ddf63757acb145bae`；本次合并覆盖 63 个文件。
+- 项目负责人于 2026-10-17 已审阅并接受该迁移影响评估，且明确授权合并；**当前项目方人工接受状态为 accepted**。GitHub 没有独立 APPROVE review：GitHub 拒绝 PR 作者批准自己的 PR（HTTP 422），因此不得声称存在独立 reviewer approval。
+- 下方历史记录中关于 PR #6 的 `Open / Draft / 未合并`、该评估的 `not_reviewed` 以及“等待负责人最终审查”的表述，均保留为合并前时点记录，**不再代表当前 PR #6 状态**。其它关于客户端实现、业务测试、设备/性能测试、部署或上架验收的 `not_run` / `not_reviewed` 状态仍然适用。
+- **APP-DEC-01～06 全部仍为 `pending_user_approval`**；SC-04 小程序码替代方案未获批准；B01–B07、R08–R14 共 14 项风险门禁仍为 open。M0-02 仍 accepted，PR #5 仍 merged；D001–D100、35 条稳定子 REQ 与既有优先级不因 PR #6 合并而改变。
+- PR #6 交付的是文档、迁移影响评估与治理证据，**不代表已实现或验收 Flutter 客户端**。没有启动 M0-03、客户端工程、业务实现、构建、真机/性能测试、数据库迁移或部署。
+- 当前后续状态同步工作仅更新文档权威状态；其独立 PR 将保持 Draft / 未合并，等待项目负责人审查。本次授权不包含批准或合并该后续 PR，也不授权启动客户端开发。
+
+---
 
 # APP-DEC-07｜HarmonyOS 后续适配决策补充（2026-10-17 登记）
 

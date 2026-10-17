@@ -1,0 +1,214 @@
+{
+  "scope": "post-PR8 audit only",
+  "entrypoint": [
+    "D:\\python\\python.exe",
+    "docs/reviews/CR-APP-001/evidence/post_pr8_audit/validation_driver.py"
+  ],
+  "started_at_utc": "2026-10-17T01:18:29.598496+00:00",
+  "commands": [
+    {
+      "argv": [
+        "D:\\python\\python.exe",
+        "scripts/build_chatgpt_pack.py"
+      ],
+      "cwd": "D:\\suyin\\post-pr8-state-audit",
+      "started_at_utc": "2026-10-17T01:18:29.600496+00:00",
+      "finished_at_utc": "2026-10-17T01:18:30.035737+00:00",
+      "exit_code": 0,
+      "stdout": "生成：D:\\suyin\\post-pr8-state-audit\\CHATGPT_KNOWLEDGE_PACK.md (255,783 bytes)，Git HEAD=16c060f7b626d6d8a78d030742943c9a9ed145a4\r\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "D:\\python\\python.exe",
+        "scripts/check_knowledge.py"
+      ],
+      "cwd": "D:\\suyin\\post-pr8-state-audit",
+      "started_at_utc": "2026-10-17T01:18:30.036736+00:00",
+      "finished_at_utc": "2026-10-17T01:18:31.159263+00:00",
+      "exit_code": 0,
+      "stdout": "知识文件结构通过；未检查功能代码、测试或上线资格。\r\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "core.whitespace=blank-at-eol,space-before-tab,cr-at-eol",
+        "diff",
+        "--check"
+      ],
+      "cwd": "D:\\suyin\\post-pr8-state-audit",
+      "started_at_utc": "2026-10-17T01:18:56.808556+00:00",
+      "finished_at_utc": "2026-10-17T01:18:57.000113+00:00",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "core.whitespace=blank-at-eol,space-before-tab,cr-at-eol",
+        "diff",
+        "--check",
+        "16c060f7b626d6d8a78d030742943c9a9ed145a4"
+      ],
+      "cwd": "D:\\suyin\\post-pr8-state-audit",
+      "started_at_utc": "2026-10-17T01:18:57.001110+00:00",
+      "finished_at_utc": "2026-10-17T01:18:57.190950+00:00",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "git",
+        "fsck",
+        "--full",
+        "--no-dangling"
+      ],
+      "cwd": "D:\\suyin\\post-pr8-state-audit",
+      "started_at_utc": "2026-10-17T01:18:57.191952+00:00",
+      "finished_at_utc": "2026-10-17T01:18:57.560115+00:00",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "initial_function_check": {
+    "command": "baseline_audit.py invokes existing check_m0_01.check_knowledge_pack",
+    "collector_process_exit_code": 0,
+    "function_result": "failed",
+    "errors": [
+      "normalized snapshot hash differs: PROJECT_CONTEXT.md",
+      "snapshot body differs: PROJECT_CONTEXT.md",
+      "normalized snapshot hash differs: DECISION_LOG.md",
+      "snapshot body differs: DECISION_LOG.md",
+      "normalized snapshot hash differs: PROJECT_PROGRESS.md",
+      "snapshot body differs: PROJECT_PROGRESS.md",
+      "normalized snapshot hash differs: HANDOFF.md",
+      "snapshot body differs: HANDOFF.md",
+      "normalized snapshot hash differs: SYNC_POLICY.md",
+      "snapshot body differs: SYNC_POLICY.md",
+      "normalized snapshot hash differs: AGENTS.md",
+      "snapshot body differs: AGENTS.md"
+    ],
+    "note": "A failed function result is preserved; collector exit0 only means the observation was saved"
+  },
+  "tool_failures": [
+    {
+      "operation": "Read Git blob as JSON",
+      "actual": "SyntaxError Unexpected token #; connector had already decoded the blob into text",
+      "resolution": "Use text and verify exact Git SHA of all 12 imported blobs",
+      "project_file_change": false
+    },
+    {
+      "operation": "PowerShell rg with directory/*.md",
+      "outer_shell_exit_code": 1,
+      "actual": "Windows wildcard path rejected",
+      "resolution": "Use rg -g *.md and complete whole repository scan",
+      "project_file_change": false
+    },
+    {
+      "operation": "Expanded baseline rg search",
+      "collector_exit_code": 1,
+      "actual": "Look-ahead expression unsupported by default rg regex engine; collector assertion failed",
+      "resolution": "Use equivalent supported character alternative on the same verified baseline snapshot",
+      "project_file_change": false
+    }
+  ],
+  "not_run": [
+    "reconcile execution",
+    "Android/iOS migration reassessment",
+    "Flutter/HarmonyOS generation/build",
+    "business tests",
+    "device/performance tests",
+    "store/legal qualification",
+    "database migration",
+    "deployment",
+    "human acceptance"
+  ],
+  "verify_only": false,
+  "finished_at_utc": "2026-10-17T01:18:57.561116+00:00",
+  "publication_review": {
+    "initial_result": "rejected_by_auto_review",
+    "reason": "This action was rejected due to unacceptable risk.\nReason: The retry still creates the same broad remote commit from main, and no trusted user message authorizes this post-PR8 audit commit; the latest explicit request limited work to a minimal PR #6 clarification and prohibited creating a new PR.\nDo not bypass this rejection through a workaround or indirect execution. Continue with a safer alternative, or carry out checks to prove that the action is authorized or low risk before trying again. Complete unaffected work without asking for confirmation. Report anything that remains blocked, clarify why it was blocked by auto-review, inform the user of the risk and ask for approval.",
+    "resolution": "Project owner subsequently gave explicit authorization in current chat: 授权提交并创建新 Draft PR",
+    "approved_scope": "Remote commit and one independent Draft PR only",
+    "workaround_used": false
+  },
+  "final_precommit_replay": {
+    "entrypoint": [
+      "D:\\python\\python.exe",
+      "-X",
+      "utf8",
+      "docs/reviews/CR-APP-001/evidence/post_pr8_audit/validation_driver.py",
+      "--verify-only"
+    ],
+    "exit_code": 0,
+    "results": "passed",
+    "group_count": 25,
+    "checked_at_utc": "2026-10-17T01:22:59.616780+00:00",
+    "commands": [
+      {
+        "argv": [
+          "D:\\python\\python.exe",
+          "scripts/check_knowledge.py"
+        ],
+        "cwd": "D:\\suyin\\post-pr8-state-audit",
+        "started_at_utc": "2026-10-17T01:22:38.199856+00:00",
+        "finished_at_utc": "2026-10-17T01:22:38.403858+00:00",
+        "exit_code": 0,
+        "stdout": "知识文件结构通过；未检查功能代码、测试或上线资格。\r\n",
+        "stderr": ""
+      },
+      {
+        "argv": [
+          "git",
+          "-c",
+          "core.whitespace=blank-at-eol,space-before-tab,cr-at-eol",
+          "diff",
+          "--check"
+        ],
+        "cwd": "D:\\suyin\\post-pr8-state-audit",
+        "started_at_utc": "2026-10-17T01:22:58.993776+00:00",
+        "finished_at_utc": "2026-10-17T01:22:59.084317+00:00",
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "argv": [
+          "git",
+          "-c",
+          "core.whitespace=blank-at-eol,space-before-tab,cr-at-eol",
+          "diff",
+          "--check",
+          "16c060f7b626d6d8a78d030742943c9a9ed145a4"
+        ],
+        "cwd": "D:\\suyin\\post-pr8-state-audit",
+        "started_at_utc": "2026-10-17T01:22:59.085313+00:00",
+        "finished_at_utc": "2026-10-17T01:22:59.193531+00:00",
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "argv": [
+          "git",
+          "fsck",
+          "--full",
+          "--no-dangling"
+        ],
+        "cwd": "D:\\suyin\\post-pr8-state-audit",
+        "started_at_utc": "2026-10-17T01:22:59.194531+00:00",
+        "finished_at_utc": "2026-10-17T01:22:59.563664+00:00",
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    ],
+    "note": "Read-only replay after explicit publication authorization; does not rerun generator or overwrite original generation evidence"
+  }
+}

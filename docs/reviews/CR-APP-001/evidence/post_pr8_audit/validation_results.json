@@ -1,0 +1,464 @@
+{
+  "task": "post_PR8_governance_audit",
+  "baseline_main": "16c060f7b626d6d8a78d030742943c9a9ed145a4",
+  "branch": "docs/post-pr8-state-consistency",
+  "checked_out_head": "16c060f7b626d6d8a78d030742943c9a9ed145a4",
+  "checked_at_utc": "2026-10-17T01:22:59.616780+00:00",
+  "driver_sha256": "e61de1ef986e2af8f9843782833bc9109c7d998378b06bc40ef175407dd60763",
+  "status": "passed",
+  "group_count": 25,
+  "checks": [
+    {
+      "check": "D001_D100_unique_choices_sources_and_PRD",
+      "started_at_utc": "2026-10-17T01:22:39.745236+00:00",
+      "passed": true,
+      "errors": [],
+      "compared_decisions": 100,
+      "child_count": 0,
+      "backlog_explicit_coverage": 76,
+      "backlog_unmapped_decisions": [
+        "D001",
+        "D003",
+        "D014",
+        "D020",
+        "D021",
+        "D022",
+        "D027",
+        "D029",
+        "D030",
+        "D037",
+        "D038",
+        "D039",
+        "D040",
+        "D041",
+        "D042",
+        "D045",
+        "D055",
+        "D056",
+        "D057",
+        "D061",
+        "D072",
+        "D075",
+        "D090",
+        "D091"
+      ],
+      "no_explicit_task_reference": [
+        "D001",
+        "D003",
+        "D021",
+        "D022",
+        "D045",
+        "D055",
+        "D056",
+        "D057",
+        "D090"
+      ],
+      "limitation": "Choice/context and provenance only; no semantic or business acceptance."
+    },
+    {
+      "check": "34_originals_and_historical_source_registers",
+      "started_at_utc": "2026-10-17T01:22:39.781352+00:00",
+      "passed": true,
+      "errors": [],
+      "actual_source_file_count": 34,
+      "historical_comparison_count": 34,
+      "originals_matching_historical_hash": 34,
+      "exact_first_imports": 34,
+      "baseline_equal_source": 30,
+      "baseline_different_source": [
+        "AGENTS.md",
+        "CHANGELOG.md",
+        "PROJECT_PROGRESS.md",
+        "README.md"
+      ],
+      "pinned_main_tracked_files": 58
+    },
+    {
+      "check": "M0_00_original_input_output_audits",
+      "started_at_utc": "2026-10-17T01:22:39.860332+00:00",
+      "passed": true,
+      "errors": [],
+      "input_copies_checked": 24,
+      "output_entries_checked_at_import": 9,
+      "historical_files_checked": 8,
+      "entries": {
+        "count": 33,
+        "sha256_of_json": "c5c999299fcacbed135bd56b9937a196a1b08322f7308fec2ff6dc1ad9e05ca9",
+        "details": "full local observations"
+      }
+    },
+    {
+      "check": "five_Word_CRC_XML_originals",
+      "started_at_utc": "2026-10-17T01:22:39.887848+00:00",
+      "passed": true,
+      "errors": [],
+      "word_pairs": {
+        "count": 5,
+        "sha256_of_json": "611f1489a7aae4476397c4d5ea4550b44dc99eba17f402ff333a29ffdfa5988d",
+        "details": "full local observations"
+      },
+      "tracked_reference_images": [],
+      "original_source_images": [],
+      "embedded_media_count": 0,
+      "semantic_equivalence": "not_established",
+      "layout_review": "not_run"
+    },
+    {
+      "check": "historical_findings_and_17_risks",
+      "started_at_utc": "2026-10-17T01:22:39.919902+00:00",
+      "passed": true,
+      "errors": [],
+      "finding_ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F12",
+        "F13"
+      ],
+      "risk_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17"
+      ],
+      "conflict_count": 37,
+      "status_counts": {
+        "open": 33,
+        "registered": 3,
+        "current_status_corrected": 1
+      }
+    },
+    {
+      "check": "Markdown_links_and_anchors",
+      "started_at_utc": "2026-10-17T01:22:39.957898+00:00",
+      "passed": true,
+      "errors": [],
+      "markdown_files": 72,
+      "local_targets_checked": 1151,
+      "local_anchors_checked": 535,
+      "external_url_occurrences_not_probed": 135,
+      "parser_scope": "Inline/reference links outside code; GFM headings/HTML IDs/line anchors; snapshot uses original source directories."
+    },
+    {
+      "check": "historical_JSON_references",
+      "started_at_utc": "2026-10-17T01:22:41.432132+00:00",
+      "passed": true,
+      "errors": [],
+      "json_files": 75,
+      "local_paths_checked": 4851,
+      "line_reference_objects_checked": 688,
+      "historical_relative_path_mappings": [
+        {
+          "historical_json": "docs/reviews/M0-00/evidence/input_snapshot.json",
+          "pointer": "original_package_manifest/path",
+          "original_relative_path": "../manifest_sha256.txt",
+          "resolution_context": "Original source package repository/ working directory",
+          "resolved_source_path": "D:\\suyin\\campus_square_v1\\manifest_sha256.txt",
+          "registered_sha256_matches": true
+        }
+      ],
+      "limitation": "Declared path/evidence/span fields checked; free-form historical prose is not a machine path."
+    },
+    {
+      "check": "18_knowledge_bodies_indices_and_hashes",
+      "started_at_utc": "2026-10-17T01:22:42.609952+00:00",
+      "passed": true,
+      "errors": [],
+      "source_count": 18,
+      "sources": {
+        "count": 18,
+        "sha256_of_json": "600b5b02e46863da73cef4eccbdcb83a24e2dd9a3300b97d0e9fbaafbe4ca36d",
+        "details": "full local observations"
+      },
+      "generation_head": "16c060f7b626d6d8a78d030742943c9a9ed145a4",
+      "hash_convention": "Universal-newline text re-encoded UTF-8; distinct from raw byte SHA-256."
+    },
+    {
+      "check": "sensitive_patterns_text_and_Word",
+      "started_at_utc": "2026-10-17T01:22:42.672911+00:00",
+      "passed": true,
+      "errors": [],
+      "files_scanned": 214,
+      "word_xml_members_scanned": 70,
+      "findings": [],
+      "limitation": "Pattern scan cannot prove absence of every private fact or secret; no matched content emitted."
+    },
+    {
+      "check": "CR_100_impact_rows_S_P_M_sources",
+      "started_at_utc": "2026-10-17T01:22:43.691452+00:00",
+      "passed": true,
+      "errors": [],
+      "decision_count": 100,
+      "source_spans_checked": 200,
+      "tag_counts": {
+        "可复用": 90,
+        "必须修改": 80,
+        "不适用": 10,
+        "待用户决定": 10
+      }
+    },
+    {
+      "check": "CR_historical_authorization_exact_blob",
+      "started_at_utc": "2026-10-17T01:22:43.697447+00:00",
+      "passed": true,
+      "errors": [],
+      "approval_blob": "07fb24e62832cbd4d122cfc3e0efacc6476a2116",
+      "scope_approvals": 6,
+      "original_candidates": 14,
+      "historical_main": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "historical_pr5_state": "open/draft/unmerged",
+      "historical_human_acceptance": "not_reviewed"
+    },
+    {
+      "check": "CR_official_source_status_and_gaps",
+      "started_at_utc": "2026-10-17T01:22:43.699451+00:00",
+      "passed": true,
+      "errors": [],
+      "official_records": 15,
+      "unread_or_partial": 5,
+      "limitation": "Offline traceability audit of actual web research notes; not a live URL sweep or legal compliance certificate."
+    },
+    {
+      "check": "CR_raw_input_hash_manifest",
+      "started_at_utc": "2026-10-17T01:22:43.699451+00:00",
+      "passed": true,
+      "errors": [],
+      "input_records": 121,
+      "hash_convention": "SHA256 of raw bytes; distinct from normalized knowledge hashes"
+    },
+    {
+      "check": "CR_JSON_syntax",
+      "started_at_utc": "2026-10-17T01:22:48.887703+00:00",
+      "passed": true,
+      "errors": [],
+      "cr_json_files": 47,
+      "reference_conventions": "Git-versioned input paths checked against exact objects; current-document source spans checked separately; inaccessible workspace records are observations."
+    },
+    {
+      "check": "CR_historical_performance_and_milestones",
+      "started_at_utc": "2026-10-17T01:22:48.904709+00:00",
+      "passed": true,
+      "errors": [],
+      "human_acceptance": "not_reviewed",
+      "business_tests": "not_run",
+      "profile": "not_run",
+      "milestones": "M0-00..15 and M1..M6 assessed"
+    },
+    {
+      "check": "M0_02_35_stable_REQ",
+      "started_at_utc": "2026-10-17T01:22:48.905712+00:00",
+      "passed": true,
+      "errors": [],
+      "subrequirement_count": 35,
+      "parent_counts": {
+        "D014": 7,
+        "D017": 6,
+        "D020": 3,
+        "D024": 8,
+        "D035": 1,
+        "D058": 4,
+        "D045": 2,
+        "D011": 1,
+        "D059": 1,
+        "D098": 1,
+        "D100": 1
+      },
+      "approved_former_candidate_count": 14,
+      "approved_former_candidate_ids": [
+        "REQ-D014-02",
+        "REQ-D014-03",
+        "REQ-D014-04",
+        "REQ-D014-05",
+        "REQ-D014-07",
+        "REQ-D017-05",
+        "REQ-D024-01",
+        "REQ-D024-02",
+        "REQ-D024-03",
+        "REQ-D024-04",
+        "REQ-D024-06",
+        "REQ-D024-07",
+        "REQ-D035-01",
+        "REQ-D058-02"
+      ],
+      "pending_candidate_count": 0,
+      "pending_candidate_ids": [],
+      "requirements": {
+        "count": 35,
+        "sha256_of_json": "858f6f58f8ca74ec90f7a91be6b75fc6ca3415849654435a510021ae2e35aad0",
+        "details": "full local observations"
+      },
+      "limitation": "Exact provenance/structure cross-check of the recorded user approval; does not establish business implementation or human acceptance."
+    },
+    {
+      "check": "M0_02_six_approved_scope_policies",
+      "started_at_utc": "2026-10-17T01:22:48.970802+00:00",
+      "passed": true,
+      "errors": [],
+      "approved_decision_ids": [
+        "SC-01",
+        "SC-02",
+        "SC-03",
+        "SC-04",
+        "SC-05",
+        "SC-06"
+      ],
+      "approved_former_candidate_count": 14,
+      "human_acceptance": "not_reviewed",
+      "approval_source": "Current explicit user instruction; original external ChatGPT messages not independently fetched",
+      "original_approval_timestamp": null,
+      "original_approval_URL": null,
+      "rating_policy_structurally_checked": true,
+      "business_rating_tests": "not_applicable"
+    },
+    {
+      "check": "M0_02_human_acceptance_and_separate_gates",
+      "started_at_utc": "2026-10-17T01:22:48.977801+00:00",
+      "passed": true,
+      "errors": [],
+      "scope_decisions_pending": [],
+      "scope_decisions_approved": [
+        "SC-01",
+        "SC-02",
+        "SC-03",
+        "SC-04",
+        "SC-05",
+        "SC-06"
+      ],
+      "human_acceptance": "accepted",
+      "deployment": "not_run",
+      "task_record_present": true
+    },
+    {
+      "check": "current_entire_file_scope_and_protection",
+      "started_at_utc": "2026-10-17T01:22:48.979801+00:00",
+      "passed": true,
+      "errors": [],
+      "changed_existing": 21,
+      "new_files": 9,
+      "unchanged_existing": 184,
+      "original_bodies_preserved": 17,
+      "protected_artifacts": "All pre-existing files outside explicit activity allowlist byte-identical",
+      "no_existing_checker_generator_or_business_change": true
+    },
+    {
+      "check": "current_main_PR_acceptance_APP_and_14_risks",
+      "started_at_utc": "2026-10-17T01:22:50.099346+00:00",
+      "passed": true,
+      "errors": [],
+      "PR_5_6_7_8": "merged",
+      "CR_assessment": "accepted",
+      "current_task": "not_reviewed",
+      "APP_pending": 6,
+      "risk_gates_open": 14
+    },
+    {
+      "check": "current_cross_document_and_client_authority",
+      "started_at_utc": "2026-10-17T01:22:50.100341+00:00",
+      "passed": true,
+      "errors": [],
+      "activity_documents": 16,
+      "startup_guides": 3,
+      "old_records": "explicit historical boundary",
+      "current_stage": "governance only"
+    },
+    {
+      "check": "all_search_hits_disposition_and_protected_C_records",
+      "started_at_utc": "2026-10-17T01:22:50.104340+00:00",
+      "passed": true,
+      "errors": [],
+      "hits": 963,
+      "classifications": {
+        "A": 148,
+        "B": 179,
+        "C": 527,
+        "D": 109
+      },
+      "all_current_issue_files_repaired": true,
+      "all_C_files_unchanged": true,
+      "historical_reports": "VALIDATION_REPORT, RECONCILE_REPORT, HARMONYOS_VALIDATION retained; current report defines their dated scope"
+    },
+    {
+      "check": "actual_snapshot_generation_metadata",
+      "started_at_utc": "2026-10-17T01:22:58.299303+00:00",
+      "passed": true,
+      "errors": [],
+      "generation_head": "16c060f7b626d6d8a78d030742943c9a9ed145a4",
+      "generated_at_utc": "2026-10-17T01:18:29+00:00",
+      "source_count": 18,
+      "no_manual_cover_as_substitute": true
+    },
+    {
+      "check": "all_JSON_parse_and_current_evidence_structure",
+      "started_at_utc": "2026-10-17T01:22:58.357318+00:00",
+      "passed": true,
+      "errors": [],
+      "parsed_json_files": 123,
+      "new_current_evidence_files": 7
+    },
+    {
+      "check": "independent_branch_and_preserved_merge_lineage",
+      "started_at_utc": "2026-10-17T01:22:58.460954+00:00",
+      "passed": true,
+      "errors": [],
+      "branch": "docs/post-pr8-state-consistency",
+      "base_main": "16c060f7b626d6d8a78d030742943c9a9ed145a4",
+      "old_merge_history": "retained; no new reconcile"
+    }
+  ],
+  "failed_checks": [],
+  "not_applicable": [
+    {
+      "check": "old CR scope/branch/HEAD exact-merge guard",
+      "reason": "Bound to old PR6 branch and original reconciliation HEAD; this authorized independent post-PR8 audit instead protects all205 baseline files and preserved merge ancestors"
+    },
+    {
+      "check": "old reconcile current_states/activity_authority/source_manifest",
+      "reason": "Those checks describe immutable original not_reviewed/open snapshots; do not apply them as current accepted/merged status or rewrite original evidence. Current assertions and regenerated 18-source check executed separately"
+    },
+    {
+      "check": "reconcile negative suite",
+      "reason": "No existing validator or policy implementation changed; not a new reconciliation"
+    }
+  ],
+  "not_run": [
+    "reconcile execution",
+    "Android/iOS migration reassessment",
+    "Flutter/HarmonyOS generation/build",
+    "business tests",
+    "device/performance tests",
+    "store/legal qualification",
+    "database migration",
+    "deployment",
+    "human acceptance"
+  ],
+  "human_acceptance_status": "not_reviewed",
+  "limitations": [
+    "Document/provenance consistency only; not business/device/performance/legal or human acceptance.",
+    "Word originals unchanged, no rendering; static ChatGPT attachments not uploaded; official sources not re-researched."
+  ],
+  "full_result_details": {
+    "local_file": "D:\\suyin\\post-pr8-audit-tools\\replay\\validation_full.json",
+    "raw_sha256": "ab840b833dce9535ae38c249fe150e45f50b1c5f74806e600f2a0c8e29cea5db"
+  }
+}
