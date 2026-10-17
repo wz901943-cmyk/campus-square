@@ -1,0 +1,907 @@
+{
+  "schema": "cr-app-001-raw-input-manifest-v1",
+  "recorded_at_utc": "2026-10-16T11:44:24.555785+00:00",
+  "hash_convention": "SHA256 of raw bytes; main and PR5 exact Git objects; original package compared to immutable historical hashes by checker",
+  "inputs": [
+    {
+      "input_id": "MAIN-001",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": ".github/ISSUE_TEMPLATE/bug.yml",
+      "git_blob": "1f704dfa692ae230ad5ee419baab124d0252f02a",
+      "sha256": "abce0fbae278b8cbdf8b11d985c25e0474313d9c6c6022f60b446861df85b0db"
+    },
+    {
+      "input_id": "MAIN-002",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": ".github/ISSUE_TEMPLATE/feature.yml",
+      "git_blob": "f071f7daf119aa7299a6ffbf7c255285d679e0c7",
+      "sha256": "c6c1d1ef963b05128b3c7d7af9a0cdb237d40d33fe6d5aec4bccb232fba40eff"
+    },
+    {
+      "input_id": "MAIN-003",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": ".github/pull_request_template.md",
+      "git_blob": "29183477550494418c2c06c14bab1172ae756788",
+      "sha256": "6a3b1db19ecc539d4c18f8ff24f19729bfb9f2212e55398f0cd83846505a5ac0"
+    },
+    {
+      "input_id": "MAIN-004",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": ".gitignore",
+      "git_blob": "c7a750e5b8a46abba8da64188a76063edf391b91",
+      "sha256": "79d078a945c1cdfd42226e8b67f2c5e790bf50319693cdfd8e68d2ee8c4e35b8"
+    },
+    {
+      "input_id": "MAIN-005",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "AGENTS.md",
+      "git_blob": "b46432d1af80061f83b3c0e3432f3801d189a92b",
+      "sha256": "eb8a8e2f82da0da8adddc3d5b2a0bb92e5dd593d82eea88353d973b6b649c772"
+    },
+    {
+      "input_id": "MAIN-006",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "CHANGELOG.md",
+      "git_blob": "5ae23b96dd088595348a1b69ae9b4ce8ff68f433",
+      "sha256": "56ad8af52d2a0d54ce5d484cff9e4e2efd8a696f2fdbadf473878474004f1089"
+    },
+    {
+      "input_id": "MAIN-007",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "CHATGPT_KNOWLEDGE_PACK.md",
+      "git_blob": "b7e90cd0a542e3c5c856c95894fe64cb0d000f52",
+      "sha256": "f09537ce94e7a8406b3fd93185abecce1b8731e98c52f8944890f241662f0a57"
+    },
+    {
+      "input_id": "MAIN-008",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "CHATGPT_PROJECT_INSTRUCTIONS.md",
+      "git_blob": "478286174ebe5162aecaca372ec0850a47ee9d2d",
+      "sha256": "9e432375556b1cc36816ef723656dbd248e8dae6f2534eee424fbed448bab0e1"
+    },
+    {
+      "input_id": "MAIN-009",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "CR_TEMPLATE.md",
+      "git_blob": "d7a6b83b21e60a85392485e9315399c8f0056586",
+      "sha256": "a84b090a9442294a6ae337054b8950a06d625491afddc1e8bd90ebab8fa45d34"
+    },
+    {
+      "input_id": "MAIN-010",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "DECISION_LOG.md",
+      "git_blob": "26e70973377219d026060ce4dfa013e2e1f6865e",
+      "sha256": "80a787b9e7bcf995e605af2472436aaae5af351adb81606a6365b00c21139aa7"
+    },
+    {
+      "input_id": "MAIN-011",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "HANDOFF.md",
+      "git_blob": "a9c0d8a125868405bff63df72403cd711255b05f",
+      "sha256": "f22a7b190b51805074d1a1ad27253c592ddf930d9cea5091aaecc4ae7efad24a"
+    },
+    {
+      "input_id": "MAIN-012",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "INSTALL_GUIDE.md",
+      "git_blob": "c532a49e4f53f650d469ecd10a9ccf33fbfc04fd",
+      "sha256": "d3fea499b999262bfeb2a3d200751688c208332adbed2a6f06ef975c5040e8a6"
+    },
+    {
+      "input_id": "MAIN-013",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "PROJECT_CONTEXT.md",
+      "git_blob": "31a088cda98e2dc6daeba432e25fc4208a1c668a",
+      "sha256": "7dbd2e7a13ded4d69d8dd8d9699aac71f7e3a2fcf5709f1001e01fd05248feb5"
+    },
+    {
+      "input_id": "MAIN-014",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "PROJECT_PROGRESS.md",
+      "git_blob": "1ab89851692078189d32ffe835d67333550ef8d6",
+      "sha256": "8da8404b59851dfd6f7e065bf3c0eaee987ec630a083554ef67e1921e9b3c416"
+    },
+    {
+      "input_id": "MAIN-015",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "README.md",
+      "git_blob": "fd08e67015db01ec857674829cd368f9e3ae2c5f",
+      "sha256": "fe9f25516ea192c1a43de4e9d0244ac67a9a91a142a04829e8b419717f29b7d6"
+    },
+    {
+      "input_id": "MAIN-016",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "SYNC_POLICY.md",
+      "git_blob": "b86e980d09eeeed0d7186f171243b4a6a3e9b5d2",
+      "sha256": "5329f4d65e5f130cc29e66b03f64f1e1539872cb5058e33686320d6761b989e1"
+    },
+    {
+      "input_id": "MAIN-017",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/CODEX_DEVELOPMENT_PLAN.md",
+      "git_blob": "385813f664d2f0f2fe05c29dc95ac8edfbea0402",
+      "sha256": "5c45cf9986fe2e97d0f9bf2d534961d76b3631e69fa1f311762a13d00bed30a4"
+    },
+    {
+      "input_id": "MAIN-018",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/DATABASE_DESIGN.md",
+      "git_blob": "93c35833e3a272c25df84b9ebc4ce942d8eaf439",
+      "sha256": "0e509b9c9b9815ac7c7fa8ec0099002729500f44a7b53ef3b17afc2f3679b972"
+    },
+    {
+      "input_id": "MAIN-019",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/ENGINEERING_STANDARDS.md",
+      "git_blob": "3a81aa57d7f7e6766cd7d1e5b5f21a0e47e8c0a7",
+      "sha256": "0c75aea40d4b74e7dd5e2b0376c0d743587dfdb65f6a19ffa5beb8697a7b2c15"
+    },
+    {
+      "input_id": "MAIN-020",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/PRD.md",
+      "git_blob": "231d7074d0915049e08773eb96fec3afc9143821",
+      "sha256": "6072594bacb369b72117beb6f71d55649e90c5c17937fc62e5a722052df2ebef"
+    },
+    {
+      "input_id": "MAIN-021",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/TECHNICAL_ARCHITECTURE.md",
+      "git_blob": "e11a4e18969cb0becaf23923b0ae1fe217246267",
+      "sha256": "18ab47e20ea60a1b997a522d604385d0a5b810ae01ab9f690f2474f30ef039cd"
+    },
+    {
+      "input_id": "MAIN-022",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/archive/README.md",
+      "git_blob": "caeee7e10d570f52081c81fb004d5580ffaa03c0",
+      "sha256": "471af05e28bf6b5da39b9ed1205b59c05d82f7f302e5a8acc294bf58e10a062c"
+    },
+    {
+      "input_id": "MAIN-023",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/archive/latest_local_source_manifest_sha256.txt",
+      "git_blob": "78d0cb254a5a9b77b94208b7797af1673e2e6c36",
+      "sha256": "830977bcc25b6d78c851cd1eb7cda0249fed9d0f0e0e821a093acf4494bbc2ea"
+    },
+    {
+      "input_id": "MAIN-024",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/archive/original_upload_manifest_sha256.txt",
+      "git_blob": "78d0cb254a5a9b77b94208b7797af1673e2e6c36",
+      "sha256": "830977bcc25b6d78c851cd1eb7cda0249fed9d0f0e0e821a093acf4494bbc2ea"
+    },
+    {
+      "input_id": "MAIN-025",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/decisions/CHANGE_CONTROL.md",
+      "git_blob": "8e0c0aba0cc033afc37c927689b551aacdb01525",
+      "sha256": "991b05a45b23ee2b8d645610395c726f117257759098ac83c46f6d5a1ca797ed"
+    },
+    {
+      "input_id": "MAIN-026",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/deployment/RELEASE_CHECKLIST.md",
+      "git_blob": "0b4ca385762c660d1132ff5e4f30992ba822b459",
+      "sha256": "c3b5bf1f65f341bfd61f5c27fd070a6869ca81382c8601285aedbfcfeafae54d"
+    },
+    {
+      "input_id": "MAIN-027",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/design/PUBLISH_FORM_COMMON_SPEC.md",
+      "git_blob": "c17d65d5d20abb8af21588ffa121819175feb6b9",
+      "sha256": "bcd64ae7ff9231869d65118f5902b3758f562c1bb32ee25aaada294f5fa4af36"
+    },
+    {
+      "input_id": "MAIN-028",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/design/UI_AND_INTERACTION.md",
+      "git_blob": "741b7973df31311b808dc453fd59fb0366ef16cd",
+      "sha256": "b2a86f02754a9bf9810145fe3d8794c850bf05444ef3e0a5651c1a33cce84384"
+    },
+    {
+      "input_id": "MAIN-029",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/design/UI_DESIGN_SYSTEM.md",
+      "git_blob": "6a2006c40f5a71e1354571a24098f2bacc12b290",
+      "sha256": "7639471181b0b5ef3436b91ea5f25505c0eab45dbe3bf2ea746814500d1dfb9a"
+    },
+    {
+      "input_id": "MAIN-030",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/original_word/01_正式PRD_V1.0.docx",
+      "git_blob": "03c30f7ea00aef52fe62b6c1e42a4bda190d51d4",
+      "sha256": "e52760d1332be4aeaabfa0ee2590150b4b83e51c7817eb00c4435cfa1c19e642"
+    },
+    {
+      "input_id": "MAIN-031",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/original_word/02_技术架构_V1.0.docx",
+      "git_blob": "40730c5883417abe6581330ff520f09db82f3ba2",
+      "sha256": "46c7570d68501e318f308d6256288e75e4bfc967a2b21bf51a4ba1172994e624"
+    },
+    {
+      "input_id": "MAIN-032",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/original_word/03_数据库设计_V1.0.docx",
+      "git_blob": "413b5774b80a8900e77954ebb3fbe8be08c81f2d",
+      "sha256": "54dde19ee4c24a8222c06a265e5b3406b588fcec18517188c99a24110a801bbc"
+    },
+    {
+      "input_id": "MAIN-033",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/original_word/04_工程规范_V1.0.docx",
+      "git_blob": "504759ec21d03959af22592c5729442c69641c80",
+      "sha256": "6fd7aedc9118b32186d53adccb3deaaca72c53e5b641f849c55015040364ed2e"
+    },
+    {
+      "input_id": "MAIN-034",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/original_word/05_Codex分阶段开发方案_V1.0.docx",
+      "git_blob": "07f0664566d46282adedef2d21cac25019d50d39",
+      "sha256": "2430257f099dbc3930ddc23c2ea23de2ad1df8085547056b82515ffe9737b086"
+    },
+    {
+      "input_id": "MAIN-035",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/original_word/README.md",
+      "git_blob": "8fa49579beac641e5d3a76ab4adc1de17b2cc8f1",
+      "sha256": "a2822c7352f80265afa17e29a7cafb2784ce4cdb860c569d24b61d429292af72"
+    },
+    {
+      "input_id": "MAIN-036",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "git_blob": "f1522956d1281733d96f37ce745e7112f7df9521",
+      "sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "input_id": "MAIN-037",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/requirements/OPEN_ITEMS.md",
+      "git_blob": "cfed049065e5ff407e4886bb5d3739f765702b11",
+      "sha256": "08d96e8ecb8b4d1efe2cd4b0019365badaf42d498fd8b7755a6ad1ea75b3fc67"
+    },
+    {
+      "input_id": "MAIN-038",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/requirements/PRIORITY_SCOPE.md",
+      "git_blob": "15dc2b796db70828f2f224508d871b9138c8cb3b",
+      "sha256": "bd6976d517fc816dea22bcf03290654c70bbd56221e3da1b79c0ed204c6c7b74"
+    },
+    {
+      "input_id": "MAIN-039",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/requirements/SOURCE_EVIDENCE.md",
+      "git_blob": "481b190ff56694b3802d424c569f1a89c43ef4f2",
+      "sha256": "5f101fd58ad75f4777a8dc78f21c540b4d311287594fd3d0e97621e9eb422d48"
+    },
+    {
+      "input_id": "MAIN-040",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-00/REVIEW_REPORT.md",
+      "git_blob": "bd023fdd05812dfbe7a2fc2a98d92a9b66fdcbf0",
+      "sha256": "0382ba035f0e72d10be8dadc48a60d96c4df4fad49b6b70cc0870803ecdfeac5"
+    },
+    {
+      "input_id": "MAIN-041",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-00/RISK_REGISTER.md",
+      "git_blob": "847b507b4b5ee60fbf311ec8372199f990de778f",
+      "sha256": "44a1c6a21232eb935dac885f8e7814ce5777a435c1ae69844f0521174a7e8155"
+    },
+    {
+      "input_id": "MAIN-042",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-00/TASK_EXECUTION_ORDER.md",
+      "git_blob": "03ee9915d3b0290b1f82f525a1f8ab6e6b4487c8",
+      "sha256": "ed2311349fea1847ec51b2b610d971bc0cacdfd24771beb16bcea94cf9f340c0"
+    },
+    {
+      "input_id": "MAIN-043",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-00/evidence/input_CHANGELOG.md",
+      "git_blob": "b97bf5f259acbf108f684ceafcc2f60236fc9c9e",
+      "sha256": "0943060da30388d14097b42bfd5e1cc3eae721b1c878698874dc277264621c49"
+    },
+    {
+      "input_id": "MAIN-044",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-00/evidence/input_PROJECT_PROGRESS.md",
+      "git_blob": "e8d807847f088898063d554b0676220b2767da7b",
+      "sha256": "b48fee378229baeab0b9f4b8334f37262d2a4a5f2920594a180b61c545983988"
+    },
+    {
+      "input_id": "MAIN-045",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-00/evidence/input_snapshot.json",
+      "git_blob": "df66dff3c11462fd91400dcf811013b0f54fc29f",
+      "sha256": "ee66f5c13d805761491739712f43f5512cfccb3a0466b8b224d8dad1a45b1b37"
+    },
+    {
+      "input_id": "MAIN-046",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-00/evidence/output_manifest_sha256.txt",
+      "git_blob": "6ae4db6c97d1a663544fce316aa68071a4d309cb",
+      "sha256": "fd65ac33ef4e3b0ad9b6a9eb950ed8fe9813ca0f0e11e87d84065769aaf3074c"
+    },
+    {
+      "input_id": "MAIN-047",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-00/evidence/verification_results.json",
+      "git_blob": "ebecd1a5e601924f6ea0b33da29723c54a0e0c45",
+      "sha256": "0b775d6e776ab14f3851c207005332797d5d0281bdfd00c47beca6abf15c3d8d"
+    },
+    {
+      "input_id": "MAIN-048",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-01/BASELINE_SOURCE_REGISTER.md",
+      "git_blob": "a4b554c4ba483daf785c13621f8c85702a75f481",
+      "sha256": "beb74815085a02f96a402bf972c2284a27214840001d6010ec350d00f430906e"
+    },
+    {
+      "input_id": "MAIN-049",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-01/CONFLICT_REGISTER.md",
+      "git_blob": "93ed92e30c17442be939d7e4a5bb584474c1eac2",
+      "sha256": "0489eb485d3aaffc0793a0cd4dc8492e02d442c15402dea9954ca853032b2fb5"
+    },
+    {
+      "input_id": "MAIN-050",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-01/REQUIREMENT_TRACEABILITY.md",
+      "git_blob": "f236f09a8a78b112926c7851a3a6bb09ae19bf9e",
+      "sha256": "696344dc73356fd7910ecfca1c875754941fb5ddcf6a30122d47cb8deef2261a"
+    },
+    {
+      "input_id": "MAIN-051",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-01/STATUS_RECORD_RULES.md",
+      "git_blob": "9b81c6038e21dfc876dd291f43902d05c5f5c074",
+      "sha256": "0ad8bc2d277f6fd9ec51110778be956f0fa04e28d0b6c0e04cc8beff376283cb"
+    },
+    {
+      "input_id": "MAIN-052",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-01/VALIDATION_REPORT.md",
+      "git_blob": "a0fd8d77bdfc370459012e3d88a9c6d14b1705d8",
+      "sha256": "7f8946c1ee0064167e2b7281b032c73101f36d00a99b9965288bb5a60b041d12"
+    },
+    {
+      "input_id": "MAIN-053",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-01/evidence/approval_record.json",
+      "git_blob": "4318f1e17152510325f53a15f5b5b27b598b75b1",
+      "sha256": "4f5bf1ead1d4070bf399ca7ed39c63ec32d490d90356da5e027967654156ce8d"
+    },
+    {
+      "input_id": "MAIN-054",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-01/evidence/baseline_context.json",
+      "git_blob": "290ad5da06f518cb0ad6c50efca3081c618c2e7f",
+      "sha256": "57b31b13e58d824de305a1bdec1b1409fde5bddf721d877f5948fe066e7a4763"
+    },
+    {
+      "input_id": "MAIN-055",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-01/evidence/baseline_sources.json",
+      "git_blob": "7f28b69b85b0f42280f7a968d686fcee5fd6e44f",
+      "sha256": "40dcc103cb44f30fba799aa03402c69412ebccccaa0f2f457e9a0bb445bc80c0"
+    },
+    {
+      "input_id": "MAIN-056",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-01/evidence/checkout_byte_fidelity.json",
+      "git_blob": "34ec112bcd5180eb3de6693b9f665cba0880cc77",
+      "sha256": "a177114ff6a462ebc1739b6fd924e7dc82aa56c049ea3fd91e8c21dce1a9a869"
+    },
+    {
+      "input_id": "MAIN-057",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-01/evidence/command_runs.json",
+      "git_blob": "0d567fcfa8f705f9d6e275088a7b96f943729cbe",
+      "sha256": "009b75d088ad2d347ecb09d6480b274aec2db5cf53a9620eb02c6c41d8e06eaa"
+    },
+    {
+      "input_id": "MAIN-058",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-01/evidence/conflicts.json",
+      "git_blob": "cda45d2438eff51a0d35741c8e920918c302d733",
+      "sha256": "71c84e27aff80714ec00a28e10a63cea6c5ed45485a9ef6a513e06e3e89d91a6"
+    },
+    {
+      "input_id": "MAIN-059",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-01/evidence/historical_integrity.json",
+      "git_blob": "17be94e88c88dbc4d379e333d35a39a17efb1a3e",
+      "sha256": "8efb64084a92f16ea8c5fc404fa922db5c067d6ed6c46ee17957511287e3e581"
+    },
+    {
+      "input_id": "MAIN-060",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-01/evidence/independent_document_review.json",
+      "git_blob": "b4fc1d64e576d4f54ff279056ea580c8dfbded0f",
+      "sha256": "347479e5bf3256e58e85bbf1af4b3fb8b8fb45e01f6b8f8c67f445b29ebce7a2"
+    },
+    {
+      "input_id": "MAIN-061",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-01/evidence/negative_probes.json",
+      "git_blob": "f998b2d02b656342212f7a46aee0dca0a061dabb",
+      "sha256": "4f9b7252413b621dbb5ced529bf2d008b875618dc4f1bc56ee3ddc64654c6e50"
+    },
+    {
+      "input_id": "MAIN-062",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-01/evidence/pr_handoff.json",
+      "git_blob": "653bf2bc7074175d3d16d72510d97ad157c95cfa",
+      "sha256": "575f2f68d4df8e881c26733b2cb152ea0b5d1f56acfaf1c1485d297b3e3b7209"
+    },
+    {
+      "input_id": "MAIN-063",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-01/evidence/preflight_checks.json",
+      "git_blob": "3b4f6911f4d121ef882dc3acdc9fd0afe5595aee",
+      "sha256": "1119c8def01ade83f8e77f9e99678f82fb211e96887e07f1bd8ded7a0be5524a"
+    },
+    {
+      "input_id": "MAIN-064",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-01/evidence/requirement_traceability.json",
+      "git_blob": "3f63dfce26f539b6cd8972a059c789168524192f",
+      "sha256": "ab66d5cb2f7b190cd6e48768397f81abccae1b4a3def5fcce6a38f4d981768bb"
+    },
+    {
+      "input_id": "MAIN-065",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-01/evidence/source_comparison.json",
+      "git_blob": "68891fcd78bd150b73e7f87b10af6bb329228437",
+      "sha256": "2953b49c794fd5cc45a99ef7ab7d1bb3e83f25062af9c9fca788ee7418a70898"
+    },
+    {
+      "input_id": "MAIN-066",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-01/evidence/task_record.json",
+      "git_blob": "5b4fb725d370527c1b242d9e3dba35cd1642e27f",
+      "sha256": "95211bb87c47f7ddf3451523affc46423ae13d0d2f8b446da8b0a4e805c594a1"
+    },
+    {
+      "input_id": "MAIN-067",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-01/evidence/validation_attempt_01.json",
+      "git_blob": "d0f80a1abe048a0f88f3641a85a27e6c701088c9",
+      "sha256": "d4473850955bbd8ce4dd6bc2aaf8cca5e4919e1912bfea49837d772e51296fbc"
+    },
+    {
+      "input_id": "MAIN-068",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-01/evidence/validation_results.json",
+      "git_blob": "6a018bc28183fa36e7ed1ceea2ac1b2ede27b9f9",
+      "sha256": "84d16ecf1d0fc23ad792a24d702548b120a3a866291955f60e46e19aa9817849"
+    },
+    {
+      "input_id": "MAIN-069",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/reviews/M0-01/evidence/word_markdown_mapping.json",
+      "git_blob": "ae64d0e6ddb04b26e90673e5ddef0a41ab826c6e",
+      "sha256": "ffdfe1b01dda7f880d0a688fb2c0ea1b37aa4e40512befa6a6383ae757cd5a96"
+    },
+    {
+      "input_id": "MAIN-070",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/sync/PR3_MANAGEMENT_INTEGRATION.md",
+      "git_blob": "dc4716d4e6bc1a429eb97333d8f2c07f8aba1dd3",
+      "sha256": "6f99457577750894b4b07d83cecf4cd10b68ce5ec710b72e7d832e6a4f082377"
+    },
+    {
+      "input_id": "MAIN-071",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/sync/evidence/pr3_management_validation.json",
+      "git_blob": "bf193e00605fea931e4d9dfc9d14d36f1e75b9d3",
+      "sha256": "01bb6a1dc9f2fa7b147f8982024caeeda197d66844298fc29a61571a5f476867"
+    },
+    {
+      "input_id": "MAIN-072",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/sync/evidence/pr3_source_comparison.json",
+      "git_blob": "32ee4fb94de49301ef9dee753c318cd169cd1eb5",
+      "sha256": "d238b1bdc23b74f39e60b66a7e60cce823092077261cf7a042a129134d51b5ec"
+    },
+    {
+      "input_id": "MAIN-073",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/tasks/TASK_BACKLOG.md",
+      "git_blob": "9c6b83bc506d9a467a1e3c8f0ae4978855d62bce",
+      "sha256": "94e5d059e345732cf260269471903f269fb0430acc89d8403cf3c68583f28dc1"
+    },
+    {
+      "input_id": "MAIN-074",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/tasks/TASK_TEMPLATE.md",
+      "git_blob": "93413016b8b430ce02eb2f348e4e0b625bd836c9",
+      "sha256": "1e93f0278e490414118874711fd4178e578a566ba3f9a687ccf5db76200ade87"
+    },
+    {
+      "input_id": "MAIN-075",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "docs/testing/TEST_PLAN.md",
+      "git_blob": "b451c6b5308813f650322d3a9e7b189299103e38",
+      "sha256": "ec770f329671881a660fda55f50d3b19f0337707a4eb05832a3f1f0b046d59be"
+    },
+    {
+      "input_id": "MAIN-076",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "prompts/CHATGPT_REVIEW_SESSION.md",
+      "git_blob": "ab827e515e7dd7a8eda7f7cf2f4aa5d167ccc8cb",
+      "sha256": "ba8bcff7989de32f793e21ca042c6f9201d048a2ddda8d0ff4901306eaa280f4"
+    },
+    {
+      "input_id": "MAIN-077",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "prompts/CODEX_M0_START.md",
+      "git_blob": "5a0ba5bc475e1df36a3b94e4c46a1448867cbb21",
+      "sha256": "2c6bfcdf7e9e096b02b9ea1e84006f9ac0ad6adea798187cb5a5567071e8bdf5"
+    },
+    {
+      "input_id": "MAIN-078",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "prompts/CODEX_NEW_SESSION.md",
+      "git_blob": "9e63ad4a4c1daf5a314e22dd45ea37688c87c3b7",
+      "sha256": "12b2e357ce6d4d3037d04cba3fffd939a644c99ea471d71bef6d6024c0f51ec2"
+    },
+    {
+      "input_id": "MAIN-079",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "scripts/build_chatgpt_pack.py",
+      "git_blob": "f3f7e27818c1c73ce0a62669f9ff58eaa1cfdb8a",
+      "sha256": "4cb5cf8377f011aa9377a4e1d6432cd96a4397a053da69aff59ee66b2a014f5e"
+    },
+    {
+      "input_id": "MAIN-080",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "scripts/build_m0_01_register.py",
+      "git_blob": "72ac8da77e8787e6d71ed08ce438ae7645ade998",
+      "sha256": "f736a5ca4bb684a209b071b8fa9678da330a5a215e382ffa5ecf48b9c00ee168"
+    },
+    {
+      "input_id": "MAIN-081",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "scripts/check_knowledge.py",
+      "git_blob": "bc5e8a280f6d51d86a8b8b5d40473f3d7974f1dd",
+      "sha256": "78c14eae63633bb742954a8b0b66844e9eb2ea04508c39b0a761706363aa92d5"
+    },
+    {
+      "input_id": "MAIN-082",
+      "layer": "main_git",
+      "commit": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+      "path": "scripts/check_m0_01.py",
+      "git_blob": "d3bc0187e362ba9e52a50eb58f12ca66fddd3818",
+      "sha256": "44ce141435a9af03f097882a0d272fbdc75e0b4213c13931efc6af7c45a07afe"
+    },
+    {
+      "input_id": "PR5-01",
+      "layer": "pr5_git",
+      "commit": "a6f191f6d7f752a6fdca531bd63e4c36f305d6fd",
+      "path": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "git_blob": "07fb24e62832cbd4d122cfc3e0efacc6476a2116",
+      "sha256": "897d54d50baf197b57433776bf875d6a2b0f92f4eec27195c2facade01f583f4"
+    },
+    {
+      "input_id": "PR5-02",
+      "layer": "pr5_git",
+      "commit": "a6f191f6d7f752a6fdca531bd63e4c36f305d6fd",
+      "path": "docs/reviews/M0-02/SCOPE_DECISION_REGISTER.md",
+      "git_blob": "573e6ae1bc883dee8f4a87028112d4d5f4c524a4",
+      "sha256": "93c3b6a2a11d97479fb3064ca9e5988784a08fe84563274a852c639621931968"
+    },
+    {
+      "input_id": "PR5-03",
+      "layer": "pr5_git",
+      "commit": "a6f191f6d7f752a6fdca531bd63e4c36f305d6fd",
+      "path": "docs/reviews/M0-02/APPROVED_TASK_MAPPING.md",
+      "git_blob": "56cd774c890586301142b75be7e404c5b043ca53",
+      "sha256": "51b307be4061dd01bf0a4be1acc843422803ac7bd7ec56753d9d4d7e29e806c5"
+    },
+    {
+      "input_id": "PR5-04",
+      "layer": "pr5_git",
+      "commit": "a6f191f6d7f752a6fdca531bd63e4c36f305d6fd",
+      "path": "PROJECT_PROGRESS.md",
+      "git_blob": "0ebf3276f092e42870e9eac309b27ede470aaf2c",
+      "sha256": "0c6943d983e70f425ee7d720127566700cd5466527580f20778f68f42f3253cf"
+    },
+    {
+      "input_id": "PR5-05",
+      "layer": "pr5_git",
+      "commit": "a6f191f6d7f752a6fdca531bd63e4c36f305d6fd",
+      "path": "HANDOFF.md",
+      "git_blob": "30e21a404f54728e78b1fe219bf7e45929e2a134",
+      "sha256": "59929a618a53e9095d9488e5ad0c094e2c23d143cc55f288546a9da22ab558cb"
+    },
+    {
+      "input_id": "ORIGINAL-001",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\manifest_sha256.txt",
+      "sha256": "830977bcc25b6d78c851cd1eb7cda0249fed9d0f0e0e821a093acf4494bbc2ea"
+    },
+    {
+      "input_id": "ORIGINAL-003",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\AGENTS.md",
+      "sha256": "30b804831a68650768ffc490f59e91bdc52de821e03f543acfaa3aafac042629"
+    },
+    {
+      "input_id": "ORIGINAL-004",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\CHANGELOG.md",
+      "sha256": "d502969a70e268304b69c51eedb196c1ab2ccca7398c1719e2f81ab8a80bb152"
+    },
+    {
+      "input_id": "ORIGINAL-006",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\docs\\CODEX_DEVELOPMENT_PLAN.md",
+      "sha256": "5c45cf9986fe2e97d0f9bf2d534961d76b3631e69fa1f311762a13d00bed30a4"
+    },
+    {
+      "input_id": "ORIGINAL-007",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\docs\\DATABASE_DESIGN.md",
+      "sha256": "0e509b9c9b9815ac7c7fa8ec0099002729500f44a7b53ef3b17afc2f3679b972"
+    },
+    {
+      "input_id": "ORIGINAL-009",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\docs\\decisions\\CHANGE_CONTROL.md",
+      "sha256": "991b05a45b23ee2b8d645610395c726f117257759098ac83c46f6d5a1ca797ed"
+    },
+    {
+      "input_id": "ORIGINAL-011",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\docs\\deployment\\RELEASE_CHECKLIST.md",
+      "sha256": "c3b5bf1f65f341bfd61f5c27fd070a6869ca81382c8601285aedbfcfeafae54d"
+    },
+    {
+      "input_id": "ORIGINAL-013",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\docs\\design\\UI_AND_INTERACTION.md",
+      "sha256": "b2a86f02754a9bf9810145fe3d8794c850bf05444ef3e0a5651c1a33cce84384"
+    },
+    {
+      "input_id": "ORIGINAL-014",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\docs\\design\\UI_DESIGN_SYSTEM.md",
+      "sha256": "7639471181b0b5ef3436b91ea5f25505c0eab45dbe3bf2ea746814500d1dfb9a"
+    },
+    {
+      "input_id": "ORIGINAL-015",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\docs\\ENGINEERING_STANDARDS.md",
+      "sha256": "0c75aea40d4b74e7dd5e2b0376c0d743587dfdb65f6a19ffa5beb8697a7b2c15"
+    },
+    {
+      "input_id": "ORIGINAL-016",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\docs\\PRD.md",
+      "sha256": "6072594bacb369b72117beb6f71d55649e90c5c17937fc62e5a722052df2ebef"
+    },
+    {
+      "input_id": "ORIGINAL-018",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\docs\\requirements\\DECISION_MATRIX.md",
+      "sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "input_id": "ORIGINAL-019",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\docs\\requirements\\OPEN_ITEMS.md",
+      "sha256": "08d96e8ecb8b4d1efe2cd4b0019365badaf42d498fd8b7755a6ad1ea75b3fc67"
+    },
+    {
+      "input_id": "ORIGINAL-020",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\docs\\requirements\\PRIORITY_SCOPE.md",
+      "sha256": "bd6976d517fc816dea22bcf03290654c70bbd56221e3da1b79c0ed204c6c7b74"
+    },
+    {
+      "input_id": "ORIGINAL-021",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\docs\\requirements\\SOURCE_EVIDENCE.md",
+      "sha256": "5f101fd58ad75f4777a8dc78f21c540b4d311287594fd3d0e97621e9eb422d48"
+    },
+    {
+      "input_id": "ORIGINAL-025",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\evidence\\input_CHANGELOG.md",
+      "sha256": "0943060da30388d14097b42bfd5e1cc3eae721b1c878698874dc277264621c49"
+    },
+    {
+      "input_id": "ORIGINAL-026",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\evidence\\input_PROJECT_PROGRESS.md",
+      "sha256": "b48fee378229baeab0b9f4b8334f37262d2a4a5f2920594a180b61c545983988"
+    },
+    {
+      "input_id": "ORIGINAL-027",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\evidence\\input_snapshot.json",
+      "sha256": "ee66f5c13d805761491739712f43f5512cfccb3a0466b8b224d8dad1a45b1b37"
+    },
+    {
+      "input_id": "ORIGINAL-028",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\evidence\\output_manifest_sha256.txt",
+      "sha256": "fd65ac33ef4e3b0ad9b6a9eb950ed8fe9813ca0f0e11e87d84065769aaf3074c"
+    },
+    {
+      "input_id": "ORIGINAL-029",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\evidence\\verification_results.json",
+      "sha256": "0b775d6e776ab14f3851c207005332797d5d0281bdfd00c47beca6abf15c3d8d"
+    },
+    {
+      "input_id": "ORIGINAL-030",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\REVIEW_REPORT.md",
+      "sha256": "0382ba035f0e72d10be8dadc48a60d96c4df4fad49b6b70cc0870803ecdfeac5"
+    },
+    {
+      "input_id": "ORIGINAL-031",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\RISK_REGISTER.md",
+      "sha256": "44a1c6a21232eb935dac885f8e7814ce5777a435c1ae69844f0521174a7e8155"
+    },
+    {
+      "input_id": "ORIGINAL-032",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\docs\\reviews\\M0-00\\TASK_EXECUTION_ORDER.md",
+      "sha256": "ed2311349fea1847ec51b2b610d971bc0cacdfd24771beb16bcea94cf9f340c0"
+    },
+    {
+      "input_id": "ORIGINAL-034",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\docs\\tasks\\TASK_BACKLOG.md",
+      "sha256": "94e5d059e345732cf260269471903f269fb0430acc89d8403cf3c68583f28dc1"
+    },
+    {
+      "input_id": "ORIGINAL-035",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\docs\\tasks\\TASK_TEMPLATE.md",
+      "sha256": "1e93f0278e490414118874711fd4178e578a566ba3f9a687ccf5db76200ade87"
+    },
+    {
+      "input_id": "ORIGINAL-036",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\docs\\TECHNICAL_ARCHITECTURE.md",
+      "sha256": "18ab47e20ea60a1b997a522d604385d0a5b810ae01ab9f690f2474f30ef039cd"
+    },
+    {
+      "input_id": "ORIGINAL-038",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\docs\\testing\\TEST_PLAN.md",
+      "sha256": "ec770f329671881a660fda55f50d3b19f0337707a4eb05832a3f1f0b046d59be"
+    },
+    {
+      "input_id": "ORIGINAL-039",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\PROJECT_PROGRESS.md",
+      "sha256": "57696f9dcb3c057ff8a7146956824339a4bfa21ce0e3839004af4056d2e9a071"
+    },
+    {
+      "input_id": "ORIGINAL-040",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\repository\\README.md",
+      "sha256": "810f903aa2f75cedeee2c65070a3161f7a7810b4c0cc86d566106bfe7a827c0a"
+    },
+    {
+      "input_id": "ORIGINAL-042",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\word\\01_正式PRD_V1.0.docx",
+      "sha256": "e52760d1332be4aeaabfa0ee2590150b4b83e51c7817eb00c4435cfa1c19e642"
+    },
+    {
+      "input_id": "ORIGINAL-043",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\word\\02_技术架构_V1.0.docx",
+      "sha256": "46c7570d68501e318f308d6256288e75e4bfc967a2b21bf51a4ba1172994e624"
+    },
+    {
+      "input_id": "ORIGINAL-044",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\word\\03_数据库设计_V1.0.docx",
+      "sha256": "54dde19ee4c24a8222c06a265e5b3406b588fcec18517188c99a24110a801bbc"
+    },
+    {
+      "input_id": "ORIGINAL-045",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\word\\04_工程规范_V1.0.docx",
+      "sha256": "6fd7aedc9118b32186d53adccb3deaaca72c53e5b641f849c55015040364ed2e"
+    },
+    {
+      "input_id": "ORIGINAL-046",
+      "layer": "original_local",
+      "source_file": "D:\\suyin\\campus_square_v1\\word\\05_Codex分阶段开发方案_V1.0.docx",
+      "sha256": "2430257f099dbc3930ddc23c2ea23de2ad1df8085547056b82515ffe9737b086"
+    }
+  ]
+}

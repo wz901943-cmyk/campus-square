@@ -1,3 +1,33 @@
+# APP-DEC-07｜HarmonyOS 后续适配决策补充（2026-10-17 登记）
+
+项目负责人于 2026-10-16 正式确认：**Flutter 是 V1.0 的主客户端技术，首期开发 Android + iOS；HarmonyOS 作为第三客户端，纳入后续适配目标，但当前不启动 HarmonyOS 开发。** HarmonyOS 不属于当前 Android/iOS 首期实施范围；后续启动须另建实施任务、技术评估、测试和人工验收。[APP-DEC-07 登记](docs/reviews/CR-APP-001/HARMONYOS_DECISION.md)；批准来源为本次用户明确指令，精确时刻/原消息永久链接未知留空。
+
+本次仅登记与文档同步，不重做下方已完成的 reconcile，不修改 D001–D100 或 Android/iOS 迁移结论。APP-DEC-01～06 仍全部 pending_user_approval；本决策不授予任何客户端开发、M0-03、PR #6 合并或人工验收权限。下方整合记录按其原时点保留；本补充只追加平台规划及客户端无关的架构约束。
+
+# CR-APP-001-RECONCILE｜当前整合状态
+
+本轮仅将最新main通过普通Git Merge整合到既有PR #6分支并复验。核验main：`428dd210df0db06ce7f272b3194b8dfb66925d88`；PR #6起点：`09f32148f396d763fb0762848127c94164709c23`。当前事实以本节及[整合记录](docs/reviews/CR-APP-001/RECONCILE_REPORT.md)为准。
+
+- **M0-02 accepted，PR #5 merged**（GitHub实际合并时间2026-10-16T14:09:56Z）；SC-01～SC-06均approved，35条稳定子REQ，原14候选11 P1 / 3 P2 / 0 pending。原始产品批准、后来文档人验及PR合并分别有证据；业务实现not_started、业务测试not_run不变。原消息精确时刻未知仍null。
+- 用户已确认 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七类/五栏、奶油手绘UI、黄色卫衣白兔局部插画及P0/P1/P2和M0–M6治理保留。原小程序技术原文属于冻结历史，不覆盖已确认方向。
+- **APP-DEC-01～06全部pending_user_approval**；SC-04小程序码替代未批准，原三分享P1及M2/M3/M6分期不回退。当前评估人工验收not_reviewed，评审人/时刻/证据null；[待决与风险门禁](docs/reviews/CR-APP-001/PENDING_DECISIONS.md)。
+- 本轮首次适用检查已实际27/27组、43/43隔离负例、18/18知识源一致；最终暂存和最终HEAD另完整复验，结果及失败单独留证。旧16/16仅为旧交付或本次旧基线复测，不能代表整合后的验证结果。18份权威源整合后使用原生成器刷新知识包，生成HEAD不当最终提交。
+- PR #6继续Open / Draft / 未合并；仅授权将main整合进本分支，不授权将PR #6合并进main或改为Ready。合并/后续任务/业务实现/云资源/数据库迁移/发布均不在授权内。完成后停止，等用户最终人工审查。
+
+---
+
+以下来自各固定提交的历史记录，旧not_reviewed/open/未导入等仅指当时；不得覆盖上方当前M0-02 accepted与PR #5 merged事实。
+
+# CR-APP-001 当前平台决定与任务边界
+
+2026-10-16 当前受控变更层：用户已确认目标客户端为 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七分类、五栏导航、奶油手绘UI及黄色卫衣白兔局部插画、P0/P1与P2边界、M0–M6治理继续保留。原微信小程序文本按冻结历史/待修订设计阅读，不得覆盖此明确方向。具体登录/推送/分享替代尚待决定，合规上线未验证。
+
+[CR-APP-001独立评估](docs/reviews/CR-APP-001/README.md)是当前唯一授权任务；不创建Flutter工程、不写业务代码、不启动M0-03及以后、不合并PR或部署。PR #5的SC-01～SC-06产品范围已approved，但open/draft/未合并、M0-02最终人验not_reviewed；SC-04小程序码替代局部待批，其他批准不得回退。其历史日期/URL未知保留null。
+
+以下保留原文及当时状态；当前方向和已核实的后来事件以上述CR层为准。
+
+---
+
 # ChatGPT × Codex × GitHub 知识同步政策
 
 **GitHub main中合并的资料和代码是已生效工程事实；待合并PR必须另标状态。** 产品决定以V1.0原始来源和用户明确批准的受控变更为准。用户指定 `D:\suyin\campus_square_v1` 的34份资料为导入来源，PR #3现已合并；用户随后[明确验收M0-00并单独授权M0-01](https://github.com/wz901943-cmyk/campus-square/pull/3#issuecomment-6194460372)。本轮仅建立来源/版本/追踪与状态规则；不能以旧附件、远端旧文件或静态知识包反向覆盖原始本地资料。M0-01分支的改动在其PR合并前仍为待审工程变更。

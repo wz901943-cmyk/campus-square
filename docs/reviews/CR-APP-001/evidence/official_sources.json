@@ -1,0 +1,238 @@
+{
+  "schema": "cr-app-001-official-source-ledger-v1",
+  "checked_on": "2026-10-16",
+  "timezone": "Asia/Shanghai",
+  "sources": [
+    {
+      "id": "OFF-01",
+      "title": "工业和信息化部关于开展移动互联网应用程序备案工作的通知",
+      "url": "https://www.miit.gov.cn/jgsj/xgj/wjfb/art/2023/art_dd783a581c9644a4aee10afa582811db.html",
+      "published_on": "2023-08-04",
+      "locator": "工作内容（一）至（八），网页行30-54",
+      "verification_status": "verified_official_requirement",
+      "verified_summary": "境内APP互联网信息服务备案、网络资源、如实填报和分发查验要求。",
+      "limits": "未证明本项目满足备案或个人主体类目准入。",
+      "checked_on": "2026-10-16",
+      "method": "web search/open/find; paraphrased, no full-page copy",
+      "product_satisfaction_status": "not_verified"
+    },
+    {
+      "id": "OFF-02",
+      "title": "移动互联网应用程序信息服务管理规定",
+      "url": "https://www.cac.gov.cn/2022-06/14/c_1656821626455324.htm",
+      "published_on": "2022-06-14",
+      "locator": "第6/8/12/13/14/19/20/22条，网页行61-120",
+      "verification_status": "verified_official_requirement",
+      "verified_summary": "发布即时通讯实名、内容/数据/未成年保护、分发核验及特定新功能安全评估。",
+      "limits": "实名路径、是否属第14条及各项项目适用性仍需确认。",
+      "checked_on": "2026-10-16",
+      "method": "web search/open/find; paraphrased, no full-page copy",
+      "product_satisfaction_status": "not_verified"
+    },
+    {
+      "id": "OFF-03",
+      "title": "中华人民共和国个人信息保护法（工信部正式转载全文）",
+      "url": "https://www.miit.gov.cn/jgsj/zfs/fl/art/2022/art_515a4b20c12f430eab54bb4f56d89f56.html",
+      "published_on": "2022-01-29",
+      "locator": "第6/17/28-31/38-39/47/55条",
+      "verification_status": "verified_official_requirement",
+      "verified_summary": "必要范围、告知、敏感和未成年人规则、跨境条件、删除与影响评估。",
+      "limits": "本次不做全法域审计；具体数据流法律基础、跨境配套新规/例外与满足证据未核实。",
+      "checked_on": "2026-10-16",
+      "method": "web search/open/find; paraphrased, no full-page copy",
+      "product_satisfaction_status": "not_verified"
+    },
+    {
+      "id": "OFF-04",
+      "title": "App Review Guidelines",
+      "url": "https://developer.apple.com/app-store/review/guidelines/",
+      "published_on": null,
+      "locator": "1.2；2.1；4.8及例外；5.1.1，网页行197-202、238-244、462-474、490以后",
+      "verification_status": "verified_official_requirement",
+      "verified_summary": "UGC治理、匿名聊天主要用途限制、登录等价隐私选项及例外、隐私与删除要求。",
+      "limits": "本产品是否可接受与是否满足例外未得到Apple审核，非获批证明。",
+      "checked_on": "2026-10-16",
+      "method": "web search/open/find; paraphrased, no full-page copy",
+      "product_satisfaction_status": "not_verified"
+    },
+    {
+      "id": "OFF-05",
+      "title": "Offering account deletion in your app",
+      "url": "https://developer.apple.com/support/offering-account-deletion-in-your-app/",
+      "published_on": null,
+      "locator": "Account deletion guidance；FAQ user-generated content",
+      "verification_status": "verified_official_requirement",
+      "verified_summary": "支持建号的App提供账号删除发起；账号关联UGC删除及法定保留需告知。",
+      "limits": "与D044内容保留选择存在待审张力，不自行修改需求。",
+      "checked_on": "2026-10-16",
+      "method": "web search/open/find; paraphrased, no full-page copy",
+      "product_satisfaction_status": "not_verified"
+    },
+    {
+      "id": "OFF-06",
+      "title": "Become a member - Apple Developer Program",
+      "url": "https://developer.apple.com/programs/enroll/",
+      "published_on": null,
+      "locator": "Enrolling as an individual，行138-145",
+      "verification_status": "verified_official_requirement",
+      "verified_summary": "个人加入途径与真实身份、卖家显示法定姓名。",
+      "limits": "不表示个人运营此校园UGC产品可通过属地资质或App Review。",
+      "checked_on": "2026-10-16",
+      "method": "web search/open/find; paraphrased, no full-page copy",
+      "product_satisfaction_status": "not_verified"
+    },
+    {
+      "id": "OFF-07",
+      "title": "Android 13 behavior changes: all apps",
+      "url": "https://developer.android.com/about/versions/13/behavior-changes-all",
+      "published_on": null,
+      "locator": "Runtime permission for notifications",
+      "verification_status": "verified_official_platform_behavior",
+      "verified_summary": "Android13引入POST_NOTIFICATIONS运行时通知权限。",
+      "limits": "不锁定最低OS或当前商店target API要求。",
+      "checked_on": "2026-10-16",
+      "method": "web search/open/find; paraphrased, no full-page copy",
+      "product_satisfaction_status": "not_verified"
+    },
+    {
+      "id": "OFF-08",
+      "title": "Asking permission to use notifications",
+      "url": "https://developer.apple.com/documentation/usernotifications/asking-permission-to-use-notifications",
+      "published_on": null,
+      "locator": "Explicit authorization / authorization status",
+      "verification_status": "verified_official_platform_behavior",
+      "verified_summary": "通知提示应在场景中请求授权并检查当前设置。",
+      "limits": "推送许可/送达/APNs配置未实测。",
+      "checked_on": "2026-10-16",
+      "method": "web search/open/find; paraphrased, no full-page copy",
+      "product_satisfaction_status": "not_verified"
+    },
+    {
+      "id": "OFF-09",
+      "title": "Photo picker",
+      "url": "https://developer.android.com/training/data-storage/shared/photo-picker",
+      "published_on": null,
+      "locator": "行49-64、228-249",
+      "verification_status": "verified_official_platform_behavior",
+      "verified_summary": "系统选定媒体可避免全图库授权；可用性和URI权限时限有平台条件。",
+      "limits": "实际Flutter插件选择/旧设备兜底未选，不能承诺所有国产设备相同行为。",
+      "checked_on": "2026-10-16",
+      "method": "web search/open/find; paraphrased, no full-page copy",
+      "product_satisfaction_status": "not_verified"
+    },
+    {
+      "id": "OFF-10",
+      "title": "About App Links",
+      "url": "https://developer.android.com/training/app-links/about",
+      "published_on": null,
+      "locator": "How App Links works / availability",
+      "verification_status": "verified_official_platform_behavior",
+      "verified_summary": "网站assetlinks与签名建立验证关联，需实际端到端验证。",
+      "limits": "国内无GMS/浏览器宿主限制单列，不保证处处唤起。",
+      "checked_on": "2026-10-16",
+      "method": "web search/open/find; paraphrased, no full-page copy",
+      "product_satisfaction_status": "not_verified"
+    },
+    {
+      "id": "OFF-11",
+      "title": "Flutter performance profiling",
+      "url": "https://docs.flutter.dev/perf/ui-performance",
+      "published_on": null,
+      "locator": "Connect to a physical device / 60 fps",
+      "verification_status": "verified_official_technical_guidance",
+      "verified_summary": "真实最慢目标设备Profile分析，Flutter目标60fps/支持设备更高刷新。",
+      "limits": "项目具体预算、帧统计/300条建议是评估建议，不是官方强制或实测。",
+      "checked_on": "2026-10-16",
+      "method": "web search/open/find; paraphrased, no full-page copy",
+      "product_satisfaction_status": "not_verified"
+    },
+    {
+      "id": "OFF-12",
+      "title": "Build and release an iOS app",
+      "url": "https://docs.flutter.dev/deployment/ios",
+      "published_on": null,
+      "locator": "Preliminaries，行69-77",
+      "verification_status": "verified_official_technical_requirement",
+      "verified_summary": "iOS构建发布需要macOS与Xcode，App Store发布需相应开发者计划。",
+      "limits": "没有探测用户Mac、账号或签名资源。",
+      "checked_on": "2026-10-16",
+      "method": "web search/open/find; paraphrased, no full-page copy",
+      "product_satisfaction_status": "not_verified"
+    },
+    {
+      "id": "OFF-13",
+      "title": "Use the Performance view",
+      "url": "https://docs.flutter.dev/tools/devtools/performance",
+      "published_on": null,
+      "locator": "Flutter frames chart / frame analysis",
+      "verification_status": "verified_official_technical_guidance",
+      "verified_summary": "采集UI/Raster及超预算帧，辅助分析卡顿。",
+      "limits": "没有App或trace，本次性能not_run。",
+      "checked_on": "2026-10-16",
+      "method": "web search/open/find; paraphrased, no full-page copy",
+      "product_satisfaction_status": "not_verified"
+    },
+    {
+      "id": "OFF-14",
+      "title": "Performance best practices",
+      "url": "https://docs.flutter.dev/perf/best-practices",
+      "published_on": null,
+      "locator": "Control build cost / rendering / lazy lists",
+      "verification_status": "verified_official_technical_guidance",
+      "verified_summary": "控制重建绘制和图片列表成本。",
+      "limits": "不提前承诺某个优化必然有效，需Profile证据。",
+      "checked_on": "2026-10-16",
+      "method": "web search/open/find; paraphrased, no full-page copy",
+      "product_satisfaction_status": "not_verified"
+    },
+    {
+      "id": "OFF-15",
+      "title": "Set up universal links",
+      "url": "https://docs.flutter.dev/cookbook/navigation/set-up-universal-links",
+      "published_on": null,
+      "locator": "associated domains / apple-app-site-association",
+      "verification_status": "verified_official_technical_guidance",
+      "verified_summary": "iOS关联域名与AASA配置和链接测试。",
+      "limits": "Apple当前页面JS正文未读取，以Flutter官方指南验证技术依赖，非商店审核结论。",
+      "checked_on": "2026-10-16",
+      "method": "web search/open/find; paraphrased, no full-page copy",
+      "product_satisfaction_status": "not_verified"
+    }
+  ],
+  "failed_or_partial": [
+    {
+      "url": "https://developers.weixin.qq.com/doc/oplatform/Mobile_App/WeChat_Login/Development_Guide.html",
+      "status": "unverified",
+      "actual": "web open Internal Error; search did not supply readable official body",
+      "consequence": "微信移动应用资格、UnionID、SDK接入要求不得作为已核实规则"
+    },
+    {
+      "url": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+      "status": "initial_timeout_then_search_excerpt_only",
+      "consequence": "OFF-03改用可读工信部正式转载全文"
+    },
+    {
+      "url": "https://wb.flk.npc.gov.cn/flfg/PDF/f67af9f12e1b4c83a998cf5a876ce0e4.pdf",
+      "status": "search_index_visible_but_open_Internal_Error",
+      "consequence": "不按全文已读登记；不用草案替代正式法"
+    },
+    {
+      "url": "https://www.gov.cn/xinwen/2021-08/20/content_5632486.htm",
+      "status": "403",
+      "consequence": "采用工信部转载"
+    },
+    {
+      "url": "https://developer.apple.com/documentation/xcode/supporting-universal-links-in-your-app",
+      "status": "javascript_shell_only",
+      "consequence": "Apple正文未核实，以Flutter官方说明作技术建议"
+    }
+  ],
+  "unverified": [
+    "Android各商店个人主体/社区社交类目准入与当前规则",
+    "地域/运营主体/APP和网站备案实际状态",
+    "公安备案/等保/算法备案/行业许可/安全评估具体适用性",
+    "所选SDK合同隐私/跨境配套规则与真实数据流",
+    "实际Mac/签名/设备/性能/推送送达",
+    "Apple对本项目匿名功能/删除保留/iOS登录例外的实际审核"
+  ]
+}

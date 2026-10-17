@@ -1,0 +1,1164 @@
+{
+  "task_id": "CR-APP-001-RECONCILE",
+  "against_current_main": [
+    {
+      "status": "M",
+      "path": "AGENTS.md",
+      "bytes": 10717,
+      "sha256": "bc065c3b31c6c795f3b0509633f8db2567bd9671d23dbba56495cb57610736fd",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "M",
+      "path": "CHANGELOG.md",
+      "bytes": 13490,
+      "sha256": "f2516cca153e7d1b4d45d7b66fd1d2f4b19cfe3871efb339f027fd77f3bbd405",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "M",
+      "path": "CHATGPT_KNOWLEDGE_PACK.md",
+      "bytes": 218797,
+      "sha256": "efafd5ab5a5c5e9751806c73b050a9f9e807737878ab13a9f9864c78ebb934d3",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "M",
+      "path": "DECISION_LOG.md",
+      "bytes": 8180,
+      "sha256": "aa3e5021ae307f20cdf1729168d9af8a4cbd92836ba4f7280e4e55a9cded6f84",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "M",
+      "path": "HANDOFF.md",
+      "bytes": 18174,
+      "sha256": "2143c18fa83ae5b971a1621bf6572854124e9953f0b4bd4649810aa9c27201c7",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "M",
+      "path": "PROJECT_CONTEXT.md",
+      "bytes": 6240,
+      "sha256": "7249ca4696beaaf3eaa97bac4b33ccd92acc88e7b99031fcd431e79467a70cb9",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "M",
+      "path": "PROJECT_PROGRESS.md",
+      "bytes": 25690,
+      "sha256": "6fdfe4ea0025cd6b607522c3b26aa8ff1f61357833d7acc211f63e14e63852bc",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "M",
+      "path": "README.md",
+      "bytes": 7832,
+      "sha256": "e5388dd738aee710db92f52eddc220c669d1866a0837ad1f67dd21fb4822e891",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "M",
+      "path": "SYNC_POLICY.md",
+      "bytes": 9104,
+      "sha256": "112f98a6338898a665bae1657a99094761553f1730edfbe5f247fd2ec7222b39",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/ARCHITECTURE_AND_DEPENDENCIES.md",
+      "bytes": 11059,
+      "sha256": "fb42453938f7b34ccd215fefc7ce6565e959fac6422033c9d8dc280f5846955e",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/DECISION_IMPACT_MATRIX.md",
+      "bytes": 42067,
+      "sha256": "0bd87a19d418cfbfe50ee9a2ac91f2e1683891a0d69230c7557934d920bbf508",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/MILESTONE_AND_DOCUMENT_PLAN.md",
+      "bytes": 10104,
+      "sha256": "d3b9c9153d496ed9616f1d514e01fbcdffe940852f114cfedef228174478bc8c",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/OFFICIAL_SOURCE_UPDATE.md",
+      "bytes": 3330,
+      "sha256": "5e36505fe842821c48795bc6aaf2af18b579cb869a47c8cca9365c5b7191d6cf",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/PENDING_DECISIONS.md",
+      "bytes": 2623,
+      "sha256": "73852612211f3dda1aaa6c6c4bac10bca7b3e485ee6af9fa47cdfd29d5569deb",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/README.md",
+      "bytes": 8918,
+      "sha256": "3382d846760834a6faf82e4cc84e6c4ba630456b8ff38e2a2941b5d5fa89a3ab",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/RECONCILE_REPORT.md",
+      "bytes": 12029,
+      "sha256": "f83c18d351155a5059e49ca65e8cc5a9390412a391941b4a29bb0222b769afbc",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/RISK_AND_COMPLIANCE.md",
+      "bytes": 11397,
+      "sha256": "2a7014fbf605d76e6a33b4131320889b52d8a7107c3c3b9cbc673eebdae03f6c",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/UI_PERFORMANCE_ACCEPTANCE.md",
+      "bytes": 7171,
+      "sha256": "dbafcd07415426b7e3c88c08016069a99118a3a13f59fe59a54e2cd60eab8497",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/VALIDATION_REPORT.md",
+      "bytes": 9718,
+      "sha256": "568cf47ac3b2439e6e53651da628906bcbd5ce8604c9dd46734c671eb8b518bf",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/authorization_record.json",
+      "bytes": 1656,
+      "sha256": "f34c1879aedeb6f35a0d9be11775154967eae265824e9945ac5fcc287aa92da1",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/command_runs.json",
+      "bytes": 35615,
+      "sha256": "5222193ec941e9e47076584dbec2864cbb859817e2c5ba146a443072c2acd04c",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/decision_impacts.json",
+      "bytes": 115470,
+      "sha256": "e3ae0360516f34d4256338f46c19b2e320e5f64d819ac9a3bc41df2db76dc0bc",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/document_review.json",
+      "bytes": 3324,
+      "sha256": "f53173e3dc835bade360b09e09c7c035472e7da89d50d18743abd5a42989f283",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/legacy_validation.json",
+      "bytes": 54399,
+      "sha256": "867eb7d3b224420215ccfd0bd1d4968dfb916f8509ede8fb9b0c1e287c536cd0",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/legacy_validation_after_refresh.json",
+      "bytes": 54078,
+      "sha256": "78c93e5971096e9381142af71e5004a0da26cf94a2f980932ea0e6975531afe4",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/m0_02_scope_approval.json",
+      "bytes": 5267,
+      "sha256": "897d54d50baf197b57433776bf875d6a2b0f92f4eec27195c2facade01f583f4",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/official_sources.json",
+      "bytes": 12044,
+      "sha256": "583408a9b2ca3eb43c59a096c364dd166cfcf3f492bf06969536eeb3b78de04c",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/other_workspaces_after.json",
+      "bytes": 1340,
+      "sha256": "8f2f0a9a7d18afa2ff180f4fe7acace50d71b815dfb700f985119165e45e0bbe",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/other_workspaces_before.json",
+      "bytes": 51233,
+      "sha256": "90a3da4f94594314d8b78bd479d8801f38bdd2e3a245475ef515b281c067005e",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/pr_delivery.json",
+      "bytes": 5908,
+      "sha256": "ca3a22cd36c40bb86cea113aa1ef18677180ff4d9b307d8f9a5787ae80a91c5f",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/publication_trust_verification.json",
+      "bytes": 1583,
+      "sha256": "4920a1003f018cb7c07bd77d1b84c370d02225ed092f7ca18735d7134998b3f7",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/command_runs.json",
+      "bytes": 10032,
+      "sha256": "3223682b003ebe991babc27aeced5aae930d8aaa9a11b598df9898ada3381eb2",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/conflict_resolution.json",
+      "bytes": 4683,
+      "sha256": "9e77c823e301ce17870946254f3189d8745cb329cbbf96a067bd21809481d922",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/context.json",
+      "bytes": 1206,
+      "sha256": "0e5257eee5b4e1faccadceb4d17b1bab121ccf0571c7e03aa0ddaeb15b7e34dd",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/file_changes.json",
+      "self_hash_excluded": true,
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/github_start.json",
+      "bytes": 1649,
+      "sha256": "16a0781ade1fd736f70f834b8e92a8856e6ecda6cb83136129e75c3f9dc0cc1d",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/knowledge_sources.json",
+      "bytes": 4745,
+      "sha256": "0b27890e1b109cb1528404f17b740b7ff2d10ae4100d7210865c449a4c28b0f7",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/legacy_after_merge_validation.json",
+      "bytes": 54234,
+      "sha256": "8621169dfe873b0c470b51e7b4c21310bc1fcd32bc7fd0b259f0828f8c891f20",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/legacy_premerge_validation.json",
+      "bytes": 41149,
+      "sha256": "732f580a2dcee93726bfd5d6b42b9750585af7c2d52ef7efaa0024dd369f3733",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/negative_final_staged.json",
+      "bytes": 8427,
+      "sha256": "37c771048ba8d69f9d942b30a4a1bddccd5043d524ba5be043e46c8f3129b181",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/negative_initial.json",
+      "bytes": 8427,
+      "sha256": "37c771048ba8d69f9d942b30a4a1bddccd5043d524ba5be043e46c8f3129b181",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/official_sources.json",
+      "bytes": 2896,
+      "sha256": "c80159895e8b1760c3d1d74b33686145e4b6a82469f34f6792897eea65f40c8d",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/pending_decisions.json",
+      "bytes": 2309,
+      "sha256": "c09b5ddb179e01a1437419ed08713a34bfc5405f03adf009359663b07c53fed7",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/protection_baseline.json",
+      "bytes": 112167,
+      "sha256": "00d8eb24dc9873858fea47bfa1eb7d00272f3c49b9498abe6a567e0df313dc4f",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/task_record.json",
+      "bytes": 1930,
+      "sha256": "73b1ff120a1834ae01c7674e765c2486856605f00810a2430810bf685f143ac7",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/validation_final_staged.json",
+      "bytes": 115305,
+      "sha256": "f88a0a0a276622dc6c57f326bef53e959b23489535b9e3561ce22b00f2efb566",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/validation_initial.json",
+      "bytes": 115068,
+      "sha256": "842bd1eab831c11203c19e8e0c21b7a67d3a778c220e5df68f94e6c896f6ae2c",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/repository_snapshot.json",
+      "bytes": 15550,
+      "sha256": "d375f05ba662ae38ec41fd4ceab22b46bad8654ab85ee735f11893c2833749fa",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/source_manifest.json",
+      "bytes": 38614,
+      "sha256": "72671cec8baa73c8e22b42208a56ef81b30f3dcfc7d0c360c1c0b948c66eb369",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/task_record.json",
+      "bytes": 2284,
+      "sha256": "2a809d2708ba40f52501672c752cccdfa5f98fb4455ede109bed41dc43889e21",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/validation_handoff.json",
+      "bytes": 42141,
+      "sha256": "ea4fb9c790ae51354d851c2702bf7382b681b919efce4deae806960af991ac3c",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/validation_initial.json",
+      "bytes": 41430,
+      "sha256": "da96096f0551139f794bcbfd4e5d57acbc59976072f2141ce77912c65e63bc45",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/validation_prepublish.json",
+      "bytes": 41929,
+      "sha256": "aefae49ea0dadc7b3c25b6ba074e88706838f38e702f6fe5aa98fad94a64fd06",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/validation_repaired.json",
+      "bytes": 41636,
+      "sha256": "72444151c731358fd0b9dd27f36973a18efb7afd3f802059cde80724fcf0ce71",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/validation_results.json",
+      "bytes": 42141,
+      "sha256": "ea4fb9c790ae51354d851c2702bf7382b681b919efce4deae806960af991ac3c",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "scripts/check_cr_app_001.py",
+      "bytes": 15348,
+      "sha256": "e214bb25ce68291380c8f386371f816df4e00db3f2223471325963ee20778d6c",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "scripts/check_cr_app_001_reconcile.py",
+      "bytes": 19755,
+      "sha256": "4f12b80a8adbfc505b8e418490d1e01d26eb809e0bad957f3371e55b0bb89e7f",
+      "category": "CR_assessment_or_reconciliation"
+    }
+  ],
+  "against_PR6_start": [
+    {
+      "status": "M",
+      "path": "AGENTS.md",
+      "bytes": 10717,
+      "sha256": "bc065c3b31c6c795f3b0509633f8db2567bd9671d23dbba56495cb57610736fd",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "M",
+      "path": "CHANGELOG.md",
+      "bytes": 13490,
+      "sha256": "f2516cca153e7d1b4d45d7b66fd1d2f4b19cfe3871efb339f027fd77f3bbd405",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "M",
+      "path": "CHATGPT_KNOWLEDGE_PACK.md",
+      "bytes": 218797,
+      "sha256": "efafd5ab5a5c5e9751806c73b050a9f9e807737878ab13a9f9864c78ebb934d3",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "M",
+      "path": "DECISION_LOG.md",
+      "bytes": 8180,
+      "sha256": "aa3e5021ae307f20cdf1729168d9af8a4cbd92836ba4f7280e4e55a9cded6f84",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "M",
+      "path": "HANDOFF.md",
+      "bytes": 18174,
+      "sha256": "2143c18fa83ae5b971a1621bf6572854124e9953f0b4bd4649810aa9c27201c7",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "M",
+      "path": "PROJECT_CONTEXT.md",
+      "bytes": 6240,
+      "sha256": "7249ca4696beaaf3eaa97bac4b33ccd92acc88e7b99031fcd431e79467a70cb9",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "M",
+      "path": "PROJECT_PROGRESS.md",
+      "bytes": 25690,
+      "sha256": "6fdfe4ea0025cd6b607522c3b26aa8ff1f61357833d7acc211f63e14e63852bc",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "M",
+      "path": "README.md",
+      "bytes": 7832,
+      "sha256": "e5388dd738aee710db92f52eddc220c669d1866a0837ad1f67dd21fb4822e891",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "M",
+      "path": "SYNC_POLICY.md",
+      "bytes": 9104,
+      "sha256": "112f98a6338898a665bae1657a99094761553f1730edfbe5f247fd2ec7222b39",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "M",
+      "path": "docs/PRD.md",
+      "bytes": 23868,
+      "sha256": "7669fbce509d918389ba180e1c2886b78b14f26a876c2dd42a719b417c4fba7c",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "M",
+      "path": "docs/decisions/CHANGE_CONTROL.md",
+      "bytes": 4203,
+      "sha256": "2b6d461f076f607d563590357024ef0c783ca516b099baff9a286885b22bf704",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "M",
+      "path": "docs/requirements/PRIORITY_SCOPE.md",
+      "bytes": 4019,
+      "sha256": "73bb42d23dc121ee0e3ca8d21eb793f41af0a1bab703e0ed8a477fb5d0ad5268",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "M",
+      "path": "docs/reviews/CR-APP-001/ARCHITECTURE_AND_DEPENDENCIES.md",
+      "bytes": 11059,
+      "sha256": "fb42453938f7b34ccd215fefc7ce6565e959fac6422033c9d8dc280f5846955e",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "M",
+      "path": "docs/reviews/CR-APP-001/DECISION_IMPACT_MATRIX.md",
+      "bytes": 42067,
+      "sha256": "0bd87a19d418cfbfe50ee9a2ac91f2e1683891a0d69230c7557934d920bbf508",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "M",
+      "path": "docs/reviews/CR-APP-001/MILESTONE_AND_DOCUMENT_PLAN.md",
+      "bytes": 10104,
+      "sha256": "d3b9c9153d496ed9616f1d514e01fbcdffe940852f114cfedef228174478bc8c",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/OFFICIAL_SOURCE_UPDATE.md",
+      "bytes": 3330,
+      "sha256": "5e36505fe842821c48795bc6aaf2af18b579cb869a47c8cca9365c5b7191d6cf",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/PENDING_DECISIONS.md",
+      "bytes": 2623,
+      "sha256": "73852612211f3dda1aaa6c6c4bac10bca7b3e485ee6af9fa47cdfd29d5569deb",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "M",
+      "path": "docs/reviews/CR-APP-001/README.md",
+      "bytes": 8918,
+      "sha256": "3382d846760834a6faf82e4cc84e6c4ba630456b8ff38e2a2941b5d5fa89a3ab",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/RECONCILE_REPORT.md",
+      "bytes": 12029,
+      "sha256": "f83c18d351155a5059e49ca65e8cc5a9390412a391941b4a29bb0222b769afbc",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "M",
+      "path": "docs/reviews/CR-APP-001/RISK_AND_COMPLIANCE.md",
+      "bytes": 11397,
+      "sha256": "2a7014fbf605d76e6a33b4131320889b52d8a7107c3c3b9cbc673eebdae03f6c",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "M",
+      "path": "docs/reviews/CR-APP-001/UI_PERFORMANCE_ACCEPTANCE.md",
+      "bytes": 7171,
+      "sha256": "dbafcd07415426b7e3c88c08016069a99118a3a13f59fe59a54e2cd60eab8497",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "M",
+      "path": "docs/reviews/CR-APP-001/VALIDATION_REPORT.md",
+      "bytes": 9718,
+      "sha256": "568cf47ac3b2439e6e53651da628906bcbd5ce8604c9dd46734c671eb8b518bf",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/command_runs.json",
+      "bytes": 10032,
+      "sha256": "3223682b003ebe991babc27aeced5aae930d8aaa9a11b598df9898ada3381eb2",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/conflict_resolution.json",
+      "bytes": 4683,
+      "sha256": "9e77c823e301ce17870946254f3189d8745cb329cbbf96a067bd21809481d922",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/context.json",
+      "bytes": 1206,
+      "sha256": "0e5257eee5b4e1faccadceb4d17b1bab121ccf0571c7e03aa0ddaeb15b7e34dd",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/file_changes.json",
+      "self_hash_excluded": true,
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/github_start.json",
+      "bytes": 1649,
+      "sha256": "16a0781ade1fd736f70f834b8e92a8856e6ecda6cb83136129e75c3f9dc0cc1d",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/knowledge_sources.json",
+      "bytes": 4745,
+      "sha256": "0b27890e1b109cb1528404f17b740b7ff2d10ae4100d7210865c449a4c28b0f7",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/legacy_after_merge_validation.json",
+      "bytes": 54234,
+      "sha256": "8621169dfe873b0c470b51e7b4c21310bc1fcd32bc7fd0b259f0828f8c891f20",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/legacy_premerge_validation.json",
+      "bytes": 41149,
+      "sha256": "732f580a2dcee93726bfd5d6b42b9750585af7c2d52ef7efaa0024dd369f3733",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/negative_final_staged.json",
+      "bytes": 8427,
+      "sha256": "37c771048ba8d69f9d942b30a4a1bddccd5043d524ba5be043e46c8f3129b181",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/negative_initial.json",
+      "bytes": 8427,
+      "sha256": "37c771048ba8d69f9d942b30a4a1bddccd5043d524ba5be043e46c8f3129b181",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/official_sources.json",
+      "bytes": 2896,
+      "sha256": "c80159895e8b1760c3d1d74b33686145e4b6a82469f34f6792897eea65f40c8d",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/pending_decisions.json",
+      "bytes": 2309,
+      "sha256": "c09b5ddb179e01a1437419ed08713a34bfc5405f03adf009359663b07c53fed7",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/protection_baseline.json",
+      "bytes": 112167,
+      "sha256": "00d8eb24dc9873858fea47bfa1eb7d00272f3c49b9498abe6a567e0df313dc4f",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/task_record.json",
+      "bytes": 1930,
+      "sha256": "73b1ff120a1834ae01c7674e765c2486856605f00810a2430810bf685f143ac7",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/validation_final_staged.json",
+      "bytes": 115305,
+      "sha256": "f88a0a0a276622dc6c57f326bef53e959b23489535b9e3561ce22b00f2efb566",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/CR-APP-001/evidence/reconcile/validation_initial.json",
+      "bytes": 115068,
+      "sha256": "842bd1eab831c11203c19e8e0c21b7a67d3a778c220e5df68f94e6c896f6ae2c",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/ACCEPTANCE_MATRIX.md",
+      "bytes": 2963,
+      "sha256": "7a610c5b5f19c846a8ab2a531b2e863d0202f48d20d84facc01014265e092647",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/APPROVED_TASK_MAPPING.md",
+      "bytes": 2856,
+      "sha256": "51b307be4061dd01bf0a4be1acc843422803ac7bd7ec56753d9d4d7e29e806c5",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/CODEX_HANDOFF.md",
+      "bytes": 6135,
+      "sha256": "d1e3ab8c4acc1bad2963b474c2c00765e2b0331c63eaf35e00c244d222b5cdc5",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/HUMAN_ACCEPTANCE_20261016.md",
+      "bytes": 1674,
+      "sha256": "578a5d7c047bd6601e4913d3e63ee6a71055b3e02187ee578748a79985ada35e",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/IMPACT_ANALYSIS.md",
+      "bytes": 4246,
+      "sha256": "a71eea780af5011434b03544b88830366ffbb5bedfdb8d154cbc5f12fe80c655",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/INDEPENDENT_REVIEW.md",
+      "bytes": 16462,
+      "sha256": "4fbcb9de47ac742292f31013018d6e45916f57c96168725670310bb9c833aa73",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/PREMERGE_VERIFY_20261016.md",
+      "bytes": 12628,
+      "sha256": "1ec5f71d5ca57c8f2c8a65cf2ebcfa2e1223540615b9b39a7ca4150c278f25ac",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/SCOPE_APPROVAL_CHANGE.md",
+      "bytes": 2798,
+      "sha256": "eb678d807e2d1215647cb0b9dc4444f835a42ffb0be5c313b9688499c4fa0a1c",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/SCOPE_APPROVAL_REVIEW.md",
+      "bytes": 1943,
+      "sha256": "778828a65cae54ce576a8ec2724517b6d00be4a53e2b2bfe1658f0d7a6546049",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/SCOPE_DECISION_REGISTER.md",
+      "bytes": 3728,
+      "sha256": "93c3b6a2a11d97479fb3064ca9e5988784a08fe84563274a852c639621931968",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "bytes": 17027,
+      "sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/VALIDATION_REPORT.md",
+      "bytes": 19341,
+      "sha256": "4ffe5b06faaf946764a77f763f5b14eb8550cf12724c1ce4d7289fbee2eff367",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/command_runs.json",
+      "bytes": 14233,
+      "sha256": "2c534f18d353aa9bc080e59b0fa8e3179526a4d7e0b5e2eaf93d427260444ab3",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/command_runs_validation.json",
+      "bytes": 8071,
+      "sha256": "9507e783d1bc0e3d782fcd3f592cfa48b2436c3d5475edadaba97c18bcada791",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/final_diff_review.json",
+      "bytes": 13348,
+      "sha256": "4ce19399990b6cf93e169bcb781aedb419b2e065fdd580bff3f49dc4b0a53ca1",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/git_transport.json",
+      "bytes": 15357,
+      "sha256": "3ad9b827645da6ac1705ea1fa80b2673f8ca9de94502fe627f6456a68884f87a",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/human_acceptance_20261016.json",
+      "bytes": 1701,
+      "sha256": "380bb136c1e07372bb8e378b98bddbf1cbd62a5a7a46eb11799535e5886edd22",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/independent_review.json",
+      "bytes": 77430,
+      "sha256": "00efe2f5de8c0006bc8041fba4712173a8103a54d74d78aeb53050c7e0e67c0f",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/legacy_before_first_output_exists.json",
+      "bytes": 53328,
+      "sha256": "c8962f83d573c06114b81b1dd3f3025828a73b1598e33d78665f5d01efa9e55a",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/legacy_command_run.json",
+      "bytes": 1153,
+      "sha256": "7ae012a02410830d5fab4852fd565599a4402544a92496b1ccab1244decdadf2",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/legacy_validation.json",
+      "bytes": 52106,
+      "sha256": "4c65d5727f106efadaebf0652cf8eb0cf8187b9db589f4460e1cdbf2ab3a787b",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/legacy_validation_final.json",
+      "bytes": 53820,
+      "sha256": "8d7fdb503447c6b01a1a9d55497efd8b1b8362642285099258f6040a50759686",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/negative_probes.json",
+      "bytes": 4283,
+      "sha256": "9db9daa2393a24ffe1eee83f418c36a606c5fe6bc9b15cb6c8de512c8427e265",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/negative_probes_initial.json",
+      "bytes": 3794,
+      "sha256": "efed0d4247300fab7b88d8642ee8b009dcfd1ca828dddae3128d5d0502ac1103",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/other_workspaces_after.json",
+      "bytes": 739,
+      "sha256": "bfc88eb25e720feec22086409b591861113bf964d8059a9f5963e7ba20d4b5b4",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/other_workspaces_before.json",
+      "bytes": 667,
+      "sha256": "874e7d3c5d8761627398b7abb453ecc0dd8cea6824473b1bcbc03fbfa120e6f0",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/premerge_acceptance_gate_probes_20261016.json",
+      "bytes": 1927,
+      "sha256": "36bab28225b1806550d00f169af30170ad25cb358411ac4e5e414c23cd152db9",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/premerge_command_runs_20261016.json",
+      "bytes": 57716,
+      "sha256": "e2a0d75231ac6e96e4c724aca01690679660fa5ce92e0d79f5cc97b6685803e0",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/premerge_github_start_20261016.json",
+      "bytes": 6570,
+      "sha256": "d4d31ab34821628532a22c359489c867a3a2cd1eea69c74976869d5bec2c00d7",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/premerge_legacy_validation_20261016.json",
+      "bytes": 60187,
+      "sha256": "c62a3078e3d521d89a0549b6ba9dcdefd5be8f570b95b922725dc8300efa8326",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/premerge_negative_probes_20261016.json",
+      "bytes": 7905,
+      "sha256": "ad862138f9dfcec793c70e59ee87004ae93966ac8f2c9ba52ffd8895a10e0f84",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/premerge_negative_probes_20261016_after_snapshot_commit.json",
+      "bytes": 7905,
+      "sha256": "c1993c0286af0dbfa4bd8263f26bec9977cf7d38a29dce1c6726717221189409",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/premerge_negative_probes_20261016_final.json",
+      "bytes": 7905,
+      "sha256": "2fed2fbaf56290af016388009dfc4eade3bfdd856dad1c5dee8bbf4db3f213a8",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/premerge_negative_probes_20261016_repaired.json",
+      "bytes": 7905,
+      "sha256": "f149ce0b93a3337fcd7d2937e88238bd17006268520fcdac4a739aa893f03572",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/premerge_negative_probes_20261016_staged.json",
+      "bytes": 7905,
+      "sha256": "e04894505452eaa2a9b48c56490228cc8f0a5568e8a3fc55aa732d4967e741a9",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/premerge_pr6_overlap_20261016.json",
+      "bytes": 2845,
+      "sha256": "1a9e0b12b7bc60d72c51084fa046d777c598c93511ab39679da9c5e5e92e64cd",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/premerge_protection_before_20261016.json",
+      "bytes": 38116,
+      "sha256": "60fce6e84f2f2d796bac36c425aacf5abc11039c49a00c7b10c2eb14331ddaf7",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/premerge_scope_protection_20261016.json",
+      "bytes": 46253,
+      "sha256": "638f6c79a941206db2a07a85ade47844403c27f1eb1df0d1da740d75d2cb4b3f",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/premerge_validation_20261016.json",
+      "bytes": 85936,
+      "sha256": "1027e077b04a6ac016d086c56d6aa2027c724d0dcf362a3dd1e89b49d2c62a3f",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/premerge_validation_20261016_after_snapshot_commit.json",
+      "bytes": 85800,
+      "sha256": "66a15447d7575a8ac23ba39717ef25adff224fbbec16718b370e7d7dabc706e2",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/premerge_validation_20261016_final.json",
+      "bytes": 86474,
+      "sha256": "ad0a280cd29be382241c43399e86d00b41eafe957976699137339679163d2832",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/premerge_validation_20261016_repaired.json",
+      "bytes": 86090,
+      "sha256": "cee43c7ab2d5fa2c5afccb462407766e1ad3ff3b3ebfa0fdde7297d145fbb44b",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/premerge_validation_20261016_staged.json",
+      "bytes": 86719,
+      "sha256": "ac4ee23db1bca68af550b89128041907911a810847c7fda5a23462a5d4efe962",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/scope_approval_command_runs.json",
+      "bytes": 5761,
+      "sha256": "2a4029e4be10b70b5aec91760223d24965a79a92296e8a4b3d725fdce70cb634",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/scope_approval_independent_review.json",
+      "bytes": 10419,
+      "sha256": "99ad2cf4f7f25801f743e6ad1ff488d43822995dfa6ba002385c5cf4a14a2a72",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/scope_approval_initial_legacy_assumptions.json",
+      "bytes": 83602,
+      "sha256": "b5243162856b2373cb08696bbc2cdda31f3a364a0d40d75965e1f2db276e9a66",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/scope_approval_initial_legacy_negatives.json",
+      "bytes": 36463,
+      "sha256": "ea4100ae60831e736a8e15aa213e51debbd43cd3151d601407eaa12c0d40dd25",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/scope_approval_legacy_command_run.json",
+      "bytes": 1165,
+      "sha256": "feb41d34f0963c7bf375975869bbca071229c5d91e1fb82709676949a5f22a6e",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/scope_approval_legacy_final.json",
+      "bytes": 58457,
+      "sha256": "028bccd5ec9bfef7e85199592b26d0d2ec7977e122087448458308c39622dc52",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/scope_approval_legacy_validation.json",
+      "bytes": 55194,
+      "sha256": "c02cdca9c4470e1562bc495c8bb6600591d536ad0bda775175427df644ea2e42",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/scope_approval_negative_initial.json",
+      "bytes": 7905,
+      "sha256": "d5ce1bb40544f94bea3bc630bf049639a83a81c9e2b13d74a7264ea5278edfca",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/scope_approval_negative_probes.json",
+      "bytes": 7905,
+      "sha256": "3acdd25e46c23c45a48ad994dd1dd26831d993826af371e031cef1c3200f55e5",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/scope_approval_operation_runs.json",
+      "bytes": 18899,
+      "sha256": "4d8d1d4a54b0f840bc4e05030a260b1c041a78b6dceb49c17ecaf2d61e4a3e57",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/scope_approval_other_workspaces_after.json",
+      "bytes": 502,
+      "sha256": "eafee4177bac6ceae13a6ad5d452e0c0ef18ae04d0313c9a522c7d3a793d26cd",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/scope_approval_other_workspaces_before.json",
+      "bytes": 667,
+      "sha256": "874e7d3c5d8761627398b7abb453ecc0dd8cea6824473b1bcbc03fbfa120e6f0",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/scope_approval_record.json",
+      "bytes": 5267,
+      "sha256": "897d54d50baf197b57433776bf875d6a2b0f92f4eec27195c2facade01f583f4",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/scope_approval_startup.json",
+      "bytes": 1903,
+      "sha256": "9d7aaef9c2643d8a505f25749f8b5faf9c9d8fab1a215cb7bafb04585cc45aee",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/scope_approval_validation.json",
+      "bytes": 85267,
+      "sha256": "cf05995447dd5cfe7de088026de301066c36187f90c438971ad2a57d746fa520",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/scope_approval_validation_before_artifact.json",
+      "bytes": 84687,
+      "sha256": "439cd516e220ca032b811766ff713295745886049c2a7f748834c4020464ffe2",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/scope_approval_validation_initial.json",
+      "bytes": 85004,
+      "sha256": "5f4269e20e059078edb188d4e784a05cde3d23bc96de653a1902e008b1c3ac7f",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/scope_decisions.json",
+      "bytes": 8566,
+      "sha256": "b3ca531f72875a7059650e7ee14425fdcc610317292c4eaddb57435bfc7c19e7",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "bytes": 152807,
+      "sha256": "4d9086a962d9cc95bdf9af5fb35b7035e5427427e43bb89556e2aa3037fdfb30",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/task_record.json",
+      "bytes": 6732,
+      "sha256": "101bf83335f6723c8423e1eaed4670423b5bfcf333174cd5ef181e75e19a5ce4",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/validation_after_probe_fix.json",
+      "bytes": 78714,
+      "sha256": "c8a2eaa897bc3c3314a629eeb32f38d4e8f7b4a3af68752ce436159a8a578306",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/validation_before_first_output_exists.json",
+      "bytes": 78814,
+      "sha256": "3fa8624382589523968d4d64a22e1e20ce8d50c0375be431c2e8a0e68f40d4a5",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/validation_initial.json",
+      "bytes": 78670,
+      "sha256": "49524d18181cf90ec7ee2b3664531d2a8d0d71b971906d4a0969530d1548f434",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "A",
+      "path": "docs/reviews/M0-02/evidence/validation_results.json",
+      "bytes": 78946,
+      "sha256": "a42b80f63f6042adf5ff3ed8577913e4982458736b5cda49b1c7fef68195cebc",
+      "category": "imported_M0_02_from_main"
+    },
+    {
+      "status": "M",
+      "path": "scripts/check_cr_app_001.py",
+      "bytes": 15348,
+      "sha256": "e214bb25ce68291380c8f386371f816df4e00db3f2223471325963ee20778d6c",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "scripts/check_cr_app_001_reconcile.py",
+      "bytes": 19755,
+      "sha256": "4f12b80a8adbfc505b8e418490d1e01d26eb809e0bad957f3371e55b0bb89e7f",
+      "category": "CR_assessment_or_reconciliation"
+    },
+    {
+      "status": "A",
+      "path": "scripts/check_m0_02.py",
+      "bytes": 45224,
+      "sha256": "688fb6e62edb115cfd0f02eddf0836643b2f0b1849de74c8fd969d257efd9741",
+      "category": "imported_M0_02_from_main"
+    }
+  ],
+  "main": "428dd210df0db06ce7f272b3194b8dfb66925d88",
+  "PR6_start": "09f32148f396d763fb0762848127c94164709c23",
+  "no_deletions_or_business_files": true,
+  "limitation": "Prepared-file inventory excludes this own new JSON and later generated validation/command outputs; final Git tree and complete remote path equality recorded at delivery"
+}

@@ -1,3 +1,60 @@
+# 2026-10-17｜CR-APP-001 AGENTS 客户端基线澄清
+
+读取 AGENTS.md「架构与工程」的就地说明：原微信小程序段为历史基线；当前 Flutter + Dart 首期 Android/iOS，HarmonyOS 后续适配、当前不开发。仅澄清既有决策并按规则同步进度/日志/知识包；PR #6 保持 Draft/未合并，人工验收 not_reviewed，完成后停止等负责人审查。
+
+# APP-DEC-07｜HarmonyOS 后续适配决策补充（2026-10-17 登记）
+
+项目负责人于 2026-10-16 正式确认：**Flutter 是 V1.0 的主客户端技术，首期开发 Android + iOS；HarmonyOS 作为第三客户端，纳入后续适配目标，但当前不启动 HarmonyOS 开发。** HarmonyOS 不属于当前 Android/iOS 首期实施范围；后续启动须另建实施任务、技术评估、测试和人工验收。[APP-DEC-07 登记](docs/reviews/CR-APP-001/HARMONYOS_DECISION.md)；批准来源为本次用户明确指令，精确时刻/原消息永久链接未知留空。
+
+本次仅登记与文档同步，不重做下方已完成的 reconcile，不修改 D001–D100 或 Android/iOS 迁移结论。APP-DEC-01～06 仍全部 pending_user_approval；本决策不授予任何客户端开发、M0-03、PR #6 合并或人工验收权限。下方整合记录按其原时点保留；本补充只追加平台规划及客户端无关的架构约束。
+
+接手先读 APP-DEC-07 及[本次验证报告](docs/reviews/CR-APP-001/HARMONYOS_VALIDATION.md)。APP-DEC-07 的规划批准与 PR/交付人验分开：人工验收 not_reviewed，评审人/时刻/证据 null；PR #6 仍 Open / Draft / 未合并。后续 HarmonyOS 需独立实施任务、技术评估、测试及人工验收；当前不要配置工具链或创建工程。完成此次登记即停。
+
+# CR-APP-001-RECONCILE｜当前整合状态
+
+本轮仅将最新main通过普通Git Merge整合到既有PR #6分支并复验。核验main：`428dd210df0db06ce7f272b3194b8dfb66925d88`；PR #6起点：`09f32148f396d763fb0762848127c94164709c23`。当前事实以本节及[整合记录](docs/reviews/CR-APP-001/RECONCILE_REPORT.md)为准。
+
+- **M0-02 accepted，PR #5 merged**（GitHub实际合并时间2026-10-16T14:09:56Z）；SC-01～SC-06均approved，35条稳定子REQ，原14候选11 P1 / 3 P2 / 0 pending。原始产品批准、后来文档人验及PR合并分别有证据；业务实现not_started、业务测试not_run不变。原消息精确时刻未知仍null。
+- 用户已确认 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七类/五栏、奶油手绘UI、黄色卫衣白兔局部插画及P0/P1/P2和M0–M6治理保留。原小程序技术原文属于冻结历史，不覆盖已确认方向。
+- **APP-DEC-01～06全部pending_user_approval**；SC-04小程序码替代未批准，原三分享P1及M2/M3/M6分期不回退。当前评估人工验收not_reviewed，评审人/时刻/证据null；[待决与风险门禁](docs/reviews/CR-APP-001/PENDING_DECISIONS.md)。
+- 本轮首次适用检查已实际27/27组、43/43隔离负例、18/18知识源一致；最终暂存和最终HEAD另完整复验，结果及失败单独留证。旧16/16仅为旧交付或本次旧基线复测，不能代表整合后的验证结果。18份权威源整合后使用原生成器刷新知识包，生成HEAD不当最终提交。
+- PR #6继续Open / Draft / 未合并；仅授权将main整合进本分支，不授权将PR #6合并进main或改为Ready。合并/后续任务/业务实现/云资源/数据库迁移/发布均不在授权内。完成后停止，等用户最终人工审查。
+
+---
+
+以下来自各固定提交的历史记录，旧not_reviewed/open/未导入等仅指当时；不得覆盖上方当前M0-02 accepted与PR #5 merged事实。
+
+## PR #6 initial assessment snapshot (09f32148; historical)
+
+# HANDOFF｜CR-APP-001当前交接
+
+日期2026-10-16；先读AGENTS→PROJECT_CONTEXT→DECISION_LOG→PROJECT_PROGRESS→本文件，再看[CR入口](docs/reviews/CR-APP-001/README.md)、[任务记录](docs/reviews/CR-APP-001/evidence/task_record.json)与独立PR实际HEAD。
+
+交付入口为[Draft PR #6](https://github.com/wz901943-cmyk/campus-square/pull/6)，内容提交f491cce114914e7f348ff9295f91baccabd19f5d已回读；初次完整远端树49c37b8cdf1516004b2372ab6b1b42e7b30019f5与本地验证树一致。本轮补充交接后再次复验并按expected SHA快进同一独立分支，最终HEAD从PR回读，不把内容提交当最后补充提交。PR与评估均待人工审查。
+
+2026-10-16 当前受控变更层：用户已确认目标客户端为 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七分类、五栏导航、奶油手绘UI及黄色卫衣白兔局部插画、P0/P1与P2边界、M0–M6治理继续保留。原微信小程序文本按冻结历史/待修订设计阅读，不得覆盖此明确方向。具体登录/推送/分享替代尚待决定，合规上线未验证。
+
+[CR-APP-001独立评估](docs/reviews/CR-APP-001/README.md)是当前唯一授权任务；不创建Flutter工程、不写业务代码、不启动M0-03及以后、不合并PR或部署。PR #5的SC-01～SC-06产品范围已approved，但open/draft/未合并、M0-02最终人验not_reviewed；SC-04小程序码替代局部待批，其他批准不得回退。其历史日期/URL未知保留null。
+
+本轮根目录D:/suyin/cr-app-001，独立分支docs/cr-app-001-flutter-impact；main起点9d58836f5fc08e9040b6cb9fa86cccec72de55bc。原34来源/五Word/100D及M0-00/01历史未改。PR #5作为a6f191f6d7f752a6fdca531bd63e4c36f305d6fd固定输入，批准证据单独复制并核对blob；未导入其提交或修改原工作区。
+
+本轮只有影响评估；[逐D矩阵](docs/reviews/CR-APP-001/DECISION_IMPACT_MATRIX.md)、[架构依赖](docs/reviews/CR-APP-001/ARCHITECTURE_AND_DEPENDENCIES.md)、[风险合规](docs/reviews/CR-APP-001/RISK_AND_COMPLIANCE.md)、[性能建议](docs/reviews/CR-APP-001/UI_PERFORMANCE_ACCEPTANCE.md)、[阶段/文档映射](docs/reviews/CR-APP-001/MILESTONE_AND_DOCUMENT_PLAN.md)及真实验证证据均待人工审查。人工验收人/时刻/证据null；不使用AI复核代替用户验收。
+
+待用户确认：APP-DEC-01账号登录/实名与iOS等价选项、02三分享替代、03地域主体渠道、04推送通道、05OS/设备/Mac/性能预算、06匿名聊天审查应对。SC已批准六组不重复索批；仅SC-04平台替代和受影响合同单独阻断。Apple匿名聊天限制、账号删除/保留冲突、备案与主体未实证、SDK隐私和iOS构建资源为关键后续门禁；不承诺个人主体上架。
+
+后续接手先回读main和两个PR的真实状态，不能把本CR的方向确认当PR已合并或M0-02已最终验收。两个PR活动入口可能冲突，应人工协调并保留批准层与历史；当前停止，不启动M0-03/04、工程生成、账户开通、部署或内测分发。
+
+真实检查/失败/未运行见[验证报告](docs/reviews/CR-APP-001/VALIDATION_REPORT.md)。既有知识生成/检查脚本刷新18源，外部ChatGPT附件未同步。D:/Projects/campus-square只读status被拒绝，未修改但无法证明其前后一致；其他可访问工作区证据由本轮快照提供。最终PR地址/HEAD和交付状态由任务记录回读，避免把知识包生成基准当最终提交。
+
+---
+
+以下为CR-APP-001之前的历史时点记录，不覆盖上方当前状态。
+
+
+---
+
+## main M0-02 delivery snapshot (428dd210; historical execution text)
+
 # M0-02 合并前最终复验（2026-10-16）
 
 - 任务 `M0-02-PREMERGE-VERIFY`：最新远端起点 `deedf8c99bb943a0c80f9933ca85d4249c6ed307`，main `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`；仅复验、派生知识包必要修复及既有PR #5证据交付。

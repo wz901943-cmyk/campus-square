@@ -1,0 +1,190 @@
+{
+  "schema": "cr-app-001-pr-delivery-v1",
+  "pr_url": "https://github.com/wz901943-cmyk/campus-square/pull/6",
+  "number": 6,
+  "state": "open",
+  "draft": true,
+  "merged": false,
+  "base": "main",
+  "base_sha": "9d58836f5fc08e9040b6cb9fa86cccec72de55bc",
+  "branch": "docs/cr-app-001-flutter-impact",
+  "content_commit": "f491cce114914e7f348ff9295f91baccabd19f5d",
+  "content_tree": "49c37b8cdf1516004b2372ab6b1b42e7b30019f5",
+  "remote_tree_equals_local_validated_tree": true,
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha": "3787dac42caf989c486cfa253fe585c5ce4c9db3",
+      "bytes": 8744
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha": "0666e9e66073fd568d97a9491ac92e3e6305e40e",
+      "bytes": 5198
+    },
+    {
+      "path": "CHATGPT_KNOWLEDGE_PACK.md",
+      "sha": "3388386bdf60be44ef84da22855849550a5db225",
+      "bytes": 178509
+    },
+    {
+      "path": "DECISION_LOG.md",
+      "sha": "f04eb7ac01fa621873c41ff92cb9766c53d5ce4b",
+      "bytes": 3558
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha": "d4da38b6f9127c1f412a5eebd9be7015c77ff12f",
+      "bytes": 7362
+    },
+    {
+      "path": "PROJECT_CONTEXT.md",
+      "sha": "7c0d07679f5b80f1f6a3ed1ba39037f8e7026719",
+      "bytes": 4267
+    },
+    {
+      "path": "PROJECT_PROGRESS.md",
+      "sha": "1b578408e3876661bb71d8d7109fd40e86c2da26",
+      "bytes": 13984
+    },
+    {
+      "path": "README.md",
+      "sha": "c59480f627c16ed0dca3532b2344c8fab1ad2131",
+      "bytes": 5859
+    },
+    {
+      "path": "SYNC_POLICY.md",
+      "sha": "5799689366e719114cea01c31792b752cbe73cf9",
+      "bytes": 7131
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/ARCHITECTURE_AND_DEPENDENCIES.md",
+      "sha": "ccffbc1f44dc18c6568580d3d85715b6a1e1df64",
+      "bytes": 9855
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/DECISION_IMPACT_MATRIX.md",
+      "sha": "83dc662bb2671ad1cf89d1af14301278514d8325",
+      "bytes": 40863
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/MILESTONE_AND_DOCUMENT_PLAN.md",
+      "sha": "96e4f1123ab59f639bf9479bffce1b515ca98804",
+      "bytes": 8900
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/README.md",
+      "sha": "0b9f251a7b8f789c5c3b56334d9e30dc0757a037",
+      "bytes": 7604
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/RISK_AND_COMPLIANCE.md",
+      "sha": "bd3af000aafd629ce06fd9f4270768195ba934a5",
+      "bytes": 10193
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/UI_PERFORMANCE_ACCEPTANCE.md",
+      "sha": "4089cde9fa7205e1d883ca412c89767ff493f52d",
+      "bytes": 5967
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/VALIDATION_REPORT.md",
+      "sha": "50696c00868ded0756f9a168692754d26b8b58c5",
+      "bytes": 7444
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/evidence/authorization_record.json",
+      "sha": "56b61221139a0f473f7a0f85096a16b70619a157",
+      "bytes": 1656
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/evidence/command_runs.json",
+      "sha": "cfb401c8ddec1f7025443726ebf665e28dcc0d02",
+      "bytes": 30967
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/evidence/decision_impacts.json",
+      "sha": "30816ded04a9700279dcf29ed02c9d071964fd50",
+      "bytes": 115470
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/evidence/document_review.json",
+      "sha": "bf158e80be0af8ad173c7831587e61c0b16a89af",
+      "bytes": 3324
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/evidence/legacy_validation.json",
+      "sha": "8357dc220e1806a79081581107bc7a628ee996bf",
+      "bytes": 54399
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/evidence/legacy_validation_after_refresh.json",
+      "sha": "0f71f72810763679e2492f50b42d64e08bc25a76",
+      "bytes": 54078
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/evidence/m0_02_scope_approval.json",
+      "sha": "07fb24e62832cbd4d122cfc3e0efacc6476a2116",
+      "bytes": 5267
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/evidence/official_sources.json",
+      "sha": "8cf3849f0e8ba2fdeb1b07d410e0da5da20d46ba",
+      "bytes": 12044
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/evidence/other_workspaces_after.json",
+      "sha": "ff5851811edf56ee0160886eb3819a4797ef0da5",
+      "bytes": 1340
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/evidence/other_workspaces_before.json",
+      "sha": "5a229e9fb546ee66ef96ebc3679be030a52ee940",
+      "bytes": 51233
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/evidence/repository_snapshot.json",
+      "sha": "0deffb7c2d0b295030d945baa640c835070d3a85",
+      "bytes": 15550
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/evidence/source_manifest.json",
+      "sha": "4267de45a2a294be6ec0b089dc4ceac01f65472e",
+      "bytes": 38614
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/evidence/task_record.json",
+      "sha": "1658179d65f23399912b92e564a6b3738b0a4d69",
+      "bytes": 1693
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/evidence/validation_initial.json",
+      "sha": "3daaf944280c80221277d4c3971e3e36516b7263",
+      "bytes": 41430
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/evidence/validation_prepublish.json",
+      "sha": "1461f023d8b1038ac7201534d73f70792d812fc9",
+      "bytes": 41929
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/evidence/validation_repaired.json",
+      "sha": "0736a963e18271087448f07026fd040e17884e91",
+      "bytes": 41636
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/evidence/validation_results.json",
+      "sha": "1461f023d8b1038ac7201534d73f70792d812fc9",
+      "bytes": 41929
+    },
+    {
+      "path": "scripts/check_cr_app_001.py",
+      "sha": "e05cf196dde1836dd20fce01132c7c61e5759119",
+      "bytes": 13583
+    }
+  ],
+  "main_unchanged": true,
+  "pr5_unchanged": true,
+  "pr5_head": "a6f191f6d7f752a6fdca531bd63e4c36f305d6fd",
+  "note": "This records verified content commit before the handoff supplement. Read final PR head for latest handoff commit; no self-referential final SHA."
+}

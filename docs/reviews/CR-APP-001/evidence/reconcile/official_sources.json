@@ -1,0 +1,49 @@
+{
+  "task_id": "CR-APP-001-RECONCILE",
+  "checked_on": "2026-10-16",
+  "timezone": "Asia/Shanghai",
+  "method": "Actual web search/open/find on official domains, paraphrase; no source mirror relied on",
+  "historical_ledger_retained": "docs/reviews/CR-APP-001/evidence/official_sources.json",
+  "sources": [
+    {
+      "id": "OFF-R01",
+      "url": "https://developer.apple.com/help/app-store-connect/reference/app-information/app-information/",
+      "title": "App information - Availability in China mainland",
+      "locator": "Availability in China mainland; readable official body lines 433-438",
+      "verified_summary": "部分大陆App Store应用需有效ICP备案号；号码及元数据与工信部备案匹配，适用本地化和核验保存展示。特定内容的额外许可分开。",
+      "applicability": "Only if distribution in China mainland App Store and actual app/entity/category fall within requirement; APP-DEC-03 pending; no blanket legal determination",
+      "project_satisfaction_status": "not_verified",
+      "checked_on": "2026-10-16",
+      "published_on": null
+    },
+    {
+      "id": "OFF-R02",
+      "url": "https://support.google.com/googleplay/android-developer/answer/11926878?hl=en",
+      "title": "Target API level requirements for Google Play apps",
+      "locator": "Starting August 31, 2026 / App update requirements; official body lines 23-49 and 79-84",
+      "verified_summary": "自2026-08-31，普通移动新应用和更新提交Google Play须target API 36或更高；既有应用新用户可发现性门槛另为35。延期需要申请，不是自动获准。",
+      "applicability": "Conditional on selecting Google Play for ordinary mobile Android app; channel not selected; Wear/TV/Automotive/XR exceptions not used",
+      "project_satisfaction_status": "not_verified",
+      "checked_on": "2026-10-16",
+      "effective_on": "2026-08-31",
+      "new_app_update_min_target_api": 36,
+      "existing_app_availability_min_target_api": 35,
+      "extension_granted": false,
+      "published_on": null
+    },
+    {
+      "id": "OFF-R03",
+      "url": "https://developer.android.com/google/play/requirements/target-sdk",
+      "title": "Meet Google Play's target API level requirement",
+      "locator": "Starting August 31 2026; targetSdkVersion/minSdkVersion; lines 100-111; Last updated line309",
+      "verified_summary": "Google Android技术页交叉确认新应用/更新API 36；targetSdk不是minSdk，面向新API不自动排除所有旧设备。",
+      "applicability": "Technical cross-check of conditional Play policy, not a minimum OS or Flutter/Gradle version choice",
+      "project_satisfaction_status": "not_verified",
+      "checked_on": "2026-10-16",
+      "page_updated_on": "2026-10-01",
+      "target_api_is_min_os": false
+    }
+  ],
+  "channel_selected": false,
+  "legal_implementation_contract_changed": false
+}

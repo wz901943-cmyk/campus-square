@@ -1,0 +1,41 @@
+{
+  "captured_at_utc": "2026-10-16T11:46:58.929248+00:00",
+  "workspaces": [
+    {
+      "workspace": "D:/suyin/m0-01-baseline-trace",
+      "exit_code": 0,
+      "status": "## docs/m0-01-baseline-trace...origin/docs/m0-01-baseline-trace\n",
+      "stderr": "",
+      "file_count": 82,
+      "same_files_and_hashes": true,
+      "same_status": true
+    },
+    {
+      "workspace": "D:/suyin/m0-02-scope-closure",
+      "exit_code": 0,
+      "status": "## docs/m0-02-v1-scope-closure...origin/docs/m0-02-v1-scope-closure\n",
+      "stderr": "",
+      "file_count": 130,
+      "same_files_and_hashes": true,
+      "same_status": true
+    },
+    {
+      "workspace": "D:/suyin/sync_runs/20261015-latest-baseline/worktree",
+      "exit_code": 0,
+      "status": "## sync/latest-campus-square-v1-20261015...origin/sync/latest-campus-square-v1-20261015\n",
+      "stderr": "",
+      "file_count": 58,
+      "same_files_and_hashes": true,
+      "same_status": true
+    },
+    {
+      "workspace": "D:/Projects/campus-square",
+      "exit_code": 128,
+      "status": "",
+      "stderr": "fatal: cannot change to 'D:/Projects/campus-square': Permission denied\n",
+      "comparison_status": "unknown_inaccessible_no_write_attempted"
+    }
+  ],
+  "all_accessible_unchanged": true,
+  "inaccessible_count": 1
+}

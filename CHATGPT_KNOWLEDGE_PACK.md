@@ -1,18 +1,18 @@
 # 校园信息广场 · ChatGPT × Codex 知识快照 V1.0
 
-- 生成时间（UTC）：2026-10-16T13:12:27+00:00
-- Git HEAD：532067612c5c586c22baa0e22efafe7d367d74e2
+- 生成时间（UTC）：2026-10-17T00:13:40+00:00
+- Git HEAD：30020e8cf08246762f8fa777b337528027f0ab03
 - 设计基线：D100，V1.0 冻结、受控变更，M0–M6 阶段交付
 - 注意：这是静态快照；不自动更新 ChatGPT 项目附件，不证明最新 GitHub 仓库状态或业务测试
 
 ## 知识源索引
 
-- PROJECT_CONTEXT.md SHA256 前16位: 7dbd2e7a13ded4d6
-- DECISION_LOG.md SHA256 前16位: 8fb94cd7a554e717
-- PROJECT_PROGRESS.md SHA256 前16位: 12f28fc7c89fe5c4
-- HANDOFF.md SHA256 前16位: 81d9a764864f15d4
-- SYNC_POLICY.md SHA256 前16位: 164670eca141613e
-- AGENTS.md SHA256 前16位: e3f3da61a09bdcdd
+- PROJECT_CONTEXT.md SHA256 前16位: 90eb8a4408532126
+- DECISION_LOG.md SHA256 前16位: 095fe25e9909c62f
+- PROJECT_PROGRESS.md SHA256 前16位: c9e6b2b876c643c5
+- HANDOFF.md SHA256 前16位: e53442b8d7887ce1
+- SYNC_POLICY.md SHA256 前16位: f2912d88c52b2b5a
+- AGENTS.md SHA256 前16位: 339f2ba70ad44708
 - docs/requirements/DECISION_MATRIX.md SHA256 前16位: 620d3abb153b826e
 - docs/requirements/PRIORITY_SCOPE.md SHA256 前16位: adee5eaaf2449a88
 - docs/PRD.md SHA256 前16位: 27ca9705119e30be
@@ -29,6 +29,36 @@
 ---
 
 ## 来源：PROJECT_CONTEXT.md
+
+# APP-DEC-07｜HarmonyOS 后续适配决策补充（2026-10-17 登记）
+
+项目负责人于 2026-10-16 正式确认：**Flutter 是 V1.0 的主客户端技术，首期开发 Android + iOS；HarmonyOS 作为第三客户端，纳入后续适配目标，但当前不启动 HarmonyOS 开发。** HarmonyOS 不属于当前 Android/iOS 首期实施范围；后续启动须另建实施任务、技术评估、测试和人工验收。[APP-DEC-07 登记](docs/reviews/CR-APP-001/HARMONYOS_DECISION.md)；批准来源为本次用户明确指令，精确时刻/原消息永久链接未知留空。
+
+本次仅登记与文档同步，不重做下方已完成的 reconcile，不修改 D001–D100 或 Android/iOS 迁移结论。APP-DEC-01～06 仍全部 pending_user_approval；本决策不授予任何客户端开发、M0-03、PR #6 合并或人工验收权限。下方整合记录按其原时点保留；本补充只追加平台规划及客户端无关的架构约束。
+
+# CR-APP-001-RECONCILE｜当前整合状态
+
+本轮仅将最新main通过普通Git Merge整合到既有PR #6分支并复验。核验main：`428dd210df0db06ce7f272b3194b8dfb66925d88`；PR #6起点：`09f32148f396d763fb0762848127c94164709c23`。当前事实以本节及[整合记录](docs/reviews/CR-APP-001/RECONCILE_REPORT.md)为准。
+
+- **M0-02 accepted，PR #5 merged**（GitHub实际合并时间2026-10-16T14:09:56Z）；SC-01～SC-06均approved，35条稳定子REQ，原14候选11 P1 / 3 P2 / 0 pending。原始产品批准、后来文档人验及PR合并分别有证据；业务实现not_started、业务测试not_run不变。原消息精确时刻未知仍null。
+- 用户已确认 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七类/五栏、奶油手绘UI、黄色卫衣白兔局部插画及P0/P1/P2和M0–M6治理保留。原小程序技术原文属于冻结历史，不覆盖已确认方向。
+- **APP-DEC-01～06全部pending_user_approval**；SC-04小程序码替代未批准，原三分享P1及M2/M3/M6分期不回退。当前评估人工验收not_reviewed，评审人/时刻/证据null；[待决与风险门禁](docs/reviews/CR-APP-001/PENDING_DECISIONS.md)。
+- 本轮首次适用检查已实际27/27组、43/43隔离负例、18/18知识源一致；最终暂存和最终HEAD另完整复验，结果及失败单独留证。旧16/16仅为旧交付或本次旧基线复测，不能代表整合后的验证结果。18份权威源整合后使用原生成器刷新知识包，生成HEAD不当最终提交。
+- PR #6继续Open / Draft / 未合并；仅授权将main整合进本分支，不授权将PR #6合并进main或改为Ready。合并/后续任务/业务实现/云资源/数据库迁移/发布均不在授权内。完成后停止，等用户最终人工审查。
+
+---
+
+以下来自各固定提交的历史记录，旧not_reviewed/open/未导入等仅指当时；不得覆盖上方当前M0-02 accepted与PR #5 merged事实。
+
+# CR-APP-001 当前平台决定与任务边界
+
+2026-10-16 当前受控变更层：用户已确认目标客户端为 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七分类、五栏导航、奶油手绘UI及黄色卫衣白兔局部插画、P0/P1与P2边界、M0–M6治理继续保留。原微信小程序文本按冻结历史/待修订设计阅读，不得覆盖此明确方向。具体登录/推送/分享替代尚待决定，合规上线未验证。
+
+[CR-APP-001独立评估](docs/reviews/CR-APP-001/README.md)是当前唯一授权任务；不创建Flutter工程、不写业务代码、不启动M0-03及以后、不合并PR或部署。PR #5的SC-01～SC-06产品范围已approved，但open/draft/未合并、M0-02最终人验not_reviewed；SC-04小程序码替代局部待批，其他批准不得回退。其历史日期/URL未知保留null。
+
+以下保留原文及当时状态；当前方向和已核实的后来事件以上述CR层为准。
+
+---
 
 # 校园信息广场｜稳定项目背景
 
@@ -77,6 +107,36 @@ GitHub 仓库经审批合并后的代码、文档与实际测试为权威事实�
 
 ## 来源：DECISION_LOG.md
 
+# APP-DEC-07｜HarmonyOS 后续适配决策补充（2026-10-17 登记）
+
+项目负责人于 2026-10-16 正式确认：**Flutter 是 V1.0 的主客户端技术，首期开发 Android + iOS；HarmonyOS 作为第三客户端，纳入后续适配目标，但当前不启动 HarmonyOS 开发。** HarmonyOS 不属于当前 Android/iOS 首期实施范围；后续启动须另建实施任务、技术评估、测试和人工验收。[APP-DEC-07 登记](docs/reviews/CR-APP-001/HARMONYOS_DECISION.md)；批准来源为本次用户明确指令，精确时刻/原消息永久链接未知留空。
+
+本次仅登记与文档同步，不重做下方已完成的 reconcile，不修改 D001–D100 或 Android/iOS 迁移结论。APP-DEC-01～06 仍全部 pending_user_approval；本决策不授予任何客户端开发、M0-03、PR #6 合并或人工验收权限。下方整合记录按其原时点保留；本补充只追加平台规划及客户端无关的架构约束。
+
+## 本次新决定的治理登记
+
+- 编号：**APP-DEC-07**；延续当前 CR 的 APP-DEC-01～06 顺序，既有六项不改、不批准；不新建 CR/PR。
+- 原状态 / 新状态：已确认 Flutter + Dart / Android + iOS；现追加 HarmonyOS 为 V1.0 后续第三客户端适配目标，当前不开发。架构规划 approval_status=approved，批准对象仅为该规划；不是待再次批准的实施选型。
+- 批准主体/来源：项目负责人（current_user）本次正式确认，确认日期 2026-10-16；登记日期 2026-10-17（Asia/Shanghai），精确时刻及原消息独立永久 URL 均 null。原话及机器记录见上述登记与其来源记录。
+- 影响：统一后端 API、核心业务规则与数据模型；认证、权限、帖子、评论、私信合同继续统一；文件、消息、推送保持可替换适配边界，不为 HarmonyOS 扩大当前实现。D062/D068/D087 仅关联架构背景，D001–D100 原文/选择、35 子 REQ、P/M、Android/iOS 既有结论均不变。
+- 关联：现有 CR-APP-001 / [Draft PR #6](https://github.com/wz901943-cmyk/campus-square/pull/6)；实施、构建、设备测试和部署均未执行。交付人工验收仍 not_reviewed，评审人/时刻/证据 null；真实文档检查另见本次登记，不沿用旧 27/27 作为本次结果。
+
+# CR-APP-001-RECONCILE｜当前整合状态
+
+本轮仅将最新main通过普通Git Merge整合到既有PR #6分支并复验。核验main：`428dd210df0db06ce7f272b3194b8dfb66925d88`；PR #6起点：`09f32148f396d763fb0762848127c94164709c23`。当前事实以本节及[整合记录](docs/reviews/CR-APP-001/RECONCILE_REPORT.md)为准。
+
+- **M0-02 accepted，PR #5 merged**（GitHub实际合并时间2026-10-16T14:09:56Z）；SC-01～SC-06均approved，35条稳定子REQ，原14候选11 P1 / 3 P2 / 0 pending。原始产品批准、后来文档人验及PR合并分别有证据；业务实现not_started、业务测试not_run不变。原消息精确时刻未知仍null。
+- 用户已确认 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七类/五栏、奶油手绘UI、黄色卫衣白兔局部插画及P0/P1/P2和M0–M6治理保留。原小程序技术原文属于冻结历史，不覆盖已确认方向。
+- **APP-DEC-01～06全部pending_user_approval**；SC-04小程序码替代未批准，原三分享P1及M2/M3/M6分期不回退。当前评估人工验收not_reviewed，评审人/时刻/证据null；[待决与风险门禁](docs/reviews/CR-APP-001/PENDING_DECISIONS.md)。
+- 本轮首次适用检查已实际27/27组、43/43隔离负例、18/18知识源一致；最终暂存和最终HEAD另完整复验，结果及失败单独留证。旧16/16仅为旧交付或本次旧基线复测，不能代表整合后的验证结果。18份权威源整合后使用原生成器刷新知识包，生成HEAD不当最终提交。
+- PR #6继续Open / Draft / 未合并；仅授权将main整合进本分支，不授权将PR #6合并进main或改为Ready。合并/后续任务/业务实现/云资源/数据库迁移/发布均不在授权内。完成后停止，等用户最终人工审查。
+
+---
+
+以下来自各固定提交的历史记录，旧not_reviewed/open/未导入等仅指当时；不得覆盖上方当前M0-02 accepted与PR #5 merged事实。
+
+## main M0-02 delivery snapshot (428dd210; historical execution text)
+
 # 决策日志（不替代原始 100 项记录）
 
 ## 已确定基线
@@ -122,10 +182,81 @@ GitHub 仓库经审批合并后的代码、文档与实际测试为权威事实�
 
 来源角色、原话“全部同意”、未知时间/URL、35条/原14候选及影响/任务映射，见[批准登记](docs/reviews/M0-02/SCOPE_DECISION_REGISTER.md)、[批准记录](docs/reviews/M0-02/evidence/scope_approval_record.json)、[受控补充单](docs/reviews/M0-02/SCOPE_APPROVAL_CHANGE.md)。无效后的重评、争议处理、显示精度及生命周期可后续细化，不擅改有效唯一性和统计口径。没有新增平均分或信用算法。D045、未读提醒、反馈截图等残余项保留原来源，本次未重分P。
 
+---
+
+## PR #6 initial direction addition (09f32148; historical state)
+
+
+
+## CR-APP-001 平台方向登记（2026-10-16）
+
+- 原状态：BASE-005/D062微信原生小程序；D068严格模块化Monorepo。
+- 新方向：Flutter + Dart Android/iOS独立App；FastAPI和Vue3等职责及既定产品、匿名P0/七分类/五栏/UI/M0–M6保留。方向已由current_user明确确认，原决定精确时刻/独立URL未知保持null，登记日期不冒充原批准时间。
+- 授权仅独立迁移评估/文档/真实检查/独立PR；当前工程main尚为原文档。登录提供方、推送、SC-04小程序码替代、地域主体渠道及预算/设备需要后续决策。不能将旧BASE-005文字当当前客户端方向。
+- SC-01～SC-06此前“全部同意”批准经PR #5固定HEAD证据核对；未独立取得外部原聊天。产品范围approved，M0-02最终人验not_reviewed；PR #5 open/draft/未合并。保留原评分口径、私信图片P1、评论分期及反馈M4/M6，不导入或改写该PR。
+- [评估与CR](docs/reviews/CR-APP-001/README.md)；[来源/审批](docs/reviews/CR-APP-001/evidence/authorization_record.json)；[100D影响](docs/reviews/CR-APP-001/DECISION_IMPACT_MATRIX.md)。原100D和历史来源不改；本评估待人工审查，正式上线未批准，后续任务未授权。
+
 
 ---
 
 ## 来源：PROJECT_PROGRESS.md
+
+# 2026-10-17｜CR-APP-001 AGENTS 客户端基线澄清
+
+仅在 AGENTS.md「架构与工程」原 D062/D068 技术段旁追加历史/当前基线说明，引用既有 CR-APP-001 / APP-DEC-07；原句、冻结需求、待决状态与历史证据不变。本次文档/知识检查及提交结果见 PR #6 本次补充说明；未开发、未启动 M0-03，人工验收仍 not_reviewed。
+
+# APP-DEC-07｜HarmonyOS 后续适配决策补充（2026-10-17 登记）
+
+项目负责人于 2026-10-16 正式确认：**Flutter 是 V1.0 的主客户端技术，首期开发 Android + iOS；HarmonyOS 作为第三客户端，纳入后续适配目标，但当前不启动 HarmonyOS 开发。** HarmonyOS 不属于当前 Android/iOS 首期实施范围；后续启动须另建实施任务、技术评估、测试和人工验收。[APP-DEC-07 登记](docs/reviews/CR-APP-001/HARMONYOS_DECISION.md)；批准来源为本次用户明确指令，精确时刻/原消息永久链接未知留空。
+
+本次仅登记与文档同步，不重做下方已完成的 reconcile，不修改 D001–D100 或 Android/iOS 迁移结论。APP-DEC-01～06 仍全部 pending_user_approval；本决策不授予任何客户端开发、M0-03、PR #6 合并或人工验收权限。下方整合记录按其原时点保留；本补充只追加平台规划及客户端无关的架构约束。
+
+本次文档交付对象为 APP-DEC-07 决策登记及必要同步；未启动客户端实施。检查结果与完整改动清单见[本次验证报告](docs/reviews/CR-APP-001/HARMONYOS_VALIDATION.md)，历史 reconcile 验证结果不冒充本次结果。完成后停止，等待项目负责人人工审查。
+
+# CR-APP-001-RECONCILE｜当前整合状态
+
+本轮仅将最新main通过普通Git Merge整合到既有PR #6分支并复验。核验main：`428dd210df0db06ce7f272b3194b8dfb66925d88`；PR #6起点：`09f32148f396d763fb0762848127c94164709c23`。当前事实以本节及[整合记录](docs/reviews/CR-APP-001/RECONCILE_REPORT.md)为准。
+
+- **M0-02 accepted，PR #5 merged**（GitHub实际合并时间2026-10-16T14:09:56Z）；SC-01～SC-06均approved，35条稳定子REQ，原14候选11 P1 / 3 P2 / 0 pending。原始产品批准、后来文档人验及PR合并分别有证据；业务实现not_started、业务测试not_run不变。原消息精确时刻未知仍null。
+- 用户已确认 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七类/五栏、奶油手绘UI、黄色卫衣白兔局部插画及P0/P1/P2和M0–M6治理保留。原小程序技术原文属于冻结历史，不覆盖已确认方向。
+- **APP-DEC-01～06全部pending_user_approval**；SC-04小程序码替代未批准，原三分享P1及M2/M3/M6分期不回退。当前评估人工验收not_reviewed，评审人/时刻/证据null；[待决与风险门禁](docs/reviews/CR-APP-001/PENDING_DECISIONS.md)。
+- 本轮首次适用检查已实际27/27组、43/43隔离负例、18/18知识源一致；最终暂存和最终HEAD另完整复验，结果及失败单独留证。旧16/16仅为旧交付或本次旧基线复测，不能代表整合后的验证结果。18份权威源整合后使用原生成器刷新知识包，生成HEAD不当最终提交。
+- PR #6继续Open / Draft / 未合并；仅授权将main整合进本分支，不授权将PR #6合并进main或改为Ready。合并/后续任务/业务实现/云资源/数据库迁移/发布均不在授权内。完成后停止，等用户最终人工审查。
+
+---
+
+以下来自各固定提交的历史记录，旧not_reviewed/open/未导入等仅指当时；不得覆盖上方当前M0-02 accepted与PR #5 merged事实。
+
+## PR #6 initial assessment snapshot (09f32148; historical)
+
+# PROJECT_PROGRESS｜当前CR-APP-001独立平台迁移评估
+
+日期2026-10-16（Asia/Shanghai）。本轮从实时main `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`独立目录/分支开始：`D:/suyin/cr-app-001` / `docs/cr-app-001-flutter-impact`；无业务实现。
+
+独立[Draft PR #6](https://github.com/wz901943-cmyk/campus-square/pull/6)已创建并回读，内容提交`f491cce114914e7f348ff9295f91baccabd19f5d`；完整远端树与本地验证暂存树相等，证据见[交付记录](docs/reviews/CR-APP-001/evidence/pr_delivery.json)。随后仅补PR交接与真实验证证据，最终HEAD以PR为准。当前16/16适用文档检查通过，人工验收仍not_reviewed；未合并或启动后续任务。
+
+2026-10-16 当前受控变更层：用户已确认目标客户端为 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七分类、五栏导航、奶油手绘UI及黄色卫衣白兔局部插画、P0/P1与P2边界、M0–M6治理继续保留。原微信小程序文本按冻结历史/待修订设计阅读，不得覆盖此明确方向。具体登录/推送/分享替代尚待决定，合规上线未验证。
+
+[CR-APP-001独立评估](docs/reviews/CR-APP-001/README.md)是当前唯一授权任务；不创建Flutter工程、不写业务代码、不启动M0-03及以后、不合并PR或部署。PR #5的SC-01～SC-06产品范围已approved，但open/draft/未合并、M0-02最终人验not_reviewed；SC-04小程序码替代局部待批，其他批准不得回退。其历史日期/URL未知保留null。
+
+本轮交付100D逐项影响、新旧架构与依赖图、14项风险/阻断、官方要求与未核实项、60 FPS/真机Profile/低端安卓/图片列表/减少动态效果/iOS需macOS的验收建议、M0-00～15与M1–M6及文档变更建议。完整文件清单与真实验证见[评估入口](docs/reviews/CR-APP-001/README.md)和[验证报告](docs/reviews/CR-APP-001/VALIDATION_REPORT.md)。
+
+状态分离：documentation_status=completed（评估文档）；implementation_status=not_applicable；validation_status以[机器结果](docs/reviews/CR-APP-001/evidence/validation_results.json)为准（仅文档）；platform_direction_status=approved；assessment_human_acceptance_status=not_reviewed；deployment_status=not_run。没有业务代码/Flutter工程/平台真机/商店提交/迁移/部署。检查通过不等于性能或合规通过。
+
+PR #5在本轮启动回读open/draft，HEAD `a6f191f6d7f752a6fdca531bd63e4c36f305d6fd`，reviews/comments为空。M0-01后续验收在该PR文档中有用户转述，不因PR #4合并自动推断。M0整体仍未验收；旧下文是此前时点快照。
+
+Git直连/本地clone受凭据与Git shell权限失败，本轮复制可读本地Git对象到独立目录检出main基线；只改本任务Git库，原工作区只读。采用已连接GitHub精确对象/快进独立分支交付；命令失败与路径不可访问限制保留，不声称D:/Projects/campus-square前后一致。
+
+独立PR/最终HEAD以[交付记录](docs/reviews/CR-APP-001/evidence/task_record.json)和远端回读为准，知识包生成HEAD只是检出基准；外部ChatGPT附件未替换。待确认APP-DEC-01～06，阻断点详见风险表。停止在用户审查，不合并、不进入下一任务。
+
+---
+
+以下为CR-APP-001之前的历史时点记录，不覆盖上方当前状态。
+
+
+---
+
+## main M0-02 delivery snapshot (428dd210; historical execution text)
 
 # M0-02 合并前最终复验（2026-10-16）
 
@@ -295,6 +426,63 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 
 ## 来源：HANDOFF.md
 
+# 2026-10-17｜CR-APP-001 AGENTS 客户端基线澄清
+
+读取 AGENTS.md「架构与工程」的就地说明：原微信小程序段为历史基线；当前 Flutter + Dart 首期 Android/iOS，HarmonyOS 后续适配、当前不开发。仅澄清既有决策并按规则同步进度/日志/知识包；PR #6 保持 Draft/未合并，人工验收 not_reviewed，完成后停止等负责人审查。
+
+# APP-DEC-07｜HarmonyOS 后续适配决策补充（2026-10-17 登记）
+
+项目负责人于 2026-10-16 正式确认：**Flutter 是 V1.0 的主客户端技术，首期开发 Android + iOS；HarmonyOS 作为第三客户端，纳入后续适配目标，但当前不启动 HarmonyOS 开发。** HarmonyOS 不属于当前 Android/iOS 首期实施范围；后续启动须另建实施任务、技术评估、测试和人工验收。[APP-DEC-07 登记](docs/reviews/CR-APP-001/HARMONYOS_DECISION.md)；批准来源为本次用户明确指令，精确时刻/原消息永久链接未知留空。
+
+本次仅登记与文档同步，不重做下方已完成的 reconcile，不修改 D001–D100 或 Android/iOS 迁移结论。APP-DEC-01～06 仍全部 pending_user_approval；本决策不授予任何客户端开发、M0-03、PR #6 合并或人工验收权限。下方整合记录按其原时点保留；本补充只追加平台规划及客户端无关的架构约束。
+
+接手先读 APP-DEC-07 及[本次验证报告](docs/reviews/CR-APP-001/HARMONYOS_VALIDATION.md)。APP-DEC-07 的规划批准与 PR/交付人验分开：人工验收 not_reviewed，评审人/时刻/证据 null；PR #6 仍 Open / Draft / 未合并。后续 HarmonyOS 需独立实施任务、技术评估、测试及人工验收；当前不要配置工具链或创建工程。完成此次登记即停。
+
+# CR-APP-001-RECONCILE｜当前整合状态
+
+本轮仅将最新main通过普通Git Merge整合到既有PR #6分支并复验。核验main：`428dd210df0db06ce7f272b3194b8dfb66925d88`；PR #6起点：`09f32148f396d763fb0762848127c94164709c23`。当前事实以本节及[整合记录](docs/reviews/CR-APP-001/RECONCILE_REPORT.md)为准。
+
+- **M0-02 accepted，PR #5 merged**（GitHub实际合并时间2026-10-16T14:09:56Z）；SC-01～SC-06均approved，35条稳定子REQ，原14候选11 P1 / 3 P2 / 0 pending。原始产品批准、后来文档人验及PR合并分别有证据；业务实现not_started、业务测试not_run不变。原消息精确时刻未知仍null。
+- 用户已确认 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七类/五栏、奶油手绘UI、黄色卫衣白兔局部插画及P0/P1/P2和M0–M6治理保留。原小程序技术原文属于冻结历史，不覆盖已确认方向。
+- **APP-DEC-01～06全部pending_user_approval**；SC-04小程序码替代未批准，原三分享P1及M2/M3/M6分期不回退。当前评估人工验收not_reviewed，评审人/时刻/证据null；[待决与风险门禁](docs/reviews/CR-APP-001/PENDING_DECISIONS.md)。
+- 本轮首次适用检查已实际27/27组、43/43隔离负例、18/18知识源一致；最终暂存和最终HEAD另完整复验，结果及失败单独留证。旧16/16仅为旧交付或本次旧基线复测，不能代表整合后的验证结果。18份权威源整合后使用原生成器刷新知识包，生成HEAD不当最终提交。
+- PR #6继续Open / Draft / 未合并；仅授权将main整合进本分支，不授权将PR #6合并进main或改为Ready。合并/后续任务/业务实现/云资源/数据库迁移/发布均不在授权内。完成后停止，等用户最终人工审查。
+
+---
+
+以下来自各固定提交的历史记录，旧not_reviewed/open/未导入等仅指当时；不得覆盖上方当前M0-02 accepted与PR #5 merged事实。
+
+## PR #6 initial assessment snapshot (09f32148; historical)
+
+# HANDOFF｜CR-APP-001当前交接
+
+日期2026-10-16；先读AGENTS→PROJECT_CONTEXT→DECISION_LOG→PROJECT_PROGRESS→本文件，再看[CR入口](docs/reviews/CR-APP-001/README.md)、[任务记录](docs/reviews/CR-APP-001/evidence/task_record.json)与独立PR实际HEAD。
+
+交付入口为[Draft PR #6](https://github.com/wz901943-cmyk/campus-square/pull/6)，内容提交f491cce114914e7f348ff9295f91baccabd19f5d已回读；初次完整远端树49c37b8cdf1516004b2372ab6b1b42e7b30019f5与本地验证树一致。本轮补充交接后再次复验并按expected SHA快进同一独立分支，最终HEAD从PR回读，不把内容提交当最后补充提交。PR与评估均待人工审查。
+
+2026-10-16 当前受控变更层：用户已确认目标客户端为 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七分类、五栏导航、奶油手绘UI及黄色卫衣白兔局部插画、P0/P1与P2边界、M0–M6治理继续保留。原微信小程序文本按冻结历史/待修订设计阅读，不得覆盖此明确方向。具体登录/推送/分享替代尚待决定，合规上线未验证。
+
+[CR-APP-001独立评估](docs/reviews/CR-APP-001/README.md)是当前唯一授权任务；不创建Flutter工程、不写业务代码、不启动M0-03及以后、不合并PR或部署。PR #5的SC-01～SC-06产品范围已approved，但open/draft/未合并、M0-02最终人验not_reviewed；SC-04小程序码替代局部待批，其他批准不得回退。其历史日期/URL未知保留null。
+
+本轮根目录D:/suyin/cr-app-001，独立分支docs/cr-app-001-flutter-impact；main起点9d58836f5fc08e9040b6cb9fa86cccec72de55bc。原34来源/五Word/100D及M0-00/01历史未改。PR #5作为a6f191f6d7f752a6fdca531bd63e4c36f305d6fd固定输入，批准证据单独复制并核对blob；未导入其提交或修改原工作区。
+
+本轮只有影响评估；[逐D矩阵](docs/reviews/CR-APP-001/DECISION_IMPACT_MATRIX.md)、[架构依赖](docs/reviews/CR-APP-001/ARCHITECTURE_AND_DEPENDENCIES.md)、[风险合规](docs/reviews/CR-APP-001/RISK_AND_COMPLIANCE.md)、[性能建议](docs/reviews/CR-APP-001/UI_PERFORMANCE_ACCEPTANCE.md)、[阶段/文档映射](docs/reviews/CR-APP-001/MILESTONE_AND_DOCUMENT_PLAN.md)及真实验证证据均待人工审查。人工验收人/时刻/证据null；不使用AI复核代替用户验收。
+
+待用户确认：APP-DEC-01账号登录/实名与iOS等价选项、02三分享替代、03地域主体渠道、04推送通道、05OS/设备/Mac/性能预算、06匿名聊天审查应对。SC已批准六组不重复索批；仅SC-04平台替代和受影响合同单独阻断。Apple匿名聊天限制、账号删除/保留冲突、备案与主体未实证、SDK隐私和iOS构建资源为关键后续门禁；不承诺个人主体上架。
+
+后续接手先回读main和两个PR的真实状态，不能把本CR的方向确认当PR已合并或M0-02已最终验收。两个PR活动入口可能冲突，应人工协调并保留批准层与历史；当前停止，不启动M0-03/04、工程生成、账户开通、部署或内测分发。
+
+真实检查/失败/未运行见[验证报告](docs/reviews/CR-APP-001/VALIDATION_REPORT.md)。既有知识生成/检查脚本刷新18源，外部ChatGPT附件未同步。D:/Projects/campus-square只读status被拒绝，未修改但无法证明其前后一致；其他可访问工作区证据由本轮快照提供。最终PR地址/HEAD和交付状态由任务记录回读，避免把知识包生成基准当最终提交。
+
+---
+
+以下为CR-APP-001之前的历史时点记录，不覆盖上方当前状态。
+
+
+---
+
+## main M0-02 delivery snapshot (428dd210; historical execution text)
+
 # M0-02 合并前最终复验（2026-10-16）
 
 - 任务 `M0-02-PREMERGE-VERIFY`：最新远端起点 `deedf8c99bb943a0c80f9933ca85d4249c6ed307`，main `9d58836f5fc08e9040b6cb9fa86cccec72de55bc`；仅复验、派生知识包必要修复及既有PR #5证据交付。
@@ -387,6 +575,36 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 
 ## 来源：SYNC_POLICY.md
 
+# APP-DEC-07｜HarmonyOS 后续适配决策补充（2026-10-17 登记）
+
+项目负责人于 2026-10-16 正式确认：**Flutter 是 V1.0 的主客户端技术，首期开发 Android + iOS；HarmonyOS 作为第三客户端，纳入后续适配目标，但当前不启动 HarmonyOS 开发。** HarmonyOS 不属于当前 Android/iOS 首期实施范围；后续启动须另建实施任务、技术评估、测试和人工验收。[APP-DEC-07 登记](docs/reviews/CR-APP-001/HARMONYOS_DECISION.md)；批准来源为本次用户明确指令，精确时刻/原消息永久链接未知留空。
+
+本次仅登记与文档同步，不重做下方已完成的 reconcile，不修改 D001–D100 或 Android/iOS 迁移结论。APP-DEC-01～06 仍全部 pending_user_approval；本决策不授予任何客户端开发、M0-03、PR #6 合并或人工验收权限。下方整合记录按其原时点保留；本补充只追加平台规划及客户端无关的架构约束。
+
+# CR-APP-001-RECONCILE｜当前整合状态
+
+本轮仅将最新main通过普通Git Merge整合到既有PR #6分支并复验。核验main：`428dd210df0db06ce7f272b3194b8dfb66925d88`；PR #6起点：`09f32148f396d763fb0762848127c94164709c23`。当前事实以本节及[整合记录](docs/reviews/CR-APP-001/RECONCILE_REPORT.md)为准。
+
+- **M0-02 accepted，PR #5 merged**（GitHub实际合并时间2026-10-16T14:09:56Z）；SC-01～SC-06均approved，35条稳定子REQ，原14候选11 P1 / 3 P2 / 0 pending。原始产品批准、后来文档人验及PR合并分别有证据；业务实现not_started、业务测试not_run不变。原消息精确时刻未知仍null。
+- 用户已确认 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七类/五栏、奶油手绘UI、黄色卫衣白兔局部插画及P0/P1/P2和M0–M6治理保留。原小程序技术原文属于冻结历史，不覆盖已确认方向。
+- **APP-DEC-01～06全部pending_user_approval**；SC-04小程序码替代未批准，原三分享P1及M2/M3/M6分期不回退。当前评估人工验收not_reviewed，评审人/时刻/证据null；[待决与风险门禁](docs/reviews/CR-APP-001/PENDING_DECISIONS.md)。
+- 本轮首次适用检查已实际27/27组、43/43隔离负例、18/18知识源一致；最终暂存和最终HEAD另完整复验，结果及失败单独留证。旧16/16仅为旧交付或本次旧基线复测，不能代表整合后的验证结果。18份权威源整合后使用原生成器刷新知识包，生成HEAD不当最终提交。
+- PR #6继续Open / Draft / 未合并；仅授权将main整合进本分支，不授权将PR #6合并进main或改为Ready。合并/后续任务/业务实现/云资源/数据库迁移/发布均不在授权内。完成后停止，等用户最终人工审查。
+
+---
+
+以下来自各固定提交的历史记录，旧not_reviewed/open/未导入等仅指当时；不得覆盖上方当前M0-02 accepted与PR #5 merged事实。
+
+# CR-APP-001 当前平台决定与任务边界
+
+2026-10-16 当前受控变更层：用户已确认目标客户端为 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七分类、五栏导航、奶油手绘UI及黄色卫衣白兔局部插画、P0/P1与P2边界、M0–M6治理继续保留。原微信小程序文本按冻结历史/待修订设计阅读，不得覆盖此明确方向。具体登录/推送/分享替代尚待决定，合规上线未验证。
+
+[CR-APP-001独立评估](docs/reviews/CR-APP-001/README.md)是当前唯一授权任务；不创建Flutter工程、不写业务代码、不启动M0-03及以后、不合并PR或部署。PR #5的SC-01～SC-06产品范围已approved，但open/draft/未合并、M0-02最终人验not_reviewed；SC-04小程序码替代局部待批，其他批准不得回退。其历史日期/URL未知保留null。
+
+以下保留原文及当时状态；当前方向和已核实的后来事件以上述CR层为准。
+
+---
+
 # ChatGPT × Codex × GitHub 知识同步政策
 
 **GitHub main中合并的资料和代码是已生效工程事实；待合并PR必须另标状态。** 产品决定以V1.0原始来源和用户明确批准的受控变更为准。用户指定 `D:\suyin\campus_square_v1` 的34份资料为导入来源，PR #3现已合并；用户随后[明确验收M0-00并单独授权M0-01](https://github.com/wz901943-cmyk/campus-square/pull/3#issuecomment-6194460372)。本轮仅建立来源/版本/追踪与状态规则；不能以旧附件、远端旧文件或静态知识包反向覆盖原始本地资料。M0-01分支的改动在其PR合并前仍为待审工程变更。
@@ -426,6 +644,36 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 
 ## 来源：AGENTS.md
 
+# APP-DEC-07｜HarmonyOS 后续适配决策补充（2026-10-17 登记）
+
+项目负责人于 2026-10-16 正式确认：**Flutter 是 V1.0 的主客户端技术，首期开发 Android + iOS；HarmonyOS 作为第三客户端，纳入后续适配目标，但当前不启动 HarmonyOS 开发。** HarmonyOS 不属于当前 Android/iOS 首期实施范围；后续启动须另建实施任务、技术评估、测试和人工验收。[APP-DEC-07 登记](docs/reviews/CR-APP-001/HARMONYOS_DECISION.md)；批准来源为本次用户明确指令，精确时刻/原消息永久链接未知留空。
+
+本次仅登记与文档同步，不重做下方已完成的 reconcile，不修改 D001–D100 或 Android/iOS 迁移结论。APP-DEC-01～06 仍全部 pending_user_approval；本决策不授予任何客户端开发、M0-03、PR #6 合并或人工验收权限。下方整合记录按其原时点保留；本补充只追加平台规划及客户端无关的架构约束。
+
+# CR-APP-001-RECONCILE｜当前整合状态
+
+本轮仅将最新main通过普通Git Merge整合到既有PR #6分支并复验。核验main：`428dd210df0db06ce7f272b3194b8dfb66925d88`；PR #6起点：`09f32148f396d763fb0762848127c94164709c23`。当前事实以本节及[整合记录](docs/reviews/CR-APP-001/RECONCILE_REPORT.md)为准。
+
+- **M0-02 accepted，PR #5 merged**（GitHub实际合并时间2026-10-16T14:09:56Z）；SC-01～SC-06均approved，35条稳定子REQ，原14候选11 P1 / 3 P2 / 0 pending。原始产品批准、后来文档人验及PR合并分别有证据；业务实现not_started、业务测试not_run不变。原消息精确时刻未知仍null。
+- 用户已确认 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七类/五栏、奶油手绘UI、黄色卫衣白兔局部插画及P0/P1/P2和M0–M6治理保留。原小程序技术原文属于冻结历史，不覆盖已确认方向。
+- **APP-DEC-01～06全部pending_user_approval**；SC-04小程序码替代未批准，原三分享P1及M2/M3/M6分期不回退。当前评估人工验收not_reviewed，评审人/时刻/证据null；[待决与风险门禁](docs/reviews/CR-APP-001/PENDING_DECISIONS.md)。
+- 本轮首次适用检查已实际27/27组、43/43隔离负例、18/18知识源一致；最终暂存和最终HEAD另完整复验，结果及失败单独留证。旧16/16仅为旧交付或本次旧基线复测，不能代表整合后的验证结果。18份权威源整合后使用原生成器刷新知识包，生成HEAD不当最终提交。
+- PR #6继续Open / Draft / 未合并；仅授权将main整合进本分支，不授权将PR #6合并进main或改为Ready。合并/后续任务/业务实现/云资源/数据库迁移/发布均不在授权内。完成后停止，等用户最终人工审查。
+
+---
+
+以下来自各固定提交的历史记录，旧not_reviewed/open/未导入等仅指当时；不得覆盖上方当前M0-02 accepted与PR #5 merged事实。
+
+# CR-APP-001 当前平台决定与任务边界
+
+2026-10-16 当前受控变更层：用户已确认目标客户端为 **Flutter + Dart，支持 Android 与 iOS**；FastAPI、Vue 3、七分类、五栏导航、奶油手绘UI及黄色卫衣白兔局部插画、P0/P1与P2边界、M0–M6治理继续保留。原微信小程序文本按冻结历史/待修订设计阅读，不得覆盖此明确方向。具体登录/推送/分享替代尚待决定，合规上线未验证。
+
+[CR-APP-001独立评估](docs/reviews/CR-APP-001/README.md)是当前唯一授权任务；不创建Flutter工程、不写业务代码、不启动M0-03及以后、不合并PR或部署。PR #5的SC-01～SC-06产品范围已approved，但open/draft/未合并、M0-02最终人验not_reviewed；SC-04小程序码替代局部待批，其他批准不得回退。其历史日期/URL未知保留null。
+
+以下保留原文及当时状态；当前方向和已核实的后来事件以上述CR层为准。
+
+---
+
 # AGENTS.md
 
 适用：校园信息广场 Monorepo。版本：设计基线 V1.0；2026-10-14。来源：首轮 D001–D100，详见 `docs/requirements/DECISION_MATRIX.md` 与来源证据。此文件是工程约束，不代表项目已开发、测试或上线。
@@ -445,6 +693,8 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ## 架构与工程
 
 D062、D068：微信原生小程序、FastAPI、Vue 3；PostgreSQL、Redis、对象存储按阶段接入；模块化 Monorepo。遵守模块边界、统一契约和服务端权限。D069 使用功能分支、PR、合并前测试、代码审核、版本标签和更新日志；正式发布另行批准。D070–D071、D092 关联需求、Issue、PR、代码、测试、文档和版本，同步更新进度及相关说明。
+
+> **当前客户端基线说明：** 上段 D062、D068 中的微信原生小程序技术记录属于历史基线，原始冻结选择与来源保留；当前受控客户端方向以 [CR-APP-001](docs/reviews/CR-APP-001/README.md) 和 [APP-DEC-07](docs/reviews/CR-APP-001/HARMONYOS_DECISION.md) 为准：**Flutter + Dart 首期支持 Android 与 iOS；HarmonyOS 为后续适配目标，当前不开发**。FastAPI、Vue 3、PostgreSQL、Redis、对象存储及既定产品需求不变；本说明不增加业务实现范围。
 
 ## Codex 权限
 

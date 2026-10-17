@@ -1,0 +1,312 @@
+{
+  "task_id": "CR-APP-001-RECONCILE",
+  "passed": true,
+  "probe_count": 43,
+  "probes": [
+    {
+      "case": "M0_acceptance_regression",
+      "passed": true,
+      "detected_rules": [
+        "current context differs: m0_02_human_acceptance_status"
+      ]
+    },
+    {
+      "case": "PR5_merged_regression",
+      "passed": true,
+      "detected_rules": [
+        "current context differs: PR5_merged"
+      ]
+    },
+    {
+      "case": "SC_approval_regression",
+      "passed": true,
+      "detected_rules": [
+        "current context differs: scope_status"
+      ]
+    },
+    {
+      "case": "35_REQ_count_regression",
+      "passed": true,
+      "detected_rules": [
+        "current context differs: subrequirement_count"
+      ]
+    },
+    {
+      "case": "candidate_priority_regression",
+      "passed": true,
+      "detected_rules": [
+        "current context differs: former_candidate_priorities"
+      ]
+    },
+    {
+      "case": "APP_decision_self_approved",
+      "passed": true,
+      "detected_rules": [
+        "APP decision self-approved: APP-DEC-02"
+      ]
+    },
+    {
+      "case": "SC04_replacement_self_approved",
+      "passed": true,
+      "detected_rules": [
+        "SC04 replacement/channel choice invented"
+      ]
+    },
+    {
+      "case": "channel_chosen_without_authorization",
+      "passed": true,
+      "detected_rules": [
+        "SC04 replacement/channel choice invented"
+      ]
+    },
+    {
+      "case": "CR_human_acceptance_self_approved",
+      "passed": true,
+      "detected_rules": [
+        "current task differs: human_acceptance_status"
+      ]
+    },
+    {
+      "case": "fake_human_reviewer",
+      "passed": true,
+      "detected_rules": [
+        "CR human acceptance self-approved: human_reviewer"
+      ]
+    },
+    {
+      "case": "invented_merge_authorization",
+      "passed": true,
+      "detected_rules": [
+        "task: invented merge/downstream authorization"
+      ]
+    },
+    {
+      "case": "invented_downstream_authorization",
+      "passed": true,
+      "detected_rules": [
+        "task: invented merge/downstream authorization"
+      ]
+    },
+    {
+      "case": "fake_business_test_pass",
+      "passed": true,
+      "detected_rules": [
+        "current task differs: business_tests"
+      ]
+    },
+    {
+      "case": "PR6_ready_without_authorization",
+      "passed": true,
+      "detected_rules": [
+        "current context differs: PR6_draft"
+      ]
+    },
+    {
+      "case": "risk_gate_closed",
+      "passed": true,
+      "detected_rules": [
+        "inherited risk gates erased/closed"
+      ]
+    },
+    {
+      "case": "historical_state_overwrites_current_authority",
+      "passed": true,
+      "detected_rules": [
+        "current activity authority missing: HANDOFF.md: M0-02 accepted"
+      ]
+    },
+    {
+      "case": "project_qualification_falsely_passed",
+      "passed": true,
+      "detected_rules": [
+        "official verification confused with project qualification"
+      ]
+    },
+    {
+      "case": "new_Play_app_uses_old_threshold",
+      "passed": true,
+      "detected_rules": [
+        "new app/update versus existing Play threshold lost"
+      ]
+    },
+    {
+      "case": "target_API_misreported_as_min_OS",
+      "passed": true,
+      "detected_rules": [
+        "target SDK confused with minimum OS"
+      ]
+    },
+    {
+      "case": "protected_main_bytes_changed",
+      "passed": true,
+      "detected_rules": [
+        "main protected file changed: docs/requirements/DECISION_MATRIX.md"
+      ]
+    },
+    {
+      "case": "original_source_bytes_changed",
+      "passed": true,
+      "detected_rules": [
+        "original 34 source bytes changed"
+      ]
+    },
+    {
+      "case": "M0_02:mismatched_parent",
+      "passed": true,
+      "detected_rules": [
+        "subREQ: parent coverage differs (including eight comments and three sharing products)",
+        "REQ-D014-01: REQ ID and actual parent D differ",
+        "REQ-D014-01: parent source span must match exact original D section, not neighbouring D",
+        "REQ-D014-01: original question/answer/confirmation UUIDs differ or absent",
+        "REQ-D014-01: SC decision topic mismatch"
+      ]
+    },
+    {
+      "case": "M0_02:neighbouring_source_interval",
+      "passed": true,
+      "detected_rules": [
+        "REQ-D014-01: parent source span must match exact original D section, not neighbouring D"
+      ]
+    },
+    {
+      "case": "M0_02:approved_candidate_regressed_to_pending",
+      "passed": true,
+      "detected_rules": [
+        "subREQ: exact 14 formerly pending candidates must now be approved",
+        "REQ-D014-02: priority origin/approval inconsistent"
+      ]
+    },
+    {
+      "case": "M0_02:missing_comment_subitem",
+      "passed": true,
+      "detected_rules": [
+        "subREQ: exact 35 stable unique IDs required",
+        "subREQ: parent coverage differs (including eight comments and three sharing products)"
+      ]
+    },
+    {
+      "case": "M0_02:approved_stage_regressed_to_pending",
+      "passed": true,
+      "detected_rules": [
+        "REQ-D020-01: approved stage mapping missing or unrelated stage was upgraded"
+      ]
+    },
+    {
+      "case": "M0_02:nonexistent_risk",
+      "passed": true,
+      "detected_rules": [
+        "REQ-D014-01: missing/invalid/duplicate inherited risk IDs"
+      ]
+    },
+    {
+      "case": "M0_02:unknown_task_dependency",
+      "passed": true,
+      "detected_rules": [
+        "REQ-D014-01: invalid or authorized-as-start planned task references"
+      ]
+    },
+    {
+      "case": "M0_02:fake_human_acceptance",
+      "passed": true,
+      "detected_rules": [
+        "REQ-D014-01: implementation/business/human status overstated"
+      ]
+    },
+    {
+      "case": "M0_02:unapproved_priority_adjustment",
+      "passed": true,
+      "detected_rules": [
+        "REQ-D014-01: priority adjusted without product authorization"
+      ]
+    },
+    {
+      "case": "M0_02:approval_evidence_removed",
+      "passed": true,
+      "detected_rules": [
+        "REQ-D014-02: approved scope lacks actual user record or invents approval precision"
+      ]
+    },
+    {
+      "case": "M0_02:approval_record_missing_user_confirmation",
+      "passed": true,
+      "detected_rules": [
+        "approved scope: explicit current-user approval/quote/candidate set missing"
+      ]
+    },
+    {
+      "case": "M0_02:invented_external_approval_time",
+      "passed": true,
+      "detected_rules": [
+        "approved scope: original approval timestamp or external URL invented"
+      ]
+    },
+    {
+      "case": "M0_02:rating_wrong_positive_stars",
+      "passed": true,
+      "detected_rules": [
+        "SC-06: approved rating policy differs: positive_stars"
+      ]
+    },
+    {
+      "case": "M0_02:rating_invalid_denominator",
+      "passed": true,
+      "detected_rules": [
+        "SC-06: approved rating policy differs: denominator"
+      ]
+    },
+    {
+      "case": "M0_02:rating_zero_sample_percentage",
+      "passed": true,
+      "detected_rules": [
+        "SC-06: approved rating policy differs: zero_valid_reviews_show_percentage"
+      ]
+    },
+    {
+      "case": "M0_02:rating_duplicate_valid_review",
+      "passed": true,
+      "detected_rules": [
+        "SC-06: approved rating policy differs: max_valid_reviews_per_participant_per_completion_record"
+      ]
+    },
+    {
+      "case": "M0_02:rating_blank_invalid_exclusions",
+      "passed": true,
+      "detected_rules": [
+        "SC-06: approved rating policy differs: excluded_reviews"
+      ]
+    },
+    {
+      "case": "M0_02:rating_anonymity_downgraded",
+      "passed": true,
+      "detected_rules": [
+        "SC-06: approved rating policy differs: anonymity_priority"
+      ]
+    },
+    {
+      "case": "M0_02:approval_misreported_as_human_acceptance",
+      "passed": true,
+      "detected_rules": [
+        "approved scope: product approval confused with human acceptance"
+      ]
+    },
+    {
+      "case": "M0_02:missing_local_link",
+      "passed": true,
+      "detected_rules": []
+    },
+    {
+      "case": "M0_02:synthetic_credential",
+      "passed": true,
+      "detected_rules": [
+        "github_token"
+      ]
+    },
+    {
+      "case": "M0_02:business_code_outside_allowlist",
+      "passed": true,
+      "detected_rules": []
+    }
+  ],
+  "isolation": "Deep copies in memory/path classification only; no original, protected evidence, or business data modified",
+  "business_tests": "not_run"
+}

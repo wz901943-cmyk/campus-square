@@ -1,0 +1,43 @@
+{
+  "baseline_commit": "e69aa991fbd5d55562c3781dd1146536804caae3",
+  "existing_APP_ids": [
+    "APP-DEC-01",
+    "APP-DEC-02",
+    "APP-DEC-03",
+    "APP-DEC-04",
+    "APP-DEC-05",
+    "APP-DEC-06"
+  ],
+  "frozen_decision_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+  "reconcile_evidence": {
+    "docs/reviews/CR-APP-001/evidence/reconcile/command_runs.json": "3223682b003ebe991babc27aeced5aae930d8aaa9a11b598df9898ada3381eb2",
+    "docs/reviews/CR-APP-001/evidence/reconcile/conflict_resolution.json": "9e77c823e301ce17870946254f3189d8745cb329cbbf96a067bd21809481d922",
+    "docs/reviews/CR-APP-001/evidence/reconcile/context.json": "0e5257eee5b4e1faccadceb4d17b1bab121ccf0571c7e03aa0ddaeb15b7e34dd",
+    "docs/reviews/CR-APP-001/evidence/reconcile/file_changes.json": "9d5af83f545f6ec91641c61b4c03a3fc9af1bd55c9ab7b9052ac63543ec7e95d",
+    "docs/reviews/CR-APP-001/evidence/reconcile/github_start.json": "16a0781ade1fd736f70f834b8e92a8856e6ecda6cb83136129e75c3f9dc0cc1d",
+    "docs/reviews/CR-APP-001/evidence/reconcile/knowledge_sources.json": "0b27890e1b109cb1528404f17b740b7ff2d10ae4100d7210865c449a4c28b0f7",
+    "docs/reviews/CR-APP-001/evidence/reconcile/legacy_after_merge_validation.json": "8621169dfe873b0c470b51e7b4c21310bc1fcd32bc7fd0b259f0828f8c891f20",
+    "docs/reviews/CR-APP-001/evidence/reconcile/legacy_premerge_validation.json": "732f580a2dcee93726bfd5d6b42b9750585af7c2d52ef7efaa0024dd369f3733",
+    "docs/reviews/CR-APP-001/evidence/reconcile/negative_final_staged.json": "37c771048ba8d69f9d942b30a4a1bddccd5043d524ba5be043e46c8f3129b181",
+    "docs/reviews/CR-APP-001/evidence/reconcile/negative_initial.json": "37c771048ba8d69f9d942b30a4a1bddccd5043d524ba5be043e46c8f3129b181",
+    "docs/reviews/CR-APP-001/evidence/reconcile/official_sources.json": "c80159895e8b1760c3d1d74b33686145e4b6a82469f34f6792897eea65f40c8d",
+    "docs/reviews/CR-APP-001/evidence/reconcile/pending_decisions.json": "c09b5ddb179e01a1437419ed08713a34bfc5405f03adf009359663b07c53fed7",
+    "docs/reviews/CR-APP-001/evidence/reconcile/protection_baseline.json": "00d8eb24dc9873858fea47bfa1eb7d00272f3c49b9498abe6a567e0df313dc4f",
+    "docs/reviews/CR-APP-001/evidence/reconcile/task_record.json": "73b1ff120a1834ae01c7674e765c2486856605f00810a2430810bf685f143ac7",
+    "docs/reviews/CR-APP-001/evidence/reconcile/validation_final_staged.json": "f88a0a0a276622dc6c57f326bef53e959b23489535b9e3561ce22b00f2efb566",
+    "docs/reviews/CR-APP-001/evidence/reconcile/validation_initial.json": "842bd1eab831c11203c19e8e0c21b7a67d3a778c220e5df68f94e6c896f6ae2c"
+  },
+  "retained_assessment": {
+    "docs/reviews/CR-APP-001/ARCHITECTURE_AND_DEPENDENCIES.md": "fb42453938f7b34ccd215fefc7ce6565e959fac6422033c9d8dc280f5846955e",
+    "docs/reviews/CR-APP-001/DECISION_IMPACT_MATRIX.md": "0bd87a19d418cfbfe50ee9a2ac91f2e1683891a0d69230c7557934d920bbf508",
+    "docs/reviews/CR-APP-001/MILESTONE_AND_DOCUMENT_PLAN.md": "d3b9c9153d496ed9616f1d514e01fbcdffe940852f114cfedef228174478bc8c",
+    "docs/reviews/CR-APP-001/OFFICIAL_SOURCE_UPDATE.md": "5e36505fe842821c48795bc6aaf2af18b579cb869a47c8cca9365c5b7191d6cf",
+    "docs/reviews/CR-APP-001/PENDING_DECISIONS.md": "73852612211f3dda1aaa6c6c4bac10bca7b3e485ee6af9fa47cdfd29d5569deb",
+    "docs/reviews/CR-APP-001/README.md": "3382d846760834a6faf82e4cc84e6c4ba630456b8ff38e2a2941b5d5fa89a3ab",
+    "docs/reviews/CR-APP-001/RECONCILE_REPORT.md": "f83c18d351155a5059e49ca65e8cc5a9390412a391941b4a29bb0222b769afbc",
+    "docs/reviews/CR-APP-001/RISK_AND_COMPLIANCE.md": "2a7014fbf605d76e6a33b4131320889b52d8a7107c3c3b9cbc673eebdae03f6c",
+    "docs/reviews/CR-APP-001/UI_PERFORMANCE_ACCEPTANCE.md": "dbafcd07415426b7e3c88c08016069a99118a3a13f59fe59a54e2cd60eab8497",
+    "docs/reviews/CR-APP-001/VALIDATION_REPORT.md": "568cf47ac3b2439e6e53651da628906bcbd5ce8604c9dd46734c671eb8b518bf"
+  },
+  "note": "Full before-file inventory retained locally; this committed subset identifies frozen evidence and assessment inputs"
+}

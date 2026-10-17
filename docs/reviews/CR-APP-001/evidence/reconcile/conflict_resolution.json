@@ -1,0 +1,77 @@
+{
+  "task_id": "CR-APP-001-RECONCILE",
+  "merge_command_exit": 1,
+  "expected_parents": [
+    "09f32148f396d763fb0762848127c94164709c23",
+    "428dd210df0db06ce7f272b3194b8dfb66925d88"
+  ],
+  "conflict_count": 5,
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "base_sha256": "56ad8af52d2a0d54ce5d484cff9e4e2efd8a696f2fdbadf473878474004f1089",
+      "PR6_start_sha256": "b3da0b768120ac10e33feecde60bb45e88d2f4d731d8c4fedcbacb1ac9ac1b67",
+      "main_sha256": "3e647c9585d08dc39ce6aa1e151aa384d16dfb2c427f73e7319a890d28b0db7e",
+      "conflicted_sha256": "734e877602c50299a6b2fb24af04a3df8db11a0f67c9edf7308c247ea50fb879",
+      "method": "Retain full main bytes and both PR6-only additions around their exact common baseline; prepend current authority and label older facts historical",
+      "main_bytes_retained": true,
+      "PR6_prefix_bytes": 1024,
+      "PR6_suffix_bytes": 0,
+      "PR6_prefix_sha256": "2d81d42eb81bec7edb653ff6cfb4f7e6ad4fdedc70a9c76c5e9e12068f688b51",
+      "PR6_suffix_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "resolved_sha256": "38491f1d5f5e50d1080b9ff65d7da9e22df2c0204a1b7974f8e0ae28214917ed"
+    },
+    {
+      "path": "CHATGPT_KNOWLEDGE_PACK.md",
+      "base_sha256": "f09537ce94e7a8406b3fd93185abecce1b8731e98c52f8944890f241662f0a57",
+      "PR6_start_sha256": "9427d4281789311aa710e3259879f63bef50980564be1a0ee98da56a7cb5aaf1",
+      "main_sha256": "45bc183c730ed92affdeed74bdbc5b2c70e56297b8cfa7a2d009fd4906f79486",
+      "conflicted_sha256": "d0a559d0786346ca12a19b56a10935c57615a8f44b83c4045e2cab93a28c4766",
+      "method": "Derived conflict deferred: temporary exact main snapshot; regenerate only after all 18 sources are integrated",
+      "regenerate_required": true
+    },
+    {
+      "path": "DECISION_LOG.md",
+      "base_sha256": "80a787b9e7bcf995e605af2472436aaae5af351adb81606a6365b00c21139aa7",
+      "PR6_start_sha256": "dca51dd1fc29d6f4ddca5da326447c591e10046db21e7c89480a6217be37f763",
+      "main_sha256": "8fb94cd7a554e717c0ac9d1b4a2992d81c8257afa1e8aa2a6813e990e280bd02",
+      "conflicted_sha256": "23eadf040c8228e8a2c54c29f9af8779e7b9abe265cdc1e303a91acdf0cd5221",
+      "method": "Retain full main bytes and both PR6-only additions around their exact common baseline; prepend current authority and label older facts historical",
+      "main_bytes_retained": true,
+      "PR6_prefix_bytes": 0,
+      "PR6_suffix_bytes": 1254,
+      "PR6_prefix_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "PR6_suffix_sha256": "3f2e51bddd1766aef1d9bef10ca347fa03aa96321b1192ee194d5c50553a5c5b",
+      "resolved_sha256": "647a251503cd8f296120ec6f33df83623030fc9287ee816d0a18e4be8638600e"
+    },
+    {
+      "path": "HANDOFF.md",
+      "base_sha256": "f22a7b190b51805074d1a1ad27253c592ddf930d9cea5091aaecc4ae7efad24a",
+      "PR6_start_sha256": "32b384b3af767611992af43683a607103566502094f0878dda2cffd3bf0e79d1",
+      "main_sha256": "51e5426c7253c9f0322c4983c82a78694fd9731122ca99b2888a863801802bab",
+      "conflicted_sha256": "84e277159ab291248d227216b5ef9b7d2d82c8fb4f91f591b5eec4286eb90742",
+      "method": "Retain full main bytes and both PR6-only additions around their exact common baseline; prepend current authority and label older facts historical",
+      "main_bytes_retained": true,
+      "PR6_prefix_bytes": 3591,
+      "PR6_suffix_bytes": 0,
+      "PR6_prefix_sha256": "0df22bd0baa6ab161738b9bf230c8890763c03974c061f74f6dc23682f6ea50c",
+      "PR6_suffix_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "resolved_sha256": "8b56204fb5fccd3848a632d7e75a6671b920dc8efa0ad13ac5ecb90787a5f93b"
+    },
+    {
+      "path": "PROJECT_PROGRESS.md",
+      "base_sha256": "8da8404b59851dfd6f7e065bf3c0eaee987ec630a083554ef67e1921e9b3c416",
+      "PR6_start_sha256": "9ec72f73d5cc43c9aed5075efa8c3080eb31dc0691929399dd86fce24d4ec8df",
+      "main_sha256": "d2d302492ed089d392e93a27d6eb6434a0afe66657b94b8a1246bf5f3d7ffa14",
+      "conflicted_sha256": "aa120088c2eae3d4c99cf4dd5ccf12d25ba6245c5a8d9738fcc79112672923a0",
+      "method": "Retain full main bytes and both PR6-only additions around their exact common baseline; prepend current authority and label older facts historical",
+      "main_bytes_retained": true,
+      "PR6_prefix_bytes": 3364,
+      "PR6_suffix_bytes": 0,
+      "PR6_prefix_sha256": "8a53841cb8cdecee344d0747d99f6915fa6c448c6a875e9c783decf562beaa59",
+      "PR6_suffix_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "resolved_sha256": "01b96225f3707353f34e267b028f021e623dba491c31fc0e5d08210a63166daf"
+    }
+  ],
+  "no_choose_ours_or_theirs_wholesale": true
+}
