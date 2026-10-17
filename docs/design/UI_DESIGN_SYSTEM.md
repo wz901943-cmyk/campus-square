@@ -1,3 +1,11 @@
+# 2026-10-17｜用户 UI 原图归档（独立 Draft PR 待审）
+
+用户本次提供并授权原样归档 [首页原图](references/homepage-v2.png) 与 [三联 UI 原图](references/ui-three-panel-v1.png)；原文件名、来源、SHA-256、版本标签和未知信息见 [参考图来源登记](references/README.md) 与 [机器清单](references/sources.json)。本次归档交付人工验收 `not_reviewed`，未合并；不启动完整 M0-03。
+
+版本标签不证明历史确认文件的字节同一性；具体视觉基准、普通装饰素材边界及素材/字体权利证据仍待核。下方初稿状态和历史“用户确认”文字按其原时点保留，本次不重新批准详细 UI、发布表单或图中任何业务参数，不关闭风险。当前 Flutter + Dart 首期 Android/iOS，HarmonyOS 后续适配、当前不开发；原小程序实施文字按历史基线阅读。
+
+---
+
 # 校园信息广场 V1.0 UI 设计规范
 
 **状态：视觉规范初稿，待最终确认**

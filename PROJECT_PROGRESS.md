@@ -1,3 +1,16 @@
+# 2026-10-17｜用户 UI 原图归档（待人工审查）
+
+- 本次唯一授权为两张用户原图的原样归档、来源登记、必要文档/知识包同步及独立 Draft PR；不是完整 M0-03、客户端或新 UI 实施授权。
+- main 实时基准 `c2e420a0822468d8786f09c004ded55fbcc3d003`（PR #10 已合并）；独立分支 `docs/ui-reference-archive-20261017`。新交付待合并、人工验收 `not_reviewed`，不自批、不改 Ready、不合并。
+- [参考图来源登记](docs/design/references/README.md) 和 [机器清单](docs/design/references/sources.json) 登记 `首页.png` → `homepage-v2.png`、`三联UI图.png` → `ui-three-panel-v1.png`，保存原始字节、SHA-256、尺寸、来源和版本依据；未知作者/时间/许可/历史确认链接不编造。
+- 本次只补齐“两张文件可在本分支读取”的事实。原图归档不等于详细视觉/素材权利确认；原 M0-00/M0-01 缺图记录保留历史原文，不关闭风险、不宣布完整 M0-03 ready 或完成。
+- M0-02 accepted / PR #5 merged、SC-01～06 approved、35 条稳定 REQ 保持；APP-DEC-01～06 全部 pending_user_approval，14 项 B01–B07/R08–R14 门禁仍 open；没有新产品决策。
+- 仅执行原始字节/PNG、来源与范围保护、文档链接和知识一致性检查；实际命令及结果见本次 Draft PR。业务、Flutter 构建、真机/性能、迁移、部署和上架未运行；知识包由原脚本真实刷新，生成 HEAD 不代表最终提交，未自动替换 ChatGPT 外部附件。
+
+下方各旧“当前”、缺图、待审和 PR 状态均按原时点保留；原需求与治理约束继续生效。本次完成归档交付后停止，等待项目负责人人工审查及下一项明确授权。
+
+---
+
 # 2026-10-17｜PR #9 合并后权威状态同步
 
 - GitHub 实时核验（UTC 2026-10-17T02:03:52.576Z）：**[PR #9](https://github.com/wz901943-cmyk/campus-square/pull/9) 已 closed / merged，目标 main**；北京时间 2026-10-17 09:53:49 合并。普通 Merge 提交及本轮基准 main HEAD 均为 `9be5e006b4ca301b3eb6e1cc820efd1890b0f1e8`；这是观察/生成基准，最终交付提交以新 PR 的实际 HEAD 为准。
