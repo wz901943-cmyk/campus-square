@@ -1,0 +1,83 @@
+{
+  "record_id": "UI-REFERENCE-ARCHIVE-20261017",
+  "recorded_at_utc": "2026-10-17T02:56:22+00:00",
+  "baseline_commit": "c2e420a0822468d8786f09c004ded55fbcc3d003",
+  "branch": "docs/ui-reference-archive-20261017",
+  "related_requirements": [
+    "D029",
+    "D040",
+    "D071",
+    "D089",
+    "D092",
+    "D100"
+  ],
+  "source_evidence": {
+    "type": "explicit_current_user_message_with_two_local_image_attachments",
+    "user_instruction_date": "2026-10-17",
+    "user_instruction_timezone": "Asia/Shanghai",
+    "original_message_timestamp": null,
+    "original_message_permalink": null,
+    "instruction_excerpt": "将原图原样保存至 docs/design/references/，分别命名为 homepage-v2.png、ui-three-panel-v1.png，不得修改图片内容。",
+    "authority_scope": "Archive the two supplied originals, register provenance and hashes, update necessary documents, submit an independent Draft PR; no full M0-03, client code, new UI generation, or merge."
+  },
+  "archival_authorization_status": "approved_explicit_current_user_request",
+  "archive_delivery_human_acceptance_status": "not_reviewed",
+  "accepted_by": null,
+  "accepted_at": null,
+  "acceptance_evidence": null,
+  "m0_03_full_task_authorization_status": "not_authorized_by_this_task",
+  "assets": [
+    {
+      "original_filename": "首页.png",
+      "local_source_path": "C:\\Users\\19857\\Pictures\\主要图片\\首页.png",
+      "repository_path": "docs/design/references/homepage-v2.png",
+      "archive_version_label": "v2",
+      "version_label_basis": "Filename explicitly requested by the user in this archival task; not proof of historic revision identity or design acceptance.",
+      "sha256": "9025a72e59be6d0e5b0bc21ab88a5cc3fdfc3002e24ee6c5fd3b9c33052f087d",
+      "size_bytes": 1941449,
+      "format": "PNG",
+      "width_px": 941,
+      "height_px": 1672,
+      "color_mode": "RGB",
+      "source_provider": "current_user",
+      "original_author": null,
+      "original_created_at": null,
+      "copyright_holder": null,
+      "license": null,
+      "license_evidence_url": null,
+      "license_status": "unknown_not_verified",
+      "detailed_visual_acceptance_status": "not_reviewed",
+      "historical_reference_identity_status": "not_verified"
+    },
+    {
+      "original_filename": "三联UI图.png",
+      "local_source_path": "C:\\Users\\19857\\Pictures\\主要图片\\三联UI图.png",
+      "repository_path": "docs/design/references/ui-three-panel-v1.png",
+      "archive_version_label": "v1",
+      "version_label_basis": "Filename explicitly requested by the user in this archival task; not proof of historic revision identity or design acceptance.",
+      "sha256": "59d12b28c25572436e9685f1825c9a1815eec4b70a8efd203214b98fb95ddb41",
+      "size_bytes": 1864788,
+      "format": "PNG",
+      "width_px": 1536,
+      "height_px": 1024,
+      "color_mode": "RGB",
+      "source_provider": "current_user",
+      "original_author": null,
+      "original_created_at": null,
+      "copyright_holder": null,
+      "license": null,
+      "license_evidence_url": null,
+      "license_status": "unknown_not_verified",
+      "detailed_visual_acceptance_status": "not_reviewed",
+      "historical_reference_identity_status": "not_verified"
+    }
+  ],
+  "copy_method": "Read original bytes and write exclusive new files; no image decoding/re-encoding for storage, cropping, compression, metadata rewrite, or PNG modification.",
+  "verification_scope": "Raw byte equality, SHA-256, byte size and complete PNG decode; not detailed UI, accessibility, business, device, performance or store acceptance.",
+  "open_items": [
+    "Original authors, creation times, copyright holders, fonts/icons/illustration and distribution licences are unknown.",
+    "Specific historic reference identity and detailed visual acceptance remain unconfirmed; version labels are archival labels only.",
+    "Original M0-00/M0-01 missing-image findings remain historical records; this later availability event does not close R03/F03/CF-H03 or other risk gates.",
+    "APP-DEC-01 through APP-DEC-06 remain pending_user_approval; B01-B07 and R08-R14 remain open."
+  ]
+}
