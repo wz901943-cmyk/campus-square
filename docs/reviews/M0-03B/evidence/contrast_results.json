@@ -1,0 +1,148 @@
+{
+  "calculated_at_utc": "2026-10-17T07:03:40.290393+00:00",
+  "input_source": "docs/design/UI_DESIGN_SYSTEM.md#L55",
+  "input_sha256": "0f85c23dfd3c20cd641443434085c5cf8c1cd1e04b16aa368994a4cb6ab3ba3b",
+  "method": "WCAG sRGB relative luminance threshold=0.04045; contrast=(Lmax+0.05)/(Lmin+0.05); compare before rounding",
+  "palette_status": "existing_candidate_not_new_product_approval",
+  "dark_palette": null,
+  "dark_palette_status": "not_selected",
+  "pairs": [
+    {
+      "foreground": "text",
+      "background": "page",
+      "foreground_hex": "#4B3027",
+      "background_hex": "#FFF9EF",
+      "usage": "正文/页面",
+      "ratio_unrounded": 11.448214577519755,
+      "text_4_5_reference_met": true,
+      "large_text_3_reference_met": true,
+      "nontext_3_reference_met": true
+    },
+    {
+      "foreground": "text",
+      "background": "card",
+      "foreground_hex": "#4B3027",
+      "background_hex": "#FFFEFA",
+      "usage": "正文/卡片",
+      "ratio_unrounded": 11.88246367668517,
+      "text_4_5_reference_met": true,
+      "large_text_3_reference_met": true,
+      "nontext_3_reference_met": true
+    },
+    {
+      "foreground": "secondary",
+      "background": "page",
+      "foreground_hex": "#756C68",
+      "background_hex": "#FFF9EF",
+      "usage": "辅助字/页面",
+      "ratio_unrounded": 4.8883680169834705,
+      "text_4_5_reference_met": true,
+      "large_text_3_reference_met": true,
+      "nontext_3_reference_met": true
+    },
+    {
+      "foreground": "secondary",
+      "background": "card",
+      "foreground_hex": "#756C68",
+      "background_hex": "#FFFEFA",
+      "usage": "辅助字/卡片",
+      "ratio_unrounded": 5.073791638578794,
+      "text_4_5_reference_met": true,
+      "large_text_3_reference_met": true,
+      "nontext_3_reference_met": true
+    },
+    {
+      "foreground": "text",
+      "background": "accent",
+      "foreground_hex": "#4B3027",
+      "background_hex": "#FF986B",
+      "usage": "主按钮深色字/橙底",
+      "ratio_unrounded": 5.684858764512766,
+      "text_4_5_reference_met": true,
+      "large_text_3_reference_met": true,
+      "nontext_3_reference_met": true
+    },
+    {
+      "foreground": "accent",
+      "background": "page",
+      "foreground_hex": "#FF986B",
+      "background_hex": "#FFF9EF",
+      "usage": "橙色字或仅橙色边界/页面",
+      "ratio_unrounded": 2.013808091237769,
+      "text_4_5_reference_met": false,
+      "large_text_3_reference_met": false,
+      "nontext_3_reference_met": false
+    },
+    {
+      "foreground": "text",
+      "background": "blue_soft",
+      "foreground_hex": "#4B3027",
+      "background_hex": "#DDF1FC",
+      "usage": "提示字/浅蓝",
+      "ratio_unrounded": 10.313899694846295,
+      "text_4_5_reference_met": true,
+      "large_text_3_reference_met": true,
+      "nontext_3_reference_met": true
+    },
+    {
+      "foreground": "text",
+      "background": "green_soft",
+      "foreground_hex": "#4B3027",
+      "background_hex": "#E0F1C9",
+      "usage": "提示字/嫩绿",
+      "ratio_unrounded": 10.047108659416782,
+      "text_4_5_reference_met": true,
+      "large_text_3_reference_met": true,
+      "nontext_3_reference_met": true
+    },
+    {
+      "foreground": "secondary",
+      "background": "accent",
+      "foreground_hex": "#756C68",
+      "background_hex": "#FF986B",
+      "usage": "辅助字/橙底",
+      "ratio_unrounded": 2.427424955860059,
+      "text_4_5_reference_met": false,
+      "large_text_3_reference_met": false,
+      "nontext_3_reference_met": false
+    },
+    {
+      "foreground": "#FFFFFF",
+      "background": "accent",
+      "foreground_hex": "#FFFFFF",
+      "background_hex": "#FF986B",
+      "usage": "诊断示例：白字/橙底；不声称截图已这样使用",
+      "ratio_unrounded": 2.1093651744889907,
+      "text_4_5_reference_met": false,
+      "large_text_3_reference_met": false,
+      "nontext_3_reference_met": false
+    }
+  ],
+  "limitation": "对候选不透明色的数学计算；未采样/修改原图，不代表真实字体/透明度/背景图/焦点/真机或无障碍通过。",
+  "official_sources": [
+    {
+      "id": "EXT-WCAG-TEXT",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+      "checked_date": "2026-10-17",
+      "scope": "普通文本4.5:1、大文本3:1；阈值比较不得先四舍五入；Web标准作为本项目校核参考，不声明App合规"
+    },
+    {
+      "id": "EXT-WCAG-NONTEXT",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html",
+      "checked_date": "2026-10-17",
+      "scope": "必要非文本组件/状态信息与相邻色3:1，按适用条件；装饰不等于交互线索"
+    },
+    {
+      "id": "EXT-WCAG-FORMULA",
+      "url": "https://www.w3.org/TR/WCAG22/#dfn-relative-luminance",
+      "checked_date": "2026-10-17",
+      "scope": "sRGB分量阈值0.04045，亮度加权及(L亮+0.05)/(L暗+0.05)"
+    },
+    {
+      "id": "EXT-ANDROID",
+      "url": "https://developer.android.com/guide/topics/ui/accessibility/apps",
+      "checked_date": "2026-10-17",
+      "scope": "Android触控区域至少48dp建议及元素说明；仅平台参考，不自动冻结Flutter双端阈值"
+    }
+  ]
+}

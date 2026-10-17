@@ -1,0 +1,45 @@
+{
+  "task_id": "M0-03B",
+  "baseline_main": "41a9c6fec5ac2f050f4a5779e4da5557c0ccc05c",
+  "branch": "docs/m0-03b-ui-state-spec",
+  "pr_base": "main",
+  "authorization": {
+    "source": "current_user_conversation",
+    "scope": "补齐M0-03页面/组件/字段/角色/异常状态文字规范；常规审查由助手负责；审查无问题后代为合并",
+    "instruction": "你能不能帮我补齐",
+    "merge_instruction": "你要是审查完觉得没问题就替我合并了",
+    "date": "2026-10-17",
+    "timezone": "Asia/Shanghai",
+    "original_timestamp": null,
+    "permalink": null
+  },
+  "pr14": {
+    "head": "257df8ba2761311890acc74b57fba6514b93c64f",
+    "merged": true,
+    "merge_commit": "41a9c6fec5ac2f050f4a5779e4da5557c0ccc05c",
+    "review": "assistant_document_review_and_13_of_13_recheck",
+    "independent_human_review": false
+  },
+  "delivery_status": "prepared_for_assistant_review",
+  "merge_authorization": "approved_by_current_user_conditional_on_satisfactory_review_and_checks",
+  "pr_lifecycle": "draft_until_checks_and_assistant_review_then_ready_and_merge_exact_head",
+  "human_acceptance": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": null
+  },
+  "review_preference": "owner_delegated_routine_document_review_to_assistant; no independent human approval fabricated",
+  "original_archive_acceptance": "not_reviewed",
+  "batch_confirmation": "user_confirmed_final",
+  "full_M0_03": "not_completed",
+  "M0_04": "not_started",
+  "implementation": "not_started",
+  "business_validation": "not_run",
+  "device_validation": "not_run",
+  "deployment": "not_run",
+  "stop_point": "完成本次文档审查与已授权合并后停止，不自动启动下一阶段",
+  "product_approvals_added": false,
+  "app_pending_count": 6,
+  "open_risk_gates": 14
+}

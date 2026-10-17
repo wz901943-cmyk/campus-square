@@ -1,7 +1,7 @@
 # 校园信息广场 · ChatGPT × Codex 知识快照 V1.0
 
-- 生成时间（UTC）：2026-10-17T06:44:38+00:00
-- Git HEAD：32b39f9b0837d94fa3ffa52e919c920276cadc5e
+- 生成时间（UTC）：2026-10-17T07:06:04+00:00
+- Git HEAD：41a9c6fec5ac2f050f4a5779e4da5557c0ccc05c
 - 设计基线：D100，V1.0 冻结、受控变更，M0–M6 阶段交付
 - 注意：这是静态快照；不自动更新 ChatGPT 项目附件，不证明最新 GitHub 仓库状态或业务测试
 
@@ -9,10 +9,10 @@
 
 - PROJECT_CONTEXT.md SHA256 前16位: 61d0be85efc967b4
 - DECISION_LOG.md SHA256 前16位: 9f197b39a8b1d546
-- PROJECT_PROGRESS.md SHA256 前16位: acc4177fcb03690c
-- HANDOFF.md SHA256 前16位: fd78a0a61f06c458
+- PROJECT_PROGRESS.md SHA256 前16位: 36aa3dcbddd00a09
+- HANDOFF.md SHA256 前16位: 2ba0c0b2425126d9
 - SYNC_POLICY.md SHA256 前16位: 4406be6800c896ab
-- AGENTS.md SHA256 前16位: 01f05530d34a9deb
+- AGENTS.md SHA256 前16位: 51e7edb0744ca583
 - docs/requirements/DECISION_MATRIX.md SHA256 前16位: 620d3abb153b826e
 - docs/requirements/PRIORITY_SCOPE.md SHA256 前16位: adee5eaaf2449a88
 - docs/PRD.md SHA256 前16位: 27ca9705119e30be
@@ -276,6 +276,21 @@ PR #9 已合并，本轮 main 观察基准为 `9be5e006b4ca301b3eb6e1cc820efd189
 ---
 
 ## 来源：PROJECT_PROGRESS.md
+
+# 2026-10-17｜M0-03B文字规范补齐及委托审查/合并
+
+- PR #14已按用户新增明确授权，经助手文档审查与13/13复验后合并。当前GitHub main基准 `41a9c6fec5ac2f050f4a5779e4da5557c0ccc05c`；M0-03A原结果不改写，未虚构独立人工APPROVE review。
+- 用户“你能不能帮我补齐”授权本次M0-03B页面/字段/组件/角色/异常状态文字规范；随后“你要是审查完觉得没问题就替我合并了”进一步授权检查及助手审查通过后合并本次文档PR。**该新授权替代旧任务的不得合并/保持Draft停止边界，仅限本次文档及PR #14依赖，不授权产品改动或客户端开发。**
+- 分支`docs/m0-03b-ui-state-spec`以最新main为基准，先提交Draft PR，检查/审查通过后转Ready并按预期HEAD普通Merge；不直接推送main或强推。合并结果/最终main以GitHub实际回读及最终交付为准，本段不预先宣称本次新PR已合并。
+- [M0-03B入口](docs/reviews/M0-03B/README.md)：35个页面族含11表单、16组件、17动作、30通用状态、8类角色；38图及19审计状态组均有对应，原13项发现逐项写明处理/剩余边界。常规审查由助手承担，见[审查记录](docs/reviews/M0-03B/evidence/review_record.json)与[验证报告](docs/reviews/M0-03B/evidence/validation_results.json)。不把助手审查写成独立人工验收。
+- 36图仍user_confirmed_final，另2张旧图及not_reviewed视觉验收保留；两次归档人工验收仍not_reviewed。原图/索引/来源、既有产品决定/P级、旧规范和历史证据不改写；APP-DEC-01～06仍待批，14风险open。标题、标签字典、多人占额、参数及素材/深色配色仍按明确的批准/待决性质处理。
+- 本次补齐的是文字规范，完整M0-03未完成；M0-04、Flutter/HarmonyOS、业务实现、迁移/部署未启动。本次审查与已授权合并完成后停止，不自动推进下一阶段。
+
+<!-- M0_03B_CURRENT_END -->
+
+**以下为M0-03A及更早时点历史原文，按原字节保留。旧PR #14保持Draft/未合并/不启动M0-03B只描述当时状态；其PR已合并，本次有限补齐与条件合并授权以上节为准。旧人工验收或平台/产品限制不因合并自动改变。**
+
+---
 
 # 2026-10-17｜M0-03A有限子任务：现有UI对应审计
 
@@ -601,6 +616,21 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：HANDOFF.md
+
+# 2026-10-17｜M0-03B文字规范补齐及委托审查/合并
+
+- PR #14已按用户新增明确授权，经助手文档审查与13/13复验后合并。当前GitHub main基准 `41a9c6fec5ac2f050f4a5779e4da5557c0ccc05c`；M0-03A原结果不改写，未虚构独立人工APPROVE review。
+- 用户“你能不能帮我补齐”授权本次M0-03B页面/字段/组件/角色/异常状态文字规范；随后“你要是审查完觉得没问题就替我合并了”进一步授权检查及助手审查通过后合并本次文档PR。**该新授权替代旧任务的不得合并/保持Draft停止边界，仅限本次文档及PR #14依赖，不授权产品改动或客户端开发。**
+- 分支`docs/m0-03b-ui-state-spec`以最新main为基准，先提交Draft PR，检查/审查通过后转Ready并按预期HEAD普通Merge；不直接推送main或强推。合并结果/最终main以GitHub实际回读及最终交付为准，本段不预先宣称本次新PR已合并。
+- [M0-03B入口](docs/reviews/M0-03B/README.md)：35个页面族含11表单、16组件、17动作、30通用状态、8类角色；38图及19审计状态组均有对应，原13项发现逐项写明处理/剩余边界。常规审查由助手承担，见[审查记录](docs/reviews/M0-03B/evidence/review_record.json)与[验证报告](docs/reviews/M0-03B/evidence/validation_results.json)。不把助手审查写成独立人工验收。
+- 36图仍user_confirmed_final，另2张旧图及not_reviewed视觉验收保留；两次归档人工验收仍not_reviewed。原图/索引/来源、既有产品决定/P级、旧规范和历史证据不改写；APP-DEC-01～06仍待批，14风险open。标题、标签字典、多人占额、参数及素材/深色配色仍按明确的批准/待决性质处理。
+- 本次补齐的是文字规范，完整M0-03未完成；M0-04、Flutter/HarmonyOS、业务实现、迁移/部署未启动。本次审查与已授权合并完成后停止，不自动推进下一阶段。
+
+<!-- M0_03B_CURRENT_END -->
+
+**以下为M0-03A及更早时点历史原文，按原字节保留。旧PR #14保持Draft/未合并/不启动M0-03B只描述当时状态；其PR已合并，本次有限补齐与条件合并授权以上节为准。旧人工验收或平台/产品限制不因合并自动改变。**
+
+---
 
 # 2026-10-17｜M0-03A有限子任务：现有UI对应审计
 
@@ -953,6 +983,21 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：AGENTS.md
+
+# 2026-10-17｜M0-03B文字规范补齐及委托审查/合并
+
+- PR #14已按用户新增明确授权，经助手文档审查与13/13复验后合并。当前GitHub main基准 `41a9c6fec5ac2f050f4a5779e4da5557c0ccc05c`；M0-03A原结果不改写，未虚构独立人工APPROVE review。
+- 用户“你能不能帮我补齐”授权本次M0-03B页面/字段/组件/角色/异常状态文字规范；随后“你要是审查完觉得没问题就替我合并了”进一步授权检查及助手审查通过后合并本次文档PR。**该新授权替代旧任务的不得合并/保持Draft停止边界，仅限本次文档及PR #14依赖，不授权产品改动或客户端开发。**
+- 分支`docs/m0-03b-ui-state-spec`以最新main为基准，先提交Draft PR，检查/审查通过后转Ready并按预期HEAD普通Merge；不直接推送main或强推。合并结果/最终main以GitHub实际回读及最终交付为准，本段不预先宣称本次新PR已合并。
+- [M0-03B入口](docs/reviews/M0-03B/README.md)：35个页面族含11表单、16组件、17动作、30通用状态、8类角色；38图及19审计状态组均有对应，原13项发现逐项写明处理/剩余边界。常规审查由助手承担，见[审查记录](docs/reviews/M0-03B/evidence/review_record.json)与[验证报告](docs/reviews/M0-03B/evidence/validation_results.json)。不把助手审查写成独立人工验收。
+- 36图仍user_confirmed_final，另2张旧图及not_reviewed视觉验收保留；两次归档人工验收仍not_reviewed。原图/索引/来源、既有产品决定/P级、旧规范和历史证据不改写；APP-DEC-01～06仍待批，14风险open。标题、标签字典、多人占额、参数及素材/深色配色仍按明确的批准/待决性质处理。
+- 本次补齐的是文字规范，完整M0-03未完成；M0-04、Flutter/HarmonyOS、业务实现、迁移/部署未启动。本次审查与已授权合并完成后停止，不自动推进下一阶段。
+
+<!-- M0_03B_CURRENT_END -->
+
+**以下为M0-03A及更早时点历史原文，按原字节保留。旧PR #14保持Draft/未合并/不启动M0-03B只描述当时状态；其PR已合并，本次有限补齐与条件合并授权以上节为准。旧人工验收或平台/产品限制不因合并自动改变。**
+
+---
 
 # 2026-10-17｜M0-03A有限子任务：现有UI对应审计
 
