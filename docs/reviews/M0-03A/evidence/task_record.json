@@ -1,0 +1,64 @@
+{
+  "task_id": "M0-03A",
+  "baseline_main": "32b39f9b0837d94fa3ffa52e919c920276cadc5e",
+  "branch": "docs/m0-03a-ui-crosscheck",
+  "title": "现有UI参考图与需求、文字规范对应审计",
+  "authorization": {
+    "status": "authorized_limited_subtask",
+    "source": "current_user_conversation",
+    "excerpt": "好的，你往下推进",
+    "context": "承接助手已说明的M0-03A：38图逐张映射、差异及缺口清单，独立分支和Draft PR后停止",
+    "date": "2026-10-17",
+    "timezone": "Asia/Shanghai",
+    "original_timestamp": null,
+    "permalink": null
+  },
+  "previous_prs": [
+    {
+      "number": 11,
+      "merged": true,
+      "merge_commit": "06ac761c3df32dac52b62e9958427d4878e2cbdf"
+    },
+    {
+      "number": 12,
+      "merged": true,
+      "merge_commit": "bac9f9f38d59d8f896a9d4c035c5086d8d9914f4"
+    },
+    {
+      "number": 13,
+      "merged": true,
+      "merge_commit": "32b39f9b0837d94fa3ffa52e919c920276cadc5e",
+      "merged_at_utc": "2026-10-17T06:16:48Z"
+    }
+  ],
+  "work_status": "document_audit_prepared_for_owner_review",
+  "pr_required_state": "open_draft_unmerged",
+  "human_acceptance": {
+    "status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": null
+  },
+  "archive_acceptance": "not_reviewed",
+  "batch_image_confirmation": "user_confirmed_final",
+  "original_two_detailed_visual_acceptance": "not_reviewed",
+  "full_m0_03_status": "not_completed_not_authorized_by_this_subtask",
+  "implementation_status": "not_started",
+  "business_validation": "not_run",
+  "device_validation": "not_run",
+  "deployment": "not_run",
+  "pending_app_decisions": 6,
+  "open_risk_gates": 14,
+  "stop_point": "Draft PR提交且文档/完整性检查完成后停止，等待负责人审查；不自动推进完整M0-03、M0-04或客户端开发",
+  "visual_review_method": "All 38 original images opened with view_image in this session; static AI observations, not human approval or functional verification.",
+  "visual_reviewed_at_utc": "2026-10-17T06:34:49.386Z",
+  "scope_exclusions": [
+    "new_ui_design",
+    "image_mutation",
+    "product_approval",
+    "risk_closure",
+    "flutter_or_harmonyos_development",
+    "main_mutation",
+    "merge"
+  ]
+}
