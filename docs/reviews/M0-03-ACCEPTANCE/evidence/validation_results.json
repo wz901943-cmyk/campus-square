@@ -1,0 +1,390 @@
+{
+  "task_id": "M0-03-ACCEPTANCE",
+  "baseline_main": "6c8f401ce9a3282e1e3dc1e9d9988cab7d648f64",
+  "checked_head": "6c8f401ce9a3282e1e3dc1e9d9988cab7d648f64",
+  "checked_at_utc": "2026-10-17T11:58:02.634722+00:00",
+  "status": "passed",
+  "checks": [
+    {
+      "check": "baseline_and_historical_preservation",
+      "passed": true,
+      "baseline_files": 345,
+      "unchanged_files": 338,
+      "historical_bodies_preserved": 6,
+      "allowed_changed_existing": [
+        "AGENTS.md",
+        "CHANGELOG.md",
+        "CHATGPT_KNOWLEDGE_PACK.md",
+        "DECISION_LOG.md",
+        "HANDOFF.md",
+        "PROJECT_CONTEXT.md",
+        "PROJECT_PROGRESS.md"
+      ],
+      "new_files": [
+        "docs/reviews/M0-03-ACCEPTANCE/README.md",
+        "docs/reviews/M0-03-ACCEPTANCE/evidence/acceptance_record.json",
+        "docs/reviews/M0-03-ACCEPTANCE/evidence/validate.py",
+        "docs/reviews/M0-03-ACCEPTANCE/evidence/validation_results.json"
+      ]
+    },
+    {
+      "check": "38_images_decode_hash_and_zip_equality",
+      "passed": true,
+      "image_count": 38,
+      "batch_final_confirmations": 36,
+      "zip_matching_images": 36,
+      "zip_crc_passed": true,
+      "images": [
+        {
+          "path": "docs/design/references/ui-originals/picture/08C047EF-FF44-45E1-B3AB-F7813922A7D8.PNG",
+          "sha256": "2b9526b0e3b300b1ab086c0a6921145d647a6d7544eccba0b9510454af291f6a",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/0D24A454-502D-4269-BC9B-8B1ECD9AEAA0.PNG",
+          "sha256": "f252c4b64126162d57839e7f477d581c1d8b07b0cf4f59f2de2a7b4fbd81fd3f",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/21FB4236-89FC-449A-AEA3-7FBC703ADCAB.PNG",
+          "sha256": "3ba1bb684d68c6db8b68368726ea83e1d6c8e0fc04411a40bda453f4cb07d935",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/2657C0F9-7367-49EC-92E5-02C61B49637A.PNG",
+          "sha256": "2f26b3629dd0158e72e3c7dab1e7d623bd4c1104bd051a7bc21def2bfc8cf4a4",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/37D25186-D7B0-4AC6-AE20-BFE3CA989D0E.PNG",
+          "sha256": "1f89af95468d84c685240bc041a1a51f1a35e3ef016dee538e6be4d763830e77",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/38A311DF-7318-4915-96E9-0FB35E9BA4C4.JPG",
+          "sha256": "292dc62ffda96d33c82980bbece28dc523d5c948756798284938e05d6b8f28f9",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/3EDC36AA-4578-4904-B395-D9266738741A.PNG",
+          "sha256": "b7b31fb07def515cf6a56458ca73d0c84ddd42130fb1a0bdc1a2937e8008e694",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/4159A56F-5AD4-46C7-8A26-2E4990444006.PNG",
+          "sha256": "b410a94abd323e1965fcf6f3183c88be7223a5fff9cb6fd43a82fd7e7402f11d",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/5492FF6D-6C10-4BA5-9BA7-6C418B2F185C.PNG",
+          "sha256": "1df57e3a1060939b070edf803d62229087709d055307f4293c766bdea7ec823b",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/56F09FAF-EF76-4938-ACA4-FC823FC764AC.PNG",
+          "sha256": "ec5e237982b8a7e8fe6ba9c674ab04eb27df567be667a1ab1243dbe8d9da94da",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/56F36708-0061-4793-9E9C-86504A9B683B.PNG",
+          "sha256": "4da7e263307fe083087f4a96749495e27ee008fd1ffe3a122cfc9708755a1212",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/5FC67F68-FA19-4C13-A3C5-33C4412FE31A.PNG",
+          "sha256": "5c4eb5fc02af0714b0a8d48f5f6dffb2ef4058f3066e4b3d7f713a2c517f9fb8",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/62F854A2-C70C-45E9-AA1F-1C34C1D68157.PNG",
+          "sha256": "f72a00c672a33b2530aa45f62b254b5f6e6aa98b8b4f9d5229d55fe9eb82454f",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/693C0D29-62EC-4219-9114-C02A66817D1C.JPG",
+          "sha256": "e54cca766a51a6d8d7c9faa9d7145983afca9fc40ba17a5e94d2a1357534cd9b",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/758BC63C-1EF8-4F9D-94AB-E2C94B5BF97F.PNG",
+          "sha256": "79eee0bb21427ef7eabc04b5ffd12e3c4755e05d109543a2aafd731fd9e3ccd4",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/8355AA6D-1EF5-47A1-9EC5-354A051DF648.PNG",
+          "sha256": "038af3bb62d4b1378f48b54ef01640ad77d6130d55f41fd4a7c48438aab11508",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/86CC650B-3276-4815-9FB6-B6C649A28BBB.PNG",
+          "sha256": "ef27d758f89b7cba3371c30691754dc8590ad4310dd8d25a3f940f8e56bfbad1",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/8D05B79F-06EC-4204-B9BA-ED1B450BFE82.PNG",
+          "sha256": "23ed99d29dea4221e441c71134482efefaafe34a351be8ab2f414cd5d756510e",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/942D02ED-BC78-42D7-A1B6-99E3754C1DDE.PNG",
+          "sha256": "7c322d8a4c91f464f61badcc7eb85a05ce707effb56f70594448ded12a5a40c6",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/99416F68-0E2D-4868-8966-0AECE1E6CAC3.PNG",
+          "sha256": "1fc13dbf3d5340627b67edb6879fbd672ac0e7aab1965cd4298a0db41e415c2e",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/A82D3B93-4183-43B2-BCA8-20E11D1C1AC8.PNG",
+          "sha256": "c384a1cb6369c626b89c5ba497e3af0070749661951ef3443cc6a3b3a9c385db",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/A8A382ED-325C-44C9-8DA6-8F7DB7B01C90.JPG",
+          "sha256": "57f1eb7eeca5dff3f5c096e69c9fc10831dd693f14a6e087b50dc1806a5cd9c6",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/B0257DB4-0888-4267-BBA3-7CCABF4065D5.PNG",
+          "sha256": "af44d49e5b825f007d90416e0eae6be541051412d6b08622f3b0aed1616a1abf",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/BAB81CD5-9978-4CB5-A78F-87645A1FDD12.PNG",
+          "sha256": "465114af25d17d01ab9874bad95f6b018f7e7204ad9a0dcdac23cdb8677d9668",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/C6DD268C-FC6B-45CE-80A4-5FC25E2972D2.PNG",
+          "sha256": "004fdb00faa06e2c8bd70c54133008661302230060c16918787f17ae0b90a047",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/D102377F-7D9C-4231-AC6D-1B46A286195D.PNG",
+          "sha256": "e757228732426489b9d0151a10661d6b3c500ee4d8cc4435a8132530a2dd1cf7",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/D1FC4529-E835-40FE-A8CC-62AD09D6B5CE.PNG",
+          "sha256": "ecd6216977e7d8760217c6f394eff4f2a82fa69e337623c785cc6fbb0d2a7d12",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/D4F10668-8637-4672-B67A-36F254A6704D.PNG",
+          "sha256": "76c70ea9dd4b8be91f64f6d570aaf0efc4a5facb5e1bac81986c71ce41304c8f",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/D5169127-1A46-4478-BDED-96E87658DF25.PNG",
+          "sha256": "75a671b890be3f3e309bd69d602ef6f2e5a899039e092affe3cf55056dd348a0",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/D8C062AF-96FB-456A-9C6C-F5B4534B9A1F.PNG",
+          "sha256": "a804fa0d9970966750e2c29e9c531c2f1c3c0f5db8d60e58ebd3f78182055588",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/DD94A960-DA20-46D2-9D27-26BDFA0B0749.PNG",
+          "sha256": "f5d687132c3e5f8d4b5a199b680fca1aeecca5f94f359c82b0b73183a8875cdb",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/E33B3FCC-A7E6-4C82-B46B-0BA5D273776A.PNG",
+          "sha256": "eace42e78fd330af55e539855ca5671aaa7dc49e1834bf97fd993da5fe6fe3d4",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/E40B7897-9ED6-4B91-B1F4-F5904EEFDA4B.PNG",
+          "sha256": "62c2515f9ab371c3dcbafaa6c90653eb02a3ba4480af3c4c5e8c331099c9d578",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/EEF4ECC7-5E7E-4378-8D8F-47BE24BB161C.JPG",
+          "sha256": "2dba78a7cba9eeb4ec384dbdcccd02a7fd5710ff2be39d46b9aeac75bf308e06",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/F74D3E61-7BD5-466F-9F25-CC26C0E6DCAC.JPG",
+          "sha256": "a66765d0c640e68f289b13c712cfa7035f105bdbb8784c0e2461496eddcdc8ad",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-originals/picture/F7A4C95A-A042-4E45-B0FA-1B349A81386C.PNG",
+          "sha256": "04ed5b84952603dcaabacf62cdc1f56ca6e981648af6fe01e1bf0ccc96a22010",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/homepage-v2.png",
+          "sha256": "9025a72e59be6d0e5b0bc21ab88a5cc3fdfc3002e24ee6c5fd3b9c33052f087d",
+          "decoded": true
+        },
+        {
+          "path": "docs/design/references/ui-three-panel-v1.png",
+          "sha256": "59d12b28c25572436e9685f1825c9a1815eec4b70a8efd203214b98fb95ddb41",
+          "decoded": true
+        }
+      ]
+    },
+    {
+      "check": "32_selected_contrast_pairs_recalculated",
+      "passed": true,
+      "selected_pairs_passed": 32,
+      "minimum_selected_ratio": 4.8883680169834705,
+      "limitation": "Opaque selected color pairs only; no screenshot sampling, gradient, font, or device compliance claim."
+    },
+    {
+      "check": "design_registry_and_parameter_coverage",
+      "passed": true,
+      "pages": 35,
+      "forms": 11,
+      "components": 16,
+      "states": 30,
+      "roles": 8,
+      "image_to_pages": 38,
+      "audit_family_to_pages": 19,
+      "themes": 2,
+      "color_roles_per_theme": 18,
+      "metrics": 23
+    },
+    {
+      "check": "delegated_acceptance_and_remaining_gate_integrity",
+      "passed": true,
+      "input_hashes_verified": 10,
+      "delegated_review_recorded": true,
+      "full_phase_accepted": false,
+      "missing_material_gate_preserved": true
+    },
+    {
+      "check": "markdown_links_and_anchors",
+      "passed": true,
+      "errors": [],
+      "markdown_files": 98,
+      "local_targets_checked": 2378,
+      "local_anchors_checked": 1290,
+      "external_url_occurrences_not_probed": 174,
+      "parser_scope": "Inline/reference links outside code; GFM headings/HTML IDs/line anchors; snapshot uses original source directories."
+    },
+    {
+      "check": "18_knowledge_source_bodies_and_hashes",
+      "passed": true,
+      "errors": [],
+      "source_count": 18,
+      "sources": [
+        {
+          "path": "PROJECT_CONTEXT.md",
+          "normalized_utf8_sha256": "c2f47a1907ed6ec0f054f16b29c61bf5039c66ca526126bf703cfae2e5931639",
+          "index_hash_prefix": "c2f47a1907ed6ec0"
+        },
+        {
+          "path": "DECISION_LOG.md",
+          "normalized_utf8_sha256": "58557419ee0d5792f75b713777b13145aee0d5500d08e36426dd965aefa81ba5",
+          "index_hash_prefix": "58557419ee0d5792"
+        },
+        {
+          "path": "PROJECT_PROGRESS.md",
+          "normalized_utf8_sha256": "a44e2e5127bfbc22c24453e0f3bc22dc53141cebd8abbff2b34fe0dcb787d2ed",
+          "index_hash_prefix": "a44e2e5127bfbc22"
+        },
+        {
+          "path": "HANDOFF.md",
+          "normalized_utf8_sha256": "cb204dcd265072e627d917c5e208014b263cffb17b54b8c7ab124ec00c688698",
+          "index_hash_prefix": "cb204dcd265072e6"
+        },
+        {
+          "path": "SYNC_POLICY.md",
+          "normalized_utf8_sha256": "4406be6800c896abbb70cb0e2f59b8432d7b15ab19fbd20fd0f482bfb520fbad",
+          "index_hash_prefix": "4406be6800c896ab"
+        },
+        {
+          "path": "AGENTS.md",
+          "normalized_utf8_sha256": "e9f2c524d00675f3194e765d8c8d192ef4afc01f3731f9c1443ac677efe36a7b",
+          "index_hash_prefix": "e9f2c524d00675f3"
+        },
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "normalized_utf8_sha256": "620d3abb153b826ee6ebea184a74681d9af88a27976c4de629f7228ffee11528",
+          "index_hash_prefix": "620d3abb153b826e"
+        },
+        {
+          "path": "docs/requirements/PRIORITY_SCOPE.md",
+          "normalized_utf8_sha256": "adee5eaaf2449a889a48991155779a63aca81c1805a4cb3d849c30abb7c12a19",
+          "index_hash_prefix": "adee5eaaf2449a88"
+        },
+        {
+          "path": "docs/PRD.md",
+          "normalized_utf8_sha256": "27ca9705119e30bee6c3eba49468662941bb5b43e563cc5116e90473d973de94",
+          "index_hash_prefix": "27ca9705119e30be"
+        },
+        {
+          "path": "docs/TECHNICAL_ARCHITECTURE.md",
+          "normalized_utf8_sha256": "f6d1a4a0580e86fd482924c74822f4bdcea1e573e1b4747b820f888ba28e18e9",
+          "index_hash_prefix": "f6d1a4a0580e86fd"
+        },
+        {
+          "path": "docs/DATABASE_DESIGN.md",
+          "normalized_utf8_sha256": "177e613997fd342eea8a2cfbd1862f8c8c6063126e05fbe917c4c233e72d1982",
+          "index_hash_prefix": "177e613997fd342e"
+        },
+        {
+          "path": "docs/ENGINEERING_STANDARDS.md",
+          "normalized_utf8_sha256": "61d60aaeadf34877863d6e60526c859539a8e392f537e44dfbd2bccde877c03b",
+          "index_hash_prefix": "61d60aaeadf34877"
+        },
+        {
+          "path": "docs/CODEX_DEVELOPMENT_PLAN.md",
+          "normalized_utf8_sha256": "c0edb92d58a1128c3c6b24ed143bbcf7b7f03f543830506b617940271ed40ac2",
+          "index_hash_prefix": "c0edb92d58a1128c"
+        },
+        {
+          "path": "docs/design/UI_DESIGN_SYSTEM.md",
+          "normalized_utf8_sha256": "ac55d3f770fc5fb0edfe635c63be4789155c183c8909ffdd44314ed745e1316d",
+          "index_hash_prefix": "ac55d3f770fc5fb0"
+        },
+        {
+          "path": "docs/design/UI_AND_INTERACTION.md",
+          "normalized_utf8_sha256": "fa83c8bfe13ae94495f59e511aaba20088995715b1260408fab2e62d216d5c3c",
+          "index_hash_prefix": "fa83c8bfe13ae944"
+        },
+        {
+          "path": "docs/design/PUBLISH_FORM_COMMON_SPEC.md",
+          "normalized_utf8_sha256": "bcd64ae7ff9231869d65118f5902b3758f562c1bb32ee25aaada294f5fa4af36",
+          "index_hash_prefix": "bcd64ae7ff923186"
+        },
+        {
+          "path": "docs/testing/TEST_PLAN.md",
+          "normalized_utf8_sha256": "9918e3c46b2700c7d0f95bc5cc7e21b5599959f7d511e8a02433f13e74ed274c",
+          "index_hash_prefix": "9918e3c46b2700c7"
+        },
+        {
+          "path": "docs/decisions/CHANGE_CONTROL.md",
+          "normalized_utf8_sha256": "e63a525ce04fecf66a9725997d0abca7b6f0c75f368fc382aafb7121ecd5221b",
+          "index_hash_prefix": "e63a525ce04fecf6"
+        }
+      ],
+      "generation_head": "6c8f401ce9a3282e1e3dc1e9d9988cab7d648f64",
+      "hash_convention": "Universal-newline text re-encoded UTF-8; distinct from raw byte SHA-256."
+    },
+    {
+      "check": "sensitive_file_patterns",
+      "passed": true,
+      "errors": [],
+      "files_scanned": 311,
+      "word_xml_members_scanned": 70,
+      "findings": [],
+      "limitation": "Pattern scan cannot prove absence of every private fact or secret; no matched content emitted."
+    }
+  ],
+  "validation_scope": "Document integrity and color mathematics; separate from design judgment and complete phase acceptance.",
+  "design_review": "delegated_assistant_design_acceptance",
+  "full_phase_acceptance": "not_accepted_pending_reusable_assets",
+  "runtime_device_tests": "not_run_reserved_for_later_stages",
+  "deployment": "not_run",
+  "environment": {
+    "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "self_hash_excluded": true,
+  "checked_tree": "working files at checked_head plus allowed current changes; validation report itself excluded from self-hashing"
+}
