@@ -1,3 +1,15 @@
+# 2026-10-17｜M0-03 App 图标用户暂选补充
+
+- 负责人查看圆角效果后明确：“可以，暂定这个了，是不是要写进M0-03”。当前暂选「右下探头兔」：奶白兔头、浅杏底、暖灰五官，折耳、斜向构图与简约纸片质感；状态仅为 user_provisionally_selected，非最终冻结。
+- [图标及来源](docs/design/app-icon/v0-provisional/README.md)保存方形设计源图、圆角效果 PNG、实际提示词和 SHA-256；[M0-03 补充记录](docs/reviews/M0-03-ACCEPTANCE/APP_ICON_ADDENDUM.md)说明确认范围。圆角图是 AI 编辑预览；正式平台尺寸、蒙版、安全区与设备效果留待实施时导出验证。
+- 原47素材、38原图、历史验收与 UIC-P01～03/D/SC/P 级保持；不引入专属吉祥物或互动功能。M0-03 原设计阶段委托验收结论保留，6 APP 待决与14风险仍开。本轮仅更新既有 PR #18 的设计记录，保持 Draft/未合并，不启动后续实施。
+
+<!-- M0_03_APP_ICON_PROVISIONAL_END -->
+
+以下为本次图标暂选补充前的历史正文，按原始字节保留；旧“本轮”检查与验收对应各自时点。
+
+---
+
 # 2026-10-17｜M0-03设计阶段委托验收通过
 
 - 负责人再次明确委托“M0-03你帮我验收了吧”。助手复查后给出**M0-03设计阶段 accepted_by_delegated_assistant**，见[最终验收报告](docs/reviews/M0-03-ACCEPTANCE/FINAL_ACCEPTANCE.md)和[验收记录](docs/reviews/M0-03-ACCEPTANCE/evidence/final_acceptance.json)。不是独立人工review或上线验收。

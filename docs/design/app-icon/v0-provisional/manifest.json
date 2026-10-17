@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "asset_id": "M0-03-APP-ICON-01",
+  "status": "user_provisionally_selected",
+  "selection_date": "2026-10-17",
+  "timezone": "Asia/Shanghai",
+  "selected_preview": "rounded-preview.png",
+  "design_source": "design-source-square.png",
+  "decision_source": "current conversation",
+  "approver": "current_user",
+  "exact_message_time": null,
+  "message_url": null,
+  "selection_quote": "可以，暂定这个了，是不是要写进M0-03",
+  "prior_square_selection_quote": "这个还可以，暂定这个吧",
+  "brief": "奶白兔头、浅杏底、暖灰五官，右下探头、折耳、斜向构图，简约纸片质感",
+  "generation_tool": "built-in image_gen",
+  "generation_model_identifier": null,
+  "rounded_edit_semantics": "AI edited preview, not a pixel-exact deterministic corner mask",
+  "production_export_status": "not_started",
+  "device_crop_validation": "not_run",
+  "final_design_approval": false,
+  "assets": [
+    {
+      "file": "design-source-square.png",
+      "role": "design_source_square",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "sha256": "051562ad455fc984c53d8d37249f44dc1cebe8f4fcf0bb8a1e249acab6899915",
+      "bytes": 2279793,
+      "prompt": "design-source.prompt.txt",
+      "prompt_sha256": "d34bdaae3edf933bca886c45889c29df40f01c215be2947171ee7e1cd4db5cb6"
+    },
+    {
+      "file": "rounded-preview.png",
+      "role": "ai_edited_rounded_preview",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "sha256": "0d598adac242b95addd560bdb5d51fb39795888ecd39c9e3fce2f5cfd392f3e4",
+      "bytes": 1981170,
+      "prompt": "rounded-preview.prompt.txt",
+      "prompt_sha256": "9c5f08361c4a124db52fa69cbbf37d08e85063af337e632c4ed69abcb03b56e1",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

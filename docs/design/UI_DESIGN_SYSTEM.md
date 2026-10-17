@@ -1,3 +1,11 @@
+# 2026-10-17｜App 启动图标暂选
+
+负责人已暂选奶白/浅杏「右下探头兔」圆角效果，状态 **user_provisionally_selected**，未最终冻结。[源图、效果、来源与提示词](app-icon/v0-provisional/README.md)，[M0-03 补充记录](../reviews/M0-03-ACCEPTANCE/APP_ICON_ADDENDUM.md)。本选择只增加 App 启动图标设计参考，不替换页面内既有手绘图标、主题或白兔插画规范，不增加角色互动或专属吉祥物功能。AI 编辑的圆角效果仅供预览，正式资源导出和平台遮罩/安全区另行验证。
+
+以下原规范与历史状态按原始字节保留。
+
+---
+
 # 2026-10-17｜PR #12 合并后当前状态
 
 - **PR #11、PR #12 均已 closed / merged 到 main。** PR #11 合并提交 `06ac761c3df32dac52b62e9958427d4878e2cbdf`，北京时间13:44:25；PR #12 合并提交 `bac9f9f38d59d8f896a9d4c035c5086d8d9914f4`，北京时间13:58:35。此次 GitHub 实时拉取的 **main HEAD 为 `bac9f9f38d59d8f896a9d4c035c5086d8d9914f4`**，这是本轮基准，不能冒充本次新修正 PR 的最终 HEAD。

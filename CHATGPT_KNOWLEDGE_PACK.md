@@ -1,16 +1,16 @@
 # 校园信息广场 · ChatGPT × Codex 知识快照 V1.0
 
-- 生成时间（UTC）：2026-10-17T13:15:00+00:00
-- Git HEAD：9bbe66f2cd00591acd4955dffe147db50c4850d7
+- 生成时间（UTC）：2026-10-17T14:34:25+00:00
+- Git HEAD：1bc7609d98ff5131124409e5651f6bd18439fa50
 - 设计基线：D100，V1.0 冻结、受控变更，M0–M6 阶段交付
 - 注意：这是静态快照；不自动更新 ChatGPT 项目附件，不证明最新 GitHub 仓库状态或业务测试
 
 ## 知识源索引
 
-- PROJECT_CONTEXT.md SHA256 前16位: 590f24ce3962fe8d
-- DECISION_LOG.md SHA256 前16位: 96300bc01804093d
-- PROJECT_PROGRESS.md SHA256 前16位: 661d14db3cf0e96c
-- HANDOFF.md SHA256 前16位: 9308ca2fec1bac38
+- PROJECT_CONTEXT.md SHA256 前16位: ea6c139c2c893fbf
+- DECISION_LOG.md SHA256 前16位: 206b0792dec2b880
+- PROJECT_PROGRESS.md SHA256 前16位: 0cf9ac8ae18f65cf
+- HANDOFF.md SHA256 前16位: 83f60ffd0db5cc29
 - SYNC_POLICY.md SHA256 前16位: 4406be6800c896ab
 - AGENTS.md SHA256 前16位: 78b4093a685fafc1
 - docs/requirements/DECISION_MATRIX.md SHA256 前16位: 620d3abb153b826e
@@ -20,7 +20,7 @@
 - docs/DATABASE_DESIGN.md SHA256 前16位: 177e613997fd342e
 - docs/ENGINEERING_STANDARDS.md SHA256 前16位: 61d60aaeadf34877
 - docs/CODEX_DEVELOPMENT_PLAN.md SHA256 前16位: c0edb92d58a1128c
-- docs/design/UI_DESIGN_SYSTEM.md SHA256 前16位: ac55d3f770fc5fb0
+- docs/design/UI_DESIGN_SYSTEM.md SHA256 前16位: a8732117d068ac1c
 - docs/design/UI_AND_INTERACTION.md SHA256 前16位: fa83c8bfe13ae944
 - docs/design/PUBLISH_FORM_COMMON_SPEC.md SHA256 前16位: bcd64ae7ff923186
 - docs/testing/TEST_PLAN.md SHA256 前16位: 9918e3c46b2700c7
@@ -29,6 +29,18 @@
 ---
 
 ## 来源：PROJECT_CONTEXT.md
+
+# 2026-10-17｜M0-03 App 图标用户暂选补充
+
+- 负责人查看圆角效果后明确：“可以，暂定这个了，是不是要写进M0-03”。当前暂选「右下探头兔」：奶白兔头、浅杏底、暖灰五官，折耳、斜向构图与简约纸片质感；状态仅为 user_provisionally_selected，非最终冻结。
+- [图标及来源](docs/design/app-icon/v0-provisional/README.md)保存方形设计源图、圆角效果 PNG、实际提示词和 SHA-256；[M0-03 补充记录](docs/reviews/M0-03-ACCEPTANCE/APP_ICON_ADDENDUM.md)说明确认范围。圆角图是 AI 编辑预览；正式平台尺寸、蒙版、安全区与设备效果留待实施时导出验证。
+- 原47素材、38原图、历史验收与 UIC-P01～03/D/SC/P 级保持；不引入专属吉祥物或互动功能。M0-03 原设计阶段委托验收结论保留，6 APP 待决与14风险仍开。本轮仅更新既有 PR #18 的设计记录，保持 Draft/未合并，不启动后续实施。
+
+<!-- M0_03_APP_ICON_PROVISIONAL_END -->
+
+以下为本次图标暂选补充前的历史正文，按原始字节保留；旧“本轮”检查与验收对应各自时点。
+
+---
 
 # 2026-10-17｜M0-03设计阶段委托验收通过
 
@@ -183,6 +195,18 @@ GitHub 仓库经审批合并后的代码、文档与实际测试为权威事实�
 ---
 
 ## 来源：DECISION_LOG.md
+
+# 2026-10-17｜M0-03 App 图标用户暂选补充
+
+- 负责人查看圆角效果后明确：“可以，暂定这个了，是不是要写进M0-03”。当前暂选「右下探头兔」：奶白兔头、浅杏底、暖灰五官，折耳、斜向构图与简约纸片质感；状态仅为 user_provisionally_selected，非最终冻结。
+- [图标及来源](docs/design/app-icon/v0-provisional/README.md)保存方形设计源图、圆角效果 PNG、实际提示词和 SHA-256；[M0-03 补充记录](docs/reviews/M0-03-ACCEPTANCE/APP_ICON_ADDENDUM.md)说明确认范围。圆角图是 AI 编辑预览；正式平台尺寸、蒙版、安全区与设备效果留待实施时导出验证。
+- 原47素材、38原图、历史验收与 UIC-P01～03/D/SC/P 级保持；不引入专属吉祥物或互动功能。M0-03 原设计阶段委托验收结论保留，6 APP 待决与14风险仍开。本轮仅更新既有 PR #18 的设计记录，保持 Draft/未合并，不启动后续实施。
+
+<!-- M0_03_APP_ICON_PROVISIONAL_END -->
+
+以下为本次图标暂选补充前的历史正文，按原始字节保留；旧“本轮”检查与验收对应各自时点。
+
+---
 
 # 2026-10-17｜M0-03设计阶段委托验收通过
 
@@ -373,6 +397,18 @@ PR #9 已合并，本轮 main 观察基准为 `9be5e006b4ca301b3eb6e1cc820efd189
 ---
 
 ## 来源：PROJECT_PROGRESS.md
+
+# 2026-10-17｜M0-03 App 图标用户暂选补充
+
+- 负责人查看圆角效果后明确：“可以，暂定这个了，是不是要写进M0-03”。当前暂选「右下探头兔」：奶白兔头、浅杏底、暖灰五官，折耳、斜向构图与简约纸片质感；状态仅为 user_provisionally_selected，非最终冻结。
+- [图标及来源](docs/design/app-icon/v0-provisional/README.md)保存方形设计源图、圆角效果 PNG、实际提示词和 SHA-256；[M0-03 补充记录](docs/reviews/M0-03-ACCEPTANCE/APP_ICON_ADDENDUM.md)说明确认范围。圆角图是 AI 编辑预览；正式平台尺寸、蒙版、安全区与设备效果留待实施时导出验证。
+- 原47素材、38原图、历史验收与 UIC-P01～03/D/SC/P 级保持；不引入专属吉祥物或互动功能。M0-03 原设计阶段委托验收结论保留，6 APP 待决与14风险仍开。本轮仅更新既有 PR #18 的设计记录，保持 Draft/未合并，不启动后续实施。
+
+<!-- M0_03_APP_ICON_PROVISIONAL_END -->
+
+以下为本次图标暂选补充前的历史正文，按原始字节保留；旧“本轮”检查与验收对应各自时点。
+
+---
 
 # 2026-10-17｜M0-03设计阶段委托验收通过
 
@@ -771,6 +807,18 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：HANDOFF.md
+
+# 2026-10-17｜M0-03 App 图标用户暂选补充
+
+- 负责人查看圆角效果后明确：“可以，暂定这个了，是不是要写进M0-03”。当前暂选「右下探头兔」：奶白兔头、浅杏底、暖灰五官，折耳、斜向构图与简约纸片质感；状态仅为 user_provisionally_selected，非最终冻结。
+- [图标及来源](docs/design/app-icon/v0-provisional/README.md)保存方形设计源图、圆角效果 PNG、实际提示词和 SHA-256；[M0-03 补充记录](docs/reviews/M0-03-ACCEPTANCE/APP_ICON_ADDENDUM.md)说明确认范围。圆角图是 AI 编辑预览；正式平台尺寸、蒙版、安全区与设备效果留待实施时导出验证。
+- 原47素材、38原图、历史验收与 UIC-P01～03/D/SC/P 级保持；不引入专属吉祥物或互动功能。M0-03 原设计阶段委托验收结论保留，6 APP 待决与14风险仍开。本轮仅更新既有 PR #18 的设计记录，保持 Draft/未合并，不启动后续实施。
+
+<!-- M0_03_APP_ICON_PROVISIONAL_END -->
+
+以下为本次图标暂选补充前的历史正文，按原始字节保留；旧“本轮”检查与验收对应各自时点。
+
+---
 
 # 2026-10-17｜M0-03设计阶段委托验收通过
 
@@ -2273,6 +2321,14 @@ D099 确定顺序：M0 工程准备 → M1 账号认证 → M2 信息广场 → 
 ---
 
 ## 来源：docs/design/UI_DESIGN_SYSTEM.md
+
+# 2026-10-17｜App 启动图标暂选
+
+负责人已暂选奶白/浅杏「右下探头兔」圆角效果，状态 **user_provisionally_selected**，未最终冻结。[源图、效果、来源与提示词](app-icon/v0-provisional/README.md)，[M0-03 补充记录](../reviews/M0-03-ACCEPTANCE/APP_ICON_ADDENDUM.md)。本选择只增加 App 启动图标设计参考，不替换页面内既有手绘图标、主题或白兔插画规范，不增加角色互动或专属吉祥物功能。AI 编辑的圆角效果仅供预览，正式资源导出和平台遮罩/安全区另行验证。
+
+以下原规范与历史状态按原始字节保留。
+
+---
 
 # 2026-10-17｜PR #12 合并后当前状态
 
