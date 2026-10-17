@@ -1,0 +1,54 @@
+{
+  "task": "M0-05",
+  "reviewer": "Codex assistant",
+  "reviewer_type": "delegated_assistant",
+  "reviewed_at_utc": "2026-10-17T16:05:58.679276+00:00",
+  "delegation_text": "你帮我验收了就行",
+  "review_scope": [
+    "69项来源精确摘录与原批准核对",
+    "14角色/40规则/67书面场景逐项检查",
+    "身份/关系条件不是OR授权",
+    "匿名单帖/单会话标识与跨功能投影",
+    "字段/任务/MFA/撤权/敏感权限默认拒绝",
+    "原D/35REQ/SC/UIC/P级与历史/其他工作区保护"
+  ],
+  "findings": [
+    {
+      "id": "RV-01",
+      "status": "resolved",
+      "finding": "首次来源表摘录摘要未同步及相对链接错误",
+      "resolution": "已修正导航与链接，失败原记录保留，原检查规则不削弱"
+    },
+    {
+      "id": "RV-02",
+      "status": "resolved_before_validation",
+      "finding": "资源owner/member容易误解成单独授权，未认证资料修改边界需明确",
+      "resolution": "增加身份与上下文共同前置；公开资料修改须已定义字段合同，未认证其他写入不默认放行"
+    },
+    {
+      "id": "RV-03",
+      "status": "resolved_before_validation",
+      "finding": "UIC-P03提案需与正式批准来源共同关联",
+      "resolution": "补充原批准记录及UIB角色原文的精确来源/哈希"
+    },
+    {
+      "id": "RV-04",
+      "status": "open_implementation_gate",
+      "finding": "真实敏感人员/审批链与若干下游合同未具备",
+      "resolution": "矩阵明确pending/当前拒绝，未增加敏感权限；留对应合同与批准门禁，不阻断本轮设计交付"
+    }
+  ],
+  "blocking_document_findings": [],
+  "remaining_implementation_gates": [
+    "APP-DEC-01..06全部待批与14项原风险open",
+    "敏感调阅/匿名追溯/赋权/解冻的实际人员及批准复核链未配置，未授权分支拒绝",
+    "请求预览/次数、拉黑后历史与安全恢复入口待M0-06合同",
+    "校友现场履行、拼车同行资格/代授权待具体合同",
+    "匿名评价/统计投影及数据用途/期限待M0-06/07",
+    "MFA实现、候选会话数值与撤权传播尚未运行验证",
+    "M0整体、M0-04独立人验、PR合并及上线独立记录"
+  ],
+  "independent_review": false,
+  "business_or_security_runtime_test": "not_run",
+  "merge_approved": false
+}
