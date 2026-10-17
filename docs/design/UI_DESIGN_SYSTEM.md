@@ -1,3 +1,19 @@
+# 2026-10-17｜两次 UI 归档已在 PR #12 协调保留
+
+PR #11 已合并到 main `06ac761c3df32dac52b62e9958427d4878e2cbdf`，本分支已整合该基准。36张批量原图全部保持 **user_confirmed_final**，见 [逐图索引](references/UI_REFERENCE_INDEX.md) 与 [清单](references/UI_REFERENCE_MANIFEST.json)；先前首页与三联规范图也同时保留，见 [来源登记](references/README.md) 和 [sources.json](references/sources.json)。合计38张原图，两个归档集合无字节相同重复，不删除相似页面。
+
+下方两次归档的新增说明及原文字规范均完整保留。旧未合并和待确认措辞按各自原时点阅读，不回退36图的最终确认；文字规范技术细化、素材许可、业务实现和归档交付人工验收分别处理。本次只同步文档与原图，PR #12 仍 Draft / 未合并，人工验收 not_reviewed；不启动 M0-03A、完整 M0-03 或 Flutter 开发。详见 [同步报告](../sync/PR12_UI_ARCHIVE_RECONCILIATION_20261017.md)。
+
+---
+
+# 2026-10-17｜本批36张 UI 参考图已由用户最终确认
+
+本次 `picture.zip` 的全部36张图片均登记为 **`user_confirmed_final`**，完整编号、页面/交互状态、尺寸、SHA-256及原图链接见 [UI_REFERENCE_INDEX.md](references/UI_REFERENCE_INDEX.md) 与 [机器清单](references/UI_REFERENCE_MANIFEST.json)。来源为用户本次明确指令，正式登记见 [UI-REF-FINAL-20261017](../../DECISION_LOG.md)。不同截图与状态全部保留，不标记为历史稿、废弃稿或待确认设计。
+
+下方原有“初稿/待最终确认”等文字保留其原时点语境，不覆盖本批36张参考图的最终确认。文字规范中的技术细化、具体实现与素材许可不等于图片确认状态；本包没有提供独立插画/图标/字体素材，许可仍未核实。图中元素和示例参数不作为额外实施授权，不启动 M0-03A/完整 M0-03，不生成新图片或 Flutter 代码；归档交付 Draft PR 的人工审查另行等待负责人。
+
+---
+
 # 2026-10-17｜用户 UI 原图归档（独立 Draft PR 待审）
 
 用户本次提供并授权原样归档 [首页原图](references/homepage-v2.png) 与 [三联 UI 原图](references/ui-three-panel-v1.png)；原文件名、来源、SHA-256、版本标签和未知信息见 [参考图来源登记](references/README.md) 与 [机器清单](references/sources.json)。本次归档交付人工验收 `not_reviewed`，未合并；不启动完整 M0-03。

@@ -1,3 +1,9 @@
+# 2026-10-17｜本次任务边界与最新状态
+
+PR #11 已于北京时间13:44:25合并，main核验基准 `06ac761c3df32dac52b62e9958427d4878e2cbdf`；本次仅获授权将其安全同步到既有 PR #12，协调五份重叠文档、刷新知识包并执行适用检查。PR #12 保持 Open / Draft / 未合并，交付人验 not_reviewed；36图均 user_confirmed_final，另两张首页/三联图同时保留。下方各旧“PR #11 未合并”和此前任务授权文字按原时点保留；当前授权与停止条件以本节、PROJECT_PROGRESS、HANDOFF及[同步报告](docs/sync/PR12_UI_ARCHIVE_RECONCILIATION_20261017.md)为准。不修改main、不合并PR #12、不启动M0-03A/完整M0-03或Flutter开发；完成后停止。
+
+---
+
 # 2026-10-17｜PR #9 合并后权威状态同步
 
 - GitHub 实时核验（UTC 2026-10-17T02:03:52.576Z）：**[PR #9](https://github.com/wz901943-cmyk/campus-square/pull/9) 已 closed / merged，目标 main**；北京时间 2026-10-17 09:53:49 合并。普通 Merge 提交及本轮基准 main HEAD 均为 `9be5e006b4ca301b3eb6e1cc820efd1890b0f1e8`；这是观察/生成基准，最终交付提交以新 PR 的实际 HEAD 为准。

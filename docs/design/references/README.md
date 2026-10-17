@@ -1,3 +1,11 @@
+# 2026-10-17｜PR #11 合并后的来源目录状态
+
+先前两张首页/三联规范原图已随 PR #11 合并至 main `06ac761c3df32dac52b62e9958427d4878e2cbdf`；本分支只将该基准整合到仍为 Draft 的 PR #12。另36张批量图全部 `user_confirmed_final`，见 [批量索引](UI_REFERENCE_INDEX.md) 与 [批量清单](UI_REFERENCE_MANIFEST.json)，合计38张原图均保留。两个来源清单和图片字节不改写；PR合并不自动代表独立人验、详细视觉或素材许可通过。
+
+下方为 PR #11 归档交付时点的原始来源记录，旧“未合并/待审”按原时点阅读；不回退36图最终确认。PR #12 同步报告见 [本轮记录](../../sync/PR12_UI_ARCHIVE_RECONCILIATION_20261017.md)。本次交付人验 not_reviewed，不启动 M0-03A 或 Flutter 开发。
+
+---
+
 # 用户提供的 UI 原图来源登记（2026-10-17）
 
 状态：两张原图已在本独立分支原样归档，随 Draft PR 待人工审查；未合并到 main，归档交付人工验收 `not_reviewed`。本次不启动完整 M0-03。

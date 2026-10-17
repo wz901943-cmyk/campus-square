@@ -1,0 +1,118 @@
+[
+  {
+    "argv": [
+      "git",
+      "merge",
+      "--no-ff",
+      "--no-commit",
+      "06ac761c3df32dac52b62e9958427d4878e2cbdf"
+    ],
+    "cwd": "D:\\suyin\\ui-reference-batch-20261017",
+    "started_at_utc": "2026-10-17T05:49:23.483075+00:00",
+    "finished_at_utc": "2026-10-17T05:49:23.733073+00:00",
+    "exit_code": 1,
+    "stdout": "Auto-merging CHANGELOG.md\nCONFLICT (content): Merge conflict in CHANGELOG.md\nAuto-merging CHATGPT_KNOWLEDGE_PACK.md\nCONFLICT (content): Merge conflict in CHATGPT_KNOWLEDGE_PACK.md\nAuto-merging HANDOFF.md\nCONFLICT (content): Merge conflict in HANDOFF.md\nAuto-merging PROJECT_PROGRESS.md\nCONFLICT (content): Merge conflict in PROJECT_PROGRESS.md\nAuto-merging docs/design/UI_DESIGN_SYSTEM.md\nCONFLICT (content): Merge conflict in docs/design/UI_DESIGN_SYSTEM.md\nAutomatic merge failed; fix conflicts and then commit the result.\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "python",
+      "-X",
+      "utf8",
+      "D:\\suyin\\ui-reference-pr12-sync-tools-20261017\\reconcile.py"
+    ],
+    "cwd": "D:\\suyin\\ui-reference-batch-20261017",
+    "started_at_utc": "2026-10-17T05:49:27.792551+00:00",
+    "finished_at_utc": "2026-10-17T05:49:30.738805+00:00",
+    "exit_code": 0,
+    "stdout": "{\"coordinated_files\": 5, \"exact_source_blocks_preserved\": 8, \"archive_images\": 38, \"report\": \"docs/sync/PR12_UI_ARCHIVE_RECONCILIATION_20261017.md\"}\r\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "python",
+      "-X",
+      "utf8",
+      "scripts/build_chatgpt_pack.py"
+    ],
+    "cwd": "D:\\suyin\\ui-reference-batch-20261017",
+    "started_at_utc": "2026-10-17T05:49:39.450954+00:00",
+    "finished_at_utc": "2026-10-17T05:49:39.866985+00:00",
+    "exit_code": 0,
+    "stdout": "生成：D:\\suyin\\ui-reference-batch-20261017\\CHATGPT_KNOWLEDGE_PACK.md (282,921 bytes)，Git HEAD=1057ee12baecb17c79f382aa83f74db24f4fe15c\r\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "python",
+      "-X",
+      "utf8",
+      "scripts/check_knowledge.py"
+    ],
+    "cwd": "D:\\suyin\\ui-reference-batch-20261017",
+    "started_at_utc": "2026-10-17T05:50:42.471745+00:00",
+    "finished_at_utc": "2026-10-17T05:50:42.735941+00:00",
+    "exit_code": 0,
+    "stdout": "知识文件结构通过；未检查功能代码、测试或上线资格。\r\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "python",
+      "-X",
+      "utf8",
+      "D:\\suyin\\ui-reference-pr12-sync-tools-20261017\\verify.py",
+      "working"
+    ],
+    "cwd": "D:\\suyin\\ui-reference-batch-20261017",
+    "started_at_utc": "2026-10-17T05:50:43.946709+00:00",
+    "finished_at_utc": "2026-10-17T05:50:52.211370+00:00",
+    "exit_code": 1,
+    "stdout": "{\"check\": \"ordinary_merge_lineage_and_local_main_unchanged\", \"passed\": true, \"errors\": []}\r\n{\"check\": \"both_parent_file_union_and_exact_unchanged_bytes\", \"passed\": false, \"errors\": [\"AssertionError: DECISION_LOG.md\"]}\r\n{\"check\": \"both_archival_text_additions_and_original_bodies_preserved\", \"passed\": true, \"errors\": []}\r\n{\"check\": \"36_images_ZIP_CRC_raw_bytes_hash_size_format_complete_decode\", \"passed\": true, \"errors\": []}\r\n{\"check\": \"36_unique_ID_index_hash_metadata_and_final_confirmation\", \"passed\": true, \"errors\": []}\r\n{\"check\": \"homepage_and_three_panel_main_originals_preserved\", \"passed\": true, \"errors\": []}\r\n{\"check\": \"combined_38_image_inventory_and_duplicate_comparisons\", \"passed\": true, \"errors\": []}\r\n{\"check\": \"existing_six_pending_decisions_fourteen_open_gates\", \"passed\": true, \"errors\": []}\r\n{\"check\": \"original_18_source_knowledge_body_index_hash_check\", \"passed\": true, \"errors\": []}\r\n{\"check\": \"original_all_Markdown_local_link_check\", \"passed\": true, \"errors\": []}\r\n{\"check\": \"original_changed_file_sensitive_pattern_check\", \"passed\": true, \"errors\": []}\r\n{\"check\": \"all_repository_JSON_syntax\", \"passed\": true, \"errors\": []}\r\n{\"check\": \"no_unresolved_conflict_markers\", \"passed\": true, \"errors\": []}\r\n{\"check\": \"other_original_workspaces_untouched\", \"passed\": true, \"errors\": []}\r\n{\"check\": \"verification_is_read_only\", \"passed\": true, \"errors\": []}\r\n{\"passed\": false, \"passed_groups\": 14, \"total_groups\": 15, \"report\": \"D:\\\\suyin\\\\ui-reference-pr12-sync-tools-20261017\\\\validation_working.json\"}\r\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "python",
+      "-X",
+      "utf8",
+      "D:\\suyin\\ui-reference-pr12-sync-tools-20261017\\verify.py",
+      "corrected"
+    ],
+    "cwd": "D:\\suyin\\ui-reference-batch-20261017",
+    "started_at_utc": "2026-10-17T05:51:31.264124+00:00",
+    "finished_at_utc": "2026-10-17T05:51:39.367962+00:00",
+    "exit_code": 0,
+    "stdout": "{\"check\": \"ordinary_merge_lineage_and_local_main_unchanged\", \"passed\": true, \"errors\": []}\r\n{\"check\": \"both_parent_file_union_and_exact_unchanged_bytes\", \"passed\": true, \"errors\": []}\r\n{\"check\": \"both_archival_text_additions_and_original_bodies_preserved\", \"passed\": true, \"errors\": []}\r\n{\"check\": \"36_images_ZIP_CRC_raw_bytes_hash_size_format_complete_decode\", \"passed\": true, \"errors\": []}\r\n{\"check\": \"36_unique_ID_index_hash_metadata_and_final_confirmation\", \"passed\": true, \"errors\": []}\r\n{\"check\": \"homepage_and_three_panel_main_originals_preserved\", \"passed\": true, \"errors\": []}\r\n{\"check\": \"combined_38_image_inventory_and_duplicate_comparisons\", \"passed\": true, \"errors\": []}\r\n{\"check\": \"existing_six_pending_decisions_fourteen_open_gates\", \"passed\": true, \"errors\": []}\r\n{\"check\": \"original_18_source_knowledge_body_index_hash_check\", \"passed\": true, \"errors\": []}\r\n{\"check\": \"original_all_Markdown_local_link_check\", \"passed\": true, \"errors\": []}\r\n{\"check\": \"original_changed_file_sensitive_pattern_check\", \"passed\": true, \"errors\": []}\r\n{\"check\": \"all_repository_JSON_syntax\", \"passed\": true, \"errors\": []}\r\n{\"check\": \"no_unresolved_conflict_markers\", \"passed\": true, \"errors\": []}\r\n{\"check\": \"other_original_workspaces_untouched\", \"passed\": true, \"errors\": []}\r\n{\"check\": \"verification_is_read_only\", \"passed\": true, \"errors\": []}\r\n{\"passed\": true, \"passed_groups\": 15, \"total_groups\": 15, \"report\": \"D:\\\\suyin\\\\ui-reference-pr12-sync-tools-20261017\\\\validation_corrected.json\"}\r\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "git",
+      "-c",
+      "core.whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol",
+      "diff",
+      "--check"
+    ],
+    "cwd": "D:\\suyin\\ui-reference-batch-20261017",
+    "started_at_utc": "2026-10-17T05:51:51.583162+00:00",
+    "finished_at_utc": "2026-10-17T05:51:51.701148+00:00",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "git",
+      "fsck",
+      "--full",
+      "--no-dangling"
+    ],
+    "cwd": "D:\\suyin\\ui-reference-batch-20261017",
+    "started_at_utc": "2026-10-17T05:51:52.872399+00:00",
+    "finished_at_utc": "2026-10-17T05:51:53.439815+00:00",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+]
