@@ -1,7 +1,7 @@
 # 校园信息广场 · ChatGPT × Codex 知识快照 V1.0
 
-- 生成时间（UTC）：2026-10-17T06:06:13+00:00
-- Git HEAD：bac9f9f38d59d8f896a9d4c035c5086d8d9914f4
+- 生成时间（UTC）：2026-10-17T06:44:38+00:00
+- Git HEAD：32b39f9b0837d94fa3ffa52e919c920276cadc5e
 - 设计基线：D100，V1.0 冻结、受控变更，M0–M6 阶段交付
 - 注意：这是静态快照；不自动更新 ChatGPT 项目附件，不证明最新 GitHub 仓库状态或业务测试
 
@@ -9,10 +9,10 @@
 
 - PROJECT_CONTEXT.md SHA256 前16位: 61d0be85efc967b4
 - DECISION_LOG.md SHA256 前16位: 9f197b39a8b1d546
-- PROJECT_PROGRESS.md SHA256 前16位: e6f46c90c903aa21
-- HANDOFF.md SHA256 前16位: 0a4153a588922288
+- PROJECT_PROGRESS.md SHA256 前16位: acc4177fcb03690c
+- HANDOFF.md SHA256 前16位: fd78a0a61f06c458
 - SYNC_POLICY.md SHA256 前16位: 4406be6800c896ab
-- AGENTS.md SHA256 前16位: 19b525ee5f18b587
+- AGENTS.md SHA256 前16位: 01f05530d34a9deb
 - docs/requirements/DECISION_MATRIX.md SHA256 前16位: 620d3abb153b826e
 - docs/requirements/PRIORITY_SCOPE.md SHA256 前16位: adee5eaaf2449a88
 - docs/PRD.md SHA256 前16位: 27ca9705119e30be
@@ -276,6 +276,21 @@ PR #9 已合并，本轮 main 观察基准为 `9be5e006b4ca301b3eb6e1cc820efd189
 ---
 
 ## 来源：PROJECT_PROGRESS.md
+
+# 2026-10-17｜M0-03A有限子任务：现有UI对应审计
+
+- **PR #11、#12、#13均已合并。** 本轮实时核对的GitHub main基准为 `32b39f9b0837d94fa3ffa52e919c920276cadc5e`（PR #13合并提交，北京时间14:16:48）；本次工作仅在 `docs/m0-03a-ui-crosscheck`，不修改main。
+- 用户在M0-03A范围说明后回复“好的，你往下推进”，本轮已获准逐图对照38张原图、需求和文字规范，登记差异/缺口，更新必要状态与知识包并提交独立Draft PR。**该授权仅限M0-03A审计子任务，不授权完整M0-03或客户端实现。**
+- 交付：[审计入口](docs/reviews/M0-03A/README.md)、[38图对应矩阵](docs/reviews/M0-03A/REFERENCE_REQUIREMENT_MATRIX.md)、[13项开放差异/19组状态记录](docs/reviews/M0-03A/DIFFERENCES_AND_GAPS.md)及可复核机器证据。逐图观察为静态AI审计；本任务人工验收仍 `not_reviewed`，评审人/时间/证据为空，不冒充独立人工审查。检查实际结果见[验证报告](docs/reviews/M0-03A/evidence/validation_results.json)。
+- 36张批量原图仍全为 `user_confirmed_final`，原首页与三联图共2张及其 `not_reviewed` 详细视觉验收状态保留；合计38张。两次归档交付人工验收仍 `not_reviewed`。不因本次对应审计推断已验收图片、归档或产品口径。
+- 不改原图/产品决策/P级，不新增UI；APP-DEC-01～06仍pending_user_approval，14项风险门禁仍open。完整M0-03、M0-04、Flutter/HarmonyOS及业务开发均未启动。四个澄清点仅供负责人审查，不代作默认决定。
+- 本次PR保持 **Open / Draft / 未合并**；不改Ready、不合并、不提交main。文档及完整性检查完成并提交Draft PR后停止，等待负责人审查；最终交付HEAD以本次PR实际HEAD为准。
+
+<!-- M0_03A_CURRENT_END -->
+
+**以下为PR #13及更早时点原始记录，正文按原字节保留。旧“不得启动M0-03A”描述当时授权边界，已由本节有限授权更新；旧“本次PR/Draft/未合并/完成后停止”只约束相应历史任务。PR #11/#12/#13当前均已合并，但合并不等于图片最终确认、归档人工验收或本任务人工验收。当前执行以本节及M0-03A任务记录为准，其他产品/隐私/审批约束继续有效。**
+
+---
 
 # 2026-10-17｜PR #12 合并后当前状态
 
@@ -586,6 +601,21 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：HANDOFF.md
+
+# 2026-10-17｜M0-03A有限子任务：现有UI对应审计
+
+- **PR #11、#12、#13均已合并。** 本轮实时核对的GitHub main基准为 `32b39f9b0837d94fa3ffa52e919c920276cadc5e`（PR #13合并提交，北京时间14:16:48）；本次工作仅在 `docs/m0-03a-ui-crosscheck`，不修改main。
+- 用户在M0-03A范围说明后回复“好的，你往下推进”，本轮已获准逐图对照38张原图、需求和文字规范，登记差异/缺口，更新必要状态与知识包并提交独立Draft PR。**该授权仅限M0-03A审计子任务，不授权完整M0-03或客户端实现。**
+- 交付：[审计入口](docs/reviews/M0-03A/README.md)、[38图对应矩阵](docs/reviews/M0-03A/REFERENCE_REQUIREMENT_MATRIX.md)、[13项开放差异/19组状态记录](docs/reviews/M0-03A/DIFFERENCES_AND_GAPS.md)及可复核机器证据。逐图观察为静态AI审计；本任务人工验收仍 `not_reviewed`，评审人/时间/证据为空，不冒充独立人工审查。检查实际结果见[验证报告](docs/reviews/M0-03A/evidence/validation_results.json)。
+- 36张批量原图仍全为 `user_confirmed_final`，原首页与三联图共2张及其 `not_reviewed` 详细视觉验收状态保留；合计38张。两次归档交付人工验收仍 `not_reviewed`。不因本次对应审计推断已验收图片、归档或产品口径。
+- 不改原图/产品决策/P级，不新增UI；APP-DEC-01～06仍pending_user_approval，14项风险门禁仍open。完整M0-03、M0-04、Flutter/HarmonyOS及业务开发均未启动。四个澄清点仅供负责人审查，不代作默认决定。
+- 本次PR保持 **Open / Draft / 未合并**；不改Ready、不合并、不提交main。文档及完整性检查完成并提交Draft PR后停止，等待负责人审查；最终交付HEAD以本次PR实际HEAD为准。
+
+<!-- M0_03A_CURRENT_END -->
+
+**以下为PR #13及更早时点原始记录，正文按原字节保留。旧“不得启动M0-03A”描述当时授权边界，已由本节有限授权更新；旧“本次PR/Draft/未合并/完成后停止”只约束相应历史任务。PR #11/#12/#13当前均已合并，但合并不等于图片最终确认、归档人工验收或本任务人工验收。当前执行以本节及M0-03A任务记录为准，其他产品/隐私/审批约束继续有效。**
+
+---
 
 # 2026-10-17｜PR #12 合并后当前状态
 
@@ -923,6 +953,21 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：AGENTS.md
+
+# 2026-10-17｜M0-03A有限子任务：现有UI对应审计
+
+- **PR #11、#12、#13均已合并。** 本轮实时核对的GitHub main基准为 `32b39f9b0837d94fa3ffa52e919c920276cadc5e`（PR #13合并提交，北京时间14:16:48）；本次工作仅在 `docs/m0-03a-ui-crosscheck`，不修改main。
+- 用户在M0-03A范围说明后回复“好的，你往下推进”，本轮已获准逐图对照38张原图、需求和文字规范，登记差异/缺口，更新必要状态与知识包并提交独立Draft PR。**该授权仅限M0-03A审计子任务，不授权完整M0-03或客户端实现。**
+- 交付：[审计入口](docs/reviews/M0-03A/README.md)、[38图对应矩阵](docs/reviews/M0-03A/REFERENCE_REQUIREMENT_MATRIX.md)、[13项开放差异/19组状态记录](docs/reviews/M0-03A/DIFFERENCES_AND_GAPS.md)及可复核机器证据。逐图观察为静态AI审计；本任务人工验收仍 `not_reviewed`，评审人/时间/证据为空，不冒充独立人工审查。检查实际结果见[验证报告](docs/reviews/M0-03A/evidence/validation_results.json)。
+- 36张批量原图仍全为 `user_confirmed_final`，原首页与三联图共2张及其 `not_reviewed` 详细视觉验收状态保留；合计38张。两次归档交付人工验收仍 `not_reviewed`。不因本次对应审计推断已验收图片、归档或产品口径。
+- 不改原图/产品决策/P级，不新增UI；APP-DEC-01～06仍pending_user_approval，14项风险门禁仍open。完整M0-03、M0-04、Flutter/HarmonyOS及业务开发均未启动。四个澄清点仅供负责人审查，不代作默认决定。
+- 本次PR保持 **Open / Draft / 未合并**；不改Ready、不合并、不提交main。文档及完整性检查完成并提交Draft PR后停止，等待负责人审查；最终交付HEAD以本次PR实际HEAD为准。
+
+<!-- M0_03A_CURRENT_END -->
+
+**以下为PR #13及更早时点原始记录，正文按原字节保留。旧“不得启动M0-03A”描述当时授权边界，已由本节有限授权更新；旧“本次PR/Draft/未合并/完成后停止”只约束相应历史任务。PR #11/#12/#13当前均已合并，但合并不等于图片最终确认、归档人工验收或本任务人工验收。当前执行以本节及M0-03A任务记录为准，其他产品/隐私/审批约束继续有效。**
+
+---
 
 # 2026-10-17｜PR #12 合并后当前状态
 

@@ -1,0 +1,297 @@
+{
+  "task_id": "M0-03A",
+  "started_at_utc": "2026-10-17T06:46:23.456854+00:00",
+  "finished_at_utc": "2026-10-17T06:46:28.600741+00:00",
+  "invocation": [
+    "docs/reviews/M0-03A/evidence/validate.py",
+    "--command-log",
+    "D:\\suyin\\m0-03a-ui-tools-20261017\\command_runs.json",
+    "--output",
+    "docs/reviews/M0-03A/evidence/validation_results.json"
+  ],
+  "baseline_main": "32b39f9b0837d94fa3ffa52e919c920276cadc5e",
+  "observed_head": "32b39f9b0837d94fa3ffa52e919c920276cadc5e",
+  "status": "passed",
+  "checks_passed": 13,
+  "check_count": 13,
+  "checks": [
+    {
+      "name": "baseline_scope_and_historical_byte_preservation",
+      "status": "passed",
+      "baseline_file_count": 275,
+      "unchanged_baseline_files": 270,
+      "changed_baseline_files": [
+        "AGENTS.md",
+        "CHANGELOG.md",
+        "CHATGPT_KNOWLEDGE_PACK.md",
+        "HANDOFF.md",
+        "PROJECT_PROGRESS.md"
+      ],
+      "new_files": [
+        "docs/reviews/M0-03A/DIFFERENCES_AND_GAPS.md",
+        "docs/reviews/M0-03A/README.md",
+        "docs/reviews/M0-03A/REFERENCE_REQUIREMENT_MATRIX.md",
+        "docs/reviews/M0-03A/evidence/findings.json",
+        "docs/reviews/M0-03A/evidence/source_register.json",
+        "docs/reviews/M0-03A/evidence/state_coverage.json",
+        "docs/reviews/M0-03A/evidence/task_record.json",
+        "docs/reviews/M0-03A/evidence/ui_trace_matrix.json",
+        "docs/reviews/M0-03A/evidence/validate.py",
+        "docs/reviews/M0-03A/evidence/validation_results.json"
+      ],
+      "historical_bodies_preserved": 4,
+      "original_scripts_unchanged": true
+    },
+    {
+      "name": "repository_json_syntax",
+      "status": "passed",
+      "json_files": 146
+    },
+    {
+      "name": "original_18_source_pack_index_body_hash",
+      "status": "passed",
+      "errors": [],
+      "source_count": 18,
+      "sources": [
+        {
+          "path": "PROJECT_CONTEXT.md",
+          "normalized_utf8_sha256": "61d0be85efc967b445572bef408e50e00b54963859b612c4f116022a0b61fe56",
+          "index_hash_prefix": "61d0be85efc967b4"
+        },
+        {
+          "path": "DECISION_LOG.md",
+          "normalized_utf8_sha256": "9f197b39a8b1d54620f4ff7d91c2843aa5377c8f752e4df166d29d8389f2184d",
+          "index_hash_prefix": "9f197b39a8b1d546"
+        },
+        {
+          "path": "PROJECT_PROGRESS.md",
+          "normalized_utf8_sha256": "acc4177fcb03690c9ad3db762f23b860a79c41582e87fe94e7cb9120b52318d4",
+          "index_hash_prefix": "acc4177fcb03690c"
+        },
+        {
+          "path": "HANDOFF.md",
+          "normalized_utf8_sha256": "fd78a0a61f06c458b437ebbe3cd119cfb9acb273b83b90cd90ef99cc9da7f338",
+          "index_hash_prefix": "fd78a0a61f06c458"
+        },
+        {
+          "path": "SYNC_POLICY.md",
+          "normalized_utf8_sha256": "4406be6800c896abbb70cb0e2f59b8432d7b15ab19fbd20fd0f482bfb520fbad",
+          "index_hash_prefix": "4406be6800c896ab"
+        },
+        {
+          "path": "AGENTS.md",
+          "normalized_utf8_sha256": "01f05530d34a9deb1a747c3ae13872c8f4198a80a0c3bd7ce16c0d5b0598efd6",
+          "index_hash_prefix": "01f05530d34a9deb"
+        },
+        {
+          "path": "docs/requirements/DECISION_MATRIX.md",
+          "normalized_utf8_sha256": "620d3abb153b826ee6ebea184a74681d9af88a27976c4de629f7228ffee11528",
+          "index_hash_prefix": "620d3abb153b826e"
+        },
+        {
+          "path": "docs/requirements/PRIORITY_SCOPE.md",
+          "normalized_utf8_sha256": "adee5eaaf2449a889a48991155779a63aca81c1805a4cb3d849c30abb7c12a19",
+          "index_hash_prefix": "adee5eaaf2449a88"
+        },
+        {
+          "path": "docs/PRD.md",
+          "normalized_utf8_sha256": "27ca9705119e30bee6c3eba49468662941bb5b43e563cc5116e90473d973de94",
+          "index_hash_prefix": "27ca9705119e30be"
+        },
+        {
+          "path": "docs/TECHNICAL_ARCHITECTURE.md",
+          "normalized_utf8_sha256": "f6d1a4a0580e86fd482924c74822f4bdcea1e573e1b4747b820f888ba28e18e9",
+          "index_hash_prefix": "f6d1a4a0580e86fd"
+        },
+        {
+          "path": "docs/DATABASE_DESIGN.md",
+          "normalized_utf8_sha256": "177e613997fd342eea8a2cfbd1862f8c8c6063126e05fbe917c4c233e72d1982",
+          "index_hash_prefix": "177e613997fd342e"
+        },
+        {
+          "path": "docs/ENGINEERING_STANDARDS.md",
+          "normalized_utf8_sha256": "61d60aaeadf34877863d6e60526c859539a8e392f537e44dfbd2bccde877c03b",
+          "index_hash_prefix": "61d60aaeadf34877"
+        },
+        {
+          "path": "docs/CODEX_DEVELOPMENT_PLAN.md",
+          "normalized_utf8_sha256": "c0edb92d58a1128c3c6b24ed143bbcf7b7f03f543830506b617940271ed40ac2",
+          "index_hash_prefix": "c0edb92d58a1128c"
+        },
+        {
+          "path": "docs/design/UI_DESIGN_SYSTEM.md",
+          "normalized_utf8_sha256": "ac55d3f770fc5fb0edfe635c63be4789155c183c8909ffdd44314ed745e1316d",
+          "index_hash_prefix": "ac55d3f770fc5fb0"
+        },
+        {
+          "path": "docs/design/UI_AND_INTERACTION.md",
+          "normalized_utf8_sha256": "fa83c8bfe13ae94495f59e511aaba20088995715b1260408fab2e62d216d5c3c",
+          "index_hash_prefix": "fa83c8bfe13ae944"
+        },
+        {
+          "path": "docs/design/PUBLISH_FORM_COMMON_SPEC.md",
+          "normalized_utf8_sha256": "bcd64ae7ff9231869d65118f5902b3758f562c1bb32ee25aaada294f5fa4af36",
+          "index_hash_prefix": "bcd64ae7ff923186"
+        },
+        {
+          "path": "docs/testing/TEST_PLAN.md",
+          "normalized_utf8_sha256": "9918e3c46b2700c7d0f95bc5cc7e21b5599959f7d511e8a02433f13e74ed274c",
+          "index_hash_prefix": "9918e3c46b2700c7"
+        },
+        {
+          "path": "docs/decisions/CHANGE_CONTROL.md",
+          "normalized_utf8_sha256": "e63a525ce04fecf66a9725997d0abca7b6f0c75f368fc382aafb7121ecd5221b",
+          "index_hash_prefix": "e63a525ce04fecf6"
+        }
+      ],
+      "generation_head": "32b39f9b0837d94fa3ffa52e919c920276cadc5e",
+      "hash_convention": "Universal-newline text re-encoded UTF-8; distinct from raw byte SHA-256."
+    },
+    {
+      "name": "original_local_markdown_links",
+      "status": "passed",
+      "errors": [],
+      "markdown_files": 80,
+      "local_targets_checked": 1780,
+      "local_anchors_checked": 930,
+      "external_url_occurrences_not_probed": 162,
+      "parser_scope": "Inline/reference links outside code; GFM headings/HTML IDs/line anchors; snapshot uses original source directories."
+    },
+    {
+      "name": "original_sensitive_pattern_scan_changed_files",
+      "status": "passed",
+      "errors": [],
+      "files_scanned": 15,
+      "word_xml_members_scanned": 0,
+      "findings": [],
+      "limitation": "Pattern scan cannot prove absence of every private fact or secret; no matched content emitted."
+    },
+    {
+      "name": "all_38_original_image_hash_metadata_and_full_decode",
+      "status": "passed",
+      "original_images": 38,
+      "batch_images": 36,
+      "prior_images": 2,
+      "hashes_equal": 38,
+      "metadata_equal": 38,
+      "full_decodes": 38,
+      "formats": {
+        "PNG": 33,
+        "JPEG": 5
+      }
+    },
+    {
+      "name": "original_zip_crc_hash_and_36_byte_identities",
+      "status": "passed",
+      "zip_sha256": "a92dd20d254dc4085a72b2b88b44e3e30dd727e86982678eec1c3905e4f890cc",
+      "entries": 37,
+      "crc_all_passed": true,
+      "byte_identical_originals": 36
+    },
+    {
+      "name": "independent_confirmation_and_archive_acceptance_states",
+      "status": "passed",
+      "batch_final": 36,
+      "prior_visual_not_reviewed": 2,
+      "archive_acceptances_not_reviewed": 2
+    },
+    {
+      "name": "source_file_normalized_text_excerpt_hash_and_lines",
+      "status": "passed",
+      "reference_keys": 153,
+      "source_spans": 253,
+      "original_decisions": 100,
+      "existing_child_ids": 35
+    },
+    {
+      "name": "bidirectional_image_finding_state_source_references",
+      "status": "passed",
+      "images": 38,
+      "ui_decisions": 14,
+      "existing_subrequirements": 35,
+      "findings": 13,
+      "state_groups": 19,
+      "semantic_or_functional_entailment_verified": false
+    },
+    {
+      "name": "task_authorization_and_independent_human_gates",
+      "status": "passed",
+      "owner_questions": 4,
+      "findings_open": 13,
+      "task_human_acceptance": "not_reviewed",
+      "implementation": "not_started",
+      "business_tests": "not_run"
+    },
+    {
+      "name": "six_pending_platform_decisions_and_14_open_gates",
+      "status": "passed",
+      "pending_app_decisions": 6,
+      "open_risks": 14,
+      "sc04_replacement_approved": false,
+      "distribution_channels": []
+    },
+    {
+      "name": "isolated_branch_and_baseline_ancestry",
+      "status": "passed",
+      "branch": "docs/m0-03a-ui-crosscheck",
+      "baseline_main": "32b39f9b0837d94fa3ffa52e919c920276cadc5e",
+      "observed_head": "32b39f9b0837d94fa3ffa52e919c920276cadc5e",
+      "remote_main_not_checked_by_this_offline_driver": true
+    }
+  ],
+  "prior_completed_commands": [
+    {
+      "argv": [
+        "python",
+        "-X",
+        "utf8",
+        "scripts/build_chatgpt_pack.py"
+      ],
+      "cwd": "D:\\suyin\\m0-03a-ui-crosscheck",
+      "started_at_utc": "2026-10-17T06:44:38.372141+00:00",
+      "finished_at_utc": "2026-10-17T06:44:38.826747+00:00",
+      "exit_code": 0,
+      "stdout": "生成：D:\\suyin\\m0-03a-ui-crosscheck\\CHATGPT_KNOWLEDGE_PACK.md (297,570 bytes)，Git HEAD=32b39f9b0837d94fa3ffa52e919c920276cadc5e\r\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "git",
+        "fsck",
+        "--full",
+        "--no-dangling"
+      ],
+      "cwd": "D:\\suyin\\m0-03a-ui-crosscheck",
+      "started_at_utc": "2026-10-17T06:44:54.899693+00:00",
+      "finished_at_utc": "2026-10-17T06:44:55.492571+00:00",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "python",
+        "-X",
+        "utf8",
+        "docs/reviews/M0-03A/evidence/validate.py",
+        "--command-log",
+        "D:\\suyin\\m0-03a-ui-tools-20261017\\command_runs.json",
+        "--output",
+        "docs/reviews/M0-03A/evidence/validation_results.json"
+      ],
+      "cwd": "D:\\suyin\\m0-03a-ui-crosscheck",
+      "started_at_utc": "2026-10-17T06:44:59.032420+00:00",
+      "finished_at_utc": "2026-10-17T06:45:04.831368+00:00",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"passed\", \"checks_passed\": 13, \"check_count\": 13, \"output\": \"D:\\\\suyin\\\\m0-03a-ui-crosscheck\\\\docs\\\\reviews\\\\M0-03A\\\\evidence\\\\validation_results.json\", \"failed\": []}\r\n",
+      "stderr": ""
+    }
+  ],
+  "human_acceptance_status": "not_reviewed",
+  "limitations": [
+    "Static AI observations are not independent human review.",
+    "Reference/hash/link checks do not prove semantic correctness, business implementation, security or device performance.",
+    "GitHub Draft/merge state and final remote HEAD are verified separately at delivery.",
+    "Historical M0 full scripts are not rerun wholesale because they embed old task scope/baselines and would overwrite or misstate unrelated acceptance. Applicable pure checks are reused unchanged."
+  ]
+}

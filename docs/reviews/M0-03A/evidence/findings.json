@@ -1,0 +1,380 @@
+{
+  "baseline_main": "32b39f9b0837d94fa3ffa52e919c920276cadc5e",
+  "findings": [
+    {
+      "id": "UIA-F01",
+      "kind": "potential_scope_conflict",
+      "title": "主页4.9互助评价的展示语义与既有批准口径需核对",
+      "images": [
+        "UI-REF-003",
+        "UI-REF-035"
+      ],
+      "refs": [
+        "REQ-D014-05",
+        "REQ-D014-06",
+        "REQ-D035-01",
+        "PRD:rating",
+        "SC:rules"
+      ],
+      "observation": "003显示4.9互助评价，035存在我的评价入口，但没有评价详情和零样本态。",
+      "baseline": "已批准1至5星、4/5星好评及有效评价条数分母；原PRD明确不引入平均分，零有效评价显示暂无评价。",
+      "uncertainty": "不能从4.9字样确定其真实公式，也不能把它擅自解释为已批准平均分。",
+      "next_action": "负责人确认4.9的意图以及与已批准好评率的关系；本轮只登记，统计或范围变化需单独受控决定，后续合同补零样本和匿名聚合展示。",
+      "affected_stage": "完整M0-03相关规范定稿及M0-06/M0-08评价合同前",
+      "owner_question": true,
+      "status": "open",
+      "human_acceptance_status": "not_reviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "review_evidence": null
+    },
+    {
+      "id": "UIA-F02",
+      "kind": "needs_clarification",
+      "title": "预设话题和个人兴趣标签需要明确与自定义标签边界",
+      "images": [
+        "UI-REF-012",
+        "UI-REF-033",
+        "UI-REF-003",
+        "UI-REF-020"
+      ],
+      "refs": [
+        "D005",
+        "D016",
+        "D022",
+        "PRD:excluded",
+        "UI:structure"
+      ],
+      "observation": "033提供五个预设话题选项，012显示话题标签；003/020有个人兴趣标签。",
+      "baseline": "D005来源及PRD/UI交互规范不设自定义帖子标签；高级主页个性化属P2。",
+      "uncertainty": "033只看到预设选项，未看到自由输入；不能认定已经存在自定义标签，也不能自动批准新标签系统或自定义主页。",
+      "next_action": "负责人说明帖子预设选项和个人兴趣的固定字典、可编辑边界及P级；涉及新增自由标签或高级个性化时另走受控决定，不改本批图。",
+      "affected_stage": "相关表单/主页文字规范和M0-06字段合同前",
+      "owner_question": true,
+      "status": "open",
+      "human_acceptance_status": "not_reviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "review_evidence": null
+    },
+    {
+      "id": "UIA-F03",
+      "kind": "visual_annotation_ambiguity",
+      "title": "跑腿标题必填标识与公共初稿存在核对点",
+      "images": [
+        "ARCHIVE-THREE-PANEL-V1"
+      ],
+      "refs": [
+        "D006",
+        "FORM:fields",
+        "PRD:fields"
+      ],
+      "observation": "三联图中跑腿标题未画红星，而描述、起送地点、期望完成时间有红星；闲置标题画红星。",
+      "baseline": "公共初稿写除校园生活外标题原则上必填；它本身仍是待确认初稿，图示星号不是服务端校验结果。",
+      "uncertainty": "无红星不等于允许空标题，不能直接判定功能冲突或修改冻结规则。",
+      "next_action": "后续表单字段表明确每类必填/可选及前后端统一校验，负责人确认涉及需求含义的差异。",
+      "affected_stage": "相关表单规范定稿及M0-06前",
+      "owner_question": true,
+      "status": "open",
+      "human_acceptance_status": "not_reviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "review_evidence": null
+    },
+    {
+      "id": "UIA-F04",
+      "kind": "role_state_ambiguity",
+      "title": "跑腿详情添加图片控件的角色与状态未标明",
+      "images": [
+        "UI-REF-015",
+        "UI-REF-031"
+      ],
+      "refs": [
+        "D028",
+        "D038",
+        "D084",
+        "PRD:detail"
+      ],
+      "observation": "015在详情已有图片旁显示添加图片，031为相关图片三张；二者都是用户最终确认图。",
+      "baseline": "已发布帖仅作者或授权人员可管理，基础编辑/删除保留，不增加重发/草稿。",
+      "uncertainty": "无法从截图判断015是作者编辑状态、占位演示还是访客状态；不据此断言访客能上传。",
+      "next_action": "在后续角色/状态表区分本人、普通访客和管理员的可见/可用控件；两图均保留，不择一标废弃。",
+      "affected_stage": "M0-03组件状态及M0-05/06前",
+      "owner_question": false,
+      "status": "open",
+      "human_acceptance_status": "not_reviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "review_evidence": null
+    },
+    {
+      "id": "UIA-F05",
+      "kind": "text_visual_difference",
+      "title": "拼车联系TA与我想一起应分别说明行为",
+      "images": [
+        "UI-REF-022",
+        "UI-REF-034",
+        "UI-REF-006"
+      ],
+      "refs": [
+        "D013",
+        "D038",
+        "UI:cards"
+      ],
+      "observation": "旧UI文字的拼车卡片动作写联系TA；当前详情主按钮我想一起进入参与意向弹层，再等待确认。",
+      "baseline": "D013区分意向、发布者确认、完成；私信联系也是既定能力。",
+      "uncertainty": "卡片和详情本就可以有不同动作，不能仅凭文案不同判定新需求或自动把两者合并。",
+      "next_action": "后续导航/交互表明确卡片、详情、意向提交、私信各入口目的与角色，不将提交意向视为已参加或已完成。",
+      "affected_stage": "完整M0-03交互说明及M0-06前",
+      "owner_question": false,
+      "status": "open",
+      "human_acceptance_status": "not_reviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "review_evidence": null
+    },
+    {
+      "id": "UIA-F06",
+      "kind": "contract_gap",
+      "title": "多人参与及跨场景人数口径需要独立合同",
+      "images": [
+        "UI-REF-001",
+        "UI-REF-004",
+        "UI-REF-005",
+        "UI-REF-009",
+        "UI-REF-022",
+        "UI-REF-024",
+        "UI-REF-026",
+        "UI-REF-029",
+        "UI-REF-030",
+        "UI-REF-034"
+      ],
+      "refs": [
+        "D006",
+        "D013",
+        "D050",
+        "D051",
+        "PRD:fields"
+      ],
+      "observation": "拼车004存在一申请两人，034选择本次人数；多处总人数含发起人，普通搭子希望人数可不设，活动与拼单也有人数。",
+      "baseline": "D050/051明确活动容量和直接/审核报名，待审核不占名额；D013为一般意向/确认。",
+      "uncertainty": "不能把活动报名规则自动等同于拼车代申请、普通搭子或拼单；陪同人身份、重复、取消、确认并发与人数下限未明确。",
+      "next_action": "负责人裁决多人代申请的产品边界；M0-05/06/08分别描述各场景身份、状态、名额事务和取消，图示4/8/2不是全局预算。",
+      "affected_stage": "相关范围签署及M0-05/06/08前",
+      "owner_question": true,
+      "status": "open",
+      "human_acceptance_status": "not_reviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "review_evidence": null
+    },
+    {
+      "id": "UIA-F07",
+      "kind": "parameter_gap",
+      "title": "图示字段上限和时间金额不等于冻结参数",
+      "images": [
+        "UI-REF-001",
+        "UI-REF-024",
+        "UI-REF-025",
+        "UI-REF-029",
+        "UI-REF-032",
+        "UI-REF-033",
+        "UI-REF-034",
+        "ARCHIVE-THREE-PANEL-V1"
+      ],
+      "refs": [
+        "D006",
+        "D023",
+        "D087",
+        "PRD:fields",
+        "FORM:fields"
+      ],
+      "observation": "表单出现0/30、0/500、0/200、0/9和示例金额/时间；活动表单开始时刻、详情开始至结束时段的表达不同。",
+      "baseline": "PRD明确长度、图片数量及限额属于M0配置细化，不沿用演示值作验收标准；公共初稿图片最多9张只是建议。",
+      "uncertainty": "数值与单位、默认值、时间关系、字段必填和服务端边界未核定；不从图推定实测或配置。",
+      "next_action": "M0-04/06另行给每项参数的单位、来源、范围、默认和批准状态，本轮不选值。",
+      "affected_stage": "M0-04/06及后续表单实现前",
+      "owner_question": false,
+      "status": "open",
+      "human_acceptance_status": "not_reviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "review_evidence": null
+    },
+    {
+      "id": "UIA-F08",
+      "kind": "privacy_evidence_gap",
+      "title": "匿名跨页面与敏感附件的证据仍不完整",
+      "images": [
+        "UI-REF-007",
+        "UI-REF-008",
+        "UI-REF-013",
+        "UI-REF-016",
+        "UI-REF-021",
+        "UI-REF-027",
+        "UI-REF-028",
+        "UI-REF-031",
+        "UI-REF-036"
+      ],
+      "refs": [
+        "D011",
+        "D043",
+        "D081",
+        "D084",
+        "REQ-D017-03",
+        "REQ-D011-01",
+        "UI:privacy"
+      ],
+      "observation": "匿名消息请求和会话有身份保护示例；表单均是匿名关闭；快递面单和校园卡示例可见不同模糊程度。",
+      "baseline": "匿名真实身份不能经主页/关注/评论/评价/分享/通知/文件输出泄漏；认证和私信附件须分权。",
+      "uncertainty": "截图看不到服务端DTO、权限或元数据；未展示七类匿名开启、匿名详情/评论/分享等完整路径；不能宣称发现真实个人信息泄漏，也不能宣称P0通过。",
+      "next_action": "后续M0-03/05/06/07补角色和输出边界，M1–M5以真实测试验证；本轮不处理或重编码原图。",
+      "affected_stage": "相关匿名/文件合同和任何真实数据使用前",
+      "owner_question": false,
+      "status": "open",
+      "human_acceptance_status": "not_reviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "review_evidence": null
+    },
+    {
+      "id": "UIA-F09",
+      "kind": "state_coverage_gap",
+      "title": "正常态之外的生命周期与异常状态未覆盖",
+      "images": [],
+      "refs": [
+        "D007",
+        "D012",
+        "D026",
+        "D028",
+        "D088",
+        "UI:privacy",
+        "FORM:ui"
+      ],
+      "observation": "38图以正常表单、活跃详情、意向提交前后为主；缺少独立加载/空态/网络失败/审核拒绝/过期删除/未认证拒绝等参考。",
+      "baseline": "UI交互规范要求加载、空结果、审核中、完成、到期、删除、权限不足、会话失效、网络异常和重试结果；表单要求禁用、错误、提交中及审核反馈。",
+      "uncertainty": "未见参考不等于业务未满足，也不降级任何已确认图；仍不能宣告完整M0-03已闭合。",
+      "next_action": "用本任务状态覆盖表逐项登记，后续获授权后细化文字/组件状态并审查，不在本轮新画UI。",
+      "affected_stage": "完整M0-03定稿与M0-10测试设计前",
+      "owner_question": false,
+      "status": "open",
+      "human_acceptance_status": "not_reviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "review_evidence": null
+    },
+    {
+      "id": "UIA-F10",
+      "kind": "adaptation_evidence_gap",
+      "title": "深色、字体缩放、可访问性与动效缺少可验证样例",
+      "images": [],
+      "refs": [
+        "D041",
+        "D042",
+        "D089",
+        "UI:theme",
+        "UI:motion",
+        "UI:tokens"
+      ],
+      "observation": "本次38图均为浅色静态图；有成功插画，不能观察真实动画和减少动态效果；无多字体/键盘/屏幕阅读或触控测量。",
+      "baseline": "主题跟随系统且可手动深浅切换，减少动态效果、字体缩放、触控安全区/对比度与低性能适配是原需求。",
+      "uncertainty": "未计算截图配色的生产对比度，旧token/px是草案不是Flutter逻辑像素批准值；未测FPS或设备。",
+      "next_action": "完整M0-03后续分别细化token、主题与状态文字，后续授权的真实界面/设备验证；本轮不选新视觉或工具链。",
+      "affected_stage": "完整M0-03及M0-04/10和后续设备验收前",
+      "owner_question": false,
+      "status": "open",
+      "human_acceptance_status": "not_reviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "review_evidence": null
+    },
+    {
+      "id": "UIA-F11",
+      "kind": "page_coverage_gap",
+      "title": "入口存在不代表目标页面与完整流程已有参考",
+      "images": [
+        "UI-REF-003",
+        "UI-REF-007",
+        "UI-REF-016",
+        "UI-REF-035",
+        "ARCHIVE-HOME-V2"
+      ],
+      "refs": [
+        "D004",
+        "D010",
+        "D014",
+        "D020",
+        "D025",
+        "D039",
+        "D044",
+        "D046",
+        "D049",
+        "D058",
+        "REQ-D035-01",
+        "REQ-D058-01"
+      ],
+      "observation": "看到搜索、认证、我的评价、反馈、设置、申请认领等入口；未见其完整目标页、分享产物、首次欢迎流程或管理后台参考。",
+      "baseline": "既定P0/P1及SC-01/04/05保留；导航按钮和图内数字不是功能实现或人工验收。",
+      "uncertainty": "不得用入口图充当目标页证据；本批没有的页不能推定被取消，也不新增首版功能。",
+      "next_action": "在覆盖表列缺口及现有D/REQ出处，后续按已批准范围单独细化，不要求重新确认36张图本身。",
+      "affected_stage": "完整M0-03及相关M阶段实现前",
+      "owner_question": false,
+      "status": "open",
+      "human_acceptance_status": "not_reviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "review_evidence": null
+    },
+    {
+      "id": "UIA-F12",
+      "kind": "platform_dependency",
+      "title": "历史小程序外观与App登录分享推送方案分别处理",
+      "images": [
+        "UI-REF-001",
+        "UI-REF-016",
+        "UI-REF-035",
+        "ARCHIVE-THREE-PANEL-V1"
+      ],
+      "refs": [
+        "D009",
+        "D020",
+        "REQ-D020-02",
+        "APP:pending",
+        "APP:direction"
+      ],
+      "observation": "多数图有小程序胶囊，公共初稿仍写微信登录，旧文字UI实现要求仍含小程序；当前主客户端已确认为Flutter Android/iOS。",
+      "baseline": "APP-DEC-01～06全部待批准；HarmonyOS仅后续规划；小程序码替代未批，原分享三产物P1及阶段不撤销。",
+      "uncertainty": "视觉参考不构成平台专属控件、登录提供方、分享替代、通知服务或商店资格的实施决定。",
+      "next_action": "只把依赖标到对应页和状态，受影响的合同保持待决；本轮不选SDK/渠道、不查资质结论、不创建Flutter/HarmonyOS工程。",
+      "affected_stage": "相关M0-04/05/06/09和客户端实现前",
+      "owner_question": false,
+      "status": "open",
+      "human_acceptance_status": "not_reviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "review_evidence": null
+    },
+    {
+      "id": "UIA-F13",
+      "kind": "asset_provenance_gap",
+      "title": "整页参考图尚不等于可复用独立素材和许可证据",
+      "images": [],
+      "refs": [
+        "D040",
+        "UI:assets",
+        "ARCHIVE:provenance"
+      ],
+      "observation": "现有归档为38张整页/三联参考图，独立插画/图标/字体清单为空；各图原作者和许可仍未知。",
+      "baseline": "普通黄色卫衣白兔是局部装饰，不开发专属吉祥物；历史来源清单unknown/not_verified不得自批。",
+      "uncertainty": "图片最终确认不自动成为字体/图片/品牌商用分发授权；本轮不能声明素材可用于发布。",
+      "next_action": "保留已确认视觉方向，后续另获授权后补来源/许可或独立素材方案；本轮不裁图提取、不生成替代图、不采购或关闭风险。",
+      "affected_stage": "相关素材复用、完整M0-03验收及分发前",
+      "owner_question": false,
+      "status": "open",
+      "human_acceptance_status": "not_reviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "review_evidence": null
+    }
+  ]
+}

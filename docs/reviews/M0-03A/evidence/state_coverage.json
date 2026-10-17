@@ -1,0 +1,479 @@
+{
+  "baseline_main": "32b39f9b0837d94fa3ffa52e919c920276cadc5e",
+  "states": [
+    {
+      "id": "UIA-S01",
+      "family": "首页与分类信息流",
+      "images": [
+        "ARCHIVE-HOME-V2",
+        "UI-REF-021"
+      ],
+      "observed": "浅色单列综合/关注信息流、若干差异卡片",
+      "not_observed": [
+        "图片分类双列示例",
+        "无结果",
+        "加载骨架",
+        "请求失败/重试",
+        "公告收起"
+      ],
+      "refs": [
+        "D008",
+        "D031",
+        "D032",
+        "D033",
+        "UI:privacy"
+      ],
+      "assessment_scope": "provided_static_references_only",
+      "functional_validation": "not_run"
+    },
+    {
+      "id": "UIA-S02",
+      "family": "发布分类选择",
+      "images": [
+        "UI-REF-014",
+        "ARCHIVE-THREE-PANEL-V1"
+      ],
+      "observed": "七类底部面板打开、关闭入口",
+      "not_observed": [
+        "未认证点击发布",
+        "关闭后焦点恢复",
+        "读屏/键盘顺序"
+      ],
+      "refs": [
+        "D004",
+        "D005",
+        "D022",
+        "D037",
+        "D089"
+      ],
+      "assessment_scope": "provided_static_references_only",
+      "functional_validation": "not_run"
+    },
+    {
+      "id": "UIA-S03",
+      "family": "跑腿与闲置发布",
+      "images": [
+        "ARCHIVE-THREE-PANEL-V1"
+      ],
+      "observed": "三联图中两种默认表单，非独立两张新图",
+      "not_observed": [
+        "必填错误",
+        "提交中",
+        "审核中/失败",
+        "图片上传失败",
+        "作者编辑"
+      ],
+      "refs": [
+        "D006",
+        "D012",
+        "D028",
+        "FORM:ui"
+      ],
+      "assessment_scope": "provided_static_references_only",
+      "functional_validation": "not_run"
+    },
+    {
+      "id": "UIA-S04",
+      "family": "拼车发布",
+      "images": [
+        "UI-REF-001"
+      ],
+      "observed": "默认表单、计划总人数含发起人",
+      "not_observed": [
+        "人数/时间无效",
+        "匿名开启",
+        "无位置权限",
+        "提交失败"
+      ],
+      "refs": [
+        "D006",
+        "D011",
+        "D018",
+        "FORM:ui"
+      ],
+      "assessment_scope": "provided_static_references_only",
+      "functional_validation": "not_run"
+    },
+    {
+      "id": "UIA-S05",
+      "family": "代购与拼单发布",
+      "images": [
+        "UI-REF-029",
+        "UI-REF-032"
+      ],
+      "observed": "拼单和求同学代买表单；我可以帮带选项",
+      "not_observed": [
+        "我可以帮带完整表单",
+        "类型切换后字段重置/保留",
+        "金额/时间校验"
+      ],
+      "refs": [
+        "D006",
+        "D013",
+        "FORM:fields"
+      ],
+      "assessment_scope": "provided_static_references_only",
+      "functional_validation": "not_run"
+    },
+    {
+      "id": "UIA-S06",
+      "family": "搭子与活动发布",
+      "images": [
+        "UI-REF-009",
+        "UI-REF-024"
+      ],
+      "observed": "找搭子表单与活动自动通过选中；审核选项可见",
+      "not_observed": [
+        "审核模式选中后的完整变化",
+        "容量和时间冲突",
+        "匿名开启"
+      ],
+      "refs": [
+        "D006",
+        "D050",
+        "D051",
+        "FORM:ui"
+      ],
+      "assessment_scope": "provided_static_references_only",
+      "functional_validation": "not_run"
+    },
+    {
+      "id": "UIA-S07",
+      "family": "求助与失物发布",
+      "images": [
+        "UI-REF-023",
+        "UI-REF-013",
+        "UI-REF-036"
+      ],
+      "observed": "普通求助、拾物、寻物三种表单",
+      "not_observed": [
+        "敏感材料拦截",
+        "地点/时间错误",
+        "匿名开启",
+        "上传重试"
+      ],
+      "refs": [
+        "D006",
+        "D049",
+        "D081",
+        "FORM:ui"
+      ],
+      "assessment_scope": "provided_static_references_only",
+      "functional_validation": "not_run"
+    },
+    {
+      "id": "UIA-S08",
+      "family": "校园生活发布",
+      "images": [
+        "UI-REF-033"
+      ],
+      "observed": "标题选填、内容必填、预设话题选项",
+      "not_observed": [
+        "标签规则解释",
+        "空内容校验",
+        "发布审核状态"
+      ],
+      "refs": [
+        "D005",
+        "D022",
+        "FORM:fields",
+        "FORM:ui"
+      ],
+      "assessment_scope": "provided_static_references_only",
+      "functional_validation": "not_run"
+    },
+    {
+      "id": "UIA-S09",
+      "family": "七类帖子详情",
+      "images": [
+        "UI-REF-005",
+        "UI-REF-007",
+        "UI-REF-010",
+        "UI-REF-011",
+        "UI-REF-012",
+        "UI-REF-015",
+        "UI-REF-017",
+        "UI-REF-018",
+        "UI-REF-019",
+        "UI-REF-022",
+        "UI-REF-026",
+        "UI-REF-030",
+        "UI-REF-031"
+      ],
+      "observed": "七类及部分子场景活跃详情、文本评论和按钮",
+      "not_observed": [
+        "已完成",
+        "已过期",
+        "已删除",
+        "内容审核中/拒绝",
+        "访问无权限",
+        "作者编辑/删除确认"
+      ],
+      "refs": [
+        "D007",
+        "D012",
+        "D028",
+        "D038",
+        "UI:privacy"
+      ],
+      "assessment_scope": "provided_static_references_only",
+      "functional_validation": "not_run"
+    },
+    {
+      "id": "UIA-S10",
+      "family": "意向提交",
+      "images": [
+        "UI-REF-025",
+        "UI-REF-002",
+        "UI-REF-034",
+        "UI-REF-006"
+      ],
+      "observed": "跑腿和拼车提交前、成功后等待确认",
+      "not_observed": [
+        "发送中",
+        "重复提交/超时幂等",
+        "拒绝",
+        "撤销",
+        "满员或关闭冲突"
+      ],
+      "refs": [
+        "D013",
+        "D088",
+        "FORM:rules"
+      ],
+      "assessment_scope": "provided_static_references_only",
+      "functional_validation": "not_run"
+    },
+    {
+      "id": "UIA-S11",
+      "family": "申请和名额管理",
+      "images": [
+        "UI-REF-004",
+        "UI-REF-005",
+        "UI-REF-024"
+      ],
+      "observed": "拼车待处理/已确认列表，活动自动通过示例及审核方式选项",
+      "not_observed": [
+        "活动审核报名完整管理",
+        "并发抢额结果",
+        "重复/代申请资格",
+        "申请撤销/拒绝后状态",
+        "成员列表越权拒绝"
+      ],
+      "refs": [
+        "D013",
+        "D050",
+        "D051",
+        "D084"
+      ],
+      "assessment_scope": "provided_static_references_only",
+      "functional_validation": "not_run"
+    },
+    {
+      "id": "UIA-S12",
+      "family": "公开主页与我的",
+      "images": [
+        "UI-REF-003",
+        "UI-REF-035"
+      ],
+      "observed": "本人已认证页、他人公开主页、评价/隐私/反馈入口",
+      "not_observed": [
+        "未认证/审核中/认证失败",
+        "校友身份变化",
+        "评价详情/零样本/好评率",
+        "编辑资料/注销",
+        "他人私密列表拒绝"
+      ],
+      "refs": [
+        "D010",
+        "D014",
+        "D016",
+        "D035",
+        "D043",
+        "D044",
+        "D048",
+        "REQ-D035-01"
+      ],
+      "assessment_scope": "provided_static_references_only",
+      "functional_validation": "not_run"
+    },
+    {
+      "id": "UIA-S13",
+      "family": "关注页",
+      "images": [
+        "UI-REF-020",
+        "UI-REF-021"
+      ],
+      "observed": "关注动态与本人关注的人两标签",
+      "not_observed": [
+        "空列表",
+        "取消关注失败",
+        "隐私不可见",
+        "匿名内容过滤"
+      ],
+      "refs": [
+        "D015",
+        "D036",
+        "D043",
+        "UI:privacy"
+      ],
+      "assessment_scope": "provided_static_references_only",
+      "functional_validation": "not_run"
+    },
+    {
+      "id": "UIA-S14",
+      "family": "消息中心与请求",
+      "images": [
+        "UI-REF-016",
+        "UI-REF-008"
+      ],
+      "observed": "分类入口/列表未读、匿名请求的忽略与接受",
+      "not_observed": [
+        "无消息/无请求",
+        "系统/评论/赞详情",
+        "接受或忽略失败",
+        "通知拒绝和前后台变化",
+        "拉黑/举报结果"
+      ],
+      "refs": [
+        "D009",
+        "D017",
+        "D034",
+        "REQ-D017-01",
+        "REQ-D017-04"
+      ],
+      "assessment_scope": "provided_static_references_only",
+      "functional_validation": "not_run"
+    },
+    {
+      "id": "UIA-S15",
+      "family": "普通和匿名私信",
+      "images": [
+        "UI-REF-027",
+        "UI-REF-028"
+      ],
+      "observed": "文本、图片、已发送、帖子卡与响应确认提示；匿名作者上下文",
+      "not_observed": [
+        "发送等待/失败重试",
+        "断线重连补拉",
+        "图片审核/失败",
+        "拉黑后拒发",
+        "令牌失效",
+        "双方完成与互评"
+      ],
+      "refs": [
+        "D017",
+        "D063",
+        "D088",
+        "REQ-D017-03",
+        "REQ-D017-05",
+        "REQ-D017-06",
+        "REQ-D014-02"
+      ],
+      "assessment_scope": "provided_static_references_only",
+      "functional_validation": "not_run"
+    },
+    {
+      "id": "UIA-S16",
+      "family": "搜索、筛选与场景专区",
+      "images": [
+        "ARCHIVE-HOME-V2",
+        "UI-REF-014"
+      ],
+      "observed": "首页搜索及失物/活动快捷入口",
+      "not_observed": [
+        "搜索结果与组合筛选",
+        "失物/活动专区列表",
+        "无结果",
+        "认领申请/核验结果"
+      ],
+      "refs": [
+        "D025",
+        "D049",
+        "D050"
+      ],
+      "assessment_scope": "provided_static_references_only",
+      "functional_validation": "not_run"
+    },
+    {
+      "id": "UIA-S17",
+      "family": "首次引导、认证、设置与治理",
+      "images": [
+        "UI-REF-035"
+      ],
+      "observed": "我的页中认证/隐私/反馈/设置入口",
+      "not_observed": [
+        "首次欢迎和渐进引导",
+        "登录/校园认证全流程",
+        "权限告知和拒绝",
+        "注销选择",
+        "处罚申诉",
+        "后台审核/反馈处理"
+      ],
+      "refs": [
+        "D004",
+        "D010",
+        "D039",
+        "D044",
+        "D046",
+        "D058",
+        "REQ-D058-01",
+        "REQ-D058-02"
+      ],
+      "assessment_scope": "provided_static_references_only",
+      "functional_validation": "not_run"
+    },
+    {
+      "id": "UIA-S18",
+      "family": "分享与评价完整流程",
+      "images": [
+        "UI-REF-003",
+        "UI-REF-035"
+      ],
+      "observed": "评价相关数字和入口；未观察到分享产物",
+      "not_observed": [
+        "分享卡片/码替代/海报",
+        "已关闭内容分享访问拒绝",
+        "双方确认后评价提交",
+        "有效好评率与暂无评价",
+        "匿名聚合安全"
+      ],
+      "refs": [
+        "D014",
+        "D020",
+        "REQ-D014-05",
+        "REQ-D020-01",
+        "REQ-D020-02",
+        "REQ-D020-03",
+        "APP:pending"
+      ],
+      "assessment_scope": "provided_static_references_only",
+      "functional_validation": "not_run"
+    },
+    {
+      "id": "UIA-S19",
+      "family": "全局主题、可访问性与动效",
+      "images": [
+        "UI-REF-002",
+        "UI-REF-006"
+      ],
+      "observed": "全批浅色静态视觉、意向成功反馈插画",
+      "not_observed": [
+        "深色/手动切换/跟随系统",
+        "字体放大和辅助阅读",
+        "键盘与安全区实际行为",
+        "对比度/触控测量",
+        "真实动效/减少动态效果/帧率"
+      ],
+      "refs": [
+        "D041",
+        "D042",
+        "D089",
+        "UI:theme",
+        "UI:motion"
+      ],
+      "assessment_scope": "provided_static_references_only",
+      "functional_validation": "not_run"
+    }
+  ]
+}
