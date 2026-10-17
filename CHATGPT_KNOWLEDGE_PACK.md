@@ -1,18 +1,18 @@
 # 校园信息广场 · ChatGPT × Codex 知识快照 V1.0
 
-- 生成时间（UTC）：2026-10-17T01:18:29+00:00
-- Git HEAD：16c060f7b626d6d8a78d030742943c9a9ed145a4
+- 生成时间（UTC）：2026-10-17T02:08:11+00:00
+- Git HEAD：9be5e006b4ca301b3eb6e1cc820efd1890b0f1e8
 - 设计基线：D100，V1.0 冻结、受控变更，M0–M6 阶段交付
 - 注意：这是静态快照；不自动更新 ChatGPT 项目附件，不证明最新 GitHub 仓库状态或业务测试
 
 ## 知识源索引
 
-- PROJECT_CONTEXT.md SHA256 前16位: 56aa48537c3d7929
-- DECISION_LOG.md SHA256 前16位: 13e8ec4b035daa80
-- PROJECT_PROGRESS.md SHA256 前16位: 47018a5fc7ad21b0
-- HANDOFF.md SHA256 前16位: abc458a74d14e606
-- SYNC_POLICY.md SHA256 前16位: d96d99e466331d7b
-- AGENTS.md SHA256 前16位: cbff243ff7ed65fb
+- PROJECT_CONTEXT.md SHA256 前16位: 61d0be85efc967b4
+- DECISION_LOG.md SHA256 前16位: 3aa75ed5c7e8a2df
+- PROJECT_PROGRESS.md SHA256 前16位: 75fe79cf48806a0e
+- HANDOFF.md SHA256 前16位: d94c6e24fb1f0bdc
+- SYNC_POLICY.md SHA256 前16位: 4406be6800c896ab
+- AGENTS.md SHA256 前16位: 4f9cfa5c8a6b5c87
 - docs/requirements/DECISION_MATRIX.md SHA256 前16位: 620d3abb153b826e
 - docs/requirements/PRIORITY_SCOPE.md SHA256 前16位: adee5eaaf2449a88
 - docs/PRD.md SHA256 前16位: 27ca9705119e30be
@@ -29,6 +29,16 @@
 ---
 
 ## 来源：PROJECT_CONTEXT.md
+
+# 2026-10-17｜PR #9 合并后权威状态同步
+
+- GitHub 实时核验（UTC 2026-10-17T02:03:52.576Z）：**[PR #9](https://github.com/wz901943-cmyk/campus-square/pull/9) 已 closed / merged，目标 main**；北京时间 2026-10-17 09:53:49 合并。普通 Merge 提交及本轮基准 main HEAD 均为 `9be5e006b4ca301b3eb6e1cc820efd1890b0f1e8`；这是观察/生成基准，最终交付提交以新 PR 的实际 HEAD 为准。
+- 本轮仅进行文档治理、状态同步和知识包刷新，独立分支 `docs/post-pr9-status-sync`，交付新 Draft PR，人工验收 `not_reviewed`。PR #9 的历史 Open / Draft / 未合并、旧 main `16c060f7b626d6d8a78d030742943c9a9ed145a4` 均按原时点保留，不能覆盖本节；本轮新 PR 的待审状态不指 PR #9。
+- PR #9 文档验证不等于业务代码、Flutter 客户端、真机/性能、部署或上架测试通过。M0-03 与任何后续任务仍须单独授权；本轮不批准、不合并、不改 Ready、不开发客户端。
+- Flutter + Dart 首期 Android/iOS，HarmonyOS 后续适配、当前不开发；FastAPI 与既有架构不变。M0-02 accepted / PR #5 merged、SC-01～06 approved、35 条稳定 REQ 保持；APP-DEC-01～06 全部 `pending_user_approval`，SC-04 替代未批准，14 项风险门禁仍 open。D001–D100、七类/五栏、P0/P1/P2、奶油手绘 UI、黄色卫衣白兔局部插画不变。
+- 双父、文件范围、检查、局限与独立活动证据见 [本轮同步记录](docs/sync/POST_PR9_STATUS_SYNC_20261017.md)。知识包由原脚本真实生成，时间/HEAD/18 源哈希分别核验；未上传或替换 ChatGPT 外部附件。
+
+**以下各“当前”、旧 main 和待审措辞均为原交付时点历史记录；原需求/设计约束仍有效。本节新增事实优先于下方旧状态，不回填旧机器证据，也不推断 PR #9 的独立人工验收或业务验收。**
 
 # 2026-10-17｜PR #8 后当前项目状态
 
@@ -130,6 +140,10 @@ GitHub 仓库经审批合并后的代码、文档与实际测试为权威事实�
 ---
 
 ## 来源：DECISION_LOG.md
+
+# 2026-10-17｜状态说明（无新增产品决策）
+
+PR #9 已合并，本轮 main 观察基准为 `9be5e006b4ca301b3eb6e1cc820efd1890b0f1e8`；[权威状态及独立同步任务](docs/sync/POST_PR9_STATUS_SYNC_20261017.md)。下方 PR #8/更早的当前状态、旧 SHA 和待审描述均为历史记录，按其原时点保留。既有产品决定不变；本次没有审批 APP-DEC-01～06、关闭门禁或授权后续开发。
 
 # 2026-10-17｜PR #8 后当前项目状态
 
@@ -248,6 +262,16 @@ GitHub 仓库经审批合并后的代码、文档与实际测试为权威事实�
 ---
 
 ## 来源：PROJECT_PROGRESS.md
+
+# 2026-10-17｜PR #9 合并后权威状态同步
+
+- GitHub 实时核验（UTC 2026-10-17T02:03:52.576Z）：**[PR #9](https://github.com/wz901943-cmyk/campus-square/pull/9) 已 closed / merged，目标 main**；北京时间 2026-10-17 09:53:49 合并。普通 Merge 提交及本轮基准 main HEAD 均为 `9be5e006b4ca301b3eb6e1cc820efd1890b0f1e8`；这是观察/生成基准，最终交付提交以新 PR 的实际 HEAD 为准。
+- 本轮仅进行文档治理、状态同步和知识包刷新，独立分支 `docs/post-pr9-status-sync`，交付新 Draft PR，人工验收 `not_reviewed`。PR #9 的历史 Open / Draft / 未合并、旧 main `16c060f7b626d6d8a78d030742943c9a9ed145a4` 均按原时点保留，不能覆盖本节；本轮新 PR 的待审状态不指 PR #9。
+- PR #9 文档验证不等于业务代码、Flutter 客户端、真机/性能、部署或上架测试通过。M0-03 与任何后续任务仍须单独授权；本轮不批准、不合并、不改 Ready、不开发客户端。
+- Flutter + Dart 首期 Android/iOS，HarmonyOS 后续适配、当前不开发；FastAPI 与既有架构不变。M0-02 accepted / PR #5 merged、SC-01～06 approved、35 条稳定 REQ 保持；APP-DEC-01～06 全部 `pending_user_approval`，SC-04 替代未批准，14 项风险门禁仍 open。D001–D100、七类/五栏、P0/P1/P2、奶油手绘 UI、黄色卫衣白兔局部插画不变。
+- 双父、文件范围、检查、局限与独立活动证据见 [本轮同步记录](docs/sync/POST_PR9_STATUS_SYNC_20261017.md)。知识包由原脚本真实生成，时间/HEAD/18 源哈希分别核验；未上传或替换 ChatGPT 外部附件。
+
+**以下各“当前”、旧 main 和待审措辞均为原交付时点历史记录；原需求/设计约束仍有效。本节新增事实优先于下方旧状态，不回填旧机器证据，也不推断 PR #9 的独立人工验收或业务验收。**
 
 # 2026-10-17｜PR #8 后当前项目状态
 
@@ -498,6 +522,16 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 
 ## 来源：HANDOFF.md
 
+# 2026-10-17｜PR #9 合并后权威状态同步
+
+- GitHub 实时核验（UTC 2026-10-17T02:03:52.576Z）：**[PR #9](https://github.com/wz901943-cmyk/campus-square/pull/9) 已 closed / merged，目标 main**；北京时间 2026-10-17 09:53:49 合并。普通 Merge 提交及本轮基准 main HEAD 均为 `9be5e006b4ca301b3eb6e1cc820efd1890b0f1e8`；这是观察/生成基准，最终交付提交以新 PR 的实际 HEAD 为准。
+- 本轮仅进行文档治理、状态同步和知识包刷新，独立分支 `docs/post-pr9-status-sync`，交付新 Draft PR，人工验收 `not_reviewed`。PR #9 的历史 Open / Draft / 未合并、旧 main `16c060f7b626d6d8a78d030742943c9a9ed145a4` 均按原时点保留，不能覆盖本节；本轮新 PR 的待审状态不指 PR #9。
+- PR #9 文档验证不等于业务代码、Flutter 客户端、真机/性能、部署或上架测试通过。M0-03 与任何后续任务仍须单独授权；本轮不批准、不合并、不改 Ready、不开发客户端。
+- Flutter + Dart 首期 Android/iOS，HarmonyOS 后续适配、当前不开发；FastAPI 与既有架构不变。M0-02 accepted / PR #5 merged、SC-01～06 approved、35 条稳定 REQ 保持；APP-DEC-01～06 全部 `pending_user_approval`，SC-04 替代未批准，14 项风险门禁仍 open。D001–D100、七类/五栏、P0/P1/P2、奶油手绘 UI、黄色卫衣白兔局部插画不变。
+- 双父、文件范围、检查、局限与独立活动证据见 [本轮同步记录](docs/sync/POST_PR9_STATUS_SYNC_20261017.md)。知识包由原脚本真实生成，时间/HEAD/18 源哈希分别核验；未上传或替换 ChatGPT 外部附件。
+
+**以下各“当前”、旧 main 和待审措辞均为原交付时点历史记录；原需求/设计约束仍有效。本节新增事实优先于下方旧状态，不回填旧机器证据，也不推断 PR #9 的独立人工验收或业务验收。**
+
 # 2026-10-17｜PR #8 后当前项目状态
 
 - 本轮核验的 **main HEAD：`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6 已合并 `b11817290ed7d665cea0a676fcaca0a29582a9de`，PR #7 已合并 `7f732908a1e54cba6c7bb08c8bd803f2a672b2f3`，PR #8 已合并 `16c060f7b626d6d8a78d030742943c9a9ed145a4`。这是本轮分支起点/观察基准，不冒充本分支最终提交。
@@ -671,6 +705,16 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 
 ## 来源：SYNC_POLICY.md
 
+# 2026-10-17｜PR #9 合并后权威状态同步
+
+- GitHub 实时核验（UTC 2026-10-17T02:03:52.576Z）：**[PR #9](https://github.com/wz901943-cmyk/campus-square/pull/9) 已 closed / merged，目标 main**；北京时间 2026-10-17 09:53:49 合并。普通 Merge 提交及本轮基准 main HEAD 均为 `9be5e006b4ca301b3eb6e1cc820efd1890b0f1e8`；这是观察/生成基准，最终交付提交以新 PR 的实际 HEAD 为准。
+- 本轮仅进行文档治理、状态同步和知识包刷新，独立分支 `docs/post-pr9-status-sync`，交付新 Draft PR，人工验收 `not_reviewed`。PR #9 的历史 Open / Draft / 未合并、旧 main `16c060f7b626d6d8a78d030742943c9a9ed145a4` 均按原时点保留，不能覆盖本节；本轮新 PR 的待审状态不指 PR #9。
+- PR #9 文档验证不等于业务代码、Flutter 客户端、真机/性能、部署或上架测试通过。M0-03 与任何后续任务仍须单独授权；本轮不批准、不合并、不改 Ready、不开发客户端。
+- Flutter + Dart 首期 Android/iOS，HarmonyOS 后续适配、当前不开发；FastAPI 与既有架构不变。M0-02 accepted / PR #5 merged、SC-01～06 approved、35 条稳定 REQ 保持；APP-DEC-01～06 全部 `pending_user_approval`，SC-04 替代未批准，14 项风险门禁仍 open。D001–D100、七类/五栏、P0/P1/P2、奶油手绘 UI、黄色卫衣白兔局部插画不变。
+- 双父、文件范围、检查、局限与独立活动证据见 [本轮同步记录](docs/sync/POST_PR9_STATUS_SYNC_20261017.md)。知识包由原脚本真实生成，时间/HEAD/18 源哈希分别核验；未上传或替换 ChatGPT 外部附件。
+
+**以下各“当前”、旧 main 和待审措辞均为原交付时点历史记录；原需求/设计约束仍有效。本节新增事实优先于下方旧状态，不回填旧机器证据，也不推断 PR #9 的独立人工验收或业务验收。**
+
 # 2026-10-17｜PR #8 后当前项目状态
 
 - 本轮核验的 **main HEAD：`16c060f7b626d6d8a78d030742943c9a9ed145a4`**；PR #6 已合并 `b11817290ed7d665cea0a676fcaca0a29582a9de`，PR #7 已合并 `7f732908a1e54cba6c7bb08c8bd803f2a672b2f3`，PR #8 已合并 `16c060f7b626d6d8a78d030742943c9a9ed145a4`。这是本轮分支起点/观察基准，不冒充本分支最终提交。
@@ -763,6 +807,16 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：AGENTS.md
+
+# 2026-10-17｜PR #9 合并后权威状态同步
+
+- GitHub 实时核验（UTC 2026-10-17T02:03:52.576Z）：**[PR #9](https://github.com/wz901943-cmyk/campus-square/pull/9) 已 closed / merged，目标 main**；北京时间 2026-10-17 09:53:49 合并。普通 Merge 提交及本轮基准 main HEAD 均为 `9be5e006b4ca301b3eb6e1cc820efd1890b0f1e8`；这是观察/生成基准，最终交付提交以新 PR 的实际 HEAD 为准。
+- 本轮仅进行文档治理、状态同步和知识包刷新，独立分支 `docs/post-pr9-status-sync`，交付新 Draft PR，人工验收 `not_reviewed`。PR #9 的历史 Open / Draft / 未合并、旧 main `16c060f7b626d6d8a78d030742943c9a9ed145a4` 均按原时点保留，不能覆盖本节；本轮新 PR 的待审状态不指 PR #9。
+- PR #9 文档验证不等于业务代码、Flutter 客户端、真机/性能、部署或上架测试通过。M0-03 与任何后续任务仍须单独授权；本轮不批准、不合并、不改 Ready、不开发客户端。
+- Flutter + Dart 首期 Android/iOS，HarmonyOS 后续适配、当前不开发；FastAPI 与既有架构不变。M0-02 accepted / PR #5 merged、SC-01～06 approved、35 条稳定 REQ 保持；APP-DEC-01～06 全部 `pending_user_approval`，SC-04 替代未批准，14 项风险门禁仍 open。D001–D100、七类/五栏、P0/P1/P2、奶油手绘 UI、黄色卫衣白兔局部插画不变。
+- 双父、文件范围、检查、局限与独立活动证据见 [本轮同步记录](docs/sync/POST_PR9_STATUS_SYNC_20261017.md)。知识包由原脚本真实生成，时间/HEAD/18 源哈希分别核验；未上传或替换 ChatGPT 外部附件。
+
+**以下各“当前”、旧 main 和待审措辞均为原交付时点历史记录；原需求/设计约束仍有效。本节新增事实优先于下方旧状态，不回填旧机器证据，也不推断 PR #9 的独立人工验收或业务验收。**
 
 # 2026-10-17｜PR #8 后当前项目状态
 
