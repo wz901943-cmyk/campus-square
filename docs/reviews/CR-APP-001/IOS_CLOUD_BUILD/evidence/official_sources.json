@@ -1,0 +1,194 @@
+{
+  "checked_on": "2026-10-18",
+  "timezone": "Asia/Shanghai",
+  "method": "Official pages read using web tool; paraphrased documentation claims, no account/runtime verification",
+  "sources": [
+    {
+      "id": "CM01",
+      "title": "Pricing",
+      "url": "https://codemagic.io/pricing/",
+      "verified_documentation_fact": "个人单用户每月500个macOS M2免费分钟、1并发；M2超额0.095美元/分钟，M4为0.114美元/分钟；税费另计。",
+      "runtime_verified": false
+    },
+    {
+      "id": "CM02",
+      "title": "Billing",
+      "url": "https://docs.codemagic.io/billing/billing/",
+      "verified_documentation_fact": "付费功能需启用billing；普通构建失败计用量，服务方故障例外；个人与团队分别计费。",
+      "runtime_verified": false
+    },
+    {
+      "id": "CM03",
+      "title": "Private GitHub integration",
+      "url": "https://docs.codemagic.io/getting-started/adding-apps/",
+      "verified_documentation_fact": "私有库需归属账户安装授权Codemagic GitHub App，可只选指定库；团队与个人设置分开。",
+      "runtime_verified": false
+    },
+    {
+      "id": "CM04",
+      "title": "Flutter projects",
+      "url": "https://docs.codemagic.io/flutter-configuration/flutter-projects/",
+      "verified_documentation_fact": "支持Flutter iOS、Monorepo路径、Flutter/Xcode版本选择及手动触发。",
+      "runtime_verified": false
+    },
+    {
+      "id": "CM05",
+      "title": "Xcode26.6",
+      "url": "https://docs.codemagic.io/specs-macos/xcode-26-6/",
+      "verified_documentation_fact": "默认资料列Xcode26.6(17F113)、macOS26.5.1及M2/M4机器；不等于本库实测。",
+      "runtime_verified": false
+    },
+    {
+      "id": "CM06",
+      "title": "Xcode27.1",
+      "url": "https://docs.codemagic.io/specs-macos/xcode-27-1/",
+      "verified_documentation_fact": "另列Xcode27.1及macOS27.0.1；不自动选最新或edge镜像。",
+      "runtime_verified": false
+    },
+    {
+      "id": "CM07",
+      "title": "Signing",
+      "url": "https://docs.codemagic.io/yaml-code-signing/signing-ios/",
+      "verified_documentation_fact": "真机须签名；托管证书/profile包含私钥，Developer Portal集成及角色须受控。",
+      "runtime_verified": false
+    },
+    {
+      "id": "CM08",
+      "title": "ASC publishing",
+      "url": "https://docs.codemagic.io/yaml-publishing/app-store-connect/",
+      "verified_documentation_fact": "可上传签名IPA及安排TestFlight；需会员、分发证书及相应API角色。",
+      "runtime_verified": false
+    },
+    {
+      "id": "CM09",
+      "title": "Retention",
+      "url": "https://docs.codemagic.io/billing/pricing/",
+      "verified_documentation_fact": "个人构建记录/日志/制品30天，PAYG团队60天；到期前受控保存。",
+      "runtime_verified": false
+    },
+    {
+      "id": "CM10",
+      "title": "Debug",
+      "url": "https://docs.codemagic.io/troubleshooting/accessing-builder-machine-via-ssh/",
+      "verified_documentation_fact": "构建日志及每次手动开启的短时SSH/VNC调试；持续时间受构建限制。",
+      "runtime_verified": false
+    },
+    {
+      "id": "CM11",
+      "title": "Device registration",
+      "url": "https://docs.codemagic.io/yaml-testing/ios-provisioning/",
+      "verified_documentation_fact": "非TestFlight真机需登记并纳入profile，自动登记属团队功能，个人需手动。",
+      "runtime_verified": false
+    },
+    {
+      "id": "CM12",
+      "title": "Teams",
+      "url": "https://docs.codemagic.io/getting-started/teams/",
+      "verified_documentation_fact": "团队为付费功能，个人免费额度不等同团队托管能力。",
+      "runtime_verified": false
+    },
+    {
+      "id": "CM13",
+      "title": "Simulator builds",
+      "url": "https://docs.codemagic.io/yaml-code-signing/ios-simulator-builds/",
+      "verified_documentation_fact": "模拟器可无签名构建，其.app不能安装到iPhone。",
+      "runtime_verified": false
+    },
+    {
+      "id": "GH01",
+      "title": "Actions billing",
+      "url": "https://docs.github.com/en/billing/concepts/product-billing/github-actions",
+      "verified_documentation_fact": "私有库按owner套餐共享分钟与存储；Free表列2000分钟及500MB，无付款方式耗尽则阻断；larger另收费。",
+      "runtime_verified": false
+    },
+    {
+      "id": "GH02",
+      "title": "Runner pricing",
+      "url": "https://docs.github.com/en/billing/reference/actions-runner-pricing",
+      "verified_documentation_fact": "标准macOS标价0.062美元/分钟，作业向上按整分钟计；实际余量未读取。",
+      "runtime_verified": false
+    },
+    {
+      "id": "GH03",
+      "title": "Hosted runners",
+      "url": "https://docs.github.com/en/actions/reference/runners/github-hosted-runners",
+      "verified_documentation_fact": "私有库可用标准macOS；macos-26/15等标签及架构按项目选择，latest会漂移。",
+      "runtime_verified": false
+    },
+    {
+      "id": "GH04",
+      "title": "macOS26 arm64 image",
+      "url": "https://github.com/actions/runner-images/blob/main/images/macos/macos-26-arm64-Readme.md",
+      "verified_documentation_fact": "资料列Xcode26.6(17F113)默认及多个26.x；实际镜像以构建日志核验。",
+      "runtime_verified": false
+    },
+    {
+      "id": "GH05",
+      "title": "Apple signing",
+      "url": "https://docs.github.com/en/actions/how-tos/deploy/deploy-to-third-party-platforms/sign-xcode-applications",
+      "verified_documentation_fact": "Secrets材料导入临时keychain；托管runner结束销毁，自托管另清理。",
+      "runtime_verified": false
+    },
+    {
+      "id": "GH06",
+      "title": "Logs",
+      "url": "https://docs.github.com/en/actions/how-tos/monitor-workflows/use-workflow-run-logs",
+      "verified_documentation_fact": "按步骤查看搜索下载日志，Set up job列实际镜像；重跑消耗用量。",
+      "runtime_verified": false
+    },
+    {
+      "id": "GH07",
+      "title": "Retention",
+      "url": "https://docs.github.com/en/organizations/managing-organization-settings/configuring-the-retention-period-for-github-actions-artifacts-and-logs-in-your-organization",
+      "verified_documentation_fact": "默认90天；私有库管理策略可设1至400天，本库实际值未读取。",
+      "runtime_verified": false
+    },
+    {
+      "id": "FL01",
+      "title": "Flutter deployment",
+      "url": "https://docs.flutter.dev/deployment/ios",
+      "verified_documentation_fact": "iOS构建需macOS/Xcode；flutter build ipa生成archive/IPA，分发需有效签名及对应条件。",
+      "runtime_verified": false
+    },
+    {
+      "id": "AP01",
+      "title": "Account overview",
+      "url": "https://developer.apple.com/help/account/basics/about-your-developer-account",
+      "verified_documentation_fact": "免费Personal Team通过Xcode管理个人设备，profile有7天等限制，不提供TestFlight。",
+      "runtime_verified": false
+    },
+    {
+      "id": "AP02",
+      "title": "Program enrollment",
+      "url": "https://developer.apple.com/programs/enroll/",
+      "verified_documentation_fact": "会员99美元/年，地区价格不同；主体身份及账号条件另核，不假定费用减免。",
+      "runtime_verified": false
+    },
+    {
+      "id": "AP03",
+      "title": "Xcode Cloud",
+      "url": "https://developer.apple.com/xcode-cloud/",
+      "verified_documentation_fact": "会员含每月25计算小时，首次从Xcode配置，支持TestFlight；Flutter脚本和本库组合待验证。",
+      "runtime_verified": false
+    },
+    {
+      "id": "AP04",
+      "title": "Xcode requirements",
+      "url": "https://developer.apple.com/xcode/system-requirements",
+      "verified_documentation_fact": "macOS/SDK/deployment target与设备支持是不同维度，不当产品最低OS批准。",
+      "runtime_verified": false
+    },
+    {
+      "id": "AP05",
+      "title": "Upload requirements",
+      "url": "https://developer.apple.com/news/upcoming-requirements/?id=04282026a",
+      "verified_documentation_fact": "2026-04-28起上传至少Xcode26及相关26 SDK；未来上传前重核，不等于最低OS。",
+      "runtime_verified": false
+    }
+  ],
+  "unavailable_initial_urls": [
+    "https://docs.codemagic.io/partials/code-signing-ios/",
+    "https://docs.github.com/en/actions/security-for-github-actions/security-guides/installing-an-apple-certificate-on-macos-runners-for-xcode-development"
+  ],
+  "fallback": "Current official signing pages resolved and read; inaccessible old URLs not evidence."
+}

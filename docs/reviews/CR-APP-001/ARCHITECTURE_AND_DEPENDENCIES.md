@@ -1,3 +1,15 @@
+# 2026-10-18｜APP-DEC-05 仅构建资源方向确认
+
+Flutter Android+iOS/FastAPI/Vue3架构保持；Windows开发与云端macOS/Xcode编译分工已确认，Apple签名发布要求保留；实体Mac非启动前提，不建工程/CI。
+
+**仅构建资源方向已获项目负责人确认；APP-DEC-05其他子项继续待审批。** [当前登记](IOS_CLOUD_BUILD/README.md)。本轮仅Draft文档PR待人工验收，不合并、不启动开发/云构建/签名或采购。
+
+<!-- IOS_CLOUD_BUILD_20261018_CURRENT_END -->
+
+以下为本轮前历史正文，原始字节保留。旧 main、待决范围及授权按原时点阅读；本次仅构建资源方向确认生效，其余约束继续。
+
+---
+
 # 2026-10-17｜PR #9 合并后状态入口
 
 PR #9 已于北京时间 2026-10-17 09:53:49 合并；本轮核验 main 为 `9be5e006b4ca301b3eb6e1cc820efd1890b0f1e8`。最新事实与本轮 Draft 文档交付边界见 [独立同步记录](../../sync/POST_PR9_STATUS_SYNC_20261017.md)。
