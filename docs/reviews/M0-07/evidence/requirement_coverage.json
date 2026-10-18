@@ -1,0 +1,399 @@
+{
+  "requirements": [
+    {
+      "requirement_id": "REQ-D014-01",
+      "stage_priority": "P1",
+      "original_stage": "M2/M4",
+      "data_classes": [
+        "DC-12"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D014-02",
+      "stage_priority": "P1",
+      "original_stage": "M4",
+      "data_classes": [
+        "DC-12"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D014-03",
+      "stage_priority": "P1",
+      "original_stage": "M4",
+      "data_classes": [
+        "DC-12"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D014-04",
+      "stage_priority": "P1",
+      "original_stage": "M4",
+      "data_classes": [
+        "DC-12"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D014-05",
+      "stage_priority": "P1",
+      "original_stage": "M4",
+      "data_classes": [
+        "DC-12"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D014-06",
+      "stage_priority": "P0",
+      "original_stage": "M4/M5",
+      "data_classes": [
+        "DC-12"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D014-07",
+      "stage_priority": "P2",
+      "original_stage": "后续",
+      "data_classes": [
+        "DC-12"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D017-01",
+      "stage_priority": "P1",
+      "original_stage": "M3",
+      "data_classes": [
+        "DC-07",
+        "DC-08",
+        "DC-09",
+        "DC-10",
+        "DC-13"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D017-02",
+      "stage_priority": "P1",
+      "original_stage": "M3",
+      "data_classes": [
+        "DC-07",
+        "DC-08",
+        "DC-09",
+        "DC-10",
+        "DC-13"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D017-03",
+      "stage_priority": "P0",
+      "original_stage": "M3",
+      "data_classes": [
+        "DC-07",
+        "DC-08",
+        "DC-09",
+        "DC-10",
+        "DC-13"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D017-04",
+      "stage_priority": "P0/P1",
+      "original_stage": "M3",
+      "data_classes": [
+        "DC-07",
+        "DC-08",
+        "DC-09",
+        "DC-10",
+        "DC-13"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D017-05",
+      "stage_priority": "P1",
+      "original_stage": "M3",
+      "data_classes": [
+        "DC-07",
+        "DC-08",
+        "DC-09",
+        "DC-10",
+        "DC-13"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D017-06",
+      "stage_priority": "P0/P1",
+      "original_stage": "M3/M5",
+      "data_classes": [
+        "DC-07",
+        "DC-08",
+        "DC-09",
+        "DC-10",
+        "DC-13"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D020-01",
+      "stage_priority": "P1",
+      "original_stage": "M2/M3/M6",
+      "data_classes": [
+        "DC-05",
+        "DC-09",
+        "DC-20"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D020-02",
+      "stage_priority": "P1",
+      "original_stage": "M2/M3/M6",
+      "data_classes": [
+        "DC-05",
+        "DC-09",
+        "DC-20"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D020-03",
+      "stage_priority": "P1",
+      "original_stage": "M2/M3/M6",
+      "data_classes": [
+        "DC-05",
+        "DC-09",
+        "DC-20"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D024-01",
+      "stage_priority": "P1",
+      "original_stage": "M3",
+      "data_classes": [
+        "DC-05"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D024-02",
+      "stage_priority": "P1",
+      "original_stage": "M3",
+      "data_classes": [
+        "DC-05"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D024-03",
+      "stage_priority": "P2",
+      "original_stage": "后续",
+      "data_classes": [
+        "DC-05"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D024-04",
+      "stage_priority": "P2",
+      "original_stage": "后续",
+      "data_classes": [
+        "DC-05"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D024-05",
+      "stage_priority": "P0/P1",
+      "original_stage": "M3",
+      "data_classes": [
+        "DC-05"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D024-06",
+      "stage_priority": "P1",
+      "original_stage": "M3",
+      "data_classes": [
+        "DC-05"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D024-07",
+      "stage_priority": "P1",
+      "original_stage": "M3",
+      "data_classes": [
+        "DC-05"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D024-08",
+      "stage_priority": "P0/P1",
+      "original_stage": "M3",
+      "data_classes": [
+        "DC-05"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D035-01",
+      "stage_priority": "P1",
+      "original_stage": "M3/M4",
+      "data_classes": [
+        "DC-12"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D058-01",
+      "stage_priority": "P1",
+      "original_stage": "M4/M6",
+      "data_classes": [
+        "DC-14"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D058-02",
+      "stage_priority": "P1",
+      "original_stage": "M4/M6",
+      "data_classes": [
+        "DC-14"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D058-03",
+      "stage_priority": "P1",
+      "original_stage": "M6",
+      "data_classes": [
+        "DC-14"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D058-04",
+      "stage_priority": "P2",
+      "original_stage": "后续",
+      "data_classes": [
+        "DC-14"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D045-01",
+      "stage_priority": "P0/P1",
+      "original_stage": "M3",
+      "data_classes": [
+        "DC-05",
+        "DC-09",
+        "DC-20"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D045-02",
+      "stage_priority": "P2",
+      "original_stage": "后续",
+      "data_classes": [
+        "DC-05",
+        "DC-09",
+        "DC-20"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D011-01",
+      "stage_priority": "P0",
+      "original_stage": "M2–M5",
+      "data_classes": [
+        "DC-04",
+        "DC-05",
+        "DC-09"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D059-01",
+      "stage_priority": "P0/P1/P2",
+      "original_stage": "M0–M6",
+      "data_classes": [
+        "DC-05",
+        "DC-09",
+        "DC-20"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D098-01",
+      "stage_priority": "P0",
+      "original_stage": "M0–M6",
+      "data_classes": [
+        "DC-05",
+        "DC-09",
+        "DC-20"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D100-01",
+      "stage_priority": "P0",
+      "original_stage": "M0–M6",
+      "data_classes": [
+        "DC-05",
+        "DC-09",
+        "DC-20"
+      ],
+      "treatment": "data_lifecycle_design_only; original feature/priority/stage unchanged",
+      "feature_implementation": "not_started"
+    }
+  ],
+  "denominator": 35,
+  "all_original_requirements_preserved": true,
+  "coverage_is_not_business_completion": true
+}

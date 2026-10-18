@@ -1,0 +1,62 @@
+{
+  "sources": [
+    {
+      "id": "EXT-01",
+      "title": "个人信息保护法",
+      "url": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+      "checked_on": "2026-10-18",
+      "sections": [
+        "6",
+        "13-19",
+        "28-31",
+        "45-47",
+        "55-56",
+        "73"
+      ],
+      "paraphrase": "目的必要与最小范围、逐目的告知与撤回；保存期按必要性确定。敏感信息与未成年人另有条件，权利请求有便捷路径。特定影响评估记录有三年要求；去标识化不同于不可复原匿名化。",
+      "project_application": "法律依据、记录类别和未成年人方案须结合主体与功能核验；不由本草案宣称已合规。"
+    },
+    {
+      "id": "EXT-02",
+      "title": "网络数据安全管理条例",
+      "url": "https://app.www.gov.cn/govdata/gov/202409/30/520076/article.html",
+      "checked_on": "2026-10-18",
+      "sections": [
+        "9",
+        "21-24"
+      ],
+      "paraphrase": "采取必要安全措施，告知保存期限或确定方法，便利注销和权利办理；删除困难等例外不能继续一般业务处理。",
+      "project_application": "隔离存储例外需具体依据、到期及复核，不自动保留全部内容。"
+    },
+    {
+      "id": "EXT-03",
+      "title": "Apple 5.1.1(v)账号删除指引",
+      "url": "https://developer.apple.com/help/app-review/guideline-reference/5-1-1-account-deletion",
+      "checked_on": "2026-10-18",
+      "sections": [
+        "Account deletion",
+        "User-generated content"
+      ],
+      "paraphrase": "支持创建账号的App应提供App内发起删除；账号关联的用户生成内容也在删除预期内。仅停用不足，合理处理耗时须告知并在完成时确认。",
+      "project_application": "D044去身份化保留与Apple删除张力仍未解决；普通去昵称不能放行保留分支，不保证审核结果。"
+    },
+    {
+      "id": "EXT-04",
+      "title": "2025修正的网络安全法",
+      "url": "https://www.cac.gov.cn/2025-12/29/c_1768735112911946.htm",
+      "checked_on": "2026-10-18",
+      "sections": [
+        "23"
+      ],
+      "paraphrase": "第二十三条列明网络运营者有关安全义务，其中相关网络日志要求不少于六个月。",
+      "project_application": "仅对专业核定的相关日志类别应用法定下限；不将旧第二十一条编号或180天错误替代日历月，也不扩大至证明和私信正文。"
+    }
+  ],
+  "unavailable_sources": [
+    {
+      "url": "https://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html",
+      "reason": "browser fetch failed; used CAC official full text instead"
+    }
+  ],
+  "claim_of_project_compliance": false
+}

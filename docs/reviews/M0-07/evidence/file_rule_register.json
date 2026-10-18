@@ -1,0 +1,78 @@
+{
+  "rules": [
+    {
+      "id": "FL-01",
+      "title": "用途与归属",
+      "contract": "开始上传先绑定本人和new_post/post/conversation/self_verification受限上下文；临时new_post限本人且不能读取任意帖；绑定目标时再检查权限/用途/版本，拒绝跨用途移动。",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "FL-02",
+      "title": "隔离传输",
+      "contract": "TLS、私有对象空间、随机不含姓名/学号的键；上传能力仅可写该暂存对象，不含list/get/覆盖他人权限；服务端核对真实接收字节与上限，不信MIME/扩展名/声明大小。",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "FL-03",
+      "title": "格式与资源耗尽",
+      "contract": "使用受限解码器校验签名、完整解码、像素/边长/帧数与CPU内存时间；拒绝伪装、截断、多格式夹带、异常压缩和未准类型；PAR候选限额不自动生效。",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "FL-04",
+      "title": "检测与隐私派生",
+      "contract": "恶意检测、内容安全/人工复核与受控重编码，清理EXIF/GPS及其他元数据；原件和派生件均按管线检查并绑定内容指纹、用途、版本。只有EXIF检测通过不足以证明照片画面无个人信息。",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "FL-05",
+      "title": "拒绝与回调",
+      "contract": "扫描/审核超时或不可用维持隔离；旧版本/旧指纹/旧用途回调拒绝，撤销任务不放行。不得把上传完成/元数据返回当安全可发布。",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "FL-06",
+      "title": "访问与短链",
+      "contract": "文件引用是标识而非权限。请求及每次重试重新核对会话、成员/任务、内容与权限代次；建议受控流式代理按块复核，撤权停止后续块。已送达字节无法追回，不承诺删除截图。",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "FL-07",
+      "title": "禁止仅签名URL",
+      "contract": "单纯可转发对象存储预签名GET即使短时也不承担私密鉴权。若未来使用取件凭据须绑定会话/对象/动作/用途/权限代次/到期并在线复核，不放URL查询串/日志/通知；数值待服务合同。",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "FL-08",
+      "title": "公开也可撤销",
+      "contract": "公开派生图片仍经当前资源可见性核对；CDN若采用只能缓存安全派生件且需删除失效机制，失效不可证不恢复公开；不得将私信/证明放入共享缓存。",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "FL-09",
+      "title": "引用与清理竞态",
+      "contract": "绑定与清理以状态/版本原子比较；先标记deletion_pending并撤销能力，重查有效引用及保全再删除版本/副本；清理开始后新绑定失败，重试幂等。",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "FL-10",
+      "title": "M1前置与最小链",
+      "contract": "M1先建立私有files元数据/隔离空间/归属/安全状态/授权读及清理能力，再接认证申请；self_verification提供前置上传范围，不要求尚未存在的申请外键；不得先收真实证明后补安全。",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "FL-11",
+      "title": "客户端与截图",
+      "contract": "优先系统照片选择器按次选取，不申请通讯录/后台定位/全相册；证明不持久缓存，私密内容退出切号撤权清缓存并排除OS备份；相机/选图拒绝不禁止无关功能。",
+      "runtime_validation": "not_run"
+    },
+    {
+      "id": "FL-12",
+      "title": "生命周期与分权",
+      "contract": "公开安全派生/私信安全派生/认证原件/举报附件分用途授权；禁止基于相同哈希跨用户去重而暴露文件存在。未绑定/失败/原件/导出按RT-09，证明原件按RT-02。",
+      "runtime_validation": "not_run"
+    }
+  ],
+  "transfer_service": "not_implemented",
+  "storage_or_scanner_selected": false
+}

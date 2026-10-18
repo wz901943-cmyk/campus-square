@@ -1,0 +1,112 @@
+{
+  "schema": "m0-07-policy-review-v1",
+  "purpose_and_deadline_approval": "approved_by_owner",
+  "delegated_document_review": "accepted_by_delegated_assistant",
+  "task_acceptance": "accepted_by_delegated_assistant",
+  "approver": "project_owner_current_chat",
+  "approved_at": null,
+  "approval_evidence": "docs/reviews/M0-07/evidence/owner_policy_approval.json",
+  "proposals": [
+    {
+      "id": "POL-01",
+      "title": "用途与最小资料",
+      "proposal": "确认25类仅用于表列原有功能；认证原件只取必要资格线索，禁止模型训练/广告画像，第三方、未成年人及具体登录条件未具备不采集。",
+      "data_classes": [
+        "DC-01",
+        "DC-02",
+        "DC-03",
+        "DC-25"
+      ],
+      "status": "approved_by_owner"
+    },
+    {
+      "id": "POL-02",
+      "title": "在线与证明清理期限",
+      "proposal": "确认RT-01/02/03：有效撤回或注销立即限制使用，在线清理上限7天；证明最终审核后7天清理，未结案30天复核，不自动无限续存。",
+      "data_classes": [
+        "DC-02",
+        "DC-05",
+        "DC-07",
+        "DC-08"
+      ],
+      "status": "approved_by_owner"
+    },
+    {
+      "id": "POL-03",
+      "title": "注销与共享内容边界",
+      "proposal": "本人发送的私信正文/图片随注销清理，对端留无正文占位；对方自己的内容不连带删除，保全限有据片段。不新增消息撤回功能。",
+      "data_classes": [
+        "DC-07",
+        "DC-08",
+        "DC-12"
+      ],
+      "status": "approved_by_owner"
+    },
+    {
+      "id": "POL-04",
+      "title": "D044两选择及平台门禁",
+      "proposal": "保留原两种选择定义，不默认勾选去身份化保留；删除分支可继续设计，保留分支在Apple/核心需求冲突经受控审查解决前不实施，不以同意替代平台要求。",
+      "data_classes": [
+        "DC-04",
+        "DC-05",
+        "DC-06",
+        "DC-09"
+      ],
+      "status": "approved_by_owner"
+    },
+    {
+      "id": "POL-05",
+      "title": "案件、授权与日志",
+      "proposal": "确认案件最终结案后30天、最小授权/权利结果记录目的结束后180天、普通诊断7天；相关安全日志/必要审计候选6日历月。特定评估记录适用至少3年，专业核验确定各法定类型。",
+      "data_classes": [
+        "DC-13",
+        "DC-14",
+        "DC-15",
+        "DC-16",
+        "DC-17",
+        "DC-18",
+        "DC-25"
+      ],
+      "status": "approved_by_owner"
+    },
+    {
+      "id": "POL-06",
+      "title": "文件、临时件与推送",
+      "proposal": "确认临时件/导出包/私有缓存最长24小时且撤权取更早；推送撤回立即停发，token最迟24小时清除。真实文件传输/供应商均未就绪，候选大小格式不转为生产批准。",
+      "data_classes": [
+        "DC-19",
+        "DC-20",
+        "DC-23",
+        "DC-24"
+      ],
+      "status": "approved_by_owner"
+    },
+    {
+      "id": "POL-07",
+      "title": "备份与恢复防复活",
+      "proposal": "确认常规备份原始生成起最长30天，不因复制续期；证明原件/隔离区/导出包不入常规备份；可信删除账本覆盖所有可恢复副本并额外7天，恢复服务前重放。",
+      "data_classes": [
+        "DC-21",
+        "DC-22"
+      ],
+      "status": "approved_by_owner"
+    },
+    {
+      "id": "POL-08",
+      "title": "有据保全和变更",
+      "proposal": "每个保全必须有对象/目的/法定或争议依据/批准/到期/复核，不能空值无限存；到期升级且保持受限，不擅销毁法定证据。用途/字段/期限扩大另审批并同步合同/告知。",
+      "data_classes": [
+        "DC-13",
+        "DC-15",
+        "DC-21",
+        "DC-22",
+        "DC-25"
+      ],
+      "status": "approved_by_owner"
+    }
+  ],
+  "professional_verification": "not_performed",
+  "real_data_collection": "blocked",
+  "merge": "explicitly_authorized_after_applicable_checks",
+  "recorded_at_utc": "2026-10-18T00:56:29.663404+00:00"
+}

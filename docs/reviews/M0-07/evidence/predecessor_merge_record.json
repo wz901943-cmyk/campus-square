@@ -1,0 +1,12 @@
+{
+  "pr": 20,
+  "merged": true,
+  "merge_sha": "08d421890bd9161faa66856f0263b9a38ff685f2",
+  "tree_sha": "3ffbded3154109a548bdd0af5298ea32eb2a8e37",
+  "reviewed_head": "9a78f447095b39d5efc4117b0d730e4a48656284",
+  "after_merge_checks": {
+    "passed": 17,
+    "total": 17,
+    "historical_for_this_task": true
+  }
+}
