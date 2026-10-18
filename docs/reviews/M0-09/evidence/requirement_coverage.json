@@ -1,0 +1,628 @@
+{
+  "requirements": [
+    {
+      "requirement_id": "REQ-D014-01",
+      "original_priority": "P1",
+      "original_stage": "M2/M4",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D014-02",
+      "original_priority": "P1",
+      "original_stage": "M4",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D014-03",
+      "original_priority": "P1",
+      "original_stage": "M4",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D014-04",
+      "original_priority": "P1",
+      "original_stage": "M4",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D014-05",
+      "original_priority": "P1",
+      "original_stage": "M4",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D014-06",
+      "original_priority": "P0",
+      "original_stage": "M4/M5",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D014-07",
+      "original_priority": "P2",
+      "original_stage": "后续",
+      "service_ids": [],
+      "gap_ids": [],
+      "meaning": "仅保留原P2路线，不采购或实施",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D017-01",
+      "original_priority": "P1",
+      "original_stage": "M3",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04",
+        "SVC-05",
+        "SVC-06",
+        "SVC-16"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18",
+        "G09-05",
+        "G09-15"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D017-02",
+      "original_priority": "P1",
+      "original_stage": "M3",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04",
+        "SVC-05",
+        "SVC-06",
+        "SVC-16"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18",
+        "G09-05",
+        "G09-15"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D017-03",
+      "original_priority": "P0",
+      "original_stage": "M3",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04",
+        "SVC-05",
+        "SVC-06",
+        "SVC-16"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18",
+        "G09-05",
+        "G09-15"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D017-04",
+      "original_priority": "P0/P1",
+      "original_stage": "M3",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04",
+        "SVC-05",
+        "SVC-06",
+        "SVC-16"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18",
+        "G09-05",
+        "G09-15"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D017-05",
+      "original_priority": "P1",
+      "original_stage": "M3",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04",
+        "SVC-05",
+        "SVC-06",
+        "SVC-16"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18",
+        "G09-05",
+        "G09-15"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D017-06",
+      "original_priority": "P0/P1",
+      "original_stage": "M3/M5",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04",
+        "SVC-05",
+        "SVC-06",
+        "SVC-16"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18",
+        "G09-05",
+        "G09-15"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D020-01",
+      "original_priority": "P1",
+      "original_stage": "M2/M3/M6",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04",
+        "SVC-06",
+        "SVC-11",
+        "SVC-12"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18",
+        "G09-13"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D020-02",
+      "original_priority": "P1",
+      "original_stage": "M2/M3/M6",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04",
+        "SVC-06",
+        "SVC-11",
+        "SVC-12"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18",
+        "G09-13"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D020-03",
+      "original_priority": "P1",
+      "original_stage": "M2/M3/M6",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04",
+        "SVC-06",
+        "SVC-11",
+        "SVC-12"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18",
+        "G09-13"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D024-01",
+      "original_priority": "P1",
+      "original_stage": "M3",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04",
+        "SVC-08",
+        "SVC-09",
+        "SVC-13"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18",
+        "G09-07",
+        "G09-08"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D024-02",
+      "original_priority": "P1",
+      "original_stage": "M3",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04",
+        "SVC-08",
+        "SVC-09",
+        "SVC-13"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18",
+        "G09-07",
+        "G09-08"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D024-03",
+      "original_priority": "P2",
+      "original_stage": "后续",
+      "service_ids": [],
+      "gap_ids": [],
+      "meaning": "仅保留原P2路线，不采购或实施",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D024-04",
+      "original_priority": "P2",
+      "original_stage": "后续",
+      "service_ids": [],
+      "gap_ids": [],
+      "meaning": "仅保留原P2路线，不采购或实施",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D024-05",
+      "original_priority": "P0/P1",
+      "original_stage": "M3",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04",
+        "SVC-08",
+        "SVC-09",
+        "SVC-13"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18",
+        "G09-07",
+        "G09-08"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D024-06",
+      "original_priority": "P1",
+      "original_stage": "M3",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04",
+        "SVC-08",
+        "SVC-09",
+        "SVC-13"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18",
+        "G09-07",
+        "G09-08"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D024-07",
+      "original_priority": "P1",
+      "original_stage": "M3",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04",
+        "SVC-08",
+        "SVC-09",
+        "SVC-13"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18",
+        "G09-07",
+        "G09-08"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D024-08",
+      "original_priority": "P0/P1",
+      "original_stage": "M3",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04",
+        "SVC-08",
+        "SVC-09",
+        "SVC-13"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18",
+        "G09-07",
+        "G09-08"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D035-01",
+      "original_priority": "P1",
+      "original_stage": "M3/M4",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D058-01",
+      "original_priority": "P1",
+      "original_stage": "M4/M6",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04",
+        "SVC-08",
+        "SVC-13"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18",
+        "G09-07",
+        "G09-10"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D058-02",
+      "original_priority": "P1",
+      "original_stage": "M4/M6",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04",
+        "SVC-08",
+        "SVC-13"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18",
+        "G09-07",
+        "G09-10"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D058-03",
+      "original_priority": "P1",
+      "original_stage": "M6",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04",
+        "SVC-08",
+        "SVC-13"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18",
+        "G09-07",
+        "G09-10"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D058-04",
+      "original_priority": "P2",
+      "original_stage": "后续",
+      "service_ids": [],
+      "gap_ids": [],
+      "meaning": "仅保留原P2路线，不采购或实施",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D045-01",
+      "original_priority": "P0/P1",
+      "original_stage": "M3",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04",
+        "SVC-05",
+        "SVC-06",
+        "SVC-16"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18",
+        "G09-05",
+        "G09-15"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D045-02",
+      "original_priority": "P2",
+      "original_stage": "后续",
+      "service_ids": [],
+      "gap_ids": [],
+      "meaning": "仅保留原P2路线，不采购或实施",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D011-01",
+      "original_priority": "P0",
+      "original_stage": "M2–M5",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04",
+        "SVC-08",
+        "SVC-09",
+        "SVC-13"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18",
+        "G09-07",
+        "G09-08"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D059-01",
+      "original_priority": "P0/P1/P2",
+      "original_stage": "M0–M6",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D098-01",
+      "original_priority": "P0",
+      "original_stage": "M0–M6",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    },
+    {
+      "requirement_id": "REQ-D100-01",
+      "original_priority": "P0",
+      "original_stage": "M0–M6",
+      "service_ids": [
+        "SVC-01",
+        "SVC-04"
+      ],
+      "gap_ids": [
+        "G09-01",
+        "G09-18"
+      ],
+      "meaning": "基础存储与环境治理依赖，不代表业务实现",
+      "implementation": "not_started",
+      "service_test": "not_run"
+    }
+  ]
+}

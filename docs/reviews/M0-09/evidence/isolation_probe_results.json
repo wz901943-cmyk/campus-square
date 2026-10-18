@@ -1,0 +1,268 @@
+{
+  "executed_at_utc": "2026-10-18T05:02:20.850189+00:00",
+  "method": "static_non_runnable_profile_audit",
+  "cases": [
+    {
+      "name": "baseline_three_disabled_profiles",
+      "expected": "accepted",
+      "actual": "accepted",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "dev_enabled",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "dev_deployment_allowed",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "dev_database_host_ports_published",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "dev_redis_host_ports_published",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "dev_import_production_data",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "dev_third_party_egress_enabled",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "dev_cloud_mutation_authorized",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "actual_account_or_project_id",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "actual_region",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "actual_actual_host",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "actual_actual_domain",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "cross_env_network_namespace",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "cross_env_database_namespace",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "cross_env_broker_namespace",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "cross_env_cache_namespace",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "cross_env_vm_or_engine_ref",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "cross_env_backup_vault_ref",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "unknown_environment",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "prod_missing",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "duplicate_profile",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "production_enabled",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "data_policy_weakened",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "runtime_ready_claim",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "secret_cross_env",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "shared_app_migration_secret",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "non_placeholder_secret",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "missing_secret_purpose",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "proof_public_zone_shared",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "storage_cross_env",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "unexpected_secret_field",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "loopback_widened",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "shared_compute",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "cross_route_enabled",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "prod_not_separate",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "runtime_created_claim",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    },
+    {
+      "name": "contract_deploy_enabled",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_audit_only"
+    }
+  ],
+  "passed": 37,
+  "total": 37,
+  "real_network_IAM_or_cloud_tests": 0
+}

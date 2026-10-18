@@ -1,0 +1,48 @@
+{
+  "target_repository": {
+    "full_name": "wz901943-cmyk/campus-square",
+    "private": true,
+    "owner": "wz901943-cmyk",
+    "default_branch": "main",
+    "permissions": {
+      "admin": true,
+      "maintain": true,
+      "push": true,
+      "triage": true,
+      "pull": true
+    },
+    "observed_at_utc": "2026-10-18T03:02:54.850Z",
+    "verification_scope": "Connected API repository read and reported repository capabilities, not billing ownership or other accounts"
+  },
+  "observed_main": "dea76eefcc8d3043d73d6941b9f4429286a9b7c3",
+  "observed_main_protected": false,
+  "read_evidence": "Connected GitHub GET repository, main branch, PR22",
+  "authorization_basis": {
+    "current_task": "下一步吧",
+    "delegated_acceptance": "你帮我验收了就行",
+    "ordinary_merge": "你帮我验收完没问题就可以合并了",
+    "M008_exact_38_file_authorization": "Historical, specific M0-08 payload; not represented as M0-09 exact-file consent"
+  },
+  "allowed_for_current_task": [
+    "read current repository metadata and relevant PRs",
+    "prepare current M0-09 documents on isolated feature branch",
+    "create Chinese documentation PR and delegated review",
+    "ordinary merge only after applicable validation and exact HEAD/base/files/feedback checks within continuing user authorization"
+  ],
+  "not_authorized_by_admin_capability": [
+    "change repository visibility or protection",
+    "add actual Secrets or cloud OIDC trust",
+    "change IAM or sensitive product roles",
+    "create CI workflows or runner",
+    "access other repositories or billing/accounts",
+    "purchase resources or production operations"
+  ],
+  "future_CI": {
+    "stage": "M0-12",
+    "status": "not_created",
+    "secrets": "none provided",
+    "production_deployment_workflow": "not_created",
+    "plan_dependent_features": "not_verified; prior M0-08 rulesets GET was 403 plan restriction, historical evidence only",
+    "fallback": "no production credentials/workflow; manual documented approval remains required, not equivalent to platform-enforced protection"
+  }
+}

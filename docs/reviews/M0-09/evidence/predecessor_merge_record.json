@@ -1,0 +1,17 @@
+{
+  "pr": 22,
+  "url": "https://github.com/wz901943-cmyk/campus-square/pull/22",
+  "merged": true,
+  "state": "closed",
+  "reviewed_head": "7c76f586c0894b9a8abbc16b35525a44be472522",
+  "merge_sha": "dea76eefcc8d3043d73d6941b9f4429286a9b7c3",
+  "verified_main": "dea76eefcc8d3043d73d6941b9f4429286a9b7c3",
+  "base_tree": "5947edf3f390b1d2bdbc15d45a940dfa6bc12b68",
+  "observed_at_utc": "2026-10-18T03:07:12.887Z",
+  "after_merge_checks": {
+    "path": "docs/reviews/M0-08/evidence/validation_results.json",
+    "description": "Tracked prepublication validation is historical; local final merge validation 20/20 observed in predecessor tools only",
+    "historical_for_this_task": true,
+    "not_rerun_on_M009": true
+  }
+}

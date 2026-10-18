@@ -1,0 +1,21 @@
+{
+  "task": "M0-09",
+  "start_authorization": "下一步吧",
+  "prior_delegation": "你帮我验收了就行",
+  "prior_ordinary_merge_authorization": "你帮我验收完没问题就可以合并了",
+  "base": "dea76eefcc8d3043d73d6941b9f4429286a9b7c3",
+  "branch": "docs/m0-09-environments",
+  "scope": "三环境、外部服务、秘密/权限、费用/人员/合规门禁清单及生产申请模板；仅准备与文档",
+  "policy_change": false,
+  "provider_selection": false,
+  "budget_approval": false,
+  "production_operations": "not_run",
+  "cloud_access": "not_run",
+  "real_data_collection": "blocked",
+  "independent_human_review": "not_reviewed",
+  "actual_people_assigned": null,
+  "next_task": "M0-10 测试设计与M1–M6依赖修正",
+  "next_task_started": false,
+  "implementation": "not_started",
+  "new_CI_or_IAM_configuration": false
+}

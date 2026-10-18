@@ -1,0 +1,110 @@
+{
+  "roles": [
+    {
+      "id": "ROLE-01",
+      "proposed_role": "应用普通业务执行",
+      "allowed_design_scope": "本环境授权的业务数据/安全投影",
+      "denied_scope": "不得读取proof/匿名映射全量或DDL/恢复权限",
+      "assigned_person": null,
+      "actual_grants_created": false
+    },
+    {
+      "id": "ROLE-02",
+      "proposed_role": "私信与匿名受限执行",
+      "allowed_design_scope": "当前会话成员与局部匿名映射",
+      "denied_scope": "不得导出跨会话真实身份或给公开接口直接返回ORM",
+      "assigned_person": null,
+      "actual_grants_created": false
+    },
+    {
+      "id": "ROLE-03",
+      "proposed_role": "认证审核任务",
+      "allowed_design_scope": "当前受派proof对象及结论",
+      "denied_scope": "MFA/再次验证/任务授权缺失拒绝，不得浏览全桶",
+      "assigned_person": null,
+      "actual_grants_created": false
+    },
+    {
+      "id": "ROLE-04",
+      "proposed_role": "文件隔离处理",
+      "allowed_design_scope": "当前环境隔离对象与用途派生件",
+      "denied_scope": "不得自行发布未审核原件或写其他环境",
+      "assigned_person": null,
+      "actual_grants_created": false
+    },
+    {
+      "id": "ROLE-05",
+      "proposed_role": "内容复核任务",
+      "allowed_design_scope": "当前受派目标与版本",
+      "denied_scope": "不自动取得全部私信和真实匿名映射",
+      "assigned_person": null,
+      "actual_grants_created": false
+    },
+    {
+      "id": "ROLE-06",
+      "proposed_role": "DB版本迁移",
+      "allowed_design_scope": "已批准隔离目标的schema与迁移",
+      "denied_scope": "不让应用服务持有；生产破坏性操作另批",
+      "assigned_person": null,
+      "actual_grants_created": false
+    },
+    {
+      "id": "ROLE-07",
+      "proposed_role": "备份写入",
+      "allowed_design_scope": "指定环境快照写入与必要读源",
+      "denied_scope": "不得恢复切流、读证明或跨环境复制原件",
+      "assigned_person": null,
+      "actual_grants_created": false
+    },
+    {
+      "id": "ROLE-08",
+      "proposed_role": "隔离恢复",
+      "allowed_design_scope": "已批准副本、删除账本与隔离恢复目标",
+      "denied_scope": "不得擅自恢复生产流量或复活已删会话",
+      "assigned_person": null,
+      "actual_grants_created": false
+    },
+    {
+      "id": "ROLE-09",
+      "proposed_role": "观测与告警",
+      "allowed_design_scope": "无正文指标及必要脱敏安全事件",
+      "denied_scope": "不可查询证明/私信/匿名映射或秘密明文",
+      "assigned_person": null,
+      "actual_grants_created": false
+    },
+    {
+      "id": "ROLE-10",
+      "proposed_role": "费用只读",
+      "allowed_design_scope": "已授权账户的费用与配额",
+      "denied_scope": "只生成建议；无预算批准不购买/缩减/删除",
+      "assigned_person": null,
+      "actual_grants_created": false
+    },
+    {
+      "id": "ROLE-11",
+      "proposed_role": "仓库与CI维护",
+      "allowed_design_scope": "本任务文档PR；未来明确批准的无秘密CI",
+      "denied_scope": "admin能力不等于设置/秘密/云权限授权；不自批人工review",
+      "assigned_person": null,
+      "actual_grants_created": false
+    },
+    {
+      "id": "ROLE-12",
+      "proposed_role": "生产操作复核",
+      "allowed_design_scope": "具体申请的目标、时窗、回退和证据",
+      "denied_scope": "未指定人员仍null；不得由执行助手虚构审批者",
+      "assigned_person": null,
+      "actual_grants_created": false
+    }
+  ],
+  "sensitive_access_requires": [
+    "named_authorized_task",
+    "current_role",
+    "MFA",
+    "recent_reauthentication",
+    "minimum_fields",
+    "reason_and_audit",
+    "explicit_approval_if_scope_changes"
+  ],
+  "secret_values_recorded": false
+}
