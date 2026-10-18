@@ -1,3 +1,16 @@
+# 2026-10-18｜M0-12 质量检查与CI入口
+
+当前交付补充：精确工程提交501d274的20项检查全部通过；发布被自动审批阻断，尚未上传文件/创建PR或运行远端CI。须负责人明确批准完整发布清单到既有私有仓库wz901943-cmyk/campus-square，并创建Draft与运行无秘密基础CI；不绕过、不合并。见[当前验证状态](docs/reviews/M0-12/VALIDATION_REPORT.md)。下方“交付Draft”描述计划，不是已创建事实。
+
+- 增加统一格式/静态/类型/契约/需求/秘密/依赖公告检查与安全失败证据；新增精确开发工具锁。
+- 提供无秘密、只读权限、固定Action SHA的基础CI；实际运行见[验证](docs/reviews/M0-12/VALIDATION_REPORT.md)，不把配置称为已验证。
+- 原Python/Vue空壳仅格式与导入顺序调整；历史合同/模型/原图/旧证据保持。241业务用例not_run，无M0-13/M1、迁移、原生构建或部署。
+- 本轮中文Draft待审、不合并；独立人工review和M0整体验收未发生。
+
+以下历史正文保持原始字节。
+
+---
+
 # 2026-10-18｜M0-11 云端 iOS 模拟器构建补证
 
 当前工程范围验收：engineering_scope_accepted_ios_simulator_build_verified。负责人按指导在Codemagic手动运行一次构建，随后提供结果/命令/SDK/机器日志截图与Runner.app.zip。构建输入为PR #26原提交f76f30f0ebe374545dbfde3ef8c22a3c219f3241；Flutter3.47.5/Dart3.13.4、Xcode26.6（17F113）、CocoaPods1.16.2，实际命令flutter build ios --debug --simulator成功。下载ZIP完整性及x86_64/arm64的iOSSimulator目标已实际核验。[补证与证据边界](docs/reviews/M0-11/CLOUD_IOS_BUILD.md)。

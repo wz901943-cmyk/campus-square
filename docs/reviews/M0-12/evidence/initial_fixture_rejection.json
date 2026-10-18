@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-10-18T12:04:14.514414+00:00",
+  "checkout_head": "4e4fdd87b6306ae744cec3bd4f8c7d471d70f998",
+  "github_sha": null,
+  "github_run_id": null,
+  "group": "guards",
+  "status": "failed",
+  "failure": "SECRET_DETECTED:[{\"path\": \"tests/quality/test_guards.py\", \"line\": 92, \"rule\": \"CREDENTIAL_URL\"}]",
+  "locks_before": {
+    "uv.lock": "3c34b483cc9d469f25337493d5c426b260fa09c99d4c82879eeac506afc088bd",
+    "package-lock.json": "2f7b36340bf0763072a8c60f9b3b0b155ff8dd9aef09a5356ad834c4dd13281a",
+    "apps/admin/package-lock.json": "19255d8a9dd314ae20d51b6f39789731395b1c23b74ac94eadaf34a8b5160f81",
+    "apps/mobile/pubspec.lock": "d659eaf3f7143f6af54be5a8b6a632069377d04ce01d4eb878fbdd0c5cff484f",
+    "apps/mobile/android/app/gradle.lockfile": "f4990b96c4a1b35437b1138474718ca9616e954c193777b2afa78e54958efe3b"
+  },
+  "records": [
+    {
+      "check": "gate",
+      "status": "failed",
+      "code": "SECRET_DETECTED:[{\"path\": \"tests/quality/test_guards.py\", \"line\": 92, \"rule\": \"CREDENTIAL_URL\"}]"
+    }
+  ],
+  "business_cases": {
+    "total": 241,
+    "status": "not_run"
+  },
+  "independent_human_review": "not_reviewed",
+  "limits": [
+    "foundation_and_synthetic_checks_only",
+    "no_native_device_build_or_production",
+    "secret_recognizers_not_complete_history_or_PII_audit",
+    "advisory_results_depend_on_service_snapshot"
+  ]
+}

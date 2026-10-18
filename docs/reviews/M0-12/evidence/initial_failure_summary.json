@@ -1,0 +1,29 @@
+{
+  "source": "current tool execution observations; no inferred timestamps",
+  "failures": [
+    {
+      "check": "initial_pytest",
+      "result": "13 passed, 22 fixture setup errors",
+      "reason": "sandbox default temporary directory not writable",
+      "resolution": "unique explicitly scoped temporary directory under ignored .quality-private"
+    },
+    {
+      "check": "initial_secret_gate",
+      "result": "exit 1",
+      "reason": "credential URL recognition rejected the literal synthetic URL in test source",
+      "resolution": "construct synthetic value only in temporary test runtime; no scanner allowlist"
+    },
+    {
+      "check": "initial_design_contract",
+      "result": "exit 1 CONTRACT_FAILED",
+      "reason": "date-time formats were not enabled",
+      "resolution": "FormatChecker plus exact rfc3339-validator dependency, and unmodified-contract positive control"
+    },
+    {
+      "check": "initial_dart_format",
+      "result": "exit 1",
+      "reason": "Dart attempted analytics initialization outside workspace",
+      "resolution": "explicit --suppress-analytics, no system directory or proxy change"
+    }
+  ]
+}

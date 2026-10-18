@@ -1,0 +1,77 @@
+{
+  "scope": "M0-12 local foundation links; external issue/project tracking belongs to M0-13",
+  "checks": [
+    {
+      "id": "python",
+      "task": "M0-12",
+      "decisions": ["D067", "D068", "D069"],
+      "paths": ["services/*.py", "tests/*.py", "scripts/quality.py", "scripts/quality_guards.py"],
+      "evidence": ".quality-results/python.json"
+    },
+    {
+      "id": "admin",
+      "task": "M0-12",
+      "decisions": ["D067", "D068"],
+      "paths": ["apps/admin/*.ts"],
+      "evidence": ".quality-results/admin.json"
+    },
+    {
+      "id": "mobile",
+      "task": "M0-12",
+      "decisions": ["D067", "D068"],
+      "paths": ["apps/mobile/*.dart"],
+      "evidence": ".quality-results/mobile.json"
+    },
+    {
+      "id": "privacy_contract",
+      "task": "M0-12",
+      "decisions": ["D011", "D017", "D043", "D067"],
+      "paths": ["docs/reviews/M0-06/contract_schemas.json"],
+      "evidence": ".quality-results/guards.json"
+    },
+    {
+      "id": "security",
+      "task": "M0-12",
+      "decisions": ["D073", "D074", "D087", "D093"],
+      "paths": [
+        "uv.lock",
+        "package-lock.json",
+        "apps/admin/package-lock.json",
+        "apps/mobile/pubspec.lock"
+      ],
+      "evidence": ".quality-results/security.json"
+    }
+  ],
+  "test_layers": [
+    {
+      "layer": "unit",
+      "current": "engineering guard tests and worker configuration behavior; synthetic only",
+      "business": "not_run"
+    },
+    {
+      "layer": "interface",
+      "current": "in-process health 200/503 and unimplemented routes 404",
+      "business": "not_run"
+    },
+    {
+      "layer": "database",
+      "current": "not_applicable: no database or migrations in this task; M0-14 separately",
+      "business": "not_run"
+    },
+    {
+      "layer": "component",
+      "current": "one existing Flutter shell widget test; Vue type/build only, no Vue behavioral component claim",
+      "business": "not_run"
+    },
+    {
+      "layer": "end_to_end",
+      "current": "not_applicable: no business loop or configured external services",
+      "business": "not_run"
+    },
+    {
+      "layer": "regression",
+      "current": "foundation reruns plus mutated copies proving gate rejection",
+      "business": "not_run"
+    }
+  ]
+}

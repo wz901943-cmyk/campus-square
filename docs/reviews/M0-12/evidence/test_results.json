@@ -1,0 +1,157 @@
+{
+  "cases": 37,
+  "passed": 37,
+  "failures": 0,
+  "errors": 0,
+  "business_cases_status": "not_run",
+  "tests": [
+    {
+      "class": "tests.smoke.test_skeleton",
+      "name": "test_health_does_not_claim_external_readiness"
+    },
+    {
+      "class": "tests.smoke.test_skeleton",
+      "name": "test_unconfigured_environment_refused[dev]"
+    },
+    {
+      "class": "tests.smoke.test_skeleton",
+      "name": "test_unconfigured_environment_refused[test]"
+    },
+    {
+      "class": "tests.smoke.test_skeleton",
+      "name": "test_unconfigured_environment_refused[prod]"
+    },
+    {
+      "class": "tests.smoke.test_skeleton",
+      "name": "test_unconfigured_environment_refused[unknown]"
+    },
+    {
+      "class": "tests.smoke.test_skeleton",
+      "name": "test_worker_has_no_implicit_broker"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_original_contract_and_all_recorded_examples_pass"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_missing_or_unknown_requirement_link_blocks[missing_decision]"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_missing_or_unknown_requirement_link_blocks[unknown_decision]"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_missing_or_unknown_requirement_link_blocks[unknown_task]"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_missing_or_unknown_requirement_link_blocks[unlinked_code]"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_missing_or_unknown_requirement_link_blocks[missing_layer]"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_identity_contract_regressions_block[anonymous_id]"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_identity_contract_regressions_block[profile_identity]"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_identity_contract_regressions_block[open_object]"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_identity_contract_regressions_block[weakened_negative]"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_secret_diagnostics_never_echo_value[token]"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_secret_diagnostics_never_echo_value[private_key]"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_secret_diagnostics_never_echo_value[url]"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_secret_diagnostics_never_echo_value[assignment]"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_secret_diagnostics_never_echo_value[private_file]"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_unavailable_partial_or_vulnerable_advisory_is_failure[response0]"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_unavailable_partial_or_vulnerable_advisory_is_failure[response1]"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_unavailable_partial_or_vulnerable_advisory_is_failure[response2]"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_unavailable_partial_or_vulnerable_advisory_is_failure[response3]"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_unavailable_partial_or_vulnerable_advisory_is_failure[response4]"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_unavailable_partial_or_vulnerable_advisory_is_failure[response5]"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_empty_advisory_result_is_valid_only_with_matching_denominator"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_workflow_privilege_or_bypass_regression_blocks[write_permission]"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_workflow_privilege_or_bypass_regression_blocks[mutable_action]"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_workflow_privilege_or_bypass_regression_blocks[ignored_failure]"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_workflow_privilege_or_bypass_regression_blocks[persistent_token]"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_nonzero_child_blocks_and_keeps_only_private_diagnostics"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_missing_tool_is_not_skipped"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_timed_out_child_records_failure"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_secret_failure_propagates_to_cli_exit_and_safe_artifact"
+    },
+    {
+      "class": "tests.quality.test_guards",
+      "name": "test_knowledge_pack_changed_source_blocks"
+    }
+  ]
+}
