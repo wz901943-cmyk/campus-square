@@ -1,0 +1,2856 @@
+{
+  "requirements": [
+    {
+      "requirement_id": "REQ-D014-01",
+      "original_priority": "P1",
+      "original_stage": "M2/M4",
+      "original_acceptance_criteria": "真实完成次数只统计真实有效完成记录；用于评价资格的互助/交易记录须双方分别确认同一完成事实，保留双方/对应响应/行为人/版本；普通帖子完成仍按D007/D013，不由单一confirmed_at、接单或发布者确认申请推断互评资格；完成次数不按评价条数重复计数",
+      "task_ids": [
+        "M2-RESPONSE",
+        "M4-COMPLETION",
+        "M4-EVENT",
+        "M4-REVIEW",
+        "M5-QUALITY"
+      ],
+      "case_ids": [
+        "UT-COMPLETION",
+        "UT-CAPACITY",
+        "IF-API-035",
+        "UT-PM-20",
+        "UT-PM-24",
+        "UT-ST-12",
+        "UT-ST-13",
+        "UT-ST-14",
+        "UT-ST-20",
+        "UT-ST-21",
+        "DB-TABLE-completion_records",
+        "DB-TABLE-completion_parties",
+        "DB-TABLE-completion_confirmations",
+        "DB-TABLE-reviews",
+        "DB-REVIEW-UNIQUE",
+        "E2E-REVIEW",
+        "REG-EXPANDED-SCOPE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-COMPLETION",
+            "UT-CAPACITY",
+            "UT-PM-20",
+            "UT-PM-24",
+            "UT-ST-12",
+            "UT-ST-13",
+            "UT-ST-14",
+            "UT-ST-20",
+            "UT-ST-21"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [
+            "IF-API-035"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-completion_records",
+            "DB-TABLE-completion_parties",
+            "DB-TABLE-completion_confirmations",
+            "DB-TABLE-reviews",
+            "DB-REVIEW-UNIQUE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [],
+          "applicability": "not_directly_applicable",
+          "reason": "本条无独立的该层行为；相关基础授权/环境由共享用例覆盖，不虚构六层全有用例"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-REVIEW"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-EXPANDED-SCOPE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D014-02",
+      "original_priority": "P1",
+      "original_stage": "M4",
+      "original_acceptance_criteria": "仅同一互助/交易记录中分别确认完成的参与双方获得互评资格；每名参与者针对同一符合资格的完成记录最多有效评价对方一次；非参与者、重复及越权拒绝；普通帖子完成规则不变",
+      "task_ids": [
+        "M2-RESPONSE",
+        "M4-COMPLETION",
+        "M4-REVIEW",
+        "M5-QUALITY"
+      ],
+      "case_ids": [
+        "UT-COMPLETION",
+        "IF-API-035",
+        "IF-API-036",
+        "UT-PM-21",
+        "UT-PM-24",
+        "UT-ST-20",
+        "UT-ST-21",
+        "DB-TABLE-completion_records",
+        "DB-TABLE-completion_parties",
+        "DB-TABLE-completion_confirmations",
+        "DB-TABLE-reviews",
+        "DB-REVIEW-UNIQUE",
+        "E2E-REVIEW",
+        "REG-EXPANDED-SCOPE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-COMPLETION",
+            "UT-PM-21",
+            "UT-PM-24",
+            "UT-ST-20",
+            "UT-ST-21"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [
+            "IF-API-035",
+            "IF-API-036"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-completion_records",
+            "DB-TABLE-completion_parties",
+            "DB-TABLE-completion_confirmations",
+            "DB-TABLE-reviews",
+            "DB-REVIEW-UNIQUE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [],
+          "applicability": "not_directly_applicable",
+          "reason": "本条无独立的该层行为；相关基础授权/环境由共享用例覆盖，不虚构六层全有用例"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-REVIEW"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-EXPANDED-SCOPE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D014-03",
+      "original_priority": "P1",
+      "original_stage": "M4",
+      "original_acceptance_criteria": "P1支持最小评价提交、展示及记录；使用1至5星并按已批准资格去重；非参与者不能伪造评价；正式无效的争议或撤销评价不计统计；撤销/争议工作流留后续合同，评价与展示不得泄漏匿名身份",
+      "task_ids": [
+        "M4-COMPLETION",
+        "M4-REVIEW",
+        "M5-QUALITY"
+      ],
+      "case_ids": [
+        "UT-REVIEW",
+        "IF-API-036",
+        "IF-API-037",
+        "UT-PM-24",
+        "UT-ST-20",
+        "UT-ST-21",
+        "DB-TABLE-completion_records",
+        "DB-TABLE-completion_parties",
+        "DB-TABLE-completion_confirmations",
+        "DB-TABLE-reviews",
+        "DB-REVIEW-UNIQUE",
+        "E2E-REVIEW",
+        "REG-EXPANDED-SCOPE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-REVIEW",
+            "UT-PM-24",
+            "UT-ST-20",
+            "UT-ST-21"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [
+            "IF-API-036",
+            "IF-API-037"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-completion_records",
+            "DB-TABLE-completion_parties",
+            "DB-TABLE-completion_confirmations",
+            "DB-TABLE-reviews",
+            "DB-REVIEW-UNIQUE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [],
+          "applicability": "not_directly_applicable",
+          "reason": "本条无独立的该层行为；相关基础授权/环境由共享用例覆盖，不虚构六层全有用例"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-REVIEW"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-EXPANDED-SCOPE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D014-04",
+      "original_priority": "P1",
+      "original_stage": "M4",
+      "original_acceptance_criteria": "P1展示有依据的真实完成次数和基础评价记录；完成次数按完成记录而非评价条数统计；仅统计真实有效事实；匿名来源不可经关联、时间或聚合变化推断",
+      "task_ids": [
+        "M2-RESPONSE",
+        "M3-SOCIAL",
+        "M4-COMPLETION",
+        "M4-REVIEW",
+        "M5-QUALITY"
+      ],
+      "case_ids": [
+        "UT-COMPLETION",
+        "UT-REVIEW",
+        "IF-API-037",
+        "UT-PM-25",
+        "DB-TABLE-completion_records",
+        "DB-TABLE-completion_parties",
+        "DB-TABLE-completion_confirmations",
+        "DB-TABLE-reviews",
+        "DB-REVIEW-UNIQUE",
+        "UI-PROFILE-REVIEW",
+        "E2E-REVIEW",
+        "REG-EXPANDED-SCOPE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-COMPLETION",
+            "UT-REVIEW",
+            "UT-PM-25"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [
+            "IF-API-037"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-completion_records",
+            "DB-TABLE-completion_parties",
+            "DB-TABLE-completion_confirmations",
+            "DB-TABLE-reviews",
+            "DB-REVIEW-UNIQUE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [
+            "UI-PROFILE-REVIEW"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-REVIEW"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-EXPANDED-SCOPE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D014-05",
+      "original_priority": "P1",
+      "original_stage": "M4",
+      "original_acceptance_criteria": "采用1至5星；4星和5星为好评；好评率=有效好评数量÷有效评价总数量×100%；无有效评价只显示“暂无评价”，不显示好评百分比（包括100%）；每名参与者对同一符合评价资格的完成记录最多有效评价对方一次；被正式判定无效的争议或撤销评价不计统计；资格、统计和展示不得暴露匿名发布者真实身份",
+      "task_ids": [
+        "M3-SOCIAL",
+        "M4-COMPLETION",
+        "M4-REVIEW",
+        "M5-QUALITY"
+      ],
+      "case_ids": [
+        "UT-REVIEW",
+        "IF-API-036",
+        "IF-API-037",
+        "UT-PM-24",
+        "UT-PM-25",
+        "UT-ST-20",
+        "UT-ST-21",
+        "DB-TABLE-completion_records",
+        "DB-TABLE-completion_parties",
+        "DB-TABLE-completion_confirmations",
+        "DB-TABLE-reviews",
+        "DB-REVIEW-UNIQUE",
+        "UI-PROFILE-REVIEW",
+        "E2E-REVIEW",
+        "REG-EXPANDED-SCOPE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-REVIEW",
+            "UT-PM-24",
+            "UT-PM-25",
+            "UT-ST-20",
+            "UT-ST-21"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [
+            "IF-API-036",
+            "IF-API-037"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-completion_records",
+            "DB-TABLE-completion_parties",
+            "DB-TABLE-completion_confirmations",
+            "DB-TABLE-reviews",
+            "DB-REVIEW-UNIQUE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [
+            "UI-PROFILE-REVIEW"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-REVIEW"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-EXPANDED-SCOPE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D014-06",
+      "original_priority": "P0",
+      "original_stage": "M4/M5",
+      "original_acceptance_criteria": "作者真实关联、时间、标签、聚合变化及日志/导出均不能泄漏匿名身份",
+      "task_ids": [
+        "M2-POST",
+        "M3-CHAT",
+        "M3-NOTIFY",
+        "M3-SOCIAL",
+        "M4-COMPLETION",
+        "M4-REVIEW",
+        "M5-QUALITY"
+      ],
+      "case_ids": [
+        "UT-ANON",
+        "UT-REVIEW",
+        "IF-API-036",
+        "IF-API-037",
+        "UT-PM-25",
+        "DB-TABLE-completion_records",
+        "DB-TABLE-completion_parties",
+        "DB-TABLE-completion_confirmations",
+        "DB-TABLE-reviews",
+        "DB-REVIEW-UNIQUE",
+        "UI-ANON",
+        "UI-PROFILE-REVIEW",
+        "E2E-REVIEW",
+        "REG-EXPANDED-SCOPE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-ANON",
+            "UT-REVIEW",
+            "UT-PM-25"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [
+            "IF-API-036",
+            "IF-API-037"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-completion_records",
+            "DB-TABLE-completion_parties",
+            "DB-TABLE-completion_confirmations",
+            "DB-TABLE-reviews",
+            "DB-REVIEW-UNIQUE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [
+            "UI-ANON",
+            "UI-PROFILE-REVIEW"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-REVIEW"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-EXPANDED-SCOPE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D014-07",
+      "original_priority": "P2",
+      "original_stage": "后续",
+      "original_acceptance_criteria": "增强信用档案展示保留为P2，不计首版；本次只批准分期，不批准未定义装饰或排名；不得自行引入信用分、权重、排行榜或扩展统计口径",
+      "task_ids": [],
+      "case_ids": [],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        },
+        {
+          "layer": "database",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        },
+        {
+          "layer": "component",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        }
+      ],
+      "exclusion_regression_cases": [
+        "REG-SCOPE"
+      ],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D017-01",
+      "original_priority": "P1",
+      "original_stage": "M3",
+      "original_acceptance_criteria": "未接受请求的收发受限；拒绝/拉黑有效且不可绕过",
+      "task_ids": [
+        "M3-CHAT",
+        "M3-FILES",
+        "M3-RELIABLE",
+        "M3-REPORT",
+        "M5-QUALITY"
+      ],
+      "case_ids": [
+        "IF-API-025",
+        "IF-API-026",
+        "UT-PM-14",
+        "UT-ST-08",
+        "UT-ST-09",
+        "DB-TABLE-conversations",
+        "DB-TABLE-conversation_participants",
+        "DB-TABLE-conversation_participant_accounts",
+        "DB-TABLE-message_requests",
+        "DB-TABLE-user_blocks",
+        "DB-TABLE-messages",
+        "DB-TABLE-message_attachments",
+        "E2E-CHAT",
+        "REG-EXPANDED-SCOPE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-PM-14",
+            "UT-ST-08",
+            "UT-ST-09"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [
+            "IF-API-025",
+            "IF-API-026"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-conversations",
+            "DB-TABLE-conversation_participants",
+            "DB-TABLE-conversation_participant_accounts",
+            "DB-TABLE-message_requests",
+            "DB-TABLE-user_blocks",
+            "DB-TABLE-messages",
+            "DB-TABLE-message_attachments"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [],
+          "applicability": "not_directly_applicable",
+          "reason": "本条无独立的该层行为；相关基础授权/环境由共享用例覆盖，不虚构六层全有用例"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-CHAT"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-EXPANDED-SCOPE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D017-02",
+      "original_priority": "P1",
+      "original_stage": "M3",
+      "original_acceptance_criteria": "成功状态区分本地等待/服务端接收；断线后可补拉，重复消息幂等",
+      "task_ids": [
+        "M3-CHAT",
+        "M3-FILES",
+        "M3-RELIABLE",
+        "M3-REPORT",
+        "M5-QUALITY"
+      ],
+      "case_ids": [
+        "IF-API-027",
+        "IF-API-028",
+        "IF-API-029",
+        "DB-TABLE-conversations",
+        "DB-TABLE-conversation_participants",
+        "DB-TABLE-conversation_participant_accounts",
+        "DB-TABLE-message_requests",
+        "DB-TABLE-user_blocks",
+        "DB-TABLE-messages",
+        "DB-TABLE-message_attachments",
+        "DB-MSG-COMMIT",
+        "UI-MESSAGE-IMAGE",
+        "E2E-CHAT",
+        "REG-EXPANDED-SCOPE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [],
+          "applicability": "not_directly_applicable",
+          "reason": "本条无独立的该层行为；相关基础授权/环境由共享用例覆盖，不虚构六层全有用例"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [
+            "IF-API-027",
+            "IF-API-028",
+            "IF-API-029"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-conversations",
+            "DB-TABLE-conversation_participants",
+            "DB-TABLE-conversation_participant_accounts",
+            "DB-TABLE-message_requests",
+            "DB-TABLE-user_blocks",
+            "DB-TABLE-messages",
+            "DB-TABLE-message_attachments",
+            "DB-MSG-COMMIT"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [
+            "UI-MESSAGE-IMAGE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-CHAT"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-EXPANDED-SCOPE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D017-03",
+      "original_priority": "P0",
+      "original_stage": "M3",
+      "original_acceptance_criteria": "匿名会话无法由会话成员ID/通知/公开主页关联发布者真实身份",
+      "task_ids": [
+        "M2-POST",
+        "M3-CHAT",
+        "M3-FILES",
+        "M3-NOTIFY",
+        "M3-RELIABLE",
+        "M3-REPORT",
+        "M3-SOCIAL",
+        "M5-QUALITY"
+      ],
+      "case_ids": [
+        "UT-ANON",
+        "IF-API-025",
+        "IF-API-027",
+        "IF-API-028",
+        "IF-API-029",
+        "UT-PM-16",
+        "UT-PM-19",
+        "DB-TABLE-conversations",
+        "DB-TABLE-conversation_participants",
+        "DB-TABLE-conversation_participant_accounts",
+        "DB-TABLE-message_requests",
+        "DB-TABLE-user_blocks",
+        "DB-TABLE-messages",
+        "DB-TABLE-message_attachments",
+        "DB-MSG-COMMIT",
+        "UI-ANON",
+        "UI-MESSAGE-IMAGE",
+        "E2E-CHAT",
+        "REG-EXPANDED-SCOPE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-ANON",
+            "UT-PM-16",
+            "UT-PM-19"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [
+            "IF-API-025",
+            "IF-API-027",
+            "IF-API-028",
+            "IF-API-029"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-conversations",
+            "DB-TABLE-conversation_participants",
+            "DB-TABLE-conversation_participant_accounts",
+            "DB-TABLE-message_requests",
+            "DB-TABLE-user_blocks",
+            "DB-TABLE-messages",
+            "DB-TABLE-message_attachments",
+            "DB-MSG-COMMIT"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [
+            "UI-ANON",
+            "UI-MESSAGE-IMAGE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-CHAT"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-EXPANDED-SCOPE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D017-04",
+      "original_priority": "P0/P1",
+      "original_stage": "M3",
+      "original_acceptance_criteria": "拉黑后拒绝发送；举报有受理审计；非参与者不能查看私信",
+      "task_ids": [
+        "M2-REPORT",
+        "M3-CHAT",
+        "M3-FILES",
+        "M3-RELIABLE",
+        "M3-REPORT",
+        "M4-FEEDBACK",
+        "M4-GOV",
+        "M5-QUALITY"
+      ],
+      "case_ids": [
+        "IF-API-025",
+        "IF-API-026",
+        "IF-API-030",
+        "IF-API-043",
+        "UT-PM-14",
+        "UT-PM-18",
+        "UT-ST-08",
+        "UT-ST-09",
+        "UT-ST-11",
+        "DB-TABLE-conversations",
+        "DB-TABLE-conversation_participants",
+        "DB-TABLE-conversation_participant_accounts",
+        "DB-TABLE-message_requests",
+        "DB-TABLE-user_blocks",
+        "DB-TABLE-messages",
+        "DB-TABLE-message_attachments",
+        "UI-MESSAGE-IMAGE",
+        "E2E-CHAT",
+        "E2E-GOV-FEEDBACK",
+        "REG-EXPANDED-SCOPE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-PM-14",
+            "UT-PM-18",
+            "UT-ST-08",
+            "UT-ST-09",
+            "UT-ST-11"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [
+            "IF-API-025",
+            "IF-API-026",
+            "IF-API-030",
+            "IF-API-043"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-conversations",
+            "DB-TABLE-conversation_participants",
+            "DB-TABLE-conversation_participant_accounts",
+            "DB-TABLE-message_requests",
+            "DB-TABLE-user_blocks",
+            "DB-TABLE-messages",
+            "DB-TABLE-message_attachments"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [
+            "UI-MESSAGE-IMAGE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-CHAT",
+            "E2E-GOV-FEEDBACK"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-EXPANDED-SCOPE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D017-05",
+      "original_priority": "P1",
+      "original_stage": "M3",
+      "original_acceptance_criteria": "P1图片发送/接收仅限授权会话成员；验证真实图片类型与安全检测，隔离审核、EXIF/GPS清理、私有存储及文件生命周期；失败不得送达；离线补拉、ACK丢失重试和幂等可靠性完整适用；具体期限待数据政策明确",
+      "task_ids": [
+        "M1-FILE-BASE",
+        "M3-CHAT",
+        "M3-FILES",
+        "M3-RELIABLE",
+        "M3-REPORT",
+        "M5-QUALITY"
+      ],
+      "case_ids": [
+        "IF-API-029",
+        "IF-API-050",
+        "IF-API-051",
+        "UT-PM-15",
+        "UT-ST-10",
+        "DB-TABLE-conversations",
+        "DB-TABLE-conversation_participants",
+        "DB-TABLE-conversation_participant_accounts",
+        "DB-TABLE-message_requests",
+        "DB-TABLE-user_blocks",
+        "DB-TABLE-messages",
+        "DB-TABLE-message_attachments",
+        "DB-MSG-COMMIT",
+        "UI-MESSAGE-IMAGE",
+        "E2E-CHAT",
+        "REG-MALWARE",
+        "REG-EXPANDED-SCOPE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-PM-15",
+            "UT-ST-10"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [
+            "IF-API-029",
+            "IF-API-050",
+            "IF-API-051"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-conversations",
+            "DB-TABLE-conversation_participants",
+            "DB-TABLE-conversation_participant_accounts",
+            "DB-TABLE-message_requests",
+            "DB-TABLE-user_blocks",
+            "DB-TABLE-messages",
+            "DB-TABLE-message_attachments",
+            "DB-MSG-COMMIT"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [
+            "UI-MESSAGE-IMAGE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-CHAT"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-MALWARE",
+            "REG-EXPANDED-SCOPE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D017-06",
+      "original_priority": "P0/P1",
+      "original_stage": "M3/M5",
+      "original_acceptance_criteria": "P1文本和图片均须可靠保存、离线补拉；ACK丢失/重复请求不形成重复消息；不得将服务端接收冒充对方已读；匿名会话隔离、拉黑举报与消息可靠性不延期",
+      "task_ids": [
+        "M1-SESSION",
+        "M2-MOD",
+        "M2-POST",
+        "M3-CHAT",
+        "M3-FILES",
+        "M3-NOTIFY",
+        "M3-RELIABLE",
+        "M3-REPORT",
+        "M4-EVENT",
+        "M5-QUALITY",
+        "M6-PILOT"
+      ],
+      "case_ids": [
+        "UT-IDEMP",
+        "IF-API-028",
+        "IF-API-029",
+        "UT-PM-15",
+        "UT-ST-10",
+        "DB-TABLE-conversations",
+        "DB-TABLE-conversation_participants",
+        "DB-TABLE-conversation_participant_accounts",
+        "DB-TABLE-message_requests",
+        "DB-TABLE-user_blocks",
+        "DB-TABLE-messages",
+        "DB-TABLE-message_attachments",
+        "DB-MSG-COMMIT",
+        "UI-MESSAGE-IMAGE",
+        "E2E-CHAT",
+        "E2E-REAL-PROVIDER",
+        "REG-QUEUE-RISK",
+        "REG-EXPANDED-SCOPE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-IDEMP",
+            "UT-PM-15",
+            "UT-ST-10"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [
+            "IF-API-028",
+            "IF-API-029"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-conversations",
+            "DB-TABLE-conversation_participants",
+            "DB-TABLE-conversation_participant_accounts",
+            "DB-TABLE-message_requests",
+            "DB-TABLE-user_blocks",
+            "DB-TABLE-messages",
+            "DB-TABLE-message_attachments",
+            "DB-MSG-COMMIT"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [
+            "UI-MESSAGE-IMAGE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-CHAT",
+            "E2E-REAL-PROVIDER"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-QUEUE-RISK",
+            "REG-EXPANDED-SCOPE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D020-01",
+      "original_priority": "P1",
+      "original_stage": "M2/M3/M6",
+      "original_acceptance_criteria": "分享卡片不输出匿名作者身份；审核/删除/过期内容不能绕开详情权限",
+      "task_ids": [
+        "M2-FEED",
+        "M2-SHARE",
+        "M3-NOTIFY",
+        "M3-SOCIAL",
+        "M5-QUALITY"
+      ],
+      "case_ids": [
+        "UT-PM-26",
+        "DB-TABLE-posts",
+        "DB-TABLE-post_owners",
+        "E2E-SHARE",
+        "UI-SHARE",
+        "REG-EXPANDED-SCOPE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-PM-26"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [],
+          "applicability": "not_directly_applicable",
+          "reason": "本条无独立的该层行为；相关基础授权/环境由共享用例覆盖，不虚构六层全有用例"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-posts",
+            "DB-TABLE-post_owners"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [
+            "UI-SHARE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-SHARE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-EXPANDED-SCOPE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D020-02",
+      "original_priority": "P1",
+      "original_stage": "M2/M3/M6",
+      "original_acceptance_criteria": "小程序码映射公开可访问资源，不包含私密令牌；联调未完成不得标已测试",
+      "task_ids": [
+        "M2-FEED",
+        "M2-SHARE",
+        "M3-NOTIFY",
+        "M3-SOCIAL",
+        "M5-QUALITY"
+      ],
+      "case_ids": [
+        "UT-PM-26",
+        "DB-TABLE-posts",
+        "DB-TABLE-post_owners",
+        "E2E-SHARE",
+        "UI-SHARE",
+        "REG-EXPANDED-SCOPE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-PM-26"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [],
+          "applicability": "not_directly_applicable",
+          "reason": "本条无独立的该层行为；相关基础授权/环境由共享用例覆盖，不虚构六层全有用例"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-posts",
+            "DB-TABLE-post_owners"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [
+            "UI-SHARE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-SHARE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-EXPANDED-SCOPE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D020-03",
+      "original_priority": "P1",
+      "original_stage": "M2/M3/M6",
+      "original_acceptance_criteria": "海报不泄漏匿名真实身份、敏感位置信息或认证材料；截图核验",
+      "task_ids": [
+        "M2-FEED",
+        "M2-SHARE",
+        "M3-NOTIFY",
+        "M3-SOCIAL",
+        "M5-QUALITY"
+      ],
+      "case_ids": [
+        "UT-PM-26",
+        "DB-TABLE-posts",
+        "DB-TABLE-post_owners",
+        "E2E-SHARE",
+        "UI-SHARE",
+        "REG-EXPANDED-SCOPE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-PM-26"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [],
+          "applicability": "not_directly_applicable",
+          "reason": "本条无独立的该层行为；相关基础授权/环境由共享用例覆盖，不虚构六层全有用例"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-posts",
+            "DB-TABLE-post_owners"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [
+            "UI-SHARE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-SHARE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-EXPANDED-SCOPE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D024-01",
+      "original_priority": "P1",
+      "original_stage": "M3",
+      "original_acceptance_criteria": "不同帖子父评论ID拒绝；稳定分页；匿名帖作者仍以匿名回复",
+      "task_ids": [
+        "M3-REPORT",
+        "M3-SOCIAL",
+        "M5-QUALITY"
+      ],
+      "case_ids": [
+        "UT-COMMENT",
+        "IF-API-017",
+        "IF-API-018",
+        "UT-PM-09",
+        "DB-TABLE-comments",
+        "DB-TABLE-comment_owners",
+        "DB-TABLE-comment_likes",
+        "UI-COMMENT",
+        "E2E-SOCIAL",
+        "REG-EXPANDED-SCOPE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-COMMENT",
+            "UT-PM-09"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [
+            "IF-API-017",
+            "IF-API-018"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-comments",
+            "DB-TABLE-comment_owners",
+            "DB-TABLE-comment_likes"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [
+            "UI-COMMENT"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-SOCIAL"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-EXPANDED-SCOPE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D024-02",
+      "original_priority": "P1",
+      "original_stage": "M3",
+      "original_acceptance_criteria": "同用户-评论组合去重；计数可靠且不显示默认隐藏的点赞轨迹",
+      "task_ids": [
+        "M3-REPORT",
+        "M3-SOCIAL",
+        "M5-QUALITY"
+      ],
+      "case_ids": [
+        "UT-COMMENT",
+        "IF-API-020",
+        "UT-PM-09",
+        "UT-PM-13",
+        "DB-TABLE-comments",
+        "DB-TABLE-comment_owners",
+        "DB-TABLE-comment_likes",
+        "UI-COMMENT",
+        "E2E-SOCIAL",
+        "REG-EXPANDED-SCOPE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-COMMENT",
+            "UT-PM-09",
+            "UT-PM-13"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [
+            "IF-API-020"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-comments",
+            "DB-TABLE-comment_owners",
+            "DB-TABLE-comment_likes"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [
+            "UI-COMMENT"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-SOCIAL"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-EXPANDED-SCOPE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D024-03",
+      "original_priority": "P2",
+      "original_stage": "后续",
+      "original_acceptance_criteria": "@用户保留为已批准P2，不计首版；不得通过@定位匿名帖作者；未来进入实现前须明确提及权限、通知和反滥用合同",
+      "task_ids": [],
+      "case_ids": [],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        },
+        {
+          "layer": "database",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        },
+        {
+          "layer": "component",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        }
+      ],
+      "exclusion_regression_cases": [
+        "REG-SCOPE"
+      ],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D024-04",
+      "original_priority": "P2",
+      "original_stage": "后续",
+      "original_acceptance_criteria": "图片评论保留为已批准P2，不计首版且不视为删除；未来实现仍须完整权限/审核/删除/异常保护，不因P2削弱安全要求",
+      "task_ids": [],
+      "case_ids": [],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        },
+        {
+          "layer": "database",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        },
+        {
+          "layer": "component",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        }
+      ],
+      "exclusion_regression_cases": [
+        "REG-SCOPE"
+      ],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D024-05",
+      "original_priority": "P0/P1",
+      "original_stage": "M3",
+      "original_acceptance_criteria": "匿名帖作者回复显示匿名作者；普通参与者不能伪装原帖作者",
+      "task_ids": [
+        "M2-POST",
+        "M3-CHAT",
+        "M3-NOTIFY",
+        "M3-REPORT",
+        "M3-SOCIAL",
+        "M5-QUALITY"
+      ],
+      "case_ids": [
+        "UT-ANON",
+        "UT-COMMENT",
+        "IF-API-017",
+        "IF-API-018",
+        "UT-PM-09",
+        "UT-PM-19",
+        "DB-TABLE-comments",
+        "DB-TABLE-comment_owners",
+        "DB-TABLE-comment_likes",
+        "UI-ANON",
+        "UI-COMMENT",
+        "E2E-SOCIAL",
+        "REG-EXPANDED-SCOPE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-ANON",
+            "UT-COMMENT",
+            "UT-PM-09",
+            "UT-PM-19"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [
+            "IF-API-017",
+            "IF-API-018"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-comments",
+            "DB-TABLE-comment_owners",
+            "DB-TABLE-comment_likes"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [
+            "UI-ANON",
+            "UI-COMMENT"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-SOCIAL"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-EXPANDED-SCOPE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D024-06",
+      "original_priority": "P1",
+      "original_stage": "M3",
+      "original_acceptance_criteria": "P1至少一种稳定排序，分页无遗漏或重复；@、图片评论及未另行批准的高级排序保留P2，不擅定热度算法或新增首版排序承诺",
+      "task_ids": [
+        "M3-REPORT",
+        "M3-SOCIAL",
+        "M5-QUALITY"
+      ],
+      "case_ids": [
+        "UT-COMMENT",
+        "IF-API-017",
+        "DB-TABLE-comments",
+        "DB-TABLE-comment_owners",
+        "DB-TABLE-comment_likes",
+        "UI-COMMENT",
+        "E2E-SOCIAL",
+        "REG-EXPANDED-SCOPE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-COMMENT"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [
+            "IF-API-017"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-comments",
+            "DB-TABLE-comment_owners",
+            "DB-TABLE-comment_likes"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [
+            "UI-COMMENT"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-SOCIAL"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-EXPANDED-SCOPE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D024-07",
+      "original_priority": "P1",
+      "original_stage": "M3",
+      "original_acceptance_criteria": "普通用户仅能删除本人评论，不能删除他人内容；管理员仅按对象/任务授权删除并记录审计；有子回复处理及审核留存策略",
+      "task_ids": [
+        "M2-MOD",
+        "M2-POST",
+        "M3-REPORT",
+        "M3-SOCIAL",
+        "M5-QUALITY"
+      ],
+      "case_ids": [
+        "UT-COMMENT",
+        "IF-API-019",
+        "UT-PM-06",
+        "UT-PM-10",
+        "UT-PM-30",
+        "UT-ST-05",
+        "UT-ST-06",
+        "UT-ST-07",
+        "DB-TABLE-comments",
+        "DB-TABLE-comment_owners",
+        "DB-TABLE-comment_likes",
+        "UI-COMMENT",
+        "E2E-SOCIAL",
+        "REG-EXPANDED-SCOPE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-COMMENT",
+            "UT-PM-06",
+            "UT-PM-10",
+            "UT-PM-30",
+            "UT-ST-05",
+            "UT-ST-06",
+            "UT-ST-07"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [
+            "IF-API-019"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-comments",
+            "DB-TABLE-comment_owners",
+            "DB-TABLE-comment_likes"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [
+            "UI-COMMENT"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-SOCIAL"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-EXPANDED-SCOPE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D024-08",
+      "original_priority": "P0/P1",
+      "original_stage": "M3",
+      "original_acceptance_criteria": "违规文本/图片阻止公开；举报有可追踪处理；不可将审核整体拖至M4",
+      "task_ids": [
+        "M2-MOD",
+        "M2-REPORT",
+        "M3-REPORT",
+        "M3-SOCIAL",
+        "M4-FEEDBACK",
+        "M4-GOV",
+        "M5-QUALITY"
+      ],
+      "case_ids": [
+        "UT-COMMENT",
+        "IF-API-043",
+        "UT-PM-30",
+        "UT-ST-05",
+        "UT-ST-06",
+        "UT-ST-07",
+        "DB-TABLE-comments",
+        "DB-TABLE-comment_owners",
+        "DB-TABLE-comment_likes",
+        "UI-COMMENT",
+        "E2E-SOCIAL",
+        "E2E-GOV-FEEDBACK",
+        "REG-EXPANDED-SCOPE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-COMMENT",
+            "UT-PM-30",
+            "UT-ST-05",
+            "UT-ST-06",
+            "UT-ST-07"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [
+            "IF-API-043"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-comments",
+            "DB-TABLE-comment_owners",
+            "DB-TABLE-comment_likes"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [
+            "UI-COMMENT"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-SOCIAL",
+            "E2E-GOV-FEEDBACK"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-EXPANDED-SCOPE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D035-01",
+      "original_priority": "P1",
+      "original_stage": "M3/M4",
+      "original_acceptance_criteria": "“我的”页面提供与P1最小评价提交/展示及记录一致的评价入口；不展示虚假评价详情或虚假好评率；入口、详情和聚合数据不得反向关联匿名身份；实现与业务测试仍待后续实际交付",
+      "task_ids": [
+        "M0-14",
+        "M3-SOCIAL",
+        "M4-COMPLETION",
+        "M4-REVIEW",
+        "M5-QUALITY"
+      ],
+      "case_ids": [
+        "UT-REVIEW",
+        "UT-PM-25",
+        "DB-TABLE-profiles",
+        "DB-TABLE-reviews",
+        "UI-PROFILE-REVIEW",
+        "E2E-REVIEW",
+        "REG-EXPANDED-SCOPE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-REVIEW",
+            "UT-PM-25"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [],
+          "applicability": "not_directly_applicable",
+          "reason": "本条无独立的该层行为；相关基础授权/环境由共享用例覆盖，不虚构六层全有用例"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-profiles",
+            "DB-TABLE-reviews"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [
+            "UI-PROFILE-REVIEW"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-REVIEW"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-EXPANDED-SCOPE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D058-01",
+      "original_priority": "P1",
+      "original_stage": "M4/M6",
+      "original_acceptance_criteria": "认证用户可提交，服务端校验，保存成功后可查询本人反馈状态；个人信息、安全漏洞等敏感反馈不公开，仅本人及按任务授权处理人员可见，不进入公开建议广场或公开日志",
+      "task_ids": [
+        "M1-SESSION",
+        "M4-FEEDBACK",
+        "M4-GOV",
+        "M5-QUALITY"
+      ],
+      "case_ids": [
+        "IF-API-044",
+        "UT-PM-04",
+        "UT-PM-33",
+        "DB-TABLE-feedback",
+        "DB-TABLE-feedback_tasks",
+        "DB-TABLE-feedback_replies",
+        "UI-FEEDBACK",
+        "E2E-GOV-FEEDBACK",
+        "REG-EXPANDED-SCOPE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-PM-04",
+            "UT-PM-33"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [
+            "IF-API-044"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-feedback",
+            "DB-TABLE-feedback_tasks",
+            "DB-TABLE-feedback_replies"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [
+            "UI-FEEDBACK"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-GOV-FEEDBACK"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-EXPANDED-SCOPE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D058-02",
+      "original_priority": "P1",
+      "original_stage": "M4/M6",
+      "original_acceptance_criteria": "管理员仅按任务授权受理/分类/回复并审计；普通用户无后台越权；个人信息、安全漏洞等敏感反馈不公开，仅本人及按任务授权处理人员可见",
+      "task_ids": [
+        "M4-FEEDBACK",
+        "M4-GOV",
+        "M5-QUALITY"
+      ],
+      "case_ids": [
+        "IF-API-045",
+        "IF-API-049",
+        "UT-PM-33",
+        "DB-TABLE-feedback",
+        "DB-TABLE-feedback_tasks",
+        "DB-TABLE-feedback_replies",
+        "UI-FEEDBACK",
+        "E2E-GOV-FEEDBACK",
+        "REG-EXPANDED-SCOPE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-PM-33"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [
+            "IF-API-045",
+            "IF-API-049"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-feedback",
+            "DB-TABLE-feedback_tasks",
+            "DB-TABLE-feedback_replies"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [
+            "UI-FEEDBACK"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-GOV-FEEDBACK"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-EXPANDED-SCOPE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D058-03",
+      "original_priority": "P1",
+      "original_stage": "M6",
+      "original_acceptance_criteria": "M4须有基础反馈提交、存储、后台受理及回复的实际开发证据；M6在合法批准后进行真实运营收集、处理和跟进；运营过程不替代M4开发或业务验证；敏感反馈不公开",
+      "task_ids": [
+        "M4-FEEDBACK",
+        "M6-FEEDBACK-OPS",
+        "M6-PILOT"
+      ],
+      "case_ids": [
+        "UT-PM-33",
+        "DB-TABLE-feedback",
+        "DB-TABLE-feedback_tasks",
+        "DB-TABLE-feedback_replies",
+        "REG-PILOT-FEEDBACK"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-PM-33"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [],
+          "applicability": "not_directly_applicable",
+          "reason": "本条无独立的该层行为；相关基础授权/环境由共享用例覆盖，不虚构六层全有用例"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-feedback",
+            "DB-TABLE-feedback_tasks",
+            "DB-TABLE-feedback_replies"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [],
+          "applicability": "not_directly_applicable",
+          "reason": "本条无独立的该层行为；相关基础授权/环境由共享用例覆盖，不虚构六层全有用例"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [],
+          "applicability": "not_directly_applicable",
+          "reason": "本条无独立的该层行为；相关基础授权/环境由共享用例覆盖，不虚构六层全有用例"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-PILOT-FEEDBACK"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D058-04",
+      "original_priority": "P2",
+      "original_stage": "后续",
+      "original_acceptance_criteria": "单独后续任务；首版分母不计公开投票和复杂共创分析",
+      "task_ids": [],
+      "case_ids": [],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        },
+        {
+          "layer": "database",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        },
+        {
+          "layer": "component",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        }
+      ],
+      "exclusion_regression_cases": [
+        "REG-SCOPE"
+      ],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D045-01",
+      "original_priority": "P0/P1",
+      "original_stage": "M3",
+      "original_acceptance_criteria": "持续保存、幂等、补拉和隐私保护为首版底线",
+      "task_ids": [
+        "M2-FEED",
+        "M2-MOD",
+        "M2-POST",
+        "M3-CHAT",
+        "M3-FILES",
+        "M3-RELIABLE",
+        "M3-REPORT",
+        "M4-EVENT",
+        "M5-QUALITY"
+      ],
+      "case_ids": [
+        "UT-IDEMP",
+        "IF-API-027",
+        "IF-API-028",
+        "IF-API-029",
+        "DB-TABLE-posts",
+        "DB-TABLE-post_owners",
+        "DB-MSG-COMMIT",
+        "UI-MESSAGE-IMAGE",
+        "E2E-CHAT",
+        "REG-QUEUE-RISK",
+        "REG-EXPANDED-SCOPE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-IDEMP"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [
+            "IF-API-027",
+            "IF-API-028",
+            "IF-API-029"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-posts",
+            "DB-TABLE-post_owners",
+            "DB-MSG-COMMIT"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [
+            "UI-MESSAGE-IMAGE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-CHAT"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-QUEUE-RISK",
+            "REG-EXPANDED-SCOPE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D045-02",
+      "original_priority": "P2",
+      "original_stage": "后续",
+      "original_acceptance_criteria": "增强交互独立跟踪；服务器ACK不得冒充对方已读",
+      "task_ids": [],
+      "case_ids": [],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        },
+        {
+          "layer": "database",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        },
+        {
+          "layer": "component",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [],
+          "applicability": "deferred_P2",
+          "reason": "原P2不纳首版实施；仅REG-SCOPE做边界回归"
+        }
+      ],
+      "exclusion_regression_cases": [
+        "REG-SCOPE"
+      ],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D011-01",
+      "original_priority": "P0",
+      "original_stage": "M2–M5",
+      "original_acceptance_criteria": "主页、关注、评论、评价、分享、通知、私信、日志均验证匿名隔离",
+      "task_ids": [
+        "M0-12",
+        "M0-13",
+        "M0-15",
+        "M1-ADMIN",
+        "M1-DATA-BASE",
+        "M1-FILE-BASE",
+        "M1-PRIVACY",
+        "M1-SESSION",
+        "M1-VERIFY",
+        "M2-FEED",
+        "M2-MOD",
+        "M2-POST",
+        "M2-REPORT",
+        "M3-CHAT",
+        "M3-FILES",
+        "M3-NOTIFY",
+        "M3-SOCIAL",
+        "M5-DATA",
+        "M5-QUALITY",
+        "M5-RELEASE",
+        "M6-PILOT"
+      ],
+      "case_ids": [
+        "UT-AUTH",
+        "UT-ANON",
+        "UT-LIFECYCLE",
+        "IF-API-051",
+        "UT-PM-12",
+        "UT-PM-27",
+        "UT-ST-22",
+        "DB-TABLE-posts",
+        "DB-TABLE-post_owners",
+        "DB-TABLE-comment_owners",
+        "DB-TABLE-conversation_participant_accounts",
+        "DB-RESTORE",
+        "UI-ANON",
+        "E2E-IDENTITY",
+        "E2E-PUBLISH",
+        "REG-SCOPE",
+        "REG-TRACE",
+        "REG-ENV-SECRET",
+        "REG-MALWARE",
+        "REG-RESTORE",
+        "REG-RELEASE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-AUTH",
+            "UT-ANON",
+            "UT-LIFECYCLE",
+            "UT-PM-12",
+            "UT-PM-27",
+            "UT-ST-22"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [
+            "IF-API-051"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-posts",
+            "DB-TABLE-post_owners",
+            "DB-TABLE-comment_owners",
+            "DB-TABLE-conversation_participant_accounts",
+            "DB-RESTORE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [
+            "UI-ANON"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-IDENTITY",
+            "E2E-PUBLISH"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-SCOPE",
+            "REG-TRACE",
+            "REG-ENV-SECRET",
+            "REG-MALWARE",
+            "REG-RESTORE",
+            "REG-RELEASE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D059-01",
+      "original_priority": "P0/P1/P2",
+      "original_stage": "M0–M6",
+      "original_acceptance_criteria": "首版分母仅批准的P0/P1，不能以100项D作为已实现功能总数",
+      "task_ids": [
+        "M0-12",
+        "M0-13",
+        "M0-15",
+        "M1-ADMIN",
+        "M1-PRIVACY",
+        "M1-SESSION",
+        "M1-VERIFY",
+        "M2-FEED",
+        "M5-QUALITY",
+        "M5-RELEASE",
+        "M6-PILOT"
+      ],
+      "case_ids": [
+        "UT-AUTH",
+        "DB-TABLE-posts",
+        "DB-TABLE-post_owners",
+        "E2E-IDENTITY",
+        "REG-SCOPE",
+        "REG-TRACE",
+        "REG-RELEASE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-AUTH"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [],
+          "applicability": "not_directly_applicable",
+          "reason": "本条无独立的该层行为；相关基础授权/环境由共享用例覆盖，不虚构六层全有用例"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-posts",
+            "DB-TABLE-post_owners"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [],
+          "applicability": "not_directly_applicable",
+          "reason": "本条无独立的该层行为；相关基础授权/环境由共享用例覆盖，不虚构六层全有用例"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-IDENTITY"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-SCOPE",
+            "REG-TRACE",
+            "REG-RELEASE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D098-01",
+      "original_priority": "P0",
+      "original_stage": "M0–M6",
+      "original_acceptance_criteria": "候选P级不自动批准；核心变更必须有影响分析和明确批准",
+      "task_ids": [
+        "M0-12",
+        "M0-13",
+        "M0-15",
+        "M1-ADMIN",
+        "M1-PRIVACY",
+        "M1-SESSION",
+        "M1-VERIFY",
+        "M2-FEED",
+        "M5-QUALITY",
+        "M5-RELEASE",
+        "M6-PILOT"
+      ],
+      "case_ids": [
+        "UT-AUTH",
+        "DB-TABLE-posts",
+        "DB-TABLE-post_owners",
+        "E2E-IDENTITY",
+        "REG-SCOPE",
+        "REG-TRACE",
+        "REG-RELEASE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-AUTH"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [],
+          "applicability": "not_directly_applicable",
+          "reason": "本条无独立的该层行为；相关基础授权/环境由共享用例覆盖，不虚构六层全有用例"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-posts",
+            "DB-TABLE-post_owners"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [],
+          "applicability": "not_directly_applicable",
+          "reason": "本条无独立的该层行为；相关基础授权/环境由共享用例覆盖，不虚构六层全有用例"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-IDENTITY"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-SCOPE",
+            "REG-TRACE",
+            "REG-RELEASE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    },
+    {
+      "requirement_id": "REQ-D100-01",
+      "original_priority": "P0",
+      "original_stage": "M0–M6",
+      "original_acceptance_criteria": "PR合并、结构验证与M0-02人工验收分别记录",
+      "task_ids": [
+        "M0-12",
+        "M0-13",
+        "M0-15",
+        "M1-ADMIN",
+        "M1-PRIVACY",
+        "M1-SESSION",
+        "M1-VERIFY",
+        "M2-FEED",
+        "M5-QUALITY",
+        "M5-RELEASE",
+        "M6-PILOT"
+      ],
+      "case_ids": [
+        "UT-AUTH",
+        "DB-TABLE-posts",
+        "DB-TABLE-post_owners",
+        "E2E-IDENTITY",
+        "REG-SCOPE",
+        "REG-TRACE",
+        "REG-RELEASE"
+      ],
+      "layer_applicability": [
+        {
+          "layer": "unit",
+          "case_ids": [
+            "UT-AUTH"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "interface",
+          "case_ids": [],
+          "applicability": "not_directly_applicable",
+          "reason": "本条无独立的该层行为；相关基础授权/环境由共享用例覆盖，不虚构六层全有用例"
+        },
+        {
+          "layer": "database",
+          "case_ids": [
+            "DB-TABLE-posts",
+            "DB-TABLE-post_owners"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "component",
+          "case_ids": [],
+          "applicability": "not_directly_applicable",
+          "reason": "本条无独立的该层行为；相关基础授权/环境由共享用例覆盖，不虚构六层全有用例"
+        },
+        {
+          "layer": "end_to_end",
+          "case_ids": [
+            "E2E-IDENTITY"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        },
+        {
+          "layer": "regression",
+          "case_ids": [
+            "REG-SCOPE",
+            "REG-TRACE",
+            "REG-RELEASE"
+          ],
+          "applicability": "planned",
+          "reason": "该层按所列具体行为/数据/页面/集成验证"
+        }
+      ],
+      "exclusion_regression_cases": [],
+      "business_execution_status": "not_run",
+      "implementation": "not_started"
+    }
+  ],
+  "denominator": "35 stable expanded subrequirements only, not all first-release requirements; 100-D decision routes separately retain remaining scope",
+  "case_status": "not_run"
+}

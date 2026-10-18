@@ -1,0 +1,12 @@
+{
+  "pr": 23,
+  "url": "https://github.com/wz901943-cmyk/campus-square/pull/23",
+  "merged": true,
+  "merge_sha": "b7309f22e539f0ed290f40e571dcc6a3dc4729d1",
+  "reviewed_head": "97ce1c36d234f3027823f6e807f78093ce1eabdf",
+  "verified_main": "b7309f22e539f0ed290f40e571dcc6a3dc4729d1",
+  "base_tree": "c51088c3d66bec8b963dde22865b985a8a00febe",
+  "observed_at_utc": "2026-10-18T05:47:43.990Z",
+  "predecessor_validation_historical_for_this_task": true,
+  "predecessor_validation": "M0-09 exact merged HEAD 23/23 and 37 static probes observed in preceding task; not rerun as current M0-10 business tests"
+}

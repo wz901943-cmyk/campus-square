@@ -1,0 +1,49 @@
+{
+  "gaps": [
+    {
+      "id": "G10-SEARCH",
+      "source_ids": [
+        "D018",
+        "D025",
+        "M006-SEARCH"
+      ],
+      "blocks": "M2-FEED完整高级搜索正向实现/验收",
+      "finding": "原GET posts仅列cursor/limit/q/category/location；价格、发布时间、状态与稳定排序组合合同未闭合，q/location限值也需单独核，不以PAR-TITLE代替搜索候选",
+      "next_action": "在对应获准任务中补受审查询字段/单位/范围/错误/分页排序与权限过滤合同；不预造参数名或取消原P1筛选",
+      "status": "open",
+      "assigned_person": null,
+      "approval_evidence": null
+    },
+    {
+      "id": "G10-ANNOUNCE",
+      "source_ids": [
+        "D033",
+        "M006-API",
+        "M008-MODELS"
+      ],
+      "blocks": "M2-ANNOUNCE-BASE及M2首页公告闭环",
+      "finding": "M0-08有M2公告模型，但首批51操作没有公告读写接口合同",
+      "next_action": "在对应获准任务中补最小公告读写/受派权限/审核版本/可见性合同和真实闭环；不因首批无路由取消P1",
+      "status": "open",
+      "assigned_person": null,
+      "approval_evidence": null
+    },
+    {
+      "id": "G10-GOV",
+      "source_ids": [
+        "D019",
+        "D046",
+        "M006-API"
+      ],
+      "blocks": "M4-GOV完整处罚/申诉/必要配置闭环",
+      "finding": "首批51操作不覆盖完整处罚/申诉/必要后台配置合同",
+      "next_action": "实施前补精确状态/对象/权限/复核/理由期限与申诉接口；不新增敏感调阅/赋权/解冻权限",
+      "status": "open",
+      "assigned_person": null,
+      "approval_evidence": null
+    }
+  ],
+  "existing_M006_gates_preserved": true,
+  "M009_external_gaps_open": 20,
+  "new_business_feature_approval": false
+}

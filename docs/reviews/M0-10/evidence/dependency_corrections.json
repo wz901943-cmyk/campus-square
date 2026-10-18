@@ -1,0 +1,29 @@
+{
+  "source_catalog": "docs/reviews/M0-08/evidence/model_catalog.json",
+  "source_catalog_raw_sha256": "3469ce8641cdabe06ba78921984d7f799946254fccf2ba50ad77d531c7f6f3c1",
+  "table_phase_overrides": [
+    {
+      "table": "responses",
+      "from_phase": 60,
+      "to_phase": 40,
+      "from_milestone": "M4参与和评价",
+      "effective_milestone": "M2基础响应",
+      "apply_to": "table and its existing phase-60 columns, foreign keys, row checks and index candidates",
+      "fields_added": 0,
+      "fields_removed": 0,
+      "constraint_semantics_changed": false,
+      "reason": "原M2-RESPONSE及API-032/033/034需要M2响应基础；原目录排M4会阻断既有阶段，现作工程依赖修正",
+      "source_ids": [
+        "D013",
+        "BASE-TASKS",
+        "APPROVED-TASK-MAP",
+        "M008-RESPONSE-PHASE"
+      ],
+      "preserved": "双方完成/评价仍M4，同行代理与特殊取消G-SCENE不解除；索引仍候选不盲建；M0-14首批27不变",
+      "status": "engineering_dependency_correction_for_future_reviewed_migration_not_executed"
+    }
+  ],
+  "original_catalog_and_evidence_modified": false,
+  "actual_DDL_or_migration_run": false,
+  "original_business_stage_promises_changed": false
+}

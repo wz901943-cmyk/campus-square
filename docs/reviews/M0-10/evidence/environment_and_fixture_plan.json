@@ -1,0 +1,127 @@
+{
+  "environments": [
+    {
+      "id": "ENV-U",
+      "kind": "planned_isolated_unit",
+      "data": "deterministic synthetic values/clock/actor/context; no network or real credentials",
+      "entry": [
+        "future code and explicit task start",
+        "M0-11 dependency lock"
+      ],
+      "runtime": "not_created"
+    },
+    {
+      "id": "ENV-I",
+      "kind": "planned_isolated_API_and_adapters",
+      "data": "synthetic actors and fixture IDs; mock identity/scan/push clearly labeled",
+      "entry": [
+        "M0-11/12 approved target",
+        "matching M0-06 contract",
+        "fixture reset; no prod network"
+      ],
+      "runtime": "not_created"
+    },
+    {
+      "id": "ENV-DB",
+      "kind": "planned_new_temporary_PostgreSQL",
+      "data": "new empty synthetic DB with target identity and migration manifest; not shared DB",
+      "entry": [
+        "G09-01",
+        "G09-03",
+        "M0-14 authorization for first 27 models only"
+      ],
+      "runtime": "not_created"
+    },
+    {
+      "id": "ENV-C",
+      "kind": "planned_Flutter_widget_and_Vue_component",
+      "data": "synthetic DTOs and states, approved UI asset hashes; no real proof/DM",
+      "entry": [
+        "M0-11 frontend shell",
+        "current platform Flutter Android/iOS + Vue3"
+      ],
+      "runtime": "not_created"
+    },
+    {
+      "id": "ENV-E",
+      "kind": "planned_app_backend_admin_end_to_end",
+      "data": "synthetic accounts/content in independent dev/test, isolated real DB/queue where needed",
+      "entry": [
+        "stage capabilities and real prerequisites",
+        "no external adapter evidence inferred from mock"
+      ],
+      "runtime": "not_created"
+    },
+    {
+      "id": "ENV-DEVICE",
+      "kind": "planned_physical_Android_iOS",
+      "data": "synthetic records; Profile traces and Release functional evidence separately",
+      "entry": [
+        "APP-DEC-05",
+        "G09-16",
+        "actual device/OS/build hashes and authorized target"
+      ],
+      "runtime": "not_created"
+    },
+    {
+      "id": "ENV-RESTORE",
+      "kind": "planned_isolated_restore",
+      "data": "synthetic snapshot plus independently trusted committed deletion watermark, freeze/revoke events",
+      "entry": [
+        "G09-11",
+        "approved snapshot set and recovery target",
+        "no prod/share DB or real data"
+      ],
+      "runtime": "not_created"
+    },
+    {
+      "id": "ENV-REAL",
+      "kind": "planned_authorized_provider_or_pilot",
+      "data": "specific authorized provider/scope; real students only after all applicable approval/notice/qualification gates",
+      "entry": [
+        "G09-12/14/15/17/20 as applicable",
+        "specific resource/operation consent and professional verification"
+      ],
+      "runtime": "not_created"
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "FX-ACTORS",
+      "construction": "guest(no session), U(valid unverified), A/B(verified distinct synthetic students), L(verified synthetic alumni), O(ordinary operator), R1/R2(assigned/unassigned reviewer); account/session/task/MFA/revocation varied independently",
+      "limitation": "guest protected scope pending PM-02; do not assume browse is unauthenticated; no real auth provider sign-in"
+    },
+    {
+      "id": "FX-POSTS",
+      "construction": "7 categories/11 approved variants, A owner/B outsider, anonymous/nonanonymous independent local IDs, approved/pending/rejected versions, active/completed/expired/deleted, same/different parent post",
+      "limitation": "UIC requiredness only as approved; G-FORM unresolved values stay gated"
+    },
+    {
+      "id": "FX-MESSAGES",
+      "construction": "two conversations with distinct participants/account mappings, request pending/accepted/rejected, block/revoke, operation_key K with same and changed payload; synthetic images/purpose refs",
+      "limitation": "no previews/history/unblock expansion under G-HISTORY"
+    },
+    {
+      "id": "FX-FILES",
+      "construction": "generated harmless byte fixtures: MIME/extension mismatch, malformed file, approved format bounds after contract confirmation, EXIF/GPS synthetic tags, scanner stub unavailable/clean/reject; separate safe real-scanner fixture under later explicit authorization",
+      "limitation": "stub clean is not real malware scan; no live malware download, real proof, or user files"
+    },
+    {
+      "id": "FX-CAPACITY",
+      "construction": "source example capacity=3, organizer counted, occupied=2, two pending single applicants; explicit barriers on two separate DB transactions; reset per run",
+      "limitation": "this is a logical contention fixture, not an approved load or traffic budget; multi-person proxy stays gated"
+    },
+    {
+      "id": "FX-REVIEW",
+      "construction": "same qualified record, distinct A/B confirmations, unrelated C, duplicate effective review, stars 1..5; zero/equal valid totals and restricted anonymous projections",
+      "limitation": "no invented average score, ranking, display precision or anonymous threshold"
+    },
+    {
+      "id": "FX-LIFECYCLE",
+      "construction": "fixed injected UTC clock, approved RT triggers, original snapshot time + copied time, trusted committed delete/freeze/revoke events and old sessions/links",
+      "limitation": "M0-07 approved snapshot immutable; legal/minor/third-party prerequisites still apply"
+    }
+  ],
+  "seed_policy": "Record seed and generator version; isolate resource names; reset and verify cleanup with receipts. Never copy production data.",
+  "actual_fixture_files_created": 0
+}

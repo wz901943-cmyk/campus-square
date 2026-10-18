@@ -1,0 +1,1416 @@
+{
+  "nodes": [
+    {
+      "id": "M0-00",
+      "stage": "M0",
+      "title": "任务顺序与治理",
+      "depends_on": [],
+      "source_ids": [
+        "ORDER-M010",
+        "D099",
+        "D100"
+      ],
+      "kind": "historical_document",
+      "entry_gates": [],
+      "status": "historical_document_delivery_not_runtime_acceptance",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M0-01",
+      "stage": "M0",
+      "title": "来源基线",
+      "depends_on": [
+        "M0-00"
+      ],
+      "source_ids": [
+        "ORDER-M010",
+        "D099",
+        "D100"
+      ],
+      "kind": "historical_document",
+      "entry_gates": [],
+      "status": "historical_document_delivery_not_runtime_acceptance",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M0-02",
+      "stage": "M0",
+      "title": "批准范围",
+      "depends_on": [
+        "M0-01"
+      ],
+      "source_ids": [
+        "ORDER-M010",
+        "D099",
+        "D100"
+      ],
+      "kind": "historical_document",
+      "entry_gates": [],
+      "status": "historical_document_delivery_not_runtime_acceptance",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M0-03",
+      "stage": "M0",
+      "title": "已受托验收的UI设计范围",
+      "depends_on": [
+        "M0-01",
+        "M0-02"
+      ],
+      "source_ids": [
+        "ORDER-M010",
+        "D099",
+        "D100"
+      ],
+      "kind": "historical_document",
+      "entry_gates": [],
+      "status": "historical_document_delivery_not_runtime_acceptance",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M0-04",
+      "stage": "M0",
+      "title": "技术基线",
+      "depends_on": [
+        "M0-01",
+        "M0-02"
+      ],
+      "source_ids": [
+        "ORDER-M010",
+        "D099",
+        "D100"
+      ],
+      "kind": "historical_document",
+      "entry_gates": [],
+      "status": "historical_document_delivery_not_runtime_acceptance",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M0-05",
+      "stage": "M0",
+      "title": "权限匿名合同",
+      "depends_on": [
+        "M0-02",
+        "M0-04"
+      ],
+      "source_ids": [
+        "ORDER-M010",
+        "D099",
+        "D100"
+      ],
+      "kind": "historical_document",
+      "entry_gates": [],
+      "status": "historical_document_delivery_not_runtime_acceptance",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M0-06",
+      "stage": "M0",
+      "title": "API状态合同",
+      "depends_on": [
+        "M0-02",
+        "M0-04",
+        "M0-05"
+      ],
+      "source_ids": [
+        "ORDER-M010",
+        "D099",
+        "D100"
+      ],
+      "kind": "historical_document",
+      "entry_gates": [],
+      "status": "historical_document_delivery_not_runtime_acceptance",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M0-07",
+      "stage": "M0",
+      "title": "用途期限与生命周期",
+      "depends_on": [
+        "M0-02",
+        "M0-05"
+      ],
+      "source_ids": [
+        "ORDER-M010",
+        "D099",
+        "D100"
+      ],
+      "kind": "historical_document",
+      "entry_gates": [],
+      "status": "historical_document_delivery_not_runtime_acceptance",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M0-08",
+      "stage": "M0",
+      "title": "分期数据模型",
+      "depends_on": [
+        "M0-02",
+        "M0-04",
+        "M0-05",
+        "M0-06",
+        "M0-07"
+      ],
+      "source_ids": [
+        "ORDER-M010",
+        "D099",
+        "D100"
+      ],
+      "kind": "historical_document",
+      "entry_gates": [],
+      "status": "historical_document_delivery_not_runtime_acceptance",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M0-09",
+      "stage": "M0",
+      "title": "环境外部授权设计",
+      "depends_on": [
+        "M0-04",
+        "M0-05",
+        "M0-07"
+      ],
+      "source_ids": [
+        "ORDER-M010",
+        "D099",
+        "D100"
+      ],
+      "kind": "historical_document",
+      "entry_gates": [],
+      "status": "historical_document_delivery_not_runtime_acceptance",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M0-10",
+      "stage": "M0",
+      "title": "测试与依赖准备",
+      "depends_on": [
+        "M0-02",
+        "M0-03",
+        "M0-06",
+        "M0-08",
+        "M0-09"
+      ],
+      "source_ids": [
+        "ORDER-M010",
+        "D099",
+        "D100"
+      ],
+      "kind": "engineering_task",
+      "entry_gates": [],
+      "status": "accepted_by_delegated_assistant_design_only",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M0-11",
+      "stage": "M0",
+      "title": "工程骨架与锁",
+      "depends_on": [
+        "M0-04",
+        "M0-06",
+        "M0-09"
+      ],
+      "source_ids": [
+        "ORDER-M010",
+        "D099",
+        "D100"
+      ],
+      "kind": "engineering_task",
+      "entry_gates": [
+        "G09-01",
+        "G09-18"
+      ],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M0-12",
+      "stage": "M0",
+      "title": "质量与CI入口",
+      "depends_on": [
+        "M0-10",
+        "M0-11"
+      ],
+      "source_ids": [
+        "ORDER-M010",
+        "D099",
+        "D100"
+      ],
+      "kind": "engineering_task",
+      "entry_gates": [
+        "G09-01",
+        "G09-18"
+      ],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M0-13",
+      "stage": "M0",
+      "title": "真实任务追踪",
+      "depends_on": [
+        "M0-01",
+        "M0-09",
+        "M0-10",
+        "M0-11"
+      ],
+      "source_ids": [
+        "ORDER-M010",
+        "D099",
+        "D100"
+      ],
+      "kind": "engineering_task",
+      "entry_gates": [],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M0-14",
+      "stage": "M0",
+      "title": "首批隔离迁移",
+      "depends_on": [
+        "M0-08",
+        "M0-11",
+        "M0-12"
+      ],
+      "source_ids": [
+        "ORDER-M010",
+        "D099",
+        "D100"
+      ],
+      "kind": "engineering_task",
+      "entry_gates": [
+        "G09-01",
+        "G09-18"
+      ],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M0-15",
+      "stage": "M0",
+      "title": "M0负责人退出审查",
+      "depends_on": [
+        "M0-01",
+        "M0-02",
+        "M0-03",
+        "M0-04",
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-09",
+        "M0-10",
+        "M0-11",
+        "M0-12",
+        "M0-13",
+        "M0-14"
+      ],
+      "source_ids": [
+        "ORDER-M010",
+        "D099",
+        "D100"
+      ],
+      "kind": "stage_gate",
+      "entry_gates": [],
+      "status": "not_reviewed",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": "仅依赖规划；M0-15必须负责人对具体交付结论，不由本轮设计委托自批。"
+    },
+    {
+      "id": "M0-DOC",
+      "stage": "M0",
+      "title": "原文档任务聚合引用",
+      "depends_on": [
+        "M0-00",
+        "M0-01",
+        "M0-02",
+        "M0-03",
+        "M0-04",
+        "M0-05",
+        "M0-06",
+        "M0-07",
+        "M0-08",
+        "M0-09",
+        "M0-10"
+      ],
+      "source_ids": [
+        "BASE-TASKS"
+      ],
+      "kind": "legacy_aggregate",
+      "entry_gates": [],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M0-CONTRACT",
+      "stage": "M0",
+      "title": "原合同任务聚合引用",
+      "depends_on": [
+        "M0-04",
+        "M0-05",
+        "M0-06",
+        "M0-08",
+        "M0-10"
+      ],
+      "source_ids": [
+        "BASE-TASKS"
+      ],
+      "kind": "legacy_aggregate",
+      "entry_gates": [],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M0-REPO",
+      "stage": "M0",
+      "title": "原工程任务聚合引用",
+      "depends_on": [
+        "M0-DOC",
+        "M0-11",
+        "M0-12",
+        "M0-14"
+      ],
+      "source_ids": [
+        "BASE-TASKS"
+      ],
+      "kind": "legacy_aggregate",
+      "entry_gates": [],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M0-TRACK",
+      "stage": "M0",
+      "title": "原追踪任务聚合引用",
+      "depends_on": [
+        "M0-REPO",
+        "M0-13"
+      ],
+      "source_ids": [
+        "BASE-TASKS"
+      ],
+      "kind": "legacy_aggregate",
+      "entry_gates": [],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M1-SESSION",
+      "stage": "M1",
+      "title": "登录提供方与自有会话",
+      "depends_on": [
+        "M0-15",
+        "M0-REPO",
+        "M0-CONTRACT"
+      ],
+      "source_ids": [
+        "D004",
+        "D086"
+      ],
+      "kind": "business_task",
+      "entry_gates": [
+        "G09-12",
+        "G-IDENTITY"
+      ],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M1-ADMIN",
+      "stage": "M1",
+      "title": "最小后台/MFA/受派敏感访问",
+      "depends_on": [
+        "M0-CONTRACT",
+        "M1-SESSION"
+      ],
+      "source_ids": [
+        "D019",
+        "D084",
+        "D085"
+      ],
+      "kind": "business_task",
+      "entry_gates": [
+        "G09-08",
+        "G09-20",
+        "G-ADMIN"
+      ],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M1-PRIVACY",
+      "stage": "M1",
+      "title": "分场景告知/隐私设置/撤权",
+      "depends_on": [
+        "M1-SESSION"
+      ],
+      "source_ids": [
+        "D043",
+        "D083",
+        "D086"
+      ],
+      "kind": "business_task",
+      "entry_gates": [
+        "G09-20"
+      ],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M1-DATA-BASE",
+      "stage": "M1",
+      "title": "生命周期账本与停止使用/清理底座",
+      "depends_on": [
+        "M1-SESSION",
+        "M1-ADMIN",
+        "M1-PRIVACY"
+      ],
+      "source_ids": [
+        "D044",
+        "D082",
+        "M007-OWNER"
+      ],
+      "kind": "proposed_scope_refinement",
+      "entry_gates": [
+        "G09-20",
+        "G-DATA"
+      ],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": "基础P0在首次真实资料前具备，M5-DATA汇总恢复；D044保留分支B06继续阻断。"
+    },
+    {
+      "id": "M1-FILE-BASE",
+      "stage": "M1",
+      "title": "私有files与隔离扫描/用途授权",
+      "depends_on": [
+        "M1-SESSION",
+        "M1-ADMIN",
+        "M1-PRIVACY",
+        "M1-DATA-BASE"
+      ],
+      "source_ids": [
+        "D081",
+        "M008-MODELS"
+      ],
+      "kind": "proposed_scope_refinement",
+      "entry_gates": [
+        "G09-05",
+        "G09-06",
+        "G09-08",
+        "G-FILE"
+      ],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M1-VERIFY",
+      "stage": "M1",
+      "title": "学生/校友最小证明人工认证与转换",
+      "depends_on": [
+        "M1-SESSION",
+        "M1-FILE-BASE",
+        "M1-DATA-BASE",
+        "M1-ADMIN",
+        "M1-PRIVACY"
+      ],
+      "source_ids": [
+        "D010",
+        "D048",
+        "D052",
+        "D053",
+        "D054"
+      ],
+      "kind": "business_task",
+      "entry_gates": [
+        "G09-12",
+        "G09-20",
+        "G-DATA"
+      ],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M1-EXIT",
+      "stage": "M1",
+      "title": "M1闭环/实际测试及负责人阶段门禁",
+      "depends_on": [
+        "M1-VERIFY",
+        "M1-ADMIN",
+        "M1-PRIVACY",
+        "M1-FILE-BASE",
+        "M1-DATA-BASE"
+      ],
+      "source_ids": [
+        "D099",
+        "D093"
+      ],
+      "kind": "stage_gate",
+      "entry_gates": [],
+      "status": "not_reviewed",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M2-ANNOUNCE-BASE",
+      "stage": "M2",
+      "title": "D033公告最小读写与权限底座",
+      "depends_on": [
+        "M1-EXIT",
+        "M1-ADMIN"
+      ],
+      "source_ids": [
+        "D033",
+        "M008-MODELS"
+      ],
+      "kind": "proposed_scope_refinement",
+      "entry_gates": [
+        "G10-ANNOUNCE"
+      ],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": "原D033已为M2/M4，M2公告前置；M4-GOV保留完整治理，不改变原阶段。"
+    },
+    {
+      "id": "M2-FEED",
+      "stage": "M2",
+      "title": "七类/表单/搜索/详情",
+      "depends_on": [
+        "M1-EXIT",
+        "M1-VERIFY",
+        "M0-CONTRACT",
+        "M2-ANNOUNCE-BASE"
+      ],
+      "source_ids": [
+        "D005",
+        "D006",
+        "D008",
+        "D018",
+        "D025",
+        "D031",
+        "D032",
+        "D033"
+      ],
+      "kind": "business_task",
+      "entry_gates": [
+        "G-FORM",
+        "G10-SEARCH"
+      ],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M2-MOD-BASE",
+      "stage": "M2",
+      "title": "内容审核版本与失败拒绝底座",
+      "depends_on": [
+        "M2-FEED",
+        "M1-FILE-BASE",
+        "M1-ADMIN"
+      ],
+      "source_ids": [
+        "D012",
+        "D081",
+        "M006-STATES"
+      ],
+      "kind": "proposed_scope_refinement",
+      "entry_gates": [
+        "G09-07",
+        "G-FILE"
+      ],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": "先于公开POST；保留M2-MOD作为发布后完整复核闭环，避免POST/MOD依赖环。"
+    },
+    {
+      "id": "M2-POST",
+      "stage": "M2",
+      "title": "已审核文字图片/匿名/编辑完成删除到期",
+      "depends_on": [
+        "M2-FEED",
+        "M2-MOD-BASE",
+        "M1-DATA-BASE"
+      ],
+      "source_ids": [
+        "D007",
+        "D011",
+        "D023",
+        "D028"
+      ],
+      "kind": "business_task",
+      "entry_gates": [
+        "G-FORM",
+        "G-FILE",
+        "G-DATA"
+      ],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M2-MOD",
+      "stage": "M2",
+      "title": "发布及复核完整闭环/限流/版本",
+      "depends_on": [
+        "M2-POST",
+        "M1-ADMIN",
+        "M2-MOD-BASE"
+      ],
+      "source_ids": [
+        "D012",
+        "D026",
+        "D079",
+        "D081"
+      ],
+      "kind": "business_task",
+      "entry_gates": [],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M2-REPORT",
+      "stage": "M2",
+      "title": "帖子举报/受派处理最小能力",
+      "depends_on": [
+        "M2-POST",
+        "M1-ADMIN",
+        "M2-MOD-BASE"
+      ],
+      "source_ids": [
+        "D012",
+        "D046",
+        "M008-MODELS"
+      ],
+      "kind": "proposed_scope_refinement",
+      "entry_gates": [],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": "M2即有帖子举报；M3扩展评论/会话，不拖到M4才首次提供举报。"
+    },
+    {
+      "id": "M2-RESPONSE",
+      "stage": "M2",
+      "title": "本人意向及确认/普通完成",
+      "depends_on": [
+        "M2-POST"
+      ],
+      "source_ids": [
+        "D013",
+        "D047",
+        "UIC-P03"
+      ],
+      "kind": "business_task",
+      "entry_gates": [
+        "G-SCENE"
+      ],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M2-SHARE",
+      "stage": "M2",
+      "title": "三分享产物主要实现",
+      "depends_on": [
+        "M2-POST",
+        "M1-PRIVACY"
+      ],
+      "source_ids": [
+        "D020",
+        "SC-04",
+        "APPROVED-TASK-MAP"
+      ],
+      "kind": "proposed_scope_refinement",
+      "entry_gates": [
+        "G09-13"
+      ],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": "卡片/码/海报P1保留；APP-DEC-02未批替代仍阻断受影响实现。"
+    },
+    {
+      "id": "M2-EXIT",
+      "stage": "M2",
+      "title": "M2闭环/实际测试及负责人阶段门禁",
+      "depends_on": [
+        "M2-FEED",
+        "M2-POST",
+        "M2-MOD",
+        "M2-REPORT",
+        "M2-RESPONSE",
+        "M2-SHARE",
+        "M2-ANNOUNCE-BASE"
+      ],
+      "source_ids": [
+        "D099",
+        "D093"
+      ],
+      "kind": "stage_gate",
+      "entry_gates": [],
+      "status": "not_reviewed",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M3-SOCIAL",
+      "stage": "M3",
+      "title": "核心评论/社交/主页与分享联动",
+      "depends_on": [
+        "M2-EXIT",
+        "M2-POST",
+        "M1-PRIVACY",
+        "M2-SHARE"
+      ],
+      "source_ids": [
+        "D015",
+        "D016",
+        "D024",
+        "D035",
+        "D036"
+      ],
+      "kind": "business_task",
+      "entry_gates": [],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M3-CHAT",
+      "stage": "M3",
+      "title": "请求/当前成员/匿名会话/联系限制",
+      "depends_on": [
+        "M2-EXIT",
+        "M2-POST",
+        "M0-CONTRACT",
+        "M1-FILE-BASE"
+      ],
+      "source_ids": [
+        "D002",
+        "D017",
+        "D043"
+      ],
+      "kind": "business_task",
+      "entry_gates": [
+        "G-HISTORY"
+      ],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M3-FILES",
+      "stage": "M3",
+      "title": "私信图片与当前会话授权/撤权",
+      "depends_on": [
+        "M3-CHAT",
+        "M1-FILE-BASE",
+        "M1-DATA-BASE"
+      ],
+      "source_ids": [
+        "D017",
+        "D081",
+        "APPROVED-TASK-MAP"
+      ],
+      "kind": "proposed_scope_refinement",
+      "entry_gates": [
+        "G-FILE"
+      ],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M3-RELIABLE",
+      "stage": "M3",
+      "title": "文本/图片持久确认与HTTP/WS补拉去重",
+      "depends_on": [
+        "M3-CHAT",
+        "M3-FILES"
+      ],
+      "source_ids": [
+        "D063",
+        "D079",
+        "D088"
+      ],
+      "kind": "business_task",
+      "entry_gates": [],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M3-NOTIFY",
+      "stage": "M3",
+      "title": "站内事实与获准外部推送",
+      "depends_on": [
+        "M3-SOCIAL",
+        "M3-RELIABLE"
+      ],
+      "source_ids": [
+        "D009",
+        "D034"
+      ],
+      "kind": "business_task",
+      "entry_gates": [
+        "G09-15"
+      ],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": "推送供应商未批；站内存储与补拉不依赖外部送达承诺。"
+    },
+    {
+      "id": "M3-REPORT",
+      "stage": "M3",
+      "title": "评论/会话必要举报与受派证据",
+      "depends_on": [
+        "M3-SOCIAL",
+        "M3-CHAT",
+        "M2-REPORT",
+        "M1-ADMIN"
+      ],
+      "source_ids": [
+        "D024",
+        "D046",
+        "M008-MODELS"
+      ],
+      "kind": "proposed_scope_refinement",
+      "entry_gates": [],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M3-EXIT",
+      "stage": "M3",
+      "title": "M3闭环/实际测试及负责人阶段门禁",
+      "depends_on": [
+        "M3-SOCIAL",
+        "M3-CHAT",
+        "M3-FILES",
+        "M3-RELIABLE",
+        "M3-NOTIFY",
+        "M3-REPORT"
+      ],
+      "source_ids": [
+        "D099",
+        "D093"
+      ],
+      "kind": "stage_gate",
+      "entry_gates": [],
+      "status": "not_reviewed",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M4-LOST",
+      "stage": "M4",
+      "title": "寻物/招领筛选与私密核验",
+      "depends_on": [
+        "M3-EXIT",
+        "M2-POST",
+        "M3-CHAT"
+      ],
+      "source_ids": [
+        "D049"
+      ],
+      "kind": "business_task",
+      "entry_gates": [
+        "G-SCENE"
+      ],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M4-EVENT",
+      "stage": "M4",
+      "title": "两种活动报名/人数/名单与并发",
+      "depends_on": [
+        "M3-EXIT",
+        "M2-POST",
+        "M1-VERIFY"
+      ],
+      "source_ids": [
+        "D050",
+        "D051",
+        "D052",
+        "UIC-P03"
+      ],
+      "kind": "business_task",
+      "entry_gates": [
+        "G-SCENE"
+      ],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M4-COMPLETION",
+      "stage": "M4",
+      "title": "真实双方分别确认完成事实",
+      "depends_on": [
+        "M3-EXIT",
+        "M2-RESPONSE"
+      ],
+      "source_ids": [
+        "D014",
+        "SC-01",
+        "M006-STATES"
+      ],
+      "kind": "proposed_scope_refinement",
+      "entry_gates": [],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M4-REVIEW",
+      "stage": "M4",
+      "title": "最小评价/有效分母/匿名隔离",
+      "depends_on": [
+        "M4-COMPLETION",
+        "M1-PRIVACY"
+      ],
+      "source_ids": [
+        "D014",
+        "D035",
+        "SC-01",
+        "SC-06"
+      ],
+      "kind": "proposed_scope_refinement",
+      "entry_gates": [
+        "G-REVIEW"
+      ],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M4-FEEDBACK",
+      "stage": "M4",
+      "title": "私密反馈提交/存储/受理/回复",
+      "depends_on": [
+        "M3-EXIT",
+        "M1-ADMIN",
+        "M1-DATA-BASE"
+      ],
+      "source_ids": [
+        "D058",
+        "SC-05"
+      ],
+      "kind": "proposed_scope_refinement",
+      "entry_gates": [],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M4-GOV",
+      "stage": "M4",
+      "title": "公告治理/处罚申诉/必要配置",
+      "depends_on": [
+        "M3-EXIT",
+        "M1-ADMIN",
+        "M2-MOD",
+        "M3-CHAT",
+        "M2-REPORT",
+        "M3-REPORT",
+        "M2-ANNOUNCE-BASE",
+        "M4-FEEDBACK"
+      ],
+      "source_ids": [
+        "D019",
+        "D033",
+        "D046",
+        "D047",
+        "D058"
+      ],
+      "kind": "business_task",
+      "entry_gates": [
+        "G10-GOV"
+      ],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M4-EXIT",
+      "stage": "M4",
+      "title": "M4闭环/实际测试及负责人阶段门禁",
+      "depends_on": [
+        "M4-LOST",
+        "M4-EVENT",
+        "M4-COMPLETION",
+        "M4-REVIEW",
+        "M4-FEEDBACK",
+        "M4-GOV"
+      ],
+      "source_ids": [
+        "D099",
+        "D093"
+      ],
+      "kind": "stage_gate",
+      "entry_gates": [],
+      "status": "not_reviewed",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M5-DATA",
+      "stage": "M5",
+      "title": "跨域生命周期/迁移兼容/真实恢复汇总",
+      "depends_on": [
+        "M4-EXIT",
+        "M1-DATA-BASE",
+        "M1-FILE-BASE",
+        "M0-14"
+      ],
+      "source_ids": [
+        "D044",
+        "D065",
+        "D080",
+        "D082"
+      ],
+      "kind": "business_task",
+      "entry_gates": [
+        "G09-11"
+      ],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": "M1即有停止使用/清理基础，M5做完整实际集成与恢复。"
+    },
+    {
+      "id": "M5-QUALITY",
+      "stage": "M5",
+      "title": "六层回归/安全匿名/容量设备汇总",
+      "depends_on": [
+        "M4-EXIT"
+      ],
+      "source_ids": [
+        "D067",
+        "D074",
+        "D077",
+        "D088",
+        "D089"
+      ],
+      "kind": "business_task",
+      "entry_gates": [
+        "G09-16"
+      ],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M5-RELEASE",
+      "stage": "M5",
+      "title": "发布准备/告警/兼容回退/合规报告",
+      "depends_on": [
+        "M5-DATA",
+        "M5-QUALITY"
+      ],
+      "source_ids": [
+        "D064",
+        "D066",
+        "D073",
+        "D076",
+        "D078",
+        "D093",
+        "D094"
+      ],
+      "kind": "business_task",
+      "entry_gates": [
+        "G09-02",
+        "G09-09",
+        "G09-14",
+        "G09-17",
+        "G09-19",
+        "G09-20"
+      ],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M5-EXIT",
+      "stage": "M5",
+      "title": "M5质量与发布准备负责人门禁",
+      "depends_on": [
+        "M5-RELEASE"
+      ],
+      "source_ids": [
+        "D093",
+        "D099"
+      ],
+      "kind": "stage_gate",
+      "entry_gates": [],
+      "status": "not_reviewed",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": "阶段接受不等于具体生产部署批准。"
+    },
+    {
+      "id": "M6-PILOT",
+      "stage": "M6",
+      "title": "合法自愿试运行与停止放量",
+      "depends_on": [
+        "M5-EXIT",
+        "M5-RELEASE"
+      ],
+      "source_ids": [
+        "D060",
+        "D095",
+        "D096",
+        "D097",
+        "D099"
+      ],
+      "kind": "business_task",
+      "entry_gates": [
+        "G09-14",
+        "G09-17",
+        "G09-20"
+      ],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": "还须具体真实合规审核、负责人生产部署和试运行批准；未获准不启动。"
+    },
+    {
+      "id": "M6-FEEDBACK-OPS",
+      "stage": "M6",
+      "title": "真实反馈收集/处理/跟进",
+      "depends_on": [
+        "M6-PILOT",
+        "M4-FEEDBACK"
+      ],
+      "source_ids": [
+        "D058",
+        "D096",
+        "SC-05"
+      ],
+      "kind": "proposed_scope_refinement",
+      "entry_gates": [],
+      "status": "not_started",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    },
+    {
+      "id": "M6-EXIT",
+      "stage": "M6",
+      "title": "真实运行证据与负责人阶段结论",
+      "depends_on": [
+        "M6-PILOT",
+        "M6-FEEDBACK-OPS"
+      ],
+      "source_ids": [
+        "D093",
+        "D099"
+      ],
+      "kind": "stage_gate",
+      "entry_gates": [],
+      "status": "not_reviewed",
+      "actual_issue": null,
+      "actual_implementation_PR": null,
+      "assigned_person": null,
+      "approval_record": null,
+      "note": ""
+    }
+  ],
+  "edges_direction": "node depends_on prerequisites",
+  "runtime_or_stage_start_authorized": false,
+  "original_backlog_modified": false,
+  "refinements_are": "local planning only; no implementation Issues created; approved phase promises retained; additional task-level splits do not authorize a new stage"
+}
