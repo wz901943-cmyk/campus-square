@@ -1,0 +1,67 @@
+{
+  "id": "APP-DEC-05",
+  "aggregate_status": "pending_user_approval",
+  "confirmation_scope": "build_resource_direction_only",
+  "confirmed_on": "2026-10-18",
+  "timezone": "Asia/Shanghai",
+  "confirmed_by": "current_user",
+  "original_message_timestamp": null,
+  "original_message_url": null,
+  "source_kind": "explicit_project_owner_instruction_in_current_task",
+  "source_quote": "校园信息广场 V1.0 的 iOS 开发优先采用云端 macOS + Xcode 构建方案，不以购买实体 Mac 为必要前提。",
+  "build_resource_direction": {
+    "status": "approved",
+    "value": "cloud_macos_xcode_first",
+    "windows": "primary_flutter_development",
+    "iphone": "existing_device_first_for_real_device_functional_testing",
+    "ipad": "applicable_compatibility_only_not_automatically_v1_formal_support",
+    "physical_mac": "fallback_only_not_current_purchase_plan"
+  },
+  "device_facts": {
+    "windows_laptop": true,
+    "iphone_owned": true,
+    "ipad_owned": true,
+    "mac_owned": false,
+    "models": null,
+    "os_versions": null,
+    "udids": null
+  },
+  "pending_subitems": {
+    "minimum_android_os": null,
+    "minimum_ios_os": null,
+    "full_device_matrix": null,
+    "ipad_v1_formal_support": null,
+    "performance_thresholds": null,
+    "final_cost_budget": null,
+    "provider_selection": null,
+    "cloud_account_and_access": null,
+    "xcode_flutter_locked_combination": null,
+    "apple_membership_and_signing_operations": null
+  },
+  "other_decisions": {
+    "APP-DEC-01": "pending_user_approval",
+    "APP-DEC-02": "pending_user_approval",
+    "APP-DEC-03": "pending_user_approval",
+    "APP-DEC-04": "pending_user_approval",
+    "APP-DEC-06": "pending_user_approval",
+    "APP-DEC-07": "approved_platform_planning_only"
+  },
+  "human_acceptance": "not_reviewed",
+  "reviewer": null,
+  "reviewed_at": null,
+  "operations": {
+    "purchase_mac": false,
+    "enable_paid_cloud": false,
+    "register_apple_program": false,
+    "access_apple_account": false,
+    "access_certificate_or_private_key": false,
+    "new_production_secrets": false,
+    "ios_signing": false,
+    "testflight_upload": false,
+    "app_store_release": false,
+    "flutter_project_creation": false,
+    "next_stage_start": false,
+    "merge_pr": false,
+    "mark_pr_ready": false
+  }
+}

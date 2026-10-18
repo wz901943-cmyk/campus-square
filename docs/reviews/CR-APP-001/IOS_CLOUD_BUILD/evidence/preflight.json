@@ -1,0 +1,37 @@
+{
+  "observed_at_utc": "2026-10-18T06:20:51.214Z",
+  "repository": "wz901943-cmyk/campus-square",
+  "private": true,
+  "main_head": "9d8a0da94077c7423efd05ab311cd48669b21ece",
+  "main_tree": "61eb77deb6506fd47fed01bf2a564f6762044d95",
+  "latest_pr": {
+    "number": 24,
+    "merged": true,
+    "merge_commit": "9d8a0da94077c7423efd05ab311cd48669b21ece"
+  },
+  "open_pr_numbers": [],
+  "current_task": "APP-DEC-05 cloud iOS build direction registration",
+  "m0_11": "paused_after_read_only_inspection_no_implementation",
+  "m0_12": "not_started",
+  "m1": "not_started",
+  "allowed": [
+    "official documentation research",
+    "register owner confirmed resource direction",
+    "related active documentation and knowledge synchronization",
+    "independent branch and Draft PR"
+  ],
+  "not_allowed": [
+    "merge",
+    "mark_ready",
+    "new_flutter_project",
+    "cloud_build",
+    "apple_account_access",
+    "signing",
+    "testflight_upload",
+    "app_store_release",
+    "purchase",
+    "paid_service",
+    "production_secret",
+    "next_stage_start"
+  ]
+}

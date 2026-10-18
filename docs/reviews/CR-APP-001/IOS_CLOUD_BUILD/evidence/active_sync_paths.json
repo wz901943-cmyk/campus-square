@@ -1,0 +1,21 @@
+{
+  "base": "9d8a0da94077c7423efd05ab311cd48669b21ece",
+  "prefix_marker": "IOS_CLOUD_BUILD_20261018_CURRENT_END",
+  "files": [
+    "AGENTS.md",
+    "PROJECT_CONTEXT.md",
+    "PROJECT_PROGRESS.md",
+    "HANDOFF.md",
+    "CHANGELOG.md",
+    "DECISION_LOG.md",
+    "docs/reviews/CR-APP-001/PENDING_DECISIONS.md",
+    "docs/reviews/CR-APP-001/ARCHITECTURE_AND_DEPENDENCIES.md",
+    "docs/reviews/CR-APP-001/README.md",
+    "docs/reviews/M0-04/TECHNICAL_DECISIONS.md",
+    "docs/reviews/M0-04/DEVICE_AND_PERFORMANCE_BUDGET.md",
+    "docs/reviews/M0-09/COST_AND_RESOURCE_PLAN.md",
+    "docs/reviews/M0-09/GAPS_AND_MILESTONE_GATES.md",
+    "docs/reviews/M0-09/SERVICE_AND_OWNERSHIP_MATRIX.md",
+    "docs/reviews/M0-10/DEVICE_PERFORMANCE_RECOVERY_METHODS.md"
+  ]
+}

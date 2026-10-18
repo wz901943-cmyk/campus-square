@@ -1,3 +1,17 @@
+# 2026-10-18｜APP-DEC-05 云端 iOS 构建方向受控登记
+
+负责人已确认：iOS优先云端macOS + Xcode，Windows主要Flutter开发，优先现有iPhone真机测试；现有iPad作适用兼容验证，不自动扩大V1.0正式支持；实体Mac仅必要时备选，无当前采购计划。**仅构建资源方向已获项目负责人确认；APP-DEC-05其他子项继续待审批。**
+
+基准main 9d8a0da94077c7423efd05ab311cd48669b21ece（PR #24已合并）。[登记与比较](docs/reviews/CR-APP-001/IOS_CLOUD_BUILD/README.md)、[原文与分项状态](docs/reviews/CR-APP-001/IOS_CLOUD_BUILD/evidence/owner_direction.json)、[最低成本路线](docs/reviews/CR-APP-001/IOS_CLOUD_BUILD/LOW_COST_PLAN.md)。供应商只为候选，最低OS、完整设备矩阵/iPad正式支持、性能及预算未定；APP-DEC-01/02/03/04/06待批，07原规划不变。D/SC/P级、匿名权限、数据政策与14风险保留。
+
+仅文档/官方资料核验，分支docs/app-dec-05-cloud-ios-build交付中文Draft PR，human_acceptance=not_reviewed。最新指令不授权合并或改Ready，替代旧任务自动合并惯例；完成后停止。M0-11只读后已停，本轮不恢复；不建Flutter工程/CI/云任务，不购Mac、不开付费服务或Apple会员，不访问Apple账户/证书/私钥、不新增生产Secrets，不签名/上传/发布。241业务用例not_run，20外部缺口和3合同缺口保留。
+
+<!-- IOS_CLOUD_BUILD_20261018_CURRENT_END -->
+
+以下为本轮前历史正文，原始字节保留。旧 main、待决范围及授权按原时点阅读；本次仅构建资源方向确认生效，其余约束继续。
+
+---
+
 # 2026-10-18｜M0-10 测试设计与M1–M6依赖修正
 
 - 负责人“开始下一步吧”启动本轮，沿用委托助手验收及检查/审查通过后普通合并指令，仅当前测试/依赖准备设计。实时基准PR #23已合并`b7309f22e539f0ed290f40e571dcc6a3dc4729d1`，独立分支`docs/m0-10-test-design`；M0-09的23/23与37静态检查作为历史证据，不冒称本轮业务重跑。

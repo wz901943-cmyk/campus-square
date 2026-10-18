@@ -1,0 +1,29 @@
+{
+  "parent_change": "CR-APP-001",
+  "record_type": "approved_resource_direction_addendum_not_new_product_scope",
+  "related_decisions": [
+    "D061",
+    "D062",
+    "D067",
+    "D068",
+    "D069",
+    "D073",
+    "D077",
+    "D078",
+    "D089",
+    "D092",
+    "D100"
+  ],
+  "related_gaps": {
+    "G09-16": "open_direction_confirmed_remaining_device_version_budget_and_runtime_pending",
+    "G09-18": "open_CI_not_configured",
+    "G09-19": "open_budget_not_approved"
+  },
+  "platform_risks": "all_14_open",
+  "external_gaps": "all_20_open",
+  "contract_gaps": "all_3_open",
+  "policies": "POL-01_to_08_unchanged",
+  "scope": "D001_to_D100_SC01_to_SC06_P0_P1_P2_unchanged",
+  "no_data_schema_api_ui_or_runtime_change": true,
+  "rollback": "Documentation revert PR; later owner direction supersession needs explicit decision, never rewriting historical evidence."
+}

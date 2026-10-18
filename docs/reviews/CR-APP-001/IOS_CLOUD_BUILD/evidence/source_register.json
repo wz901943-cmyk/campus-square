@@ -1,0 +1,102 @@
+{
+  "base": "9d8a0da94077c7423efd05ab311cd48669b21ece",
+  "method": "Exact baseline hashes; active changes preserve complete baseline suffix",
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "baseline_sha256": "baf5d663f3d772d294c8be89a79a4a27d1b772a6f16ff187b8712652af84d8d8"
+    },
+    {
+      "path": "PROJECT_CONTEXT.md",
+      "baseline_sha256": "aec0e63779f7c9f576628685ee8227c9cadb2d2d276aa44bea1243e3ff885523"
+    },
+    {
+      "path": "PROJECT_PROGRESS.md",
+      "baseline_sha256": "5f6c4b9a70c7541d28aa450a3c71031b20717d7bfbb9a91c7249e39d46251073"
+    },
+    {
+      "path": "HANDOFF.md",
+      "baseline_sha256": "4886e4ab5b560bc5aef3565392a00ba6cc3733a2b17f4a555c3c6b630c7ad3fe"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "baseline_sha256": "903ebaf390d24bc652ceb46502b6962cdc21cc67f0ce7ad8b28f0f36e5f01c92"
+    },
+    {
+      "path": "DECISION_LOG.md",
+      "baseline_sha256": "369c4e50a0d10419f0027624843b1bf44da59415fabe6ddc6cfd2451f682afe1"
+    },
+    {
+      "path": "SYNC_POLICY.md",
+      "baseline_sha256": "67f1b83cf36747b985a154f90cf49ade22bead134bd7b2d8dc64ab07b68b507b"
+    },
+    {
+      "path": "CR_TEMPLATE.md",
+      "baseline_sha256": "a84b090a9442294a6ae337054b8950a06d625491afddc1e8bd90ebab8fa45d34"
+    },
+    {
+      "path": "scripts/build_chatgpt_pack.py",
+      "baseline_sha256": "4cb5cf8377f011aa9377a4e1d6432cd96a4397a053da69aff59ee66b2a014f5e"
+    },
+    {
+      "path": "scripts/check_knowledge.py",
+      "baseline_sha256": "78c14eae63633bb742954a8b0b66844e9eb2ea04508c39b0a761706363aa92d5"
+    },
+    {
+      "path": "docs/decisions/CHANGE_CONTROL.md",
+      "baseline_sha256": "2b6d461f076f607d563590357024ef0c783ca516b099baff9a286885b22bf704"
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/README.md",
+      "baseline_sha256": "d5b5fbd50bccabfc6e574d9791db905a083f80164abadf4a82ae69e509290862"
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/PENDING_DECISIONS.md",
+      "baseline_sha256": "106d1d5c9637605e67e3db837469ca938c4d4081449412ddb9f19fd8a117f634"
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/ARCHITECTURE_AND_DEPENDENCIES.md",
+      "baseline_sha256": "c68e55a14a20448eb30426c1b72db70511f7820279851a9362afe192ee05e77c"
+    },
+    {
+      "path": "docs/reviews/M0-04/TECHNICAL_DECISIONS.md",
+      "baseline_sha256": "4b799e937b2526d0e141ec319782c74f95c1036b3f7f9534c7539df23fbd87c6"
+    },
+    {
+      "path": "docs/reviews/M0-04/DEVICE_AND_PERFORMANCE_BUDGET.md",
+      "baseline_sha256": "7673bfde96ded8473317f4e2b8e0ac4330f1b6ef9e868f306c2b6c41514dbd8b"
+    },
+    {
+      "path": "docs/reviews/M0-09/ENVIRONMENT_ISOLATION.md",
+      "baseline_sha256": "31e7fdfac7440a7f173a9c652f3f0d1c62ca25a614dd41a8d8fb9d60ca9f304a"
+    },
+    {
+      "path": "docs/reviews/M0-09/SERVICE_AND_OWNERSHIP_MATRIX.md",
+      "baseline_sha256": "8701f4077544cf1f671557655b2ef1c0619cee1ceb7116abdc97f6515a8bae27"
+    },
+    {
+      "path": "docs/reviews/M0-09/COST_AND_RESOURCE_PLAN.md",
+      "baseline_sha256": "53919f8d7d0b3e67c81b9a6f82ffe959a235718f998d5042a4df6d30367a513e"
+    },
+    {
+      "path": "docs/reviews/M0-09/GAPS_AND_MILESTONE_GATES.md",
+      "baseline_sha256": "fb128f73477c2707dbb18010c2f2ef27a8aae2f3888798a07122ffe17a8af9f3"
+    },
+    {
+      "path": "docs/reviews/M0-09/GITHUB_OPERATION_SCOPE.md",
+      "baseline_sha256": "abc9a9d4c6fda9effc84359b426fbda995995bdf4761ec5f2de70a7e4935ab6f"
+    },
+    {
+      "path": "docs/reviews/M0-10/README.md",
+      "baseline_sha256": "e4f6577ea9a548e1f28bbef7b71271ac545322369f965625619bf670863df7e6"
+    },
+    {
+      "path": "docs/reviews/M0-10/DEVICE_PERFORMANCE_RECOVERY_METHODS.md",
+      "baseline_sha256": "a773463be8c12263f791ce4799ee9bde9f468e38b3ed27bb90e987f1ef10a0e0"
+    },
+    {
+      "path": "docs/reviews/M0-10/CASE_CATALOG.md",
+      "baseline_sha256": "10fdb1a32953e0fd951d743d5a39286788d3afc2af59fc72ffa5c2aa6b847483"
+    }
+  ]
+}

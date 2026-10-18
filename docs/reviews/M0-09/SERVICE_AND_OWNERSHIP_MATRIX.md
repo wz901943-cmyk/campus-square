@@ -1,3 +1,15 @@
+# 2026-10-18｜APP-DEC-05 仅构建资源方向确认
+
+SVC-18优先云端macOS/Xcode；Apple主体/账号/证书/签名/分发及供应商仍unconfigured_not_accessed，真实测试not_run，服务未变可用。
+
+**仅构建资源方向已获项目负责人确认；APP-DEC-05其他子项继续待审批。** [当前登记](../CR-APP-001/IOS_CLOUD_BUILD/README.md)。本轮仅Draft文档PR待人工验收，不合并、不启动开发/云构建/签名或采购。
+
+<!-- IOS_CLOUD_BUILD_20261018_CURRENT_END -->
+
+以下为本轮前历史正文，原始字节保留。旧 main、待决范围及授权按原时点阅读；本次仅构建资源方向确认生效，其余约束继续。
+
+---
+
 # M0-09｜服务、目标与所有权矩阵
 
 依据：[机器清单](evidence/service_register.json)、[已核验GitHub观察与授权](evidence/github_authorization.json)。`unconfigured_not_accessed`表示未提供实际账户/资源证据且本轮没有访问，不表示服务故障或不存在。GitHub仅能确认接口报告的仓库归属字段、可见性与能力；不能扩大为法律/账单所有权、其他账户或生产权限。admin/push能力与本轮授权分开。
