@@ -1,0 +1,43 @@
+{
+  "checked_on": "2026-10-18",
+  "official_sources": [
+    {
+      "id": "GH-ENV",
+      "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/deployments-and-environments",
+      "status": "checked",
+      "application": "私有库环境Secrets及审批能力依套餐而异；未核验不可作为已生效部署保护。"
+    },
+    {
+      "id": "GH-OIDC",
+      "url": "https://docs.github.com/en/actions/concepts/security/openid-connect",
+      "status": "checked",
+      "application": "OIDC短期访问依赖供应商信任与claims约束；不能把workflow中的声明当成已有云权限，subject格式须按目标仓库实核。"
+    },
+    {
+      "id": "DOCKER-BRIDGE",
+      "url": "https://docs.docker.com/engine/network/drivers/bridge/",
+      "status": "checked",
+      "application": "同bridge容器可互通；名称区分不等于跨宿主或对宿主管理员的强安全隔离。"
+    },
+    {
+      "id": "DOCKER-PORT",
+      "url": "https://docs.docker.com/engine/network/port-publishing/",
+      "status": "checked",
+      "application": "发布端口会暴露宿主接口；开发测试默认不发布DB/Redis端口，必要应用入口候选仅loopback。"
+    },
+    {
+      "id": "REDIS-LICENSE",
+      "url": "https://redis.io/legal/licenses/",
+      "status": "checked",
+      "application": "Redis 8系列有多许可证选项；本轮不据此确认具体部署方式许可合规，不升级M0-04候选或选择替代产品。"
+    },
+    {
+      "id": "WX-MOBILE",
+      "url": "https://developers.weixin.qq.com/doc/oplatform/Mobile_App/WeChat_Login/Development_Guide.html",
+      "status": "inaccessible",
+      "application": "公开页面打开失败；未取得新规则正文，APP-DEC-01与移动应用实际主体/接入条件继续待核，不能套用旧小程序appid。"
+    }
+  ],
+  "new_provider_or_version_selected": false,
+  "legal_or_platform_approval": false
+}

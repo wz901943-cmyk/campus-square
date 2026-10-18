@@ -1,0 +1,16 @@
+{
+  "design_review": "accepted_by_delegated_assistant",
+  "dev_runtime": "not_provisioned",
+  "test_runtime": "not_provisioned",
+  "production": "not_authorized_not_accessed",
+  "real_services_ready": false,
+  "repository_metadata": "live_verified",
+  "configuration_static_check": "passed_static_only",
+  "runtime_network_IAM_TLS_backup_test": "not_run",
+  "simulation_services_run": 0,
+  "real_student_data_collected": false,
+  "cloud_resources_created": 0,
+  "real_people_assigned": null,
+  "next_task_started": false,
+  "not_a_deployment_or_M0_overall_acceptance": true
+}

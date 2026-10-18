@@ -1,0 +1,140 @@
+{
+  "default": "deny",
+  "routes": [
+    {
+      "id": "FLOW-01",
+      "source": "app",
+      "target": "postgres",
+      "payload": "DB授权会话",
+      "gate": "仅本环境最小DB角色",
+      "environments": [
+        "dev",
+        "test",
+        "prod"
+      ],
+      "cross_environment_allowed": false,
+      "status": "design_only_not_executed"
+    },
+    {
+      "id": "FLOW-02",
+      "source": "private_message",
+      "target": "postgres",
+      "payload": "当前会话事实",
+      "gate": "成员与局部匿名授权",
+      "environments": [
+        "dev",
+        "test",
+        "prod"
+      ],
+      "cross_environment_allowed": false,
+      "status": "design_only_not_executed"
+    },
+    {
+      "id": "FLOW-03",
+      "source": "worker",
+      "target": "redis_broker",
+      "payload": "任务引用",
+      "gate": "不夹带证明/私信正文，运行期另核",
+      "environments": [
+        "dev",
+        "test",
+        "prod"
+      ],
+      "cross_environment_allowed": false,
+      "status": "design_only_not_executed"
+    },
+    {
+      "id": "FLOW-04",
+      "source": "worker",
+      "target": "postgres",
+      "payload": "任务结果/outbox",
+      "gate": "当前任务及版本",
+      "environments": [
+        "dev",
+        "test",
+        "prod"
+      ],
+      "cross_environment_allowed": false,
+      "status": "design_only_not_executed"
+    },
+    {
+      "id": "FLOW-05",
+      "source": "file_pipeline",
+      "target": "object_quarantine",
+      "payload": "私有上传",
+      "gate": "临时对象/用途绑定",
+      "environments": [
+        "dev",
+        "test",
+        "prod"
+      ],
+      "cross_environment_allowed": false,
+      "status": "design_only_not_executed"
+    },
+    {
+      "id": "FLOW-06",
+      "source": "file_pipeline",
+      "target": "object_derivative",
+      "payload": "安全派生件",
+      "gate": "真实扫描/去EXIF/审核齐备",
+      "environments": [
+        "dev",
+        "test",
+        "prod"
+      ],
+      "cross_environment_allowed": false,
+      "status": "design_only_not_executed"
+    },
+    {
+      "id": "FLOW-07",
+      "source": "proof_reviewer",
+      "target": "object_proof",
+      "payload": "当前任务读取",
+      "gate": "MFA且受派证明",
+      "environments": [
+        "dev",
+        "test",
+        "prod"
+      ],
+      "cross_environment_allowed": false,
+      "status": "design_only_not_executed"
+    },
+    {
+      "id": "FLOW-08",
+      "source": "observability",
+      "target": "metric_endpoint",
+      "payload": "无正文指标",
+      "gate": "无秘密与真实匿名映射",
+      "environments": [
+        "dev",
+        "test",
+        "prod"
+      ],
+      "cross_environment_allowed": false,
+      "status": "design_only_not_executed"
+    },
+    {
+      "id": "FLOW-09",
+      "source": "backup_writer",
+      "target": "isolated_vault",
+      "payload": "允许备份集",
+      "gate": "RT-10/11，排除proof/quarantine/export",
+      "environments": [
+        "dev",
+        "test",
+        "prod"
+      ],
+      "cross_environment_allowed": false,
+      "status": "design_only_not_executed"
+    }
+  ],
+  "cross_environment": "deny",
+  "third_party_egress": "deny_until_specific_provider_data_scope_and_authorization",
+  "forbidden_destinations": [
+    "production_from_dev_or_test",
+    "public_proof_bucket",
+    "public_database_or_redis",
+    "third_party_body_telemetry"
+  ],
+  "real_connectivity_test": "not_run"
+}

@@ -1,0 +1,242 @@
+{
+  "cases": [
+    {
+      "id": "EC-01",
+      "title": "开发库与测试库重名",
+      "precondition": "两个profile数据库namespace相同",
+      "expected": "静态配置审计拒绝；真实网络未测",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-02",
+      "title": "独立DB编号冒充Redis隔离",
+      "precondition": "三个环境同Redis实例仅换db编号",
+      "expected": "不接受为三环境隔离；独立目标和凭据",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-03",
+      "title": "混用秘密引用",
+      "precondition": "test引用DEV_DB_APP_REF",
+      "expected": "拒绝跨环境引用，不自动fallback",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-04",
+      "title": "未知environment",
+      "precondition": "配置environment=staging2",
+      "expected": "拒绝启动，不能选prod兜底",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-05",
+      "title": "生产模板误启动",
+      "precondition": "prod.enabled=true",
+      "expected": "本轮设计模板拒绝，生产须具体批准与目标核验",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-06",
+      "title": "开发访问生产地址",
+      "precondition": "dev实际host=生产host",
+      "expected": "本轮样例拒绝非空实际host，运行期未来另测出站与防火墙",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-07",
+      "title": "公开DB端口",
+      "precondition": "database_host_ports_published=true",
+      "expected": "拒绝；不得因测试方便暴露公网",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-08",
+      "title": "公开Redis端口",
+      "precondition": "redis_host_ports_published=true",
+      "expected": "拒绝；运行期核宿主与IPv6暴露",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-09",
+      "title": "宿主root边界",
+      "precondition": "开发测试仅两个Compose项目且共享管理者",
+      "expected": "名称分离不是强边界，使用独立VM/engine，特权宿主仍有访问能力",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-10",
+      "title": "真实资料进测试",
+      "precondition": "import_production_data=true",
+      "expected": "拒绝；本轮及目标开发测试只合成数据",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-11",
+      "title": "凭据明文入样例",
+      "precondition": "secret_refs出现非占位值",
+      "expected": "拒绝，只记录外部引用，日志不回显",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-12",
+      "title": "proof入公开区",
+      "precondition": "认证原件选择public_derivative",
+      "expected": "拒绝用途错配，先私有files与当前任务授权",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-13",
+      "title": "扫描不可用",
+      "precondition": "扫描超时/模拟clean",
+      "expected": "对象留隔离，不能显示真实安全通过",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-14",
+      "title": "匿名映射进指标",
+      "precondition": "遥测提交user_id与匿名局部id关联",
+      "expected": "禁止；只输出最小无正文指标",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-15",
+      "title": "第三方外发未定",
+      "precondition": "供应商未批时发送证明/私信",
+      "expected": "阻断该适配，不自动走公共AI/审核接口",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-16",
+      "title": "审核版本落后",
+      "precondition": "旧审核回调到达已编辑帖子",
+      "expected": "当前版本不匹配拒绝公开，不回退状态",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-17",
+      "title": "告警接收人未知",
+      "precondition": "assigned_person与渠道为空",
+      "expected": "不发送消息；登记角色和配置前置",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-18",
+      "title": "成本字段未知",
+      "precondition": "数量/报价为null",
+      "expected": "费用保持unknown，不能报0元或预算已满足",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-19",
+      "title": "费用突增",
+      "precondition": "尚无自动缩容预授权",
+      "expected": "仅诊断建议/申请；不擅自生产停服或删资源",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-20",
+      "title": "CI来自不可信PR",
+      "precondition": "PR要求读云Secret或有特权runner",
+      "expected": "不给真实秘密/云角色，先明确审查与批准",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-21",
+      "title": "私有库无环境审批",
+      "precondition": "套餐不支持required reviewers",
+      "expected": "不称保护已生效，不改公开；生产仍无自动部署凭据与任务",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-22",
+      "title": "OIDC仅写权限字段",
+      "precondition": "workflow声明id-token:write但云trust缺失",
+      "expected": "不称能部署；核实际subject/audience/repo/environment和云角色",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-23",
+      "title": "GitHub admin能力",
+      "precondition": "API返回admin=true",
+      "expected": "不推定允许改settings/Secrets、其他仓库或生产",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-24",
+      "title": "签名/恢复权混给应用",
+      "precondition": "app使用迁移或backup_restore引用",
+      "expected": "不同用途角色及引用，实际IAM/DB授权未来另测",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-25",
+      "title": "原件进入备份",
+      "precondition": "backup包含proof/quarantine/export",
+      "expected": "排除；常规副本只允许已批准集合",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-26",
+      "title": "复制重置备份年龄",
+      "precondition": "旧备份异地复制后重新计30天",
+      "expected": "按原始生成时刻，不续期",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-27",
+      "title": "恢复账本缺水位",
+      "precondition": "恢复缺少独立可信已提交删除水位",
+      "expected": "不切流；账本覆盖所有可恢复副本且额外7天",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-28",
+      "title": "恢复旧session",
+      "precondition": "恢复会话/链接/审核结果早于冻结删除",
+      "expected": "重放撤销与当前授权，缺证据不对外",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-29",
+      "title": "微信旧配置套用",
+      "precondition": "把小程序appid当移动应用已审接入",
+      "expected": "APP-DEC-01和实际所有权未齐备拒绝，不承诺第三方登录成功",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-30",
+      "title": "推送授权拒绝",
+      "precondition": "设备token未提供/用户拒绝",
+      "expected": "站内事实与补拉保留，外推不启动，撤回立即停发",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-31",
+      "title": "学校品牌不明",
+      "precondition": "原文学校名被当运营授权",
+      "expected": "本校/待配置，不冒官方身份",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-32",
+      "title": "D044保留分支",
+      "precondition": "用户勾选保留但B06/Apple冲突未解",
+      "expected": "原选项保留，受影响实施分支仍阻断",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-33",
+      "title": "云资源无目标授权",
+      "precondition": "预算愿意更高但没有资源清单",
+      "expected": "不登录未知账户、不采购，使用申请模板",
+      "method": "written_design_walkthrough_not_runtime_test"
+    },
+    {
+      "id": "EC-34",
+      "title": "人员未指定",
+      "precondition": "模板里填助手为生产复核者",
+      "expected": "保持null，独立人工验收/生产批准不虚构",
+      "method": "written_design_walkthrough_not_runtime_test"
+    }
+  ]
+}
