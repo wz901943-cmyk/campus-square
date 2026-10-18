@@ -1,0 +1,10 @@
+{
+  "observed_at_utc": "2026-10-18T12:22:00.326199+00:00",
+  "tool": "GitHub create_blob",
+  "operation": "upload .github/workflows/quality.yml to wz901943-cmyk/campus-square",
+  "automatic_approval": "rejected",
+  "reason": "Creates a blob in a private repository and externally transmits internal CI workflow contents; general M0-12 authorization did not specifically authorize this payload/destination; repository not verified trusted by automatic approval review.",
+  "result": "No blob upload, new branch, PR or remote CI created by this attempt. No workaround used.",
+  "needed_approval": "Upload the complete reviewed publication manifest to existing private repository wz901943-cmyk/campus-square; create a Draft PR; run read-only no-secret foundation CI; no merge.",
+  "independent_human_review": "not_reviewed"
+}

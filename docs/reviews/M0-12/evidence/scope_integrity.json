@@ -1,0 +1,33 @@
+{
+  "baseline_commit": "4e4fdd87b6306ae744cec3bd4f8c7d471d70f998",
+  "baseline_files": 885,
+  "unchanged_baseline_files": 867,
+  "modified_baseline_files": [
+    ".gitignore",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "CHATGPT_KNOWLEDGE_PACK.md",
+    "HANDOFF.md",
+    "PROJECT_CONTEXT.md",
+    "PROJECT_PROGRESS.md",
+    "apps/admin/src/main.ts",
+    "apps/admin/tsconfig.json",
+    "apps/admin/vite.config.ts",
+    "package-lock.json",
+    "package.json",
+    "pyproject.toml",
+    "services/api/src/campus_api/main.py",
+    "services/worker/src/campus_worker/__main__.py",
+    "tests/README.md",
+    "tests/smoke/test_skeleton.py",
+    "uv.lock"
+  ],
+  "historical_active_bodies_byte_preserved": 5,
+  "old_python_executable_AST_unchanged_ignoring_import_order": 3,
+  "old_root_npm_package_entries_unchanged": true,
+  "historical_models_contracts_assets_sources_unchanged": true,
+  "decision_log_unchanged": true,
+  "status": "passed",
+  "checked_after_publication_status_update": true,
+  "checked_at_utc": "2026-10-18T12:22:48.971274+00:00"
+}

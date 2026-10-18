@@ -1,0 +1,401 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-10-18T12:21:18.044091+00:00",
+  "checkout_head": "501d274421efacf5917229c97402295b9eb3d408",
+  "working_tree_dirty": false,
+  "engineering_input_sha256": {
+    ".github/workflows/quality.yml": "0ff947060520515f7513be5a5eb0e1c75654e05022f031770c4930ff39dfeacf",
+    ".prettierrc.json": "85378d4d734cb7d35641c44ffdf322fe0bc76a3b12841927f20aa5f0eba12695",
+    ".quality/requirements.json": "205bdb84409c493d275ea0f378c081d6a1b030d0de06101c259988e0ecf7e10a",
+    ".quality/toolchain.json": "a84e6cd5f5b8badd849409cd3cd335aed2d529edbf4e5e18634a93aabd13295f",
+    "apps/admin/.npmrc": "e0d36eeeabb5ad45e50e8c3ef5a0450c6fb5ddcd73db80411fe067e90e9e2d40",
+    "apps/admin/index.html": "dfced612552caa6435f8bcdbb417923469a676c38161f1fb09e22b6642f9cdeb",
+    "apps/admin/package-lock.json": "19255d8a9dd314ae20d51b6f39789731395b1c23b74ac94eadaf34a8b5160f81",
+    "apps/admin/package.json": "6e3bbacb31f5fbf86a6537e9a45b8107e2a29ed716535c84ca816c057e9e4a18",
+    "apps/admin/src/main.ts": "dbea391444931af4d570353f045f33c2cfd1c6d9228dd8e19c8232663f60c1ca",
+    "apps/admin/tsconfig.json": "e1147e8bd0d8b82545a7dcede6bd60be41dc718c1d94d1f1dadd67821276a493",
+    "apps/admin/vite.config.ts": "bde312ed61a5fa0156678cc712fa63fb5dbb15c7a7869f0bd8802ff2c9c2d5fc",
+    "apps/mobile/.gitignore": "441eaa1de5b3db9fae056e7503567e9f8dd94173e1389c60f76956abf729015a",
+    "apps/mobile/.metadata": "18222aaf92ae3ecf24971e6488f96cd52966fd28785f9ac7dd5207eb5add5cd4",
+    "apps/mobile/FLUTTER_TEMPLATE_LICENSE": "a598db94b6290ffbe10b5ecf911057b6a943351c727fdda9e5f2891d68700a20",
+    "apps/mobile/README.md": "b18458ec5b3786504703eef2eaedc13e185bca1132fd3608451b53cfcf29ef45",
+    "apps/mobile/analysis_options.yaml": "872d8b3d2403144614257402ab556348adcd20532e8f57709d29d94dad0e3ea9",
+    "apps/mobile/android/.gitignore": "b027c9de1011765c015e5819bf857c0d75bfcd0886fb01721c091159012e50f1",
+    "apps/mobile/android/app/build.gradle.kts": "dc9b6dcaa26ff0102afa97fae5c959c5d95100f6029322adbb7342873e919faf",
+    "apps/mobile/android/app/gradle.lockfile": "f4990b96c4a1b35437b1138474718ca9616e954c193777b2afa78e54958efe3b",
+    "apps/mobile/android/app/src/debug/AndroidManifest.xml": "30b0832ed8b92dfbd6ae2abfa939ccf26333d37600056b1572bd4a397a18a74b",
+    "apps/mobile/android/app/src/main/AndroidManifest.xml": "13b438f3c2582bfcc3fd7280ca3c7dc0cf1274aedd015ce1d8a2850163f616eb",
+    "apps/mobile/android/app/src/main/kotlin/org/example/campus_square/MainActivity.kt": "a2790722545caaa91ff26fa2152d4964e733b9353d81c29099a518a1da4429cb",
+    "apps/mobile/android/app/src/main/res/drawable-v21/launch_background.xml": "7ca6d5cec2169c5a98661a119db23a6f3399c8fef2256ff04f3a642831282478",
+    "apps/mobile/android/app/src/main/res/drawable/launch_background.xml": "94433756fe10005ddd6fc55cc5c0b1e9f3c10b66a08ceac795ece6713d34e28a",
+    "apps/mobile/android/app/src/main/res/mipmap-hdpi/ic_launcher.png": "6a7c8f0d703e3682108f9662f813302236240d3f8f638bb391e32bfb96055fef",
+    "apps/mobile/android/app/src/main/res/mipmap-mdpi/ic_launcher.png": "c7c0c0189145e4e32a401c61c9bdc615754b0264e7afae24e834bb81049eaf81",
+    "apps/mobile/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png": "e14aa40904929bf313fded22cf7e7ffcbf1d1aac4263b5ef1be8bfce650397aa",
+    "apps/mobile/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png": "4d470bf22d5c17d84edc5f82516d1ba8a1c09559cd761cefb792f86d9f52b540",
+    "apps/mobile/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png": "3c34e1f298d0c9ea3455d46db6b7759c8211a49e9ec6e44b635fc5c87dfb4180",
+    "apps/mobile/android/app/src/main/res/values-night/styles.xml": "8c5bad5152f217e837519f9c15211d19f39bd45f5f67faf6dd81cb4b299e518f",
+    "apps/mobile/android/app/src/main/res/values/styles.xml": "937d7c82f539c72eb94fd3a3773f29b3d3fef1997213c92cb632298cedf4bda9",
+    "apps/mobile/android/app/src/profile/AndroidManifest.xml": "30b0832ed8b92dfbd6ae2abfa939ccf26333d37600056b1572bd4a397a18a74b",
+    "apps/mobile/android/build.gradle.kts": "128b2b309de52364157982ef7b52439b4a5006cfca6c28a2ac780de4d7c717e7",
+    "apps/mobile/android/gradle.properties": "0f82b18017fba6bb5ce3aa4b2d1a00c9382fc8aae7b1d9326e44b18abd66d80b",
+    "apps/mobile/android/gradle/wrapper/gradle-wrapper.properties": "a4cb658e48f4c39cd371f929dbf14a2edee070a5e94a7cedf568c17bd96e96c3",
+    "apps/mobile/android/settings.gradle.kts": "016759283e88ade6eba92910583feeef88b962839b957aa414296afd2952d122",
+    "apps/mobile/ios/.gitignore": "37380775aeb2499662b7aca80f4ac4c95ae827c3ba2bfa179aa3e9af4812c623",
+    "apps/mobile/ios/Flutter/AppFrameworkInfo.plist": "da12038f9b2688a8a26160fea2609fa8fcb11421448c109f09c0f573efe7698d",
+    "apps/mobile/ios/Flutter/Debug.xcconfig": "a82d7765b37116ee4821d2cd1d65942febf8032353757ffb0826eabde785b4a6",
+    "apps/mobile/ios/Flutter/Release.xcconfig": "a82d7765b37116ee4821d2cd1d65942febf8032353757ffb0826eabde785b4a6",
+    "apps/mobile/ios/Runner.xcodeproj/project.pbxproj": "9d986677f95f95ed45cd348952a033bda2b1acaca32e813b196c5a63b25901f6",
+    "apps/mobile/ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata": "7f3b00b5c3fdb45242d7b87e1e5c4e25d1fa8129a16c94295ecc4e8ea2235c5f",
+    "apps/mobile/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist": "dfa0f9bb85b95ccba9c6811adadf8cb407fb5d52088e89db83ebc308ec448542",
+    "apps/mobile/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings": "11b247bc6796892d67c9a821d18604db4dd6a880981b34f38460b9866e6b247f",
+    "apps/mobile/ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme": "9fbce429f56243561dd437a527136c9f9ed77165e3b271b923faf236cfcd0484",
+    "apps/mobile/ios/Runner.xcworkspace/contents.xcworkspacedata": "46c3c9702ff7c5584e11c954d943cfb6e07fb26e3fbd072ddbc0f388aa352de1",
+    "apps/mobile/ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist": "dfa0f9bb85b95ccba9c6811adadf8cb407fb5d52088e89db83ebc308ec448542",
+    "apps/mobile/ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings": "11b247bc6796892d67c9a821d18604db4dd6a880981b34f38460b9866e6b247f",
+    "apps/mobile/ios/Runner/AppDelegate.swift": "451c6d9ba0a2b3ff43092ea349c60fa79a91f1158b915eb29dbdd357cb95d7b8",
+    "apps/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json": "3b1e214f466ffedff74baa5598ad5c4421130eea6bc8d57b8fe23435e8280ae4",
+    "apps/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png": "7770183009e914112de7d8ef1d235a6a30c5834424858e0d2f8253f6b8d31926",
+    "apps/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png": "cab10a0d391ec5bc09ef50ce49e8ad401cee7ef03707ec0923a222c5c2b3d212",
+    "apps/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png": "b9ad02cf6576a04d1b6806ac02a2431481b448dd0c2e505ce25842d1f7c4730b",
+    "apps/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png": "c6e6d3b215ae744a9c391f4c4d44157eff5e739d6ad6c39f9bfa5df66dddd267",
+    "apps/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png": "5dee24dc104ac76dc162e42ae0beb163d426bf365562ee28ba7b3ad368559a60",
+    "apps/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png": "a9b21eb6f4271385655a8771f76e29eef8c1107d7879cbcfc567e6619d1f716a",
+    "apps/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png": "e677d701ffe4af7bc2935098d6b3984cc9ab7ace573e6900955a5535b12410cf",
+    "apps/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png": "b9ad02cf6576a04d1b6806ac02a2431481b448dd0c2e505ce25842d1f7c4730b",
+    "apps/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png": "7c61c42fc7b657d9cf314d32a4ec458f0647c3aaf360be1b9377857266ec2499",
+    "apps/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png": "19be171481dc71a0b2803ebcd01dd8b0c5fd5778dee34c0a3cabc948c225f24e",
+    "apps/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png": "19be171481dc71a0b2803ebcd01dd8b0c5fd5778dee34c0a3cabc948c225f24e",
+    "apps/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png": "4209a49e44a92ec40a327d3455eb1b1c153ee83d75de1c2be0a12ab18b2ff9de",
+    "apps/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png": "836c918cb613249eba0483a6b02fa3df3c1c0a89a315ee4d3b88509b83c7ab73",
+    "apps/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png": "41c7d42f6e61f8fe7f30b1ffa2256aecbc9682be06d18c4a3062043e1a2e547c",
+    "apps/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png": "5d7e5bdf01b93802bc973345b3a78c038907147625035952a08a115a563b7f81",
+    "apps/mobile/ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json": "ccc7950fd5f5b82067c85f667940a9d59189151460761ece8098ca78daa19469",
+    "apps/mobile/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png": "93ae7d494fad0fb30cbf3ae746a39c4bc7a0f8bbf87fbb587a3f3c01f3c5ce20",
+    "apps/mobile/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png": "93ae7d494fad0fb30cbf3ae746a39c4bc7a0f8bbf87fbb587a3f3c01f3c5ce20",
+    "apps/mobile/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png": "93ae7d494fad0fb30cbf3ae746a39c4bc7a0f8bbf87fbb587a3f3c01f3c5ce20",
+    "apps/mobile/ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md": "a985b626c4f7546a8ba392d135e9226c3547c8e2b46895f5f2bdf40d7b14ef9f",
+    "apps/mobile/ios/Runner/Base.lproj/LaunchScreen.storyboard": "857e61203b3deafb05766d8fcda898b86a7cb6f3d5e385ecc9926c4d698215e9",
+    "apps/mobile/ios/Runner/Base.lproj/Main.storyboard": "fd367b6c43006d61b730f674970dd48b9f662c8f2264e52ffc1558102a2c9f2d",
+    "apps/mobile/ios/Runner/Info.plist": "ac90b722b66da7a83e24472f645f4db7a3be40a28d65962a21f82a3e3b74acc1",
+    "apps/mobile/ios/Runner/Runner-Bridging-Header.h": "1a8d11d01d1cc92c650c9c9ed35299240052d4683a15a719a2315ef44185e074",
+    "apps/mobile/ios/Runner/SceneDelegate.swift": "add68b905971dedfcc0d0b5b7118030de5925ba8c081ad9815463699e3a444ad",
+    "apps/mobile/ios/RunnerTests/RunnerTests.swift": "5e8f4908dacea6f29b2a790e4d38bf5fded69096063f9a27a2f21584d62b30c0",
+    "apps/mobile/lib/main.dart": "845cc1f2f5c513adbebe6895bccf3f6a17f9347af4a1a9cec38817a02dc89371",
+    "apps/mobile/pubspec.lock": "d659eaf3f7143f6af54be5a8b6a632069377d04ce01d4eb878fbdd0c5cff484f",
+    "apps/mobile/pubspec.yaml": "6697277f5d0c726f161790cd7a99e48b201381cdb323efded57f022721cf0233",
+    "apps/mobile/test/shell_test.dart": "d78d204e4096552e9525baafa3efd96f54f04a5dd4e287ac573a347cd6ba56ca",
+    "package.json": "26b775779488b8c2ce6b91e2ac05d310b2cc62d5696f5c6df2ecd283d66e83c5",
+    "pyproject.toml": "a8db03b01abc4929cfe2b764bd891252cfa2cd262b0ec1972a16c4c7f90ec376",
+    "scripts/quality.py": "8c63f9899a78c30805b99f93417b80aef70ef1b5b7230bd8dfbfeaa397fb5cbc",
+    "scripts/quality_guards.py": "68a7d945e8f81d225bc906d430ac4ac2dbe02f962ebc55321242a66ef4a24f4c",
+    "services/api/pyproject.toml": "a3b4833b2966647ac6c731cfc90952b53684630593cf867734658d6d2cf9604c",
+    "services/api/src/campus_api/__init__.py": "eaa87138c1952d07bf51db04d3f27b7f9c03aa17e9e4de7b9c104f22dbeec2cf",
+    "services/api/src/campus_api/main.py": "9bd2fe32dcb630cad2bd2f8f1648f82530a5248570c630ff3f2b445c48046ef0",
+    "services/worker/pyproject.toml": "1241e44cd9161792153fff08539aa57771dd5aac25afa2a1b4d27c6a3d0cd60b",
+    "services/worker/src/campus_worker/__init__.py": "5e21e86db37436db0a22848325b8124a8f861f046c863841ce04a96522590d46",
+    "services/worker/src/campus_worker/__main__.py": "96335c87459080de892dd3ff90fb0cecc6f0b50ce005a14e3f8760ae61c1bd00",
+    "tests/README.md": "838b9bfe3327f1da70c33828c6d5173447a12d74ff4301616fdf584aa791ac27",
+    "tests/quality/conftest.py": "e3180346fd266e966232d27d14ed4d1dcf4183f1b4f218dc3f18de33d8a7943b",
+    "tests/quality/test_guards.py": "63f1d39c7f296854dca7e09618511bb8f5011ff84038fc21dbae865082f8e10a",
+    "tests/smoke/test_skeleton.py": "bb692a50fbd0667327acf824945c2a7479ff5392a8e2ad31ec20c44205b40e39"
+  },
+  "github_sha": null,
+  "github_run_id": null,
+  "group": "all",
+  "status": "passed",
+  "failure": null,
+  "locks_before": {
+    "uv.lock": "c6d390a0571934487efbfbeef4871fd6dd18409dce50a75b14c7bf674860bccc",
+    "package-lock.json": "2f7b36340bf0763072a8c60f9b3b0b155ff8dd9aef09a5356ad834c4dd13281a",
+    "apps/admin/package-lock.json": "19255d8a9dd314ae20d51b6f39789731395b1c23b74ac94eadaf34a8b5160f81",
+    "apps/mobile/pubspec.lock": "d659eaf3f7143f6af54be5a8b6a632069377d04ce01d4eb878fbdd0c5cff484f",
+    "apps/mobile/android/app/gradle.lockfile": "f4990b96c4a1b35437b1138474718ca9616e954c193777b2afa78e54958efe3b"
+  },
+  "records": [
+    {
+      "check": "secrets",
+      "status": "passed",
+      "seconds": 1.716,
+      "details": {
+        "files": 906,
+        "binary_files_not_content_scanned": 116,
+        "findings": 0
+      }
+    },
+    {
+      "check": "requirement_links",
+      "status": "passed",
+      "seconds": 0.139,
+      "details": {
+        "checks": 5,
+        "code_files": 13,
+        "test_layers": 6
+      }
+    },
+    {
+      "check": "design_contract",
+      "status": "passed",
+      "seconds": 0.182,
+      "details": {
+        "schemas": 68,
+        "positive_examples": 68,
+        "negative_examples": 47
+      }
+    },
+    {
+      "check": "workflow_policy",
+      "status": "passed",
+      "seconds": 0.004,
+      "details": {
+        "jobs": 1,
+        "pinned_actions": 4
+      }
+    },
+    {
+      "check": "knowledge_sources",
+      "status": "passed",
+      "seconds": 0.011,
+      "details": {
+        "sources": 18
+      }
+    },
+    {
+      "check": "knowledge_structure",
+      "argv": [
+        "D:\\suyin\\m0-12-quality-ci\\.venv\\Scripts\\python.exe",
+        "scripts/check_knowledge.py"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 0.578,
+      "output_sha256": "a00d09a4ca275e654061bfb8e5d0536f7fbfe2ccccaa2c54b823c8cd243eec51",
+      "output_bytes": 52,
+      "status": "passed"
+    },
+    {
+      "check": "python_format",
+      "argv": [
+        "ruff",
+        "format",
+        "--check",
+        "services",
+        "tests",
+        "scripts/quality.py",
+        "scripts/quality_guards.py"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 1.119,
+      "output_sha256": "2ce9758b9f8abd876ec3e76c589e099e8b05377b1e7ea2331e81ee80f07bdff8",
+      "output_bytes": 26,
+      "status": "passed"
+    },
+    {
+      "check": "python_static",
+      "argv": [
+        "ruff",
+        "check",
+        "services",
+        "tests",
+        "scripts/quality.py",
+        "scripts/quality_guards.py"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 0.077,
+      "output_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+      "output_bytes": 19,
+      "status": "passed"
+    },
+    {
+      "check": "python_types",
+      "argv": [
+        "mypy"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 1.197,
+      "output_sha256": "90377c8fd97127580c93ac5740d596c9ebc9db94dafa6560ee11fe16b4460c62",
+      "output_bytes": 44,
+      "status": "passed"
+    },
+    {
+      "check": "python_tests",
+      "argv": [
+        "D:\\suyin\\m0-12-quality-ci\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "--basetemp=D:\\suyin\\m0-12-quality-ci\\.quality-private\\pytest-ec5979c914044664872f261fea8ab941",
+        "--junitxml=.quality-private/python-tests.xml"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 8.929,
+      "output_sha256": "a7c6352b8207923d0819d286e004023562c00ad2a31cbbb2b0e5cffdeb9b4d1a",
+      "output_bytes": 621,
+      "status": "passed"
+    },
+    {
+      "check": "admin_format",
+      "argv": [
+        "npm",
+        "run",
+        "format:check"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 1.847,
+      "output_sha256": "e3531f905a86b8a36f24702fee2b0b6c1ec39512fc3e422efa1ae385c6f5f6a0",
+      "output_bytes": 300,
+      "status": "passed"
+    },
+    {
+      "check": "admin_types_build",
+      "argv": [
+        "npm",
+        "run",
+        "build:admin"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.365,
+      "output_sha256": "034114cfb9972382963bfc90d6be94b323eefdb4cdf83eeaeb7002ebd38cda31",
+      "output_bytes": 424,
+      "status": "passed"
+    },
+    {
+      "check": "dart_format",
+      "argv": [
+        "dart",
+        "--suppress-analytics",
+        "format",
+        "--output=none",
+        "--set-exit-if-changed",
+        "lib",
+        "test"
+      ],
+      "cwd": "apps/mobile",
+      "exit_code": 0,
+      "seconds": 1.255,
+      "output_sha256": "43a0060b01f8d00290502db016cbde393b149f5a0971989771a4fe3fddc181e7",
+      "output_bytes": 47,
+      "status": "passed"
+    },
+    {
+      "check": "flutter_static_types",
+      "argv": [
+        "flutter",
+        "analyze",
+        "--no-pub",
+        "--fatal-infos"
+      ],
+      "cwd": "apps/mobile",
+      "exit_code": 0,
+      "seconds": 9.898,
+      "output_sha256": "47de49902b8c645059612131d1fcdcc035371af96b869255223431b009055b81",
+      "output_bytes": 96,
+      "status": "passed"
+    },
+    {
+      "check": "flutter_component",
+      "argv": [
+        "flutter",
+        "--suppress-analytics",
+        "test",
+        "--no-pub",
+        "--reporter=expanded"
+      ],
+      "cwd": "apps/mobile",
+      "exit_code": 0,
+      "seconds": 3.58,
+      "output_sha256": "199cc16a302fe3f251b28ef933c01c35f71349e795f224f328de27099b2c5456",
+      "output_bytes": 158,
+      "status": "passed"
+    },
+    {
+      "check": "python_audit_windows",
+      "argv": [
+        "uv",
+        "audit",
+        "--locked",
+        "--python-platform",
+        "windows",
+        "--output-format",
+        "json"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 1.421,
+      "output_sha256": "aba43c35ee7c8b969abebecd8c0f8a8ae87bd4e43ce555590792a4fece9ec23d",
+      "output_bytes": 524,
+      "status": "passed"
+    },
+    {
+      "check": "python_audit_linux",
+      "argv": [
+        "uv",
+        "audit",
+        "--locked",
+        "--python-platform",
+        "linux",
+        "--output-format",
+        "json"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 1.082,
+      "output_sha256": "aba43c35ee7c8b969abebecd8c0f8a8ae87bd4e43ce555590792a4fece9ec23d",
+      "output_bytes": 524,
+      "status": "passed"
+    },
+    {
+      "check": "root_npm_audit",
+      "argv": [
+        "npm",
+        "audit",
+        "--json"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.153,
+      "output_sha256": "06c18d6ae5bb95560b3aaf924119c2ecbd29a69e9f4f8a67dc2bb1d7bc726c5e",
+      "output_bytes": 358,
+      "status": "passed"
+    },
+    {
+      "check": "admin_npm_audit",
+      "argv": [
+        "npm",
+        "audit",
+        "--json"
+      ],
+      "cwd": "apps/admin",
+      "exit_code": 0,
+      "seconds": 2.427,
+      "output_sha256": "b99ac91235bc203efe135d74257981bc7c264e9638899682137276098832e484",
+      "output_bytes": 362,
+      "status": "passed"
+    },
+    {
+      "check": "pub_advisories",
+      "status": "passed",
+      "seconds": 1.269,
+      "details": {
+        "packages": 23,
+        "known_vulnerabilities": 0,
+        "sdk_packages_outside_advisory_scan": 3
+      }
+    }
+  ],
+  "business_cases": {
+    "total": 241,
+    "status": "not_run"
+  },
+  "independent_human_review": "not_reviewed",
+  "limits": [
+    "foundation_and_synthetic_checks_only",
+    "no_native_device_build_or_production",
+    "secret_recognizers_not_complete_history_or_PII_audit",
+    "advisory_results_depend_on_service_snapshot"
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-10-18T12:06:01.675428+00:00",
+  "checkout_head": "4e4fdd87b6306ae744cec3bd4f8c7d471d70f998",
+  "github_sha": null,
+  "github_run_id": null,
+  "group": "all",
+  "status": "failed",
+  "failure": "COMMAND_FAILED:dart_format",
+  "locks_before": {
+    "uv.lock": "c6d390a0571934487efbfbeef4871fd6dd18409dce50a75b14c7bf674860bccc",
+    "package-lock.json": "2f7b36340bf0763072a8c60f9b3b0b155ff8dd9aef09a5356ad834c4dd13281a",
+    "apps/admin/package-lock.json": "19255d8a9dd314ae20d51b6f39789731395b1c23b74ac94eadaf34a8b5160f81",
+    "apps/mobile/pubspec.lock": "d659eaf3f7143f6af54be5a8b6a632069377d04ce01d4eb878fbdd0c5cff484f",
+    "apps/mobile/android/app/gradle.lockfile": "f4990b96c4a1b35437b1138474718ca9616e954c193777b2afa78e54958efe3b"
+  },
+  "records": [
+    {
+      "check": "secrets",
+      "status": "passed",
+      "seconds": 1.667,
+      "details": {
+        "files": 893,
+        "binary_files_not_content_scanned": 116,
+        "findings": 0
+      }
+    },
+    {
+      "check": "requirement_links",
+      "status": "passed",
+      "seconds": 0.135,
+      "details": {
+        "checks": 5,
+        "code_files": 13,
+        "test_layers": 6
+      }
+    },
+    {
+      "check": "design_contract",
+      "status": "passed",
+      "seconds": 0.177,
+      "details": {
+        "schemas": 68,
+        "positive_examples": 68,
+        "negative_examples": 47
+      }
+    },
+    {
+      "check": "workflow_policy",
+      "status": "passed",
+      "seconds": 0.004,
+      "details": {
+        "jobs": 1,
+        "pinned_actions": 4
+      }
+    },
+    {
+      "check": "knowledge_sources",
+      "status": "passed",
+      "seconds": 0.011,
+      "details": {
+        "sources": 18
+      }
+    },
+    {
+      "check": "knowledge_structure",
+      "argv": [
+        "D:\\suyin\\m0-12-quality-ci\\.venv\\Scripts\\python.exe",
+        "scripts/check_knowledge.py"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 0.528,
+      "output_sha256": "a00d09a4ca275e654061bfb8e5d0536f7fbfe2ccccaa2c54b823c8cd243eec51",
+      "output_bytes": 52,
+      "status": "passed"
+    },
+    {
+      "check": "python_format",
+      "argv": [
+        "ruff",
+        "format",
+        "--check",
+        "services",
+        "tests",
+        "scripts/quality.py",
+        "scripts/quality_guards.py"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 1.107,
+      "output_sha256": "2ce9758b9f8abd876ec3e76c589e099e8b05377b1e7ea2331e81ee80f07bdff8",
+      "output_bytes": 26,
+      "status": "passed"
+    },
+    {
+      "check": "python_static",
+      "argv": [
+        "ruff",
+        "check",
+        "services",
+        "tests",
+        "scripts/quality.py",
+        "scripts/quality_guards.py"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 0.088,
+      "output_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+      "output_bytes": 19,
+      "status": "passed"
+    },
+    {
+      "check": "python_types",
+      "argv": [
+        "mypy"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 1.395,
+      "output_sha256": "90377c8fd97127580c93ac5740d596c9ebc9db94dafa6560ee11fe16b4460c62",
+      "output_bytes": 44,
+      "status": "passed"
+    },
+    {
+      "check": "python_tests",
+      "argv": [
+        "D:\\suyin\\m0-12-quality-ci\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "--basetemp=D:\\suyin\\m0-12-quality-ci\\.quality-private\\pytest-febc4735e72f48f2ac0806a7789c0939",
+        "--junitxml=.quality-private/python-tests.xml"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 8.336,
+      "output_sha256": "39919e80afc3840d487c0c9d4763b68a01eae18e00a8eb9de2a98c2ed1f67e12",
+      "output_bytes": 621,
+      "status": "passed"
+    },
+    {
+      "check": "admin_format",
+      "argv": [
+        "npm",
+        "run",
+        "format:check"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.072,
+      "output_sha256": "e3531f905a86b8a36f24702fee2b0b6c1ec39512fc3e422efa1ae385c6f5f6a0",
+      "output_bytes": 300,
+      "status": "passed"
+    },
+    {
+      "check": "admin_types_build",
+      "argv": [
+        "npm",
+        "run",
+        "build:admin"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.968,
+      "output_sha256": "d23ae21235d15ef1b63879328a560a205fabea26babcc130969206af0563861f",
+      "output_bytes": 424,
+      "status": "passed"
+    },
+    {
+      "check": "dart_format",
+      "argv": [
+        "dart",
+        "format",
+        "--output=none",
+        "--set-exit-if-changed",
+        "lib",
+        "test"
+      ],
+      "cwd": "apps/mobile",
+      "exit_code": 255,
+      "seconds": 1.24,
+      "output_sha256": "3b5a72575115aa5ea6a105ab457e1fa06a5f91bb4ca4b69ab0c4b39f74811663",
+      "output_bytes": 1162,
+      "status": "failed"
+    },
+    {
+      "check": "gate",
+      "status": "failed",
+      "code": "COMMAND_FAILED:dart_format"
+    }
+  ],
+  "business_cases": {
+    "total": 241,
+    "status": "not_run"
+  },
+  "independent_human_review": "not_reviewed",
+  "limits": [
+    "foundation_and_synthetic_checks_only",
+    "no_native_device_build_or_production",
+    "secret_recognizers_not_complete_history_or_PII_audit",
+    "advisory_results_depend_on_service_snapshot"
+  ]
+}

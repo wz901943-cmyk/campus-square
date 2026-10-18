@@ -31,3 +31,9 @@ build/
 *.keystore
 *.mobileprovision
 coverage/
+
+# M0-12 generated results: only reviewed copies enter docs/reviews/M0-12.
+.quality-results/
+.quality-private/
+.mypy_cache/
+.ruff_cache/

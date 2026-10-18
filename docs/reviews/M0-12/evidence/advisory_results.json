@@ -1,0 +1,75 @@
+{
+  "python_audit_windows": {
+    "schema": {
+      "version": "preview"
+    },
+    "summary": {
+      "audited_packages": 59,
+      "vulnerabilities": 0,
+      "adverse_statuses": 0
+    },
+    "vulnerabilities": [],
+    "adverse_statuses": []
+  },
+  "python_audit_linux": {
+    "schema": {
+      "version": "preview"
+    },
+    "summary": {
+      "audited_packages": 59,
+      "vulnerabilities": 0,
+      "adverse_statuses": 0
+    },
+    "vulnerabilities": [],
+    "adverse_statuses": []
+  },
+  "root_npm_audit": {
+    "auditReportVersion": 2,
+    "vulnerabilities": {},
+    "metadata": {
+      "vulnerabilities": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      },
+      "dependencies": {
+        "prod": 1,
+        "dev": 1,
+        "optional": 0,
+        "peer": 0,
+        "peerOptional": 0,
+        "total": 1
+      }
+    }
+  },
+  "admin_npm_audit": {
+    "auditReportVersion": 2,
+    "vulnerabilities": {},
+    "metadata": {
+      "vulnerabilities": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      },
+      "dependencies": {
+        "prod": 25,
+        "dev": 37,
+        "optional": 27,
+        "peer": 0,
+        "peerOptional": 0,
+        "total": 61
+      }
+    }
+  },
+  "pub_advisories": {
+    "packages": 23,
+    "known_vulnerabilities": 0,
+    "sdk_packages_outside_advisory_scan": 3
+  }
+}

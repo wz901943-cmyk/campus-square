@@ -1,18 +1,18 @@
 # 校园信息广场 · ChatGPT × Codex 知识快照 V1.0
 
-- 生成时间（UTC）：2026-10-18T11:39:57+00:00
-- Git HEAD：f76f30f0ebe374545dbfde3ef8c22a3c219f3241
+- 生成时间（UTC）：2026-10-18T12:22:00+00:00
+- Git HEAD：501d274421efacf5917229c97402295b9eb3d408
 - 设计基线：D100，V1.0 冻结、受控变更，M0–M6 阶段交付
 - 注意：这是静态快照；不自动更新 ChatGPT 项目附件，不证明最新 GitHub 仓库状态或业务测试
 
 ## 知识源索引
 
-- PROJECT_CONTEXT.md SHA256 前16位: d9c9189c4c318ad5
+- PROJECT_CONTEXT.md SHA256 前16位: ef5b8f085dceb637
 - DECISION_LOG.md SHA256 前16位: 7cf12c9ac5e94168
-- PROJECT_PROGRESS.md SHA256 前16位: 0c52b9fe84e88c3f
-- HANDOFF.md SHA256 前16位: 18363e760c42d239
+- PROJECT_PROGRESS.md SHA256 前16位: b584e910dac2d9fc
+- HANDOFF.md SHA256 前16位: da5213a79167b7b2
 - SYNC_POLICY.md SHA256 前16位: 4406be6800c896ab
-- AGENTS.md SHA256 前16位: 6daf6a05b89874de
+- AGENTS.md SHA256 前16位: 4f76e4973c8f2a99
 - docs/requirements/DECISION_MATRIX.md SHA256 前16位: 620d3abb153b826e
 - docs/requirements/PRIORITY_SCOPE.md SHA256 前16位: adee5eaaf2449a88
 - docs/PRD.md SHA256 前16位: 27ca9705119e30be
@@ -29,6 +29,24 @@
 ---
 
 ## 来源：PROJECT_CONTEXT.md
+
+# 2026-10-18｜M0-12 本地质量检查与CI入口
+
+当前交付补充：精确工程提交501d274的20项检查全部通过；发布被自动审批阻断，尚未上传文件/创建PR或运行远端CI。须负责人明确批准完整发布清单到既有私有仓库wz901943-cmyk/campus-square，并创建Draft与运行无秘密基础CI；不绕过、不合并。见[当前验证状态](docs/reviews/M0-12/VALIDATION_REPORT.md)。下方“交付Draft”描述计划，不是已创建事实。
+
+负责人“那你开始吧”明确启动M0-12。实时main基准为已合并PR #26的 `4e4fdd87b6306ae744cec3bd4f8c7d471d70f998`，独立分支 `feat/m0-12-quality-ci`。PR #26已合并，旧“不合并/不进入M0-12”属于当时停止点；本轮只替代当前工程质量任务的启动限制，产品/隐私与后续阶段门禁继续。
+
+[交付入口](docs/reviews/M0-12/README.md)提供统一质量入口：Ruff格式/静态、Mypy类型、Prettier与Vue类型构建、Dart/Flutter检查、现有设计合同和匿名白名单、需求关联、有限秘密识别及Python/npm/Pub依赖公告审计。六层适用范围明确，241业务用例仍全部not_run，不宣称业务覆盖率。[实际验证](docs/reviews/M0-12/VALIDATION_REPORT.md)逐项记录失败修复、本地与远端结果，配置存在不当CI通过。
+
+CI仅现有仓库的无秘密基础检查，contents:read、固定完整Action提交、单个标准临时runner/30分钟；安全元数据artifact保留7天，不上传含代码片段的原始子进程日志。未改main保护/敏感权限；本轮观察main protected=false，未声称仓库已经强制禁止绕过合并。无部署、Apple/签名、真实资料、采购或新服务账户。
+
+本轮交付中文Draft PR，独立人工review仍not_reviewed，不自批GitHub APPROVE或M0整体验收，不合并或自动进入M0-13～15/M1。20外部缺口、3合同缺口、14风险和原APP待决保留。工具/新增开发依赖及原空壳格式调整属于当前工程细化；无新产品决定，不改决策日志或历史来源。完成当前检查与PR交付后停止。
+
+<!-- M0_12_CURRENT_END -->
+
+以下为M0-11及更早历史正文，原始字节保留；旧未合并和未启动状态按当时阅读。
+
+---
 
 # 2026-10-18｜M0-11 云端 iOS 模拟器构建补证
 
@@ -591,6 +609,24 @@ PR #9 已合并，本轮 main 观察基准为 `9be5e006b4ca301b3eb6e1cc820efd189
 
 ## 来源：PROJECT_PROGRESS.md
 
+# 2026-10-18｜M0-12 本地质量检查与CI入口
+
+当前交付补充：精确工程提交501d274的20项检查全部通过；发布被自动审批阻断，尚未上传文件/创建PR或运行远端CI。须负责人明确批准完整发布清单到既有私有仓库wz901943-cmyk/campus-square，并创建Draft与运行无秘密基础CI；不绕过、不合并。见[当前验证状态](docs/reviews/M0-12/VALIDATION_REPORT.md)。下方“交付Draft”描述计划，不是已创建事实。
+
+负责人“那你开始吧”明确启动M0-12。实时main基准为已合并PR #26的 `4e4fdd87b6306ae744cec3bd4f8c7d471d70f998`，独立分支 `feat/m0-12-quality-ci`。PR #26已合并，旧“不合并/不进入M0-12”属于当时停止点；本轮只替代当前工程质量任务的启动限制，产品/隐私与后续阶段门禁继续。
+
+[交付入口](docs/reviews/M0-12/README.md)提供统一质量入口：Ruff格式/静态、Mypy类型、Prettier与Vue类型构建、Dart/Flutter检查、现有设计合同和匿名白名单、需求关联、有限秘密识别及Python/npm/Pub依赖公告审计。六层适用范围明确，241业务用例仍全部not_run，不宣称业务覆盖率。[实际验证](docs/reviews/M0-12/VALIDATION_REPORT.md)逐项记录失败修复、本地与远端结果，配置存在不当CI通过。
+
+CI仅现有仓库的无秘密基础检查，contents:read、固定完整Action提交、单个标准临时runner/30分钟；安全元数据artifact保留7天，不上传含代码片段的原始子进程日志。未改main保护/敏感权限；本轮观察main protected=false，未声称仓库已经强制禁止绕过合并。无部署、Apple/签名、真实资料、采购或新服务账户。
+
+本轮交付中文Draft PR，独立人工review仍not_reviewed，不自批GitHub APPROVE或M0整体验收，不合并或自动进入M0-13～15/M1。20外部缺口、3合同缺口、14风险和原APP待决保留。工具/新增开发依赖及原空壳格式调整属于当前工程细化；无新产品决定，不改决策日志或历史来源。完成当前检查与PR交付后停止。
+
+<!-- M0_12_CURRENT_END -->
+
+以下为M0-11及更早历史正文，原始字节保留；旧未合并和未启动状态按当时阅读。
+
+---
+
 # 2026-10-18｜M0-11 云端 iOS 模拟器构建补证
 
 当前工程范围验收：engineering_scope_accepted_ios_simulator_build_verified。负责人按指导在Codemagic手动运行一次构建，随后提供结果/命令/SDK/机器日志截图与Runner.app.zip。构建输入为PR #26原提交f76f30f0ebe374545dbfde3ef8c22a3c219f3241；Flutter3.47.5/Dart3.13.4、Xcode26.6（17F113）、CocoaPods1.16.2，实际命令flutter build ios --debug --simulator成功。下载ZIP完整性及x86_64/arm64的iOSSimulator目标已实际核验。[补证与证据边界](docs/reviews/M0-11/CLOUD_IOS_BUILD.md)。
@@ -1149,6 +1185,24 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：HANDOFF.md
+
+# 2026-10-18｜M0-12 本地质量检查与CI入口
+
+当前交付补充：精确工程提交501d274的20项检查全部通过；发布被自动审批阻断，尚未上传文件/创建PR或运行远端CI。须负责人明确批准完整发布清单到既有私有仓库wz901943-cmyk/campus-square，并创建Draft与运行无秘密基础CI；不绕过、不合并。见[当前验证状态](docs/reviews/M0-12/VALIDATION_REPORT.md)。下方“交付Draft”描述计划，不是已创建事实。
+
+负责人“那你开始吧”明确启动M0-12。实时main基准为已合并PR #26的 `4e4fdd87b6306ae744cec3bd4f8c7d471d70f998`，独立分支 `feat/m0-12-quality-ci`。PR #26已合并，旧“不合并/不进入M0-12”属于当时停止点；本轮只替代当前工程质量任务的启动限制，产品/隐私与后续阶段门禁继续。
+
+[交付入口](docs/reviews/M0-12/README.md)提供统一质量入口：Ruff格式/静态、Mypy类型、Prettier与Vue类型构建、Dart/Flutter检查、现有设计合同和匿名白名单、需求关联、有限秘密识别及Python/npm/Pub依赖公告审计。六层适用范围明确，241业务用例仍全部not_run，不宣称业务覆盖率。[实际验证](docs/reviews/M0-12/VALIDATION_REPORT.md)逐项记录失败修复、本地与远端结果，配置存在不当CI通过。
+
+CI仅现有仓库的无秘密基础检查，contents:read、固定完整Action提交、单个标准临时runner/30分钟；安全元数据artifact保留7天，不上传含代码片段的原始子进程日志。未改main保护/敏感权限；本轮观察main protected=false，未声称仓库已经强制禁止绕过合并。无部署、Apple/签名、真实资料、采购或新服务账户。
+
+本轮交付中文Draft PR，独立人工review仍not_reviewed，不自批GitHub APPROVE或M0整体验收，不合并或自动进入M0-13～15/M1。20外部缺口、3合同缺口、14风险和原APP待决保留。工具/新增开发依赖及原空壳格式调整属于当前工程细化；无新产品决定，不改决策日志或历史来源。完成当前检查与PR交付后停止。
+
+<!-- M0_12_CURRENT_END -->
+
+以下为M0-11及更早历史正文，原始字节保留；旧未合并和未启动状态按当时阅读。
+
+---
 
 # 2026-10-18｜M0-11 云端 iOS 模拟器构建补证
 
@@ -1735,6 +1789,24 @@ PR #18已获检查通过后的明确合并授权，按精确审查HEAD普通Merg
 ---
 
 ## 来源：AGENTS.md
+
+# 2026-10-18｜M0-12 本地质量检查与CI入口
+
+当前交付补充：精确工程提交501d274的20项检查全部通过；发布被自动审批阻断，尚未上传文件/创建PR或运行远端CI。须负责人明确批准完整发布清单到既有私有仓库wz901943-cmyk/campus-square，并创建Draft与运行无秘密基础CI；不绕过、不合并。见[当前验证状态](docs/reviews/M0-12/VALIDATION_REPORT.md)。下方“交付Draft”描述计划，不是已创建事实。
+
+负责人“那你开始吧”明确启动M0-12。实时main基准为已合并PR #26的 `4e4fdd87b6306ae744cec3bd4f8c7d471d70f998`，独立分支 `feat/m0-12-quality-ci`。PR #26已合并，旧“不合并/不进入M0-12”属于当时停止点；本轮只替代当前工程质量任务的启动限制，产品/隐私与后续阶段门禁继续。
+
+[交付入口](docs/reviews/M0-12/README.md)提供统一质量入口：Ruff格式/静态、Mypy类型、Prettier与Vue类型构建、Dart/Flutter检查、现有设计合同和匿名白名单、需求关联、有限秘密识别及Python/npm/Pub依赖公告审计。六层适用范围明确，241业务用例仍全部not_run，不宣称业务覆盖率。[实际验证](docs/reviews/M0-12/VALIDATION_REPORT.md)逐项记录失败修复、本地与远端结果，配置存在不当CI通过。
+
+CI仅现有仓库的无秘密基础检查，contents:read、固定完整Action提交、单个标准临时runner/30分钟；安全元数据artifact保留7天，不上传含代码片段的原始子进程日志。未改main保护/敏感权限；本轮观察main protected=false，未声称仓库已经强制禁止绕过合并。无部署、Apple/签名、真实资料、采购或新服务账户。
+
+本轮交付中文Draft PR，独立人工review仍not_reviewed，不自批GitHub APPROVE或M0整体验收，不合并或自动进入M0-13～15/M1。20外部缺口、3合同缺口、14风险和原APP待决保留。工具/新增开发依赖及原空壳格式调整属于当前工程细化；无新产品决定，不改决策日志或历史来源。完成当前检查与PR交付后停止。
+
+<!-- M0_12_CURRENT_END -->
+
+以下为M0-11及更早历史正文，原始字节保留；旧未合并和未启动状态按当时阅读。
+
+---
 
 # 2026-10-18｜M0-11 云端 iOS 模拟器构建补证
 

@@ -1,0 +1,42 @@
+{
+  "task": "M0-12",
+  "authorization_quote": "那你开始吧",
+  "context": "User confirmed next task M0-12 local quality checks and CI entrypoint after live PR26 merge verification",
+  "base_main": "4e4fdd87b6306ae744cec3bd4f8c7d471d70f998",
+  "branch": "feat/m0-12-quality-ci",
+  "scope": [
+    "local_quality_tools_and_lock_updates",
+    "existing_private_repository_Draft_PR",
+    "GitHub_hosted_ubuntu_24_04_read_only_no_secret_foundation_checks",
+    "public_package_advisory_queries_names_and_versions_only"
+  ],
+  "excluded": [
+    "merge_without_new_authorization",
+    "production",
+    "new_accounts_secrets_runners_or_permissions",
+    "paid_service_purchase",
+    "Apple_or_signing",
+    "native_build",
+    "M0-13_to_M0-15_or_M1"
+  ],
+  "human_review": "not_reviewed",
+  "reviewer": null,
+  "business_cases": {
+    "total": 241,
+    "status": "not_run"
+  },
+  "existing_open_items": {
+    "external_gaps": 20,
+    "contract_gaps": 3,
+    "risks": 14
+  },
+  "repository_protection_observation": {
+    "main_protected": false,
+    "required_status_checks": [],
+    "changed": false
+  },
+  "source_message_time_unknown": null,
+  "publication_status": "pending_explicit_payload_destination_approval",
+  "pr_created": false,
+  "remote_ci_status": "not_run"
+}

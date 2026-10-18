@@ -1,3 +1,21 @@
+# 2026-10-18｜M0-12 本地质量检查与CI入口
+
+当前交付补充：精确工程提交501d274的20项检查全部通过；发布被自动审批阻断，尚未上传文件/创建PR或运行远端CI。须负责人明确批准完整发布清单到既有私有仓库wz901943-cmyk/campus-square，并创建Draft与运行无秘密基础CI；不绕过、不合并。见[当前验证状态](docs/reviews/M0-12/VALIDATION_REPORT.md)。下方“交付Draft”描述计划，不是已创建事实。
+
+负责人“那你开始吧”明确启动M0-12。实时main基准为已合并PR #26的 `4e4fdd87b6306ae744cec3bd4f8c7d471d70f998`，独立分支 `feat/m0-12-quality-ci`。PR #26已合并，旧“不合并/不进入M0-12”属于当时停止点；本轮只替代当前工程质量任务的启动限制，产品/隐私与后续阶段门禁继续。
+
+[交付入口](docs/reviews/M0-12/README.md)提供统一质量入口：Ruff格式/静态、Mypy类型、Prettier与Vue类型构建、Dart/Flutter检查、现有设计合同和匿名白名单、需求关联、有限秘密识别及Python/npm/Pub依赖公告审计。六层适用范围明确，241业务用例仍全部not_run，不宣称业务覆盖率。[实际验证](docs/reviews/M0-12/VALIDATION_REPORT.md)逐项记录失败修复、本地与远端结果，配置存在不当CI通过。
+
+CI仅现有仓库的无秘密基础检查，contents:read、固定完整Action提交、单个标准临时runner/30分钟；安全元数据artifact保留7天，不上传含代码片段的原始子进程日志。未改main保护/敏感权限；本轮观察main protected=false，未声称仓库已经强制禁止绕过合并。无部署、Apple/签名、真实资料、采购或新服务账户。
+
+本轮交付中文Draft PR，独立人工review仍not_reviewed，不自批GitHub APPROVE或M0整体验收，不合并或自动进入M0-13～15/M1。20外部缺口、3合同缺口、14风险和原APP待决保留。工具/新增开发依赖及原空壳格式调整属于当前工程细化；无新产品决定，不改决策日志或历史来源。完成当前检查与PR交付后停止。
+
+<!-- M0_12_CURRENT_END -->
+
+以下为M0-11及更早历史正文，原始字节保留；旧未合并和未启动状态按当时阅读。
+
+---
+
 # 2026-10-18｜M0-11 云端 iOS 模拟器构建补证
 
 当前工程范围验收：engineering_scope_accepted_ios_simulator_build_verified。负责人按指导在Codemagic手动运行一次构建，随后提供结果/命令/SDK/机器日志截图与Runner.app.zip。构建输入为PR #26原提交f76f30f0ebe374545dbfde3ef8c22a3c219f3241；Flutter3.47.5/Dart3.13.4、Xcode26.6（17F113）、CocoaPods1.16.2，实际命令flutter build ios --debug --simulator成功。下载ZIP完整性及x86_64/arm64的iOSSimulator目标已实际核验。[补证与证据边界](docs/reviews/M0-11/CLOUD_IOS_BUILD.md)。

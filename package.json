@@ -8,6 +8,11 @@
     "npm": "11.19.1"
   },
   "scripts": {
-    "build:admin": "npm --prefix apps/admin run build"
+    "build:admin": "npm --prefix apps/admin run build",
+    "format:check": "prettier --check apps/admin/src apps/admin/vite.config.ts apps/admin/tsconfig.json apps/admin/package.json package.json .prettierrc.json .quality/*.json .github/workflows/quality.yml",
+    "quality": "uv run --locked --all-packages python scripts/quality.py"
+  },
+  "devDependencies": {
+    "prettier": "3.9.10"
   }
 }
