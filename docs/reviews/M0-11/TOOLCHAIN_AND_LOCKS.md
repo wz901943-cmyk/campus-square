@@ -1,3 +1,15 @@
+# 云端工具链观察补充
+
+Codemagic本次实际Flutter3.47.5/Dart3.13.4与本机锁定版本一致；云端framework/engine精确提交和SDK包SHA未提供，不凭版本号填入本机revision。机器日志为Xcode26.6（17F113）、CocoaPods1.16.2，Java17.0.19及Codemagic CLI0.70.0。UI选项为latest，后续应显式固定镜像，但本次不修改云设置或重建。
+
+产物Runner/App使用iOSSimulator SDK26.5；预编译Flutter.framework的SDK元数据为26.2，分别保存，不将SDK号等同Xcode号。BuildMachineOSBuild=25F80，缺sw_vers原始输出，macOS完整版本保持未知。没有取得云端构建后的原生锁或证明云端Pub锁前后未变；不造Podfile.lock/Package.resolved。现有源码和6个锁均未修改。[详细记录](evidence/cloud_ios_build_record.json)。
+
+<!-- M0_11_CLOUD_SUPPLEMENT_CURRENT_END -->
+
+以下为补证前历史正文，保留原始字节；“iOS未编译”等描述仅对应当时状态。
+
+---
+
 # 工具链与锁
 
 实际版本及输入哈希见[evidence/toolchain_and_inputs.json](evidence/toolchain_and_inputs.json)。沿用M0-04精确Python3.13.16/uv0.13.1、Node24.22.0/npm11.19.1及已验证后端/Vue组合；用真实解析器生成uv.lock、根/管理端package-lock和pubspec.lock，不复制探针锁冒充应用锁。

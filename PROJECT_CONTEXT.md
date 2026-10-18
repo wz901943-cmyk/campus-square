@@ -1,3 +1,17 @@
+# 2026-10-18｜M0-11 云端 iOS 模拟器构建补证
+
+当前工程范围验收：engineering_scope_accepted_ios_simulator_build_verified。负责人按指导在Codemagic手动运行一次构建，随后提供结果/命令/SDK/机器日志截图与Runner.app.zip。构建输入为PR #26原提交f76f30f0ebe374545dbfde3ef8c22a3c219f3241；Flutter3.47.5/Dart3.13.4、Xcode26.6（17F113）、CocoaPods1.16.2，实际命令flutter build ios --debug --simulator成功。下载ZIP完整性及x86_64/arm64的iOSSimulator目标已实际核验。[补证与证据边界](docs/reviews/M0-11/CLOUD_IOS_BUILD.md)。
+
+本次仅同步文档和脱敏结构化证据，不改工程代码/锁，不把原提交的编译称为更新后文档HEAD重建。完整原始日志、云端framework/engine精确提交、macOS完整版本及云端锁前后对比仍缺；模拟器启动、设备目标编译、真机、分发签名与TestFlight未验证。工程范围通过不等于M0整体或上线批准；241业务用例not_run，20外部缺口/3合同缺口/14风险及原APP待决继续保留。
+
+本轮授权是更新并复验中文Draft PR #26，保持Draft、不合并、不改Ready，不进入M0-12～15/M1，不另触发云构建，不访问Apple/签名/付费/生产。独立人工review仍not_reviewed，不提交GitHub自批APPROVE。原202文件发布时的pending状态和32条运行记录为历史事实，以下原文保留。
+
+<!-- M0_11_CLOUD_SUPPLEMENT_CURRENT_END -->
+
+以下为补证前历史正文，保留原始字节；“iOS未编译”等描述仅对应当时状态。
+
+---
+
 # 2026-10-18｜M0-11 本机工程骨架与可复现基础构建
 
 负责人“好，开始下一步吧”启动M0-11，并选择“本机隔离搭建（推荐）”。基准main为已合并PR #25的5da58110a15d63d506c0c440beaad059aad48fe1；独立分支feat/m0-11-engineering-foundation。[本轮入口](docs/reviews/M0-11/README.md)与[验收状态](docs/reviews/M0-11/ACCEPTANCE.md)。本轮新授权替代下方旧“不启动M0-11/不建工程”的当时限制。

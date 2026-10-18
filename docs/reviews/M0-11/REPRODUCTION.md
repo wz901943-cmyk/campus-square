@@ -1,3 +1,17 @@
+# iOS 首次云端构建的实测补充
+
+负责人在Codemagic个人账户为本私有仓库选择Mac mini M2，项目路径apps/mobile，分支feat/m0-11-engineering-foundation；按PR #26原提交f76f30f执行一次Flutter3.47.5 Debug模拟器构建。实际命令为`flutter build ios --debug --simulator`，Xcode26.6（17F113）成功生成Runner.app，未配置分发签名。该次已发生的操作替代下文“尚未执行”的当时状态。[补证与来源](CLOUD_IOS_BUILD.md)。
+
+本次不自动触发第二次云构建。没有第二次干净云复现或云端锁前后对比证据，不把单次成功称为跨平台字节一致构建。完整原始日志仍未归档。
+
+本地可用`python -B docs/reviews/M0-11/evidence/inspect_ios_artifact.py --archive <本地Runner.app.zip> --expected-sha ba997b71fe2541e44188384842cbabb85146feab5c951899f142e25d77ffbbdc --output <本地输出JSON>`只读核验本次产物CRC、清单、plist和Mach-O平台，不安装/执行应用，不上传ZIP。输出路径不要放入应用或历史证据目录。
+
+<!-- M0_11_CLOUD_SUPPLEMENT_CURRENT_END -->
+
+以下为补证前历史正文，保留原始字节；“iOS未编译”等描述仅对应当时状态。
+
+---
+
 # 基础复现
 
 先按工具链记录安装精确Python/uv、Node/npm及Flutter配对；安装命令不会批准云/生产、操作真实数据或更换产品决策。当前Windows操作使用本轮工具目录，未永久改系统PATH。uv/npm/Pub/Gradle各自缓存放任务目录，缓存不入Git。

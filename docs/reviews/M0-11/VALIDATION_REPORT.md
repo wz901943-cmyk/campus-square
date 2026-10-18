@@ -1,3 +1,19 @@
+# 当前验证补充｜原始工程运行与后续云端证据分开记录
+
+原32条成功命令及12组本机工程完整性检查保留历史结论。新增云端构建输入为f76f30f0ebe374545dbfde3ef8c22a3c219f3241，命令flutter build ios --debug --simulator；Xcode成功生成Runner.app。实际Flutter3.47.5/Dart3.13.4、Xcode26.6（17F113）、CocoaPods1.16.2。ZIP实际CRC及Mach-O平台已检查；详见[补证](CLOUD_IOS_BUILD.md)。
+
+本次新增补证校验入口为evidence/validate_cloud_supplement.py，校验结果见[evidence/cloud_ios_validation_results.json](evidence/cloud_ios_validation_results.json)；精确提交最终结果在本地发布回执绑定实际HEAD。原evidence/validate.py不改写，继续核对原工程事实，其中ios_gate=pending等输出只描述原记录，当前状态由新补证和审查记录给出。静态复验不重跑32条构建，不把Codemagic单次构建冒称GitHub Actions或持续CI通过。
+
+本次更新工程代码和锁零差异；原已编译输入与后续文档提交分开。完整日志/精确云端源码revision/锁前后对比仍缺，不据单次成功声明独立云端干净复现。241业务用例not_run，真机/签名/TestFlight未验证。实际远端PR状态另回读，始终保持Draft、不合并。
+
+补证预验收10/10通过，原工程完整性12/12通过；初次补证9/10因历史日志Git LF/工作树CRLF直接比较失败，已改用Git规范内容及未动原始字节基线双重核对，失败报告保留本地。本次没有修改历史日志来消除差异。
+
+<!-- M0_11_CLOUD_SUPPLEMENT_CURRENT_END -->
+
+以下为补证前历史正文，保留原始字节；“iOS未编译”等描述仅对应当时状态。
+
+---
+
 # 实际验证报告
 
 32条适用命令已实际退出0，逐项日志见[evidence/execution_summary.json](evidence/execution_summary.json)；不是32条业务用例或六层业务覆盖率。

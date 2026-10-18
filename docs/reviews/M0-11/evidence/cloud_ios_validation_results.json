@@ -1,0 +1,124 @@
+{
+  "task": "M0-11 cloud simulator evidence supplement",
+  "executed_at_utc": "2026-10-18T11:41:04.650090+00:00",
+  "execution_head": "f76f30f0ebe374545dbfde3ef8c22a3c219f3241",
+  "compiled_input_head": "f76f30f0ebe374545dbfde3ef8c22a3c219f3241",
+  "current_status": "engineering_scope_accepted_ios_simulator_build_verified",
+  "worktree_changes_present": true,
+  "checks": [
+    {
+      "name": "prior_source_and_body_preservation",
+      "passed": true,
+      "details": {
+        "unchanged_prior_files": 863,
+        "prior_bodies_preserved": 12,
+        "raw_worktree_files_rechecked_against_local_baseline": 863,
+        "application_and_locks_changed": false,
+        "compiled_source_commit": "f76f30f0ebe374545dbfde3ef8c22a3c219f3241"
+      }
+    },
+    {
+      "name": "exact_document_only_delta",
+      "passed": true,
+      "details": {
+        "modified_prior_files": 13,
+        "new_files": 9,
+        "new_runtime_or_workflow_files": 0,
+        "raw_screenshots_or_artifact_uploaded": false
+      }
+    },
+    {
+      "name": "cloud_build_input_versions_and_limits",
+      "passed": true,
+      "details": {
+        "version_numbers_match_local": true,
+        "exact_cloud_revisions_claimed": false,
+        "clean_cloud_reproduction_claimed": false,
+        "new_cloud_build": false
+      }
+    },
+    {
+      "name": "artifact_manifest_binary_platform_and_local_reinspection",
+      "passed": true,
+      "details": {
+        "file_manifest": 54,
+        "mach_o_binaries": 5,
+        "simulator_platform_code": 7,
+        "fresh_local_inspection_compared": true
+      }
+    },
+    {
+      "name": "source_register_and_local_original_image_hashes",
+      "passed": true,
+      "details": {
+        "source_screenshots": 4,
+        "original_image_hashes_reverified_locally": 4,
+        "authenticated_provider_provenance_claimed": false
+      }
+    },
+    {
+      "name": "acceptance_and_stage_boundaries",
+      "passed": true,
+      "details": {
+        "engineering_scope": "accepted_with_limits",
+        "business_cases_not_run": 241,
+        "overall_m0_or_release_approval": false,
+        "merge_authorized": false,
+        "m0_12_started": false
+      }
+    },
+    {
+      "name": "current_governance_and_knowledge_index",
+      "passed": true,
+      "details": {
+        "knowledge_source_count": 18,
+        "new_source_paths": 0,
+        "source_hashes_match": true
+      }
+    },
+    {
+      "name": "current_links_and_json_parse",
+      "passed": true,
+      "details": {
+        "current_local_links": 22,
+        "new_json_parse": "passed"
+      }
+    },
+    {
+      "name": "unchanged_historical_engineering_audit",
+      "passed": true,
+      "details": {
+        "original_integrity_checks_passed": 12,
+        "original_integrity_checks_total": 12,
+        "original_pending_fields": "historical local-only records; current cloud state is in this supplement",
+        "runtime_builds_rerun": false
+      }
+    },
+    {
+      "name": "source_hygiene_whitespace_and_git_objects",
+      "passed": true,
+      "details": {
+        "source_secret_patterns": 0,
+        "whitespace": "passed",
+        "git_objects": "passed",
+        "scope": "targeted pattern scan; not a comprehensive secret scanner"
+      }
+    }
+  ],
+  "passed": 10,
+  "total": 10,
+  "all_passed": true,
+  "new_cloud_build_triggered": false,
+  "github_ci_rerun_claimed": false,
+  "merge_authorized": false,
+  "validation_context": "precommit worktree audit; exact final GitHub HEAD will be separately verified and recorded locally",
+  "prior_attempts": [
+    {
+      "passed": 9,
+      "total": 10,
+      "failed_group": "prior_source_and_body_preservation",
+      "reason": "Existing LF Git blobs and CRLF worktree log bytes were compared directly; fixed to compare canonical Git objects plus the untouched raw worktree baseline",
+      "failed_report_retained_local": "validation_initial_failed.json"
+    }
+  ]
+}

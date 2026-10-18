@@ -1,18 +1,18 @@
 # 校园信息广场 · ChatGPT × Codex 知识快照 V1.0
 
-- 生成时间（UTC）：2026-10-18T10:43:54+00:00
-- Git HEAD：5da58110a15d63d506c0c440beaad059aad48fe1
+- 生成时间（UTC）：2026-10-18T11:39:57+00:00
+- Git HEAD：f76f30f0ebe374545dbfde3ef8c22a3c219f3241
 - 设计基线：D100，V1.0 冻结、受控变更，M0–M6 阶段交付
 - 注意：这是静态快照；不自动更新 ChatGPT 项目附件，不证明最新 GitHub 仓库状态或业务测试
 
 ## 知识源索引
 
-- PROJECT_CONTEXT.md SHA256 前16位: 3aadc5aa6411bd61
-- DECISION_LOG.md SHA256 前16位: 308e9660c4e00d7b
-- PROJECT_PROGRESS.md SHA256 前16位: 4b7cdb4be9bca943
-- HANDOFF.md SHA256 前16位: c85d23b23dccdd47
+- PROJECT_CONTEXT.md SHA256 前16位: d9c9189c4c318ad5
+- DECISION_LOG.md SHA256 前16位: 7cf12c9ac5e94168
+- PROJECT_PROGRESS.md SHA256 前16位: 0c52b9fe84e88c3f
+- HANDOFF.md SHA256 前16位: 18363e760c42d239
 - SYNC_POLICY.md SHA256 前16位: 4406be6800c896ab
-- AGENTS.md SHA256 前16位: 88ab277083557e82
+- AGENTS.md SHA256 前16位: 6daf6a05b89874de
 - docs/requirements/DECISION_MATRIX.md SHA256 前16位: 620d3abb153b826e
 - docs/requirements/PRIORITY_SCOPE.md SHA256 前16位: adee5eaaf2449a88
 - docs/PRD.md SHA256 前16位: 27ca9705119e30be
@@ -29,6 +29,20 @@
 ---
 
 ## 来源：PROJECT_CONTEXT.md
+
+# 2026-10-18｜M0-11 云端 iOS 模拟器构建补证
+
+当前工程范围验收：engineering_scope_accepted_ios_simulator_build_verified。负责人按指导在Codemagic手动运行一次构建，随后提供结果/命令/SDK/机器日志截图与Runner.app.zip。构建输入为PR #26原提交f76f30f0ebe374545dbfde3ef8c22a3c219f3241；Flutter3.47.5/Dart3.13.4、Xcode26.6（17F113）、CocoaPods1.16.2，实际命令flutter build ios --debug --simulator成功。下载ZIP完整性及x86_64/arm64的iOSSimulator目标已实际核验。[补证与证据边界](docs/reviews/M0-11/CLOUD_IOS_BUILD.md)。
+
+本次仅同步文档和脱敏结构化证据，不改工程代码/锁，不把原提交的编译称为更新后文档HEAD重建。完整原始日志、云端framework/engine精确提交、macOS完整版本及云端锁前后对比仍缺；模拟器启动、设备目标编译、真机、分发签名与TestFlight未验证。工程范围通过不等于M0整体或上线批准；241业务用例not_run，20外部缺口/3合同缺口/14风险及原APP待决继续保留。
+
+本轮授权是更新并复验中文Draft PR #26，保持Draft、不合并、不改Ready，不进入M0-12～15/M1，不另触发云构建，不访问Apple/签名/付费/生产。独立人工review仍not_reviewed，不提交GitHub自批APPROVE。原202文件发布时的pending状态和32条运行记录为历史事实，以下原文保留。
+
+<!-- M0_11_CLOUD_SUPPLEMENT_CURRENT_END -->
+
+以下为补证前历史正文，保留原始字节；“iOS未编译”等描述仅对应当时状态。
+
+---
 
 # 2026-10-18｜M0-11 本机工程骨架与可复现基础构建
 
@@ -321,6 +335,20 @@ GitHub 仓库经审批合并后的代码、文档与实际测试为权威事实�
 
 ## 来源：DECISION_LOG.md
 
+# 2026-10-18｜M0-11 云端 iOS 模拟器构建补证
+
+当前工程范围验收：engineering_scope_accepted_ios_simulator_build_verified。负责人按指导在Codemagic手动运行一次构建，随后提供结果/命令/SDK/机器日志截图与Runner.app.zip。构建输入为PR #26原提交f76f30f0ebe374545dbfde3ef8c22a3c219f3241；Flutter3.47.5/Dart3.13.4、Xcode26.6（17F113）、CocoaPods1.16.2，实际命令flutter build ios --debug --simulator成功。下载ZIP完整性及x86_64/arm64的iOSSimulator目标已实际核验。[补证与证据边界](docs/reviews/M0-11/CLOUD_IOS_BUILD.md)。
+
+本次仅同步文档和脱敏结构化证据，不改工程代码/锁，不把原提交的编译称为更新后文档HEAD重建。完整原始日志、云端framework/engine精确提交、macOS完整版本及云端锁前后对比仍缺；模拟器启动、设备目标编译、真机、分发签名与TestFlight未验证。工程范围通过不等于M0整体或上线批准；241业务用例not_run，20外部缺口/3合同缺口/14风险及原APP待决继续保留。
+
+本轮授权是更新并复验中文Draft PR #26，保持Draft、不合并、不改Ready，不进入M0-12～15/M1，不另触发云构建，不访问Apple/签名/付费/生产。独立人工review仍not_reviewed，不提交GitHub自批APPROVE。原202文件发布时的pending状态和32条运行记录为历史事实，以下原文保留。
+
+<!-- M0_11_CLOUD_SUPPLEMENT_CURRENT_END -->
+
+以下为补证前历史正文，保留原始字节；“iOS未编译”等描述仅对应当时状态。
+
+---
+
 # 2026-10-18｜M0-11 本机工程骨架与可复现基础构建
 
 负责人“好，开始下一步吧”启动M0-11，并选择“本机隔离搭建（推荐）”。基准main为已合并PR #25的5da58110a15d63d506c0c440beaad059aad48fe1；独立分支feat/m0-11-engineering-foundation。[本轮入口](docs/reviews/M0-11/README.md)与[验收状态](docs/reviews/M0-11/ACCEPTANCE.md)。本轮新授权替代下方旧“不启动M0-11/不建工程”的当时限制。
@@ -562,6 +590,20 @@ PR #9 已合并，本轮 main 观察基准为 `9be5e006b4ca301b3eb6e1cc820efd189
 ---
 
 ## 来源：PROJECT_PROGRESS.md
+
+# 2026-10-18｜M0-11 云端 iOS 模拟器构建补证
+
+当前工程范围验收：engineering_scope_accepted_ios_simulator_build_verified。负责人按指导在Codemagic手动运行一次构建，随后提供结果/命令/SDK/机器日志截图与Runner.app.zip。构建输入为PR #26原提交f76f30f0ebe374545dbfde3ef8c22a3c219f3241；Flutter3.47.5/Dart3.13.4、Xcode26.6（17F113）、CocoaPods1.16.2，实际命令flutter build ios --debug --simulator成功。下载ZIP完整性及x86_64/arm64的iOSSimulator目标已实际核验。[补证与证据边界](docs/reviews/M0-11/CLOUD_IOS_BUILD.md)。
+
+本次仅同步文档和脱敏结构化证据，不改工程代码/锁，不把原提交的编译称为更新后文档HEAD重建。完整原始日志、云端framework/engine精确提交、macOS完整版本及云端锁前后对比仍缺；模拟器启动、设备目标编译、真机、分发签名与TestFlight未验证。工程范围通过不等于M0整体或上线批准；241业务用例not_run，20外部缺口/3合同缺口/14风险及原APP待决继续保留。
+
+本轮授权是更新并复验中文Draft PR #26，保持Draft、不合并、不改Ready，不进入M0-12～15/M1，不另触发云构建，不访问Apple/签名/付费/生产。独立人工review仍not_reviewed，不提交GitHub自批APPROVE。原202文件发布时的pending状态和32条运行记录为历史事实，以下原文保留。
+
+<!-- M0_11_CLOUD_SUPPLEMENT_CURRENT_END -->
+
+以下为补证前历史正文，保留原始字节；“iOS未编译”等描述仅对应当时状态。
+
+---
 
 # 2026-10-18｜M0-11 本机工程骨架与可复现基础构建
 
@@ -1107,6 +1149,20 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：HANDOFF.md
+
+# 2026-10-18｜M0-11 云端 iOS 模拟器构建补证
+
+当前工程范围验收：engineering_scope_accepted_ios_simulator_build_verified。负责人按指导在Codemagic手动运行一次构建，随后提供结果/命令/SDK/机器日志截图与Runner.app.zip。构建输入为PR #26原提交f76f30f0ebe374545dbfde3ef8c22a3c219f3241；Flutter3.47.5/Dart3.13.4、Xcode26.6（17F113）、CocoaPods1.16.2，实际命令flutter build ios --debug --simulator成功。下载ZIP完整性及x86_64/arm64的iOSSimulator目标已实际核验。[补证与证据边界](docs/reviews/M0-11/CLOUD_IOS_BUILD.md)。
+
+本次仅同步文档和脱敏结构化证据，不改工程代码/锁，不把原提交的编译称为更新后文档HEAD重建。完整原始日志、云端framework/engine精确提交、macOS完整版本及云端锁前后对比仍缺；模拟器启动、设备目标编译、真机、分发签名与TestFlight未验证。工程范围通过不等于M0整体或上线批准；241业务用例not_run，20外部缺口/3合同缺口/14风险及原APP待决继续保留。
+
+本轮授权是更新并复验中文Draft PR #26，保持Draft、不合并、不改Ready，不进入M0-12～15/M1，不另触发云构建，不访问Apple/签名/付费/生产。独立人工review仍not_reviewed，不提交GitHub自批APPROVE。原202文件发布时的pending状态和32条运行记录为历史事实，以下原文保留。
+
+<!-- M0_11_CLOUD_SUPPLEMENT_CURRENT_END -->
+
+以下为补证前历史正文，保留原始字节；“iOS未编译”等描述仅对应当时状态。
+
+---
 
 # 2026-10-18｜M0-11 本机工程骨架与可复现基础构建
 
@@ -1679,6 +1735,20 @@ PR #18已获检查通过后的明确合并授权，按精确审查HEAD普通Merg
 ---
 
 ## 来源：AGENTS.md
+
+# 2026-10-18｜M0-11 云端 iOS 模拟器构建补证
+
+当前工程范围验收：engineering_scope_accepted_ios_simulator_build_verified。负责人按指导在Codemagic手动运行一次构建，随后提供结果/命令/SDK/机器日志截图与Runner.app.zip。构建输入为PR #26原提交f76f30f0ebe374545dbfde3ef8c22a3c219f3241；Flutter3.47.5/Dart3.13.4、Xcode26.6（17F113）、CocoaPods1.16.2，实际命令flutter build ios --debug --simulator成功。下载ZIP完整性及x86_64/arm64的iOSSimulator目标已实际核验。[补证与证据边界](docs/reviews/M0-11/CLOUD_IOS_BUILD.md)。
+
+本次仅同步文档和脱敏结构化证据，不改工程代码/锁，不把原提交的编译称为更新后文档HEAD重建。完整原始日志、云端framework/engine精确提交、macOS完整版本及云端锁前后对比仍缺；模拟器启动、设备目标编译、真机、分发签名与TestFlight未验证。工程范围通过不等于M0整体或上线批准；241业务用例not_run，20外部缺口/3合同缺口/14风险及原APP待决继续保留。
+
+本轮授权是更新并复验中文Draft PR #26，保持Draft、不合并、不改Ready，不进入M0-12～15/M1，不另触发云构建，不访问Apple/签名/付费/生产。独立人工review仍not_reviewed，不提交GitHub自批APPROVE。原202文件发布时的pending状态和32条运行记录为历史事实，以下原文保留。
+
+<!-- M0_11_CLOUD_SUPPLEMENT_CURRENT_END -->
+
+以下为补证前历史正文，保留原始字节；“iOS未编译”等描述仅对应当时状态。
+
+---
 
 # 2026-10-18｜M0-11 本机工程骨架与可复现基础构建
 
