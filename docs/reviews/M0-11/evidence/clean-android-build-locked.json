@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "[tools]\\flutter-sdk\\bin\\flutter.bat",
+    "build",
+    "apk",
+    "--debug",
+    "--no-pub"
+  ],
+  "cwd": "[tools]\\clean-repro\\apps\\mobile",
+  "started_at_utc": "2026-10-18T10:36:51.701920+00:00",
+  "finished_at_utc": "2026-10-18T10:37:11.562182+00:00",
+  "exit_code": 0,
+  "stdout": "Running Gradle task 'assembleDebug'...                             17.3s\n√ Built build\\app\\outputs\\flutter-apk\\app-debug.apk\n",
+  "stderr": ""
+}

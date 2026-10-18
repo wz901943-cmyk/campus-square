@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "[tools]\\flutter-sdk\\bin\\flutter.bat",
+    "test",
+    "--no-pub"
+  ],
+  "cwd": "[repo]\\apps\\mobile",
+  "started_at_utc": "2026-10-18T10:11:33.167213+00:00",
+  "finished_at_utc": "2026-10-18T10:11:43.073692+00:00",
+  "exit_code": 1,
+  "stdout": "00:00 +0: loading [repo]/apps/mobile/test/shell_test.dart\n00:00 +0 -1: loading [repo]/apps/mobile/test/shell_test.dart [E]\n  Failed to load \"[repo]/apps/mobile/test/shell_test.dart\":\n  Compilation failed for testPath=[repo]/apps/mobile/test/shell_test.dart: lib/main.dart:9:47: Error: Cannot invoke a non-'const' constructor where a const expression is expected.\n  Try using a constructor or factory that is 'const'.\n    Widget build(BuildContext context) => const WidgetsApp(\n                                                ^^^^^^^^^^\n  .\n00:00 +0 -1: Some tests failed.\n\nFailing tests:\n  [repo]/apps/mobile/test/shell_test.dart: loading [repo]/apps/mobile/test/shell_test.dart\n",
+  "stderr": "lib/main.dart:9:47: Error: Cannot invoke a non-'const' constructor where a const expression is expected.\nTry using a constructor or factory that is 'const'.\n  Widget build(BuildContext context) => const WidgetsApp(\n                                              ^^^^^^^^^^\n"
+}

@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "[tools]\\node\\npm.cmd",
+    "ci"
+  ],
+  "cwd": "[tools]\\clean-repro\\apps\\admin",
+  "started_at_utc": "2026-10-18T10:16:49.332577+00:00",
+  "finished_at_utc": "2026-10-18T10:16:52.982504+00:00",
+  "exit_code": 0,
+  "stdout": "\nadded 36 packages in 2s\n",
+  "stderr": ""
+}

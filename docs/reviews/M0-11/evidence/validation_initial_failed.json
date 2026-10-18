@@ -1,0 +1,112 @@
+{
+  "task": "M0-11 local engineering integrity",
+  "executed_at_utc": "2026-10-18T10:47:19.972054+00:00",
+  "execution_head": "5da58110a15d63d506c0c440beaad059aad48fe1",
+  "base": "5da58110a15d63d506c0c440beaad059aad48fe1",
+  "worktree_changes_present": true,
+  "checks": [
+    {
+      "name": "frozen_sources_and_prior_governance_bytes",
+      "passed": false,
+      "error": "[Errno 22] Invalid argument: 'D:\\\\suyin\\\\m0-11-engineering-foundation\\\\\"docs\\\\original_word\\\\01_\\\\346\\\\255\\\\243\\\\345\\\\274\\\\217PRD_V1.0.docx\"'"
+    },
+    {
+      "name": "engineering_only_file_scope_and_no_runtime_artifacts",
+      "passed": false,
+      "error": ""
+    },
+    {
+      "name": "new_json_and_toml_parse",
+      "passed": true,
+      "details": {
+        "json": 82,
+        "toml": 3
+      }
+    },
+    {
+      "name": "final_source_inputs_and_dependency_locks",
+      "passed": false,
+      "error": "Command '['git', 'show', ':apps/mobile/android/app/gradle.lockfile']' returned non-zero exit status 128."
+    },
+    {
+      "name": "actual_command_results_and_debug_artifact_records",
+      "passed": true,
+      "details": {
+        "verified_commands": 32,
+        "apk_builds": 2,
+        "native_device_checks": "not_run"
+      }
+    },
+    {
+      "name": "independent_engines_runtime_isolation_and_cleanup",
+      "passed": true,
+      "details": {
+        "independent_engine_ids": [
+          "3099a231-7be5-471e-a8ed-952a6e94425c",
+          "eeda81d1-357e-488b-8913-af27047c0261"
+        ],
+        "bidirectional_runtime_isolation": true,
+        "shared_wsl_kernel_and_net_namespace": true,
+        "threat_scope": "not malicious privileged host isolation"
+      }
+    },
+    {
+      "name": "knowledge_index_and_current_scope",
+      "passed": true,
+      "details": {
+        "source_paths": 18,
+        "new_knowledge_source_paths": 0
+      }
+    },
+    {
+      "name": "honest_platform_stage_and_signing_gates",
+      "passed": true,
+      "details": {
+        "ios_gate": "pending",
+        "business_tests": "241 not_run",
+        "later_tasks_started": false,
+        "release_signing": "not_configured"
+      }
+    },
+    {
+      "name": "other_workspaces_and_original_source_protection",
+      "passed": true,
+      "details": {
+        "repositories": 21,
+        "tracked_files": 7623,
+        "original_files": 34,
+        "heads_status_content_mtime_unchanged": true,
+        "full_manifest_local_only": true
+      }
+    },
+    {
+      "name": "new_and_changed_source_secret_scan",
+      "passed": true,
+      "details": {
+        "actual_secret_patterns_found": 0,
+        "ephemeral_probe_values_checked_separately": true
+      }
+    },
+    {
+      "name": "current_task_document_links",
+      "passed": true,
+      "details": {
+        "new_local_links_resolve": 25
+      }
+    },
+    {
+      "name": "git_whitespace_and_object_integrity",
+      "passed": true,
+      "details": {
+        "whitespace": "pass; existing Windows CRLF allowed",
+        "git_objects": "pass"
+      }
+    }
+  ],
+  "passed": 9,
+  "total": 12,
+  "all_passed": false,
+  "task_acceptance": "local_scope_ready_ios_native_build_pending",
+  "ios_native_build": "not_run",
+  "ci": "not_run"
+}

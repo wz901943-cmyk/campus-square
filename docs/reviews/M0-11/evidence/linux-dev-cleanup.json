@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "wsl.exe",
+    "-d",
+    "CampusSquare-M011-Dev",
+    "--",
+    "/bin/sh",
+    "/mnt/d/suyin/m0-11-tools-20261018/linux_cleanup.sh",
+    "dev"
+  ],
+  "cwd": "[repo]",
+  "started_at_utc": "2026-10-18T10:38:16.877832+00:00",
+  "finished_at_utc": "2026-10-18T10:38:21.044940+00:00",
+  "exit_code": 0,
+  "stdout": "{\"target\":\"dev\",\"containers_remaining\":0,\"volumes_remaining\":0,\"private_probe_credentials_removed\":true,\"ipv4_forwarding\":0}\n{\"target\":\"dev\",\"task_engine_stopped\":true}\n",
+  "stderr": "w\u0000s\u0000l\u0000:\u0000 \u0000�hKm0R \u0000l\u0000o\u0000c\u0000a\u0000l\u0000h\u0000o\u0000s\u0000t\u0000 \u0000�N\u0006tM�n\f�FO*g\\��P0R \u0000W\u0000S\u0000L\u0000\u00020N\u0000A\u0000T\u0000 \u0000!j\u000f_\u000bN�v \u0000W\u0000S\u0000L\u0000 \u0000\rN/e\u0001c \u0000l\u0000o\u0000c\u0000a\u0000l\u0000h\u0000o\u0000s\u0000t\u0000 \u0000�N\u0006t\u00020\r\u0000\n\u0000"
+}

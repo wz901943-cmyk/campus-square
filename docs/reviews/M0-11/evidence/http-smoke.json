@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "python",
+    "-B",
+    "[tools]\\http_smoke.py"
+  ],
+  "cwd": "[repo]",
+  "started_at_utc": "2026-10-18T10:08:49.140702+00:00",
+  "finished_at_utc": "2026-10-18T10:08:55.660460+00:00",
+  "exit_code": 0,
+  "stdout": "{\"api\": {\"passed\": true, \"responses\": [{\"path\": \"/health/live\", \"status\": 200, \"body\": \"{\\\"status\\\":\\\"ok\\\",\\\"scope\\\":\\\"process_only\\\"}\"}, {\"path\": \"/health/ready\", \"status\": 503, \"body\": \"{\\\"status\\\":\\\"not_ready\\\",\\\"reason\\\":\\\"external_services_not_configured\\\"}\"}, {\"path\": \"/posts\", \"status\": 404, \"body\": \"{\\\"detail\\\":\\\"Not Found\\\"}\"}], \"bound_to\": \"127.0.0.1\", \"external_connections_used\": false, \"spawned_process_stopped\": true}, \"admin\": {\"passed\": true, \"responses\": [{\"path\": \"/\", \"status\": 200, \"body\": \"<!doctype html>\\r\\n<html lang=\\\"zh-CN\\\"><head><meta charset=\\\"UTF-8\\\"><meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-scale=1.0\\\"><title>工程骨架</title>  <script type=\\\"module\\\" crossorigin src=\\\"/assets/index-U3u7b-io.js\\\"></script>\\n</head><body><div id=\\\"app\\\"></div></body></html>\\r\\n\"}], \"bound_to\": \"127.0.0.1\", \"external_connections_used\": false, \"spawned_process_stopped\": true}}\r\n",
+  "stderr": ""
+}

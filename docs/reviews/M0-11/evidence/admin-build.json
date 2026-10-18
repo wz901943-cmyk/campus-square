@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "[tools]\\node\\npm.cmd",
+    "run",
+    "build:admin"
+  ],
+  "cwd": "[repo]",
+  "started_at_utc": "2026-10-18T10:07:11.803781+00:00",
+  "finished_at_utc": "2026-10-18T10:07:15.064485+00:00",
+  "exit_code": 0,
+  "stdout": "\n> campus-square-engineering@0.0.0 build:admin\n> npm --prefix apps/admin run build\n\n\n> @campus/admin@0.0.0 build\n> tsc --noEmit && vite build\n\nvite v8.3.4 building client environment for production...\ntransforming...\n✓ 9 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                 0.28 kB │ gzip:  0.24 kB\ndist/assets/index-U3u7b-io.js  61.61 kB │ gzip: 24.33 kB\n\n✓ built in 96ms\n",
+  "stderr": ""
+}

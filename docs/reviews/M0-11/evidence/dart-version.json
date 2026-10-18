@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "[tools]\\flutter-sdk\\bin\\cache\\dart-sdk\\bin\\dart.exe",
+    "--version"
+  ],
+  "cwd": "[repo]",
+  "started_at_utc": "2026-10-18T10:06:48.757223+00:00",
+  "finished_at_utc": "2026-10-18T10:06:48.858089+00:00",
+  "exit_code": 0,
+  "stdout": "Dart SDK version: 3.13.4 (stable) (Tue Sep 15 01:01:15 2026 -0700) on \"windows_x64\"\r\n",
+  "stderr": ""
+}

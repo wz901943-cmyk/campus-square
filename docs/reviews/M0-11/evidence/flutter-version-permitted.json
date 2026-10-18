@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "[tools]\\flutter-sdk\\bin\\flutter.bat",
+    "--version",
+    "--machine"
+  ],
+  "cwd": "[repo]",
+  "started_at_utc": "2026-10-18T10:08:15.655955+00:00",
+  "finished_at_utc": "2026-10-18T10:08:39.677321+00:00",
+  "exit_code": 0,
+  "stdout": "Resolving dependencies...\nDownloading packages...\nGot dependencies.\n{\n  \"frameworkVersion\": \"3.47.5\",\n  \"channel\": \"[user-branch]\",\n  \"repositoryUrl\": \"https://github.com/flutter/flutter.git\",\n  \"frameworkRevision\": \"6a19cca56475dbfba1478ee68d7bd0c2ef891da1\",\n  \"frameworkCommitDate\": \"2026-09-17 14:13:22 -0400\",\n  \"engineRevision\": \"af7e796e161ae0bb1ff0758c71a7105418bd9ded\",\n  \"engineCommitDate\": \"2026-09-16 18:35:09.000Z\",\n  \"engineContentHash\": \"ab598368592da0064197e2bc15c7f5b0a2c6bb1f\",\n  \"engineBuildDate\": \"2026-09-17 03:35:21.428\",\n  \"dartSdkVersion\": \"3.13.4\",\n  \"devToolsVersion\": \"2.60.0\",\n  \"flutterVersion\": \"3.47.5\",\n  \"flutterRoot\": \"D:\\\\suyin\\\\m0-11-tools-20261018\\\\flutter-sdk\"\n}\n",
+  "stderr": "Building flutter tool... \r\nRunning pub upgrade... \r\n"
+}

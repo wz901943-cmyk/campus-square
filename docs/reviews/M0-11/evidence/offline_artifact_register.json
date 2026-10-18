@@ -1,0 +1,46 @@
+[
+  {
+    "tool": "Docker static",
+    "version": "29.9.1",
+    "url": "https://download.docker.com/linux/static/stable/x86_64/docker-29.9.1.tgz",
+    "sha256": "c158ecc55adb3afb01bbd3539ed3b997d20c26dbdc418080506cc1bf5243ff57",
+    "verification": "HTTPS official source and observed local SHA256; no independent checksum supplied"
+  },
+  {
+    "image": "docker.io/library/python:3.13.16-slim-bookworm",
+    "source": "https://registry-1.docker.io/v2/library/python",
+    "platform": "linux/amd64",
+    "manifest_digest": "sha256:f040863673aea2570c3ff6a5c3fb4c673a016cbc5375005ad145915922b6b78a",
+    "index_digest": "sha256:a1165e272e578941b84abc79e4ab38a0305cd12803a5c4247979ac7655f4d641",
+    "config_digest": "sha256:4143a73d5a9804c1bb2f93cc823a7c173dbc62964d4a5ccabcb1167229b0e2b9",
+    "layer_digests": [
+      "sha256:7fd1ebe418b5079d4aa36f416af9b143d127bc75b0155d71cb5fd559b5e04d39",
+      "sha256:29a6e787b2e07b2b8a2c88b600812f9f7588374cf74e6f17d696695c8984d900",
+      "sha256:aded561bdc17f79b65ec824282d38146fac0eb9d8951b9a7a4ca462bbea8c21d",
+      "sha256:29d8700fe216d98a8d918ecf891265355e2ca697f9c11e8290d00813caaed60d"
+    ],
+    "archive": "python-3.13.16-slim-bookworm.docker.tar",
+    "archive_sha256": "acfe4e3861fd3cf54c07830d5c44166a2e82316076863a8909b40d5d0c8a21a6",
+    "all_digests_verified": true
+  },
+  {
+    "image": "docker.io/library/redis:8.2.10-bookworm",
+    "source": "https://registry-1.docker.io/v2/library/redis",
+    "platform": "linux/amd64",
+    "manifest_digest": "sha256:a1da393d1b8099236b645f1471d2e93bcdcdcbbf7e829b38bcc9b71227f0a901",
+    "index_digest": "sha256:47670742d7924adbcdb404d1288b6327815b23141969c0939b8e5d61f78c2634",
+    "config_digest": "sha256:4712d69c6daca134968898d2966784bba77b10fe47f1fd0293c592e61fd99030",
+    "layer_digests": [
+      "sha256:7fd1ebe418b5079d4aa36f416af9b143d127bc75b0155d71cb5fd559b5e04d39",
+      "sha256:0666d511c19060caddb6ac8ca8ac5e40a0457675dce873fcf75bbe6d5accf1e2",
+      "sha256:785df31444ee872afdecd72071703827c64329637289f140fcd4969fe99fd9e0",
+      "sha256:86fac05fbd42312f85cff9bb5f1328f38704492f9bed08a6f25355229a3f019b",
+      "sha256:473d70a55eaa661dd947a8b5cffb3ad71dafa95be0e4618b18d272fe0a77940e",
+      "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+      "sha256:bfdd178f770a8b64fd89b85f9e7b75b528bf08d9416ea9be7bb2faaa3a2a4b42"
+    ],
+    "archive": "redis-8.2.10-bookworm.docker.tar",
+    "archive_sha256": "8157dfbf11b0616c91697109971b0ef017c3dd2c6950372390939757ee145e83",
+    "all_digests_verified": true
+  }
+]

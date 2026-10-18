@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "[tools]\\android-sdk\\cmdline-tools\\23.0\\bin\\android.exe",
+    "--no-metrics",
+    "sdk",
+    "install",
+    "--help"
+  ],
+  "cwd": "[repo]",
+  "started_at_utc": "2026-10-18T10:17:54.631057+00:00",
+  "finished_at_utc": "2026-10-18T10:17:55.260856+00:00",
+  "exit_code": 0,
+  "stdout": "Usage: android sdk install [-h] [--beta] [--canary] [--force] [--no-downgrade]\n                           <package>[@<version>]\nInstalls SDK packages\n\nOptions:\n      --beta                  Include beta packages\n      --canary                Include canary packages\n      --force                 Force downgrading to an older version\n  -h, --help                  Shows the help message for the specified command\n      --no-downgrade          Skip packages that would be downgraded\n\nsdk options:\n      --ignore-outdated-xmls  When installing or updating packages, do not\n                              update other packages' XML files\n      --platform=PARAM        Target platform `<os>_<arch>` (for example,\n                              `linux_x86_64`, `mac_arm64`, or `windows_x86`);\n                              defaults to the current host\n\nandroid options:\n      --sdk=PARAM             Path to the Android SDK\n  -v, --verbose               Enable verbose output for troubleshooting\n  -V, --version               Print version information and exit\n\nPositional Parameters:\n  <package>[@<version>]  The packages to install; `<version>` defaults to\n                         `latest`\n",
+  "stderr": ""
+}

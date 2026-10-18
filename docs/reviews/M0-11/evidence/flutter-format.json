@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "[tools]\\flutter-sdk\\bin\\cache\\dart-sdk\\bin\\dart.exe",
+    "format",
+    "lib",
+    "test"
+  ],
+  "cwd": "[repo]\\apps\\mobile",
+  "started_at_utc": "2026-10-18T10:12:38.005508+00:00",
+  "finished_at_utc": "2026-10-18T10:12:38.105164+00:00",
+  "exit_code": 0,
+  "stdout": "Formatted lib\\main.dart\nFormatted 2 files (1 changed) in 0.01 seconds.\n",
+  "stderr": ""
+}

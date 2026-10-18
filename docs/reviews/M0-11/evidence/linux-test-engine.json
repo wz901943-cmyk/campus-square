@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "wsl.exe",
+    "-d",
+    "CampusSquare-M011-Test",
+    "--",
+    "/bin/sh",
+    "/mnt/d/suyin/m0-11-tools-20261018/linux_engine.sh",
+    "test"
+  ],
+  "cwd": "[repo]",
+  "started_at_utc": "2026-10-18T10:27:24.907153+00:00",
+  "finished_at_utc": "2026-10-18T10:29:20.267345+00:00",
+  "exit_code": 0,
+  "stdout": "Loaded image: python:3.13.16-slim-bookworm\nLoaded image: redis:8.2.10-bookworm\n{\"engine_id\":\"eeda81d1-357e-488b-8913-af27047c0261\",\"docker_version\":\"29.9.1\",\"data_root\":\"/var/lib/campus-docker\",\"storage_driver\":\"overlay2\"}\n============================= test session starts ==============================\nplatform linux -- Python 3.13.16, pytest-9.1.1, pluggy-1.7.0\nrootdir: /project\nconfigfile: pyproject.toml\ntestpaths: tests/smoke\nplugins: anyio-4.15.1\ncollected 6 items\n\ntests/smoke/test_skeleton.py ......                                      [100%]\n\n============================== 6 passed in 0.61s ===============================\n",
+  "stderr": "w\u0000s\u0000l\u0000:\u0000 \u0000�e�lM�n \u0000n\u0000e\u0000t\u0000w\u0000o\u0000r\u0000k\u0000i\u0000n\u0000g\u0000M\u0000o\u0000d\u0000e\u0000 \u0000N\u0000a\u0000t\u0000)\u0000 \u0000(\u0000Q�~\f��V\u0000�0R \u0000n\u0000e\u0000t\u0000w\u0000o\u0000r\u0000k\u0000i\u0000n\u0000g\u0000M\u0000o\u0000d\u0000e\u0000 \u0000V\u0000i\u0000r\u0000t\u0000i\u0000o\u0000P\u0000r\u0000o\u0000x\u0000y\u0000\u00020\r\u0000\n\u0000w\u0000s\u0000l\u0000:\u0000 \u0000�hKm0R \u0000l\u0000o\u0000c\u0000a\u0000l\u0000h\u0000o\u0000s\u0000t\u0000 \u0000�N\u0006tM�n\f�FO*g\\��P0R \u0000W\u0000S\u0000L\u0000\u00020N\u0000A\u0000T\u0000 \u0000!j\u000f_\u000bN�v \u0000W\u0000S\u0000L\u0000 \u0000\rN/e\u0001c \u0000l\u0000o\u0000c\u0000a\u0000l\u0000h\u0000o\u0000s\u0000t\u0000 \u0000�N\u0006t\u00020\r\u0000\n\u0000"
+}

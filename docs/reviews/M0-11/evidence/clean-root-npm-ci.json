@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "[tools]\\node\\npm.cmd",
+    "ci"
+  ],
+  "cwd": "[tools]\\clean-repro",
+  "started_at_utc": "2026-10-18T10:38:22.473251+00:00",
+  "finished_at_utc": "2026-10-18T10:38:35.999457+00:00",
+  "exit_code": 0,
+  "stdout": "\nup to date in 11s\n",
+  "stderr": ""
+}

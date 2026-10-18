@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "[tools]\\bin\\uv.exe",
+    "run",
+    "--locked",
+    "--all-packages",
+    "pytest"
+  ],
+  "cwd": "[repo]",
+  "started_at_utc": "2026-10-18T10:08:26.276898+00:00",
+  "finished_at_utc": "2026-10-18T10:08:30.094252+00:00",
+  "exit_code": 0,
+  "stdout": "============================= test session starts =============================\r\nplatform win32 -- Python 3.13.16, pytest-9.1.1, pluggy-1.7.0\r\nrootdir: [repo]\r\nconfigfile: pyproject.toml\r\ntestpaths: tests/smoke\r\nplugins: anyio-4.15.1\r\ncollected 6 items\r\n\r\ntests\\smoke\\test_skeleton.py ......                                      [100%]\r\n\r\n============================== 6 passed in 1.26s ==============================\r\n",
+  "stderr": ""
+}

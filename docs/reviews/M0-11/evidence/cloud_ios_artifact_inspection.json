@@ -1,0 +1,237 @@
+{
+  "archive_sha256": "ba997b71fe2541e44188384842cbabb85146feab5c951899f142e25d77ffbbdc",
+  "archive_bytes": 42299437,
+  "zip_crc_all_entries": "passed",
+  "path_safety_check": "passed",
+  "files": 54,
+  "uncompressed_bytes": 129335631,
+  "original_source_unchanged": true,
+  "archive_copied_local_only": true,
+  "archive_contents_extracted_or_executed": false,
+  "provider_origin_verified_by_authenticated_download": false,
+  "provider_origin_note": "User-supplied local archive; filename agrees with screenshots. No provider-side checksum or signed provenance supplied.",
+  "plists": [
+    {
+      "path": "Runner.app/Base.lproj/Main.storyboardc/Info.plist",
+      "values": {}
+    },
+    {
+      "path": "Runner.app/Base.lproj/LaunchScreen.storyboardc/Info.plist",
+      "values": {}
+    },
+    {
+      "path": "Runner.app/Frameworks/Flutter.framework/Info.plist",
+      "values": {
+        "CFBundleIdentifier": "io.flutter.flutter",
+        "CFBundleExecutable": "Flutter",
+        "CFBundleShortVersionString": "1.0",
+        "CFBundleVersion": "1.0",
+        "MinimumOSVersion": "15.0"
+      }
+    },
+    {
+      "path": "Runner.app/Frameworks/App.framework/Info.plist",
+      "values": {
+        "CFBundleIdentifier": "io.flutter.flutter.app",
+        "CFBundleExecutable": "App",
+        "CFBundleShortVersionString": "1.0",
+        "CFBundleVersion": "1.0",
+        "MinimumOSVersion": "15.0"
+      }
+    },
+    {
+      "path": "Runner.app/Info.plist",
+      "values": {
+        "CFBundleIdentifier": "org.example.campusSquare",
+        "CFBundleExecutable": "Runner",
+        "CFBundleShortVersionString": "0.0.0",
+        "CFBundleVersion": "1",
+        "CFBundleSupportedPlatforms": [
+          "iPhoneSimulator"
+        ],
+        "DTPlatformName": "iphonesimulator",
+        "DTPlatformVersion": "26.5",
+        "DTSDKName": "iphonesimulator26.5",
+        "DTSDKBuild": "23F81a",
+        "DTXcode": "2660",
+        "DTXcodeBuild": "17F113",
+        "BuildMachineOSBuild": "25F80",
+        "MinimumOSVersion": "15.0",
+        "UIDeviceFamily": [
+          1,
+          2
+        ]
+      }
+    }
+  ],
+  "macho_binaries": [
+    {
+      "path": "Runner.app/Runner",
+      "sha256": "53ba5b14f3c1b7031cf145fd8cbc389e1d989fea6553d93a8e302353067741db",
+      "architectures": [
+        {
+          "cpu": "x86_64",
+          "build_versions": [
+            {
+              "platform_code": 7,
+              "platform": "iOSSimulator",
+              "minimum_os": "15.0.0",
+              "sdk": "26.5.0"
+            }
+          ],
+          "code_signature_load_command_present": true
+        },
+        {
+          "cpu": "arm64",
+          "build_versions": [
+            {
+              "platform_code": 7,
+              "platform": "iOSSimulator",
+              "minimum_os": "15.0.0",
+              "sdk": "26.5.0"
+            }
+          ],
+          "code_signature_load_command_present": true
+        }
+      ]
+    },
+    {
+      "path": "Runner.app/__preview.dylib",
+      "sha256": "143b0f9a3aadfb99edbf64cded5db43fa32f98a6f7fb8bceff0292c8f92f75ad",
+      "architectures": [
+        {
+          "cpu": "x86_64",
+          "build_versions": [
+            {
+              "platform_code": 7,
+              "platform": "iOSSimulator",
+              "minimum_os": "15.0.0",
+              "sdk": "26.5.0"
+            }
+          ],
+          "code_signature_load_command_present": true
+        },
+        {
+          "cpu": "arm64",
+          "build_versions": [
+            {
+              "platform_code": 7,
+              "platform": "iOSSimulator",
+              "minimum_os": "15.0.0",
+              "sdk": "26.5.0"
+            }
+          ],
+          "code_signature_load_command_present": true
+        }
+      ]
+    },
+    {
+      "path": "Runner.app/Runner.debug.dylib",
+      "sha256": "76246fbd1930d3e1dcd899b1039895cabe39ae0354286e176410cef48d170ea6",
+      "architectures": [
+        {
+          "cpu": "x86_64",
+          "build_versions": [
+            {
+              "platform_code": 7,
+              "platform": "iOSSimulator",
+              "minimum_os": "15.0.0",
+              "sdk": "26.5.0"
+            }
+          ],
+          "code_signature_load_command_present": true
+        },
+        {
+          "cpu": "arm64",
+          "build_versions": [
+            {
+              "platform_code": 7,
+              "platform": "iOSSimulator",
+              "minimum_os": "15.0.0",
+              "sdk": "26.5.0"
+            }
+          ],
+          "code_signature_load_command_present": true
+        }
+      ]
+    },
+    {
+      "path": "Runner.app/Frameworks/Flutter.framework/Flutter",
+      "sha256": "4ae0fff451a14e01ab9330c6cb93e8059ad15293f47aa970eaaa440ea076c8a0",
+      "architectures": [
+        {
+          "cpu": "x86_64",
+          "build_versions": [
+            {
+              "platform_code": 7,
+              "platform": "iOSSimulator",
+              "minimum_os": "15.0.0",
+              "sdk": "26.2.0"
+            }
+          ],
+          "code_signature_load_command_present": true
+        },
+        {
+          "cpu": "arm64",
+          "build_versions": [
+            {
+              "platform_code": 7,
+              "platform": "iOSSimulator",
+              "minimum_os": "15.0.0",
+              "sdk": "26.2.0"
+            }
+          ],
+          "code_signature_load_command_present": true
+        }
+      ]
+    },
+    {
+      "path": "Runner.app/Frameworks/App.framework/App",
+      "sha256": "0ae0094e83aab85037fdca49bd7305f97a9373a5e7caabb30aa02ae6ccc34eb3",
+      "architectures": [
+        {
+          "cpu": "x86_64",
+          "build_versions": [
+            {
+              "platform_code": 7,
+              "platform": "iOSSimulator",
+              "minimum_os": "15.0.0",
+              "sdk": "26.5.0"
+            }
+          ],
+          "code_signature_load_command_present": true
+        },
+        {
+          "cpu": "arm64",
+          "build_versions": [
+            {
+              "platform_code": 7,
+              "platform": "iOSSimulator",
+              "minimum_os": "15.0.0",
+              "sdk": "26.5.0"
+            }
+          ],
+          "code_signature_load_command_present": true
+        }
+      ]
+    }
+  ],
+  "runner_simulator_platform_verified": true,
+  "runtime_app_launch": "not_run",
+  "distribution_signing": "not_verified; simulator binaries may have ad-hoc signatures",
+  "build_machine_screenshot": {
+    "sha256": "d0b55be9271991ceb2de1aa3b44bbc1d2e5feab419e32daaf3298dc0c563cf3b",
+    "visible_xcode": "26.6",
+    "visible_xcode_build": "17F113",
+    "visible_cocoapods": "1.16.2",
+    "visible_java": "17.0.19",
+    "visible_codemagic_cli": "0.70.0",
+    "user_defined_environment_variables": "none set",
+    "source": "user_provided_screenshot"
+  },
+  "full_raw_build_logs_archived": false,
+  "github_changed": false,
+  "merge_performed": false,
+  "artifact_locator_local_only": "ios-cloud-build-1/artifact-review/Runner.app.zip",
+  "reviewed_at_utc": "2026-10-18T11:38:32.073279+00:00"
+}

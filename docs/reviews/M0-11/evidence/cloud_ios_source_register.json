@@ -1,0 +1,41 @@
+{
+  "recorded_at_utc": "2026-10-18T11:38:32.073279+00:00",
+  "source_type": "user_supplied_screenshots_and_local_zip",
+  "screenshots": [
+    {
+      "file": "build_overview.png",
+      "sha256": "ae7e82b08a711dc7b11a9a16a664dd9ac29f733780475f062394d79041507c1e",
+      "bytes": 265981,
+      "source": "user_attached_screenshot",
+      "image_unmodified": true,
+      "storage": "local_only",
+      "locator": "ios-cloud-build-1/build_overview.png"
+    },
+    {
+      "file": "ios_compile_log.png",
+      "sha256": "0909022a979aea4fe9dd0ff49b1e3397496b6061c294c483ff4ae1ae010d933a",
+      "bytes": 24777,
+      "source": "user_attached_screenshot",
+      "image_unmodified": true,
+      "storage": "local_only",
+      "locator": "ios-cloud-build-1/ios_compile_log.png"
+    },
+    {
+      "file": "preparing_build_machine.png",
+      "sha256": "d0b55be9271991ceb2de1aa3b44bbc1d2e5feab419e32daaf3298dc0c563cf3b",
+      "storage": "local_only",
+      "locator": "ios-cloud-build-1/artifact-review/preparing_build_machine.png"
+    },
+    {
+      "file": "installing_sdks.png",
+      "sha256": "1af388bba50ff3420699f0fbe7d6516d3c3ee0a256245af3475907c7b7caa3d4",
+      "bytes": 107299,
+      "unmodified": true,
+      "storage": "local_only",
+      "locator": "ios-cloud-build-1/sdk-and-final-review/installing_sdks.png"
+    }
+  ],
+  "raw_screenshot_bytes_uploaded": false,
+  "full_raw_logs_archived": false,
+  "source_text_instructions_executed": false
+}

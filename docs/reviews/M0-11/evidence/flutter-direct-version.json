@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "[tools]\\flutter-sdk\\bin\\cache\\dart-sdk\\bin\\dart.exe",
+    "[tools]\\flutter-sdk\\packages\\flutter_tools\\bin\\flutter_tools.dart",
+    "--version",
+    "--machine"
+  ],
+  "cwd": "[tools]\\flutter-sdk",
+  "started_at_utc": "2026-10-18T10:07:16.651079+00:00",
+  "finished_at_utc": "2026-10-18T10:07:34.969334+00:00",
+  "exit_code": 3221225480,
+  "stdout": "",
+  "stderr": "Unhandled exception:\r\nError: Flutter failed to write to a file at \"[user-profile]\\AppData\\Roaming\\.flutter_tool_state\". The flutter tool cannot access the file or directory.\r\nPlease ensure that the SDK and/or project is installed in a location that has read/write permissions for the current user.\r\n#0      throwToolExit (package:flutter_tools/src/base/common.dart:34:3)\r\n#1      _throwFileSystemException (package:flutter_tools/src/base/error_handling_io.dart:1502:3)\r\n#2      _handleWindowsException (package:flutter_tools/src/base/error_handling_io.dart:1492:3)\r\n#3      _onFileSystemException (package:flutter_tools/src/base/error_handling_io.dart:1334:5)\r\n#4      _runSync (package:flutter_tools/src/base/error_handling_io.dart:1140:7)\r\n#5      ErrorHandlingFile.writeAsStringSync (package:flutter_tools/src/base/error_handling_io.dart:300:5)\r\n#6      Config._flushValues (package:flutter_tools/src/base/config.dart:182:11)\r\n#7      Config.setValue (package:flutter_tools/src/base/config.dart:171:5)\r\n#8      _DefaultPersistentToolState.setIsRunningOnBot (package:flutter_tools/src/persistent_tool_state.dart:123:13)\r\n#9      BotDetector.isRunningOnBot (package:flutter_tools/src/base/bot_detector.dart:79:26)\r\n#10     isRunningOnBot (package:flutter_tools/src/globals.dart:91:48)\r\n#11     runInContext.runnerWrapper (package:flutter_tools/src/context_runner.dart:75:34)\r\n#12     AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:29)\r\n#13     _rootRun (dart:async/zone_root.dart:35:13)\r\n#14     _CustomZone.run (dart:async/zone.dart:810:35)\r\n#15     _runZoned (dart:async/zone_api.dart:165:6)\r\n#16     runZoned (dart:async/zone_api.dart:91:10)\r\n#17     AppContext.run (package:flutter_tools/src/base/context.dart:153:12)\r\n#18     runInContext (package:flutter_tools/src/context_runner.dart:81:18)\r\n#19     run (package:flutter_tools/runner.dart:54:10)\r\n#20     main (package:flutter_tools/executable.dart:103:16)\r\n#21     main (file:///[tools]/flutter-sdk/packages/flutter_tools/bin/flutter_tools.dart:8:14)\r\n#22     _delayEntrypointInvocation.<anonymous closure> (dart:isolate-patch/isolate_patch.dart:311:33)\r\n#23     _RawReceivePort._handleMessage (dart:isolate-patch/isolate_patch.dart:192:12)\r\n"
+}
