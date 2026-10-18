@@ -1,0 +1,21 @@
+{
+  "task": "M0-08",
+  "authorization_text": "好，下一步吧",
+  "base": "f3d228e14f151037c3d24a2d4c1d185103fbbbb0",
+  "branch": "docs/m0-08-data-model",
+  "delegation_carried_forward": "你帮我验收了就行",
+  "merge_authorization_carried_forward": "没合并的就帮我合并了吧; 受托验收及适用检查通过后普通合并，仅本轮任务",
+  "policy_change": false,
+  "business_implementation": "not_started",
+  "DDL": "not_run",
+  "database_or_migration_tests": "not_run",
+  "runtime_or_device_tests": "not_run",
+  "production_operations": "not_run",
+  "delegated_acceptance": "accepted_by_delegated_assistant",
+  "independent_human_review": "not_reviewed",
+  "actual_people_assigned": null,
+  "next_task_started": false,
+  "pr": null,
+  "recorded_at_utc": "2026-10-18T01:26:46.076409+00:00",
+  "reviewer": "Codex assistant"
+}

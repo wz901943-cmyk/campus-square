@@ -1,0 +1,33 @@
+{
+  "official_sources": [
+    {
+      "id": "PG-CONSTRAINT",
+      "url": "https://www.postgresql.org/docs/17/ddl-constraints.html",
+      "checked_on": "2026-10-18",
+      "application": "CHECK的NULL语义、复合外键、非partial候选键和FK侧索引须明确；跨行/跨表当前业务事实另用事务/恰当约束。",
+      "project_validation": "design only; not PostgreSQL execution"
+    },
+    {
+      "id": "PG-ISOLATION",
+      "url": "https://www.postgresql.org/docs/17/transaction-iso.html",
+      "checked_on": "2026-10-18",
+      "application": "隔离级别不能代替业务规则；锁/CAS方案和完整事务重试须以后在真实DB验证。",
+      "project_validation": "not_run"
+    },
+    {
+      "id": "PG-RLS",
+      "url": "https://www.postgresql.org/docs/17/ddl-rowsecurity.html",
+      "checked_on": "2026-10-18",
+      "application": "RLS不能作为所有者/特权角色一律受限的假设；DB存在性约束也不授予应用权限。",
+      "project_validation": "RLS not installed or claimed"
+    },
+    {
+      "id": "PG-SEQUENCE",
+      "url": "https://www.postgresql.org/docs/17/functions-sequence.html",
+      "checked_on": "2026-10-18",
+      "application": "原生sequence可能因回滚/冲突有跳号；删除账本采用已提交事务水位设计，不把分配值当连续完成事实。",
+      "project_validation": "design only; no sequence created"
+    }
+  ],
+  "new_version_or_dependency_selected": false
+}

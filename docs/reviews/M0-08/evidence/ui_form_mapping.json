@@ -1,0 +1,103 @@
+{
+  "forms": [
+    {
+      "id": "UIB-F01",
+      "label": "跑腿",
+      "category": "errand",
+      "table": "post_errand_details",
+      "subtype": null,
+      "status": "design_mapping_with_G_FORM_and_G_SCENE",
+      "private_related_table": null
+    },
+    {
+      "id": "UIB-F02",
+      "label": "闲置",
+      "category": "secondhand",
+      "table": "post_secondhand_details",
+      "subtype": null,
+      "status": "design_mapping_with_G_FORM_and_G_SCENE",
+      "private_related_table": null
+    },
+    {
+      "id": "UIB-F03",
+      "label": "拼车",
+      "category": "carpool",
+      "table": "post_carpool_details",
+      "subtype": null,
+      "status": "design_mapping_with_G_FORM_and_G_SCENE",
+      "private_related_table": null
+    },
+    {
+      "id": "UIB-F04",
+      "label": "求代买/帮带",
+      "category": "group_purchase",
+      "table": "post_group_purchase_details",
+      "subtype": "buy_request|carry_offer",
+      "status": "design_mapping_with_G_FORM_and_G_SCENE",
+      "private_related_table": null
+    },
+    {
+      "id": "UIB-F05",
+      "label": "拼单",
+      "category": "group_purchase",
+      "table": "post_group_purchase_details",
+      "subtype": "group_order",
+      "status": "design_mapping_with_G_FORM_and_G_SCENE",
+      "private_related_table": null
+    },
+    {
+      "id": "UIB-F06",
+      "label": "找搭子",
+      "category": "partner",
+      "table": "post_partner_details",
+      "subtype": "partner",
+      "status": "design_mapping_with_G_FORM_and_G_SCENE",
+      "private_related_table": null
+    },
+    {
+      "id": "UIB-F07",
+      "label": "活动",
+      "category": "partner",
+      "table": "post_partner_details",
+      "subtype": "activity",
+      "status": "design_mapping_with_G_FORM_and_G_SCENE",
+      "private_related_table": null
+    },
+    {
+      "id": "UIB-F08",
+      "label": "普通求助",
+      "category": "help",
+      "table": "post_help_details",
+      "subtype": "general",
+      "status": "design_mapping_with_G_FORM_and_G_SCENE",
+      "private_related_table": null
+    },
+    {
+      "id": "UIB-F09",
+      "label": "寻找失物",
+      "category": "help",
+      "table": "post_help_details",
+      "subtype": "lost",
+      "status": "design_mapping_with_G_FORM_and_G_SCENE",
+      "private_related_table": "lost_private_features"
+    },
+    {
+      "id": "UIB-F10",
+      "label": "拾物招领",
+      "category": "help",
+      "table": "post_help_details",
+      "subtype": "found",
+      "status": "design_mapping_with_G_FORM_and_G_SCENE",
+      "private_related_table": "lost_private_features"
+    },
+    {
+      "id": "UIB-F11",
+      "label": "校园生活",
+      "category": "campus_life",
+      "table": "posts",
+      "subtype": null,
+      "status": "design_mapping_with_G_FORM_and_G_SCENE",
+      "private_related_table": null
+    }
+  ]
+}

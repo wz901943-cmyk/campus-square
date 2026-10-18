@@ -1,0 +1,298 @@
+{
+  "categories": [
+    {
+      "category": "errand",
+      "schema": "Details_errand",
+      "table": "post_errand_details",
+      "fields": [
+        {
+          "api_field": "details.pickup",
+          "table": "post_errand_details",
+          "column": "pickup",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.dropoff",
+          "table": "post_errand_details",
+          "column": "dropoff",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.reward_text",
+          "table": "post_errand_details",
+          "column": "reward_text",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.finish_at",
+          "table": "post_errand_details",
+          "column": "finish_at",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        }
+      ],
+      "empty_details": false
+    },
+    {
+      "category": "secondhand",
+      "schema": "Details_secondhand",
+      "table": "post_secondhand_details",
+      "fields": [
+        {
+          "api_field": "details.price_text",
+          "table": "post_secondhand_details",
+          "column": "price_text",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.condition_text",
+          "table": "post_secondhand_details",
+          "column": "condition_text",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.handover_text",
+          "table": "post_secondhand_details",
+          "column": "handover_text",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        }
+      ],
+      "empty_details": false
+    },
+    {
+      "category": "carpool",
+      "schema": "Details_carpool",
+      "table": "post_carpool_details",
+      "fields": [
+        {
+          "api_field": "details.origin",
+          "table": "post_carpool_details",
+          "column": "origin",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.destination",
+          "table": "post_carpool_details",
+          "column": "destination",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.departure_at",
+          "table": "post_carpool_details",
+          "column": "departure_at",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.total_capacity",
+          "table": "post_carpool_details",
+          "column": "total_capacity",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.cost_text",
+          "table": "post_carpool_details",
+          "column": "cost_text",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        }
+      ],
+      "empty_details": false
+    },
+    {
+      "category": "group_purchase",
+      "schema": "Details_group_purchase",
+      "table": "post_group_purchase_details",
+      "fields": [
+        {
+          "api_field": "details.subtype",
+          "table": "post_group_purchase_details",
+          "column": "subtype",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.goods",
+          "table": "post_group_purchase_details",
+          "column": "goods",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.quantity_text",
+          "table": "post_group_purchase_details",
+          "column": "quantity_text",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.purchase_place",
+          "table": "post_group_purchase_details",
+          "column": "purchase_place",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.deadline_at",
+          "table": "post_group_purchase_details",
+          "column": "deadline_at",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.cost_text",
+          "table": "post_group_purchase_details",
+          "column": "cost_text",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.target_people",
+          "table": "post_group_purchase_details",
+          "column": "target_people",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        }
+      ],
+      "empty_details": false
+    },
+    {
+      "category": "partner",
+      "schema": "Details_partner",
+      "table": "post_partner_details",
+      "fields": [
+        {
+          "api_field": "details.subtype",
+          "table": "post_partner_details",
+          "column": "subtype",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.activity_name",
+          "table": "post_partner_details",
+          "column": "activity_name",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.start_at",
+          "table": "post_partner_details",
+          "column": "start_at",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.end_at",
+          "table": "post_partner_details",
+          "column": "end_at",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.location",
+          "table": "post_partner_details",
+          "column": "location",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.total_capacity",
+          "table": "post_partner_details",
+          "column": "total_capacity",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.admission",
+          "table": "post_partner_details",
+          "column": "admission",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.target_people",
+          "table": "post_partner_details",
+          "column": "target_people",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        }
+      ],
+      "empty_details": false
+    },
+    {
+      "category": "help",
+      "schema": "Details_help",
+      "table": "post_help_details",
+      "fields": [
+        {
+          "api_field": "details.subtype",
+          "table": "post_help_details",
+          "column": "subtype",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.item_type",
+          "table": "post_help_details",
+          "column": "item_type",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.event_at",
+          "table": "post_help_details",
+          "column": "event_at",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.location",
+          "table": "post_help_details",
+          "column": "location",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.public_description",
+          "table": "post_help_details",
+          "column": "public_description",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.custody_text",
+          "table": "post_help_details",
+          "column": "custody_text",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        },
+        {
+          "api_field": "details.deadline_at",
+          "table": "post_help_details",
+          "column": "deadline_at",
+          "required": false,
+          "implementation_gate": "G-FORM/G-SCENE"
+        }
+      ],
+      "empty_details": false
+    },
+    {
+      "category": "campus_life",
+      "schema": "Details_campus_life",
+      "table": "posts",
+      "fields": [],
+      "empty_details": true
+    }
+  ],
+  "source": "M0-06/contract_schemas.json; closed shapes remain gated"
+}
