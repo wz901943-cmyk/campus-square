@@ -1,0 +1,2670 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://contracts.invalid/campus-square/m0-06/schema.json",
+  "$defs": {
+    "Empty": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "CommandAck": {
+      "type": "object",
+      "properties": {
+        "resource_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "result": {
+          "type": "string",
+          "enum": [
+            "applied",
+            "already_applied",
+            "pending_review"
+          ]
+        },
+        "resource_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "resource_etag": {
+          "type": "string",
+          "pattern": "^\"[^\"\\r\\n]+\"$",
+          "description": "Opaque strong resource validator, including quotes; no weak W/ prefix, wildcard, account or provider identity"
+        }
+      },
+      "required": [
+        "resource_ref",
+        "result",
+        "resource_version",
+        "resource_etag"
+      ],
+      "additionalProperties": false
+    },
+    "Error": {
+      "type": "object",
+      "properties": {
+        "error": {
+          "type": "object",
+          "properties": {
+            "code": {
+              "type": "string",
+              "enum": [
+                "INVALID_REQUEST",
+                "AUTH_REQUIRED",
+                "ACTION_FORBIDDEN",
+                "RESOURCE_UNAVAILABLE",
+                "STATE_CONFLICT",
+                "IDEMPOTENCY_CONFLICT",
+                "OPERATION_IN_PROGRESS",
+                "VERSION_CONFLICT",
+                "VALIDATION_FAILED",
+                "RATE_LIMITED",
+                "DEPENDENCY_NOT_READY"
+              ]
+            },
+            "message": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "request_ref": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_-]+$",
+              "minLength": 1
+            },
+            "retryable": {
+              "type": "boolean"
+            },
+            "field_errors": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "field": {
+                    "type": "string",
+                    "pattern": "\\S"
+                  },
+                  "code": {
+                    "type": "string",
+                    "pattern": "\\S"
+                  }
+                },
+                "required": [
+                  "field",
+                  "code"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "code",
+            "message",
+            "request_ref",
+            "retryable",
+            "field_errors"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "error"
+      ],
+      "additionalProperties": false
+    },
+    "PublicActor": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "public"
+        },
+        "profile_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "display_name": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "avatar_file_ref": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_-]+$",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "kind",
+        "profile_ref",
+        "display_name",
+        "avatar_file_ref"
+      ],
+      "additionalProperties": false
+    },
+    "AnonymousPostActor": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "anonymous"
+        },
+        "post_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "display_name": {
+          "const": "匿名同学 · 作者"
+        }
+      },
+      "required": [
+        "kind",
+        "post_ref",
+        "display_name"
+      ],
+      "additionalProperties": false
+    },
+    "ScopedActor": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "anonymous",
+            "public"
+          ]
+        },
+        "participant_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "display_name": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "profile_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "kind",
+        "participant_ref",
+        "display_name"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "anonymous"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "not": {
+              "required": [
+                "profile_ref"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "MeView": {
+      "type": "object",
+      "properties": {
+        "self_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "campus_identity": {
+          "type": "string",
+          "enum": [
+            "unverified",
+            "student",
+            "alumni"
+          ]
+        },
+        "account_state": {
+          "type": "string",
+          "enum": [
+            "active",
+            "frozen",
+            "deleting",
+            "closed"
+          ]
+        }
+      },
+      "required": [
+        "self_ref",
+        "campus_identity",
+        "account_state"
+      ],
+      "additionalProperties": false
+    },
+    "SessionView": {
+      "type": "object",
+      "properties": {
+        "session_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "is_current": {
+          "type": "boolean"
+        },
+        "expires_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "session_ref",
+        "is_current",
+        "expires_at"
+      ],
+      "additionalProperties": false
+    },
+    "VerificationInput": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "student",
+            "alumni"
+          ]
+        },
+        "evidence_file_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]+$",
+            "minLength": 1
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "kind",
+        "evidence_file_refs"
+      ],
+      "additionalProperties": false
+    },
+    "ConversionInput": {
+      "type": "object",
+      "properties": {
+        "evidence_file_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]+$",
+            "minLength": 1
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "evidence_file_refs"
+      ],
+      "additionalProperties": false
+    },
+    "VerificationView": {
+      "type": "object",
+      "properties": {
+        "request_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "student",
+            "alumni",
+            "conversion"
+          ]
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "pending",
+            "approved",
+            "rejected"
+          ]
+        },
+        "resource_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "resource_etag": {
+          "type": "string",
+          "pattern": "^\"[^\"\\r\\n]+\"$",
+          "description": "Opaque strong resource validator, including quotes; no weak W/ prefix, wildcard, account or provider identity"
+        }
+      },
+      "required": [
+        "request_ref",
+        "kind",
+        "state",
+        "resource_version",
+        "resource_etag"
+      ],
+      "additionalProperties": false
+    },
+    "PrivacyView": {
+      "type": "object",
+      "properties": {
+        "following_visibility": {
+          "type": "string",
+          "enum": [
+            "private",
+            "public"
+          ]
+        },
+        "likes_visibility": {
+          "type": "string",
+          "enum": [
+            "private",
+            "public"
+          ]
+        },
+        "resource_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "resource_etag": {
+          "type": "string",
+          "pattern": "^\"[^\"\\r\\n]+\"$",
+          "description": "Opaque strong resource validator, including quotes; no weak W/ prefix, wildcard, account or provider identity"
+        }
+      },
+      "required": [
+        "following_visibility",
+        "likes_visibility",
+        "resource_version",
+        "resource_etag"
+      ],
+      "additionalProperties": false
+    },
+    "PrivacyInput": {
+      "type": "object",
+      "properties": {
+        "following_visibility": {
+          "type": "string",
+          "enum": [
+            "private",
+            "public"
+          ]
+        },
+        "likes_visibility": {
+          "type": "string",
+          "enum": [
+            "private",
+            "public"
+          ]
+        }
+      },
+      "required": [],
+      "additionalProperties": false,
+      "minProperties": 1
+    },
+    "DeletionInput": {
+      "type": "object",
+      "properties": {
+        "public_content_choice": {
+          "type": "string",
+          "enum": [
+            "delete",
+            "deidentify"
+          ]
+        },
+        "deidentify_consent": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "public_content_choice",
+        "deidentify_consent"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "public_content_choice": {
+                "const": "deidentify"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "deidentify_consent": {
+                "const": true
+              }
+            }
+          }
+        }
+      ]
+    },
+    "CategoryView": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "enum": [
+            "errand",
+            "secondhand",
+            "carpool",
+            "group_purchase",
+            "partner",
+            "help",
+            "campus_life"
+          ]
+        },
+        "label": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "code",
+        "label"
+      ],
+      "additionalProperties": false
+    },
+    "Details_errand": {
+      "type": "object",
+      "properties": {
+        "pickup": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "dropoff": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "reward_text": {
+          "type": "string",
+          "x-limit-ref": "PAR-TITLE"
+        },
+        "finish_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [],
+      "additionalProperties": false,
+      "x-policy-binding": "允许字段结构，不将旧初稿中的未批准必填/金额/人数/时限定稿；M0-07/08及具体场景合同就绪前受影响分支不得实施"
+    },
+    "Details_secondhand": {
+      "type": "object",
+      "properties": {
+        "price_text": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "condition_text": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "handover_text": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": [],
+      "additionalProperties": false,
+      "x-policy-binding": "允许字段结构，不将旧初稿中的未批准必填/金额/人数/时限定稿；M0-07/08及具体场景合同就绪前受影响分支不得实施"
+    },
+    "Details_carpool": {
+      "type": "object",
+      "properties": {
+        "origin": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "destination": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "departure_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "total_capacity": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "cost_text": {
+          "type": "string",
+          "x-limit-ref": "PAR-TITLE"
+        }
+      },
+      "required": [],
+      "additionalProperties": false,
+      "x-policy-binding": "允许字段结构，不将旧初稿中的未批准必填/金额/人数/时限定稿；M0-07/08及具体场景合同就绪前受影响分支不得实施"
+    },
+    "Details_group_purchase": {
+      "type": "object",
+      "properties": {
+        "subtype": {
+          "type": "string",
+          "enum": [
+            "buy_request",
+            "carry_offer",
+            "group_order"
+          ]
+        },
+        "goods": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "quantity_text": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "purchase_place": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "deadline_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "cost_text": {
+          "type": "string",
+          "x-limit-ref": "PAR-TITLE"
+        },
+        "target_people": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [],
+      "additionalProperties": false,
+      "x-policy-binding": "允许字段结构，不将旧初稿中的未批准必填/金额/人数/时限定稿；M0-07/08及具体场景合同就绪前受影响分支不得实施"
+    },
+    "Details_partner": {
+      "type": "object",
+      "properties": {
+        "subtype": {
+          "type": "string",
+          "enum": [
+            "partner",
+            "activity"
+          ]
+        },
+        "activity_name": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "start_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "end_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "location": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "total_capacity": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "admission": {
+          "type": "string",
+          "enum": [
+            "direct",
+            "review"
+          ]
+        },
+        "target_people": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [],
+      "additionalProperties": false,
+      "x-policy-binding": "允许字段结构，不将旧初稿中的未批准必填/金额/人数/时限定稿；M0-07/08及具体场景合同就绪前受影响分支不得实施"
+    },
+    "Details_help": {
+      "type": "object",
+      "properties": {
+        "subtype": {
+          "type": "string",
+          "enum": [
+            "general",
+            "lost",
+            "found"
+          ]
+        },
+        "item_type": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "event_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "location": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "public_description": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "custody_text": {
+          "type": "string",
+          "x-limit-ref": "PAR-TITLE"
+        },
+        "deadline_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [],
+      "additionalProperties": false,
+      "x-policy-binding": "允许字段结构，不将旧初稿中的未批准必填/金额/人数/时限定稿；M0-07/08及具体场景合同就绪前受影响分支不得实施"
+    },
+    "Details_campus_life": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false,
+      "x-policy-binding": "允许字段结构，不将旧初稿中的未批准必填/金额/人数/时限定稿；M0-07/08及具体场景合同就绪前受影响分支不得实施"
+    },
+    "PostInput": {
+      "type": "object",
+      "properties": {
+        "category": {
+          "type": "string",
+          "enum": [
+            "errand",
+            "secondhand",
+            "carpool",
+            "group_purchase",
+            "partner",
+            "help",
+            "campus_life"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "x-limit-ref": "PAR-TITLE"
+        },
+        "body": {
+          "type": "string",
+          "pattern": "\\S",
+          "x-limit-ref": "PAR-BODY"
+        },
+        "is_anonymous": {
+          "type": "boolean"
+        },
+        "image_file_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]+$",
+            "minLength": 1
+          }
+        },
+        "topic": {
+          "type": "string",
+          "enum": [
+            "校园日常",
+            "校园美食",
+            "学习生活",
+            "校园风景",
+            "今日心情"
+          ]
+        },
+        "details": {}
+      },
+      "required": [
+        "category",
+        "body",
+        "is_anonymous",
+        "image_file_refs",
+        "details"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "category": {
+                "const": "errand"
+              }
+            },
+            "required": [
+              "category"
+            ]
+          },
+          "then": {
+            "properties": {
+              "details": {
+                "$ref": "#/$defs/Details_errand"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "category": {
+                "const": "secondhand"
+              }
+            },
+            "required": [
+              "category"
+            ]
+          },
+          "then": {
+            "properties": {
+              "details": {
+                "$ref": "#/$defs/Details_secondhand"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "category": {
+                "const": "carpool"
+              }
+            },
+            "required": [
+              "category"
+            ]
+          },
+          "then": {
+            "properties": {
+              "details": {
+                "$ref": "#/$defs/Details_carpool"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "category": {
+                "const": "group_purchase"
+              }
+            },
+            "required": [
+              "category"
+            ]
+          },
+          "then": {
+            "properties": {
+              "details": {
+                "$ref": "#/$defs/Details_group_purchase"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "category": {
+                "const": "partner"
+              }
+            },
+            "required": [
+              "category"
+            ]
+          },
+          "then": {
+            "properties": {
+              "details": {
+                "$ref": "#/$defs/Details_partner"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "category": {
+                "const": "help"
+              }
+            },
+            "required": [
+              "category"
+            ]
+          },
+          "then": {
+            "properties": {
+              "details": {
+                "$ref": "#/$defs/Details_help"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "category": {
+                "const": "campus_life"
+              }
+            },
+            "required": [
+              "category"
+            ]
+          },
+          "then": {
+            "properties": {
+              "details": {
+                "$ref": "#/$defs/Details_campus_life"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "category": {
+                "not": {
+                  "const": "campus_life"
+                }
+              }
+            },
+            "required": [
+              "category"
+            ]
+          },
+          "then": {
+            "required": [
+              "title"
+            ],
+            "properties": {
+              "title": {
+                "type": "string",
+                "pattern": "\\S"
+              }
+            },
+            "not": {
+              "required": [
+                "topic"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "PostRevisionInput": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "x-limit-ref": "PAR-TITLE"
+        },
+        "body": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "image_file_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]+$",
+            "minLength": 1
+          }
+        },
+        "topic": {
+          "type": "string",
+          "enum": [
+            "校园日常",
+            "校园美食",
+            "学习生活",
+            "校园风景",
+            "今日心情"
+          ]
+        },
+        "details": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Details_errand"
+            },
+            {
+              "$ref": "#/$defs/Details_secondhand"
+            },
+            {
+              "$ref": "#/$defs/Details_carpool"
+            },
+            {
+              "$ref": "#/$defs/Details_group_purchase"
+            },
+            {
+              "$ref": "#/$defs/Details_partner"
+            },
+            {
+              "$ref": "#/$defs/Details_help"
+            },
+            {
+              "$ref": "#/$defs/Details_campus_life"
+            }
+          ]
+        }
+      },
+      "required": [
+        "body",
+        "image_file_refs",
+        "details"
+      ],
+      "additionalProperties": false,
+      "x-service-constraint": "按存量category只选择对应Details_schema，不按anyOf试探猜类别；校园生活外标题必填，topic仅生活；category/is_anonymous不作为本批编辑字段"
+    },
+    "PostView": {
+      "type": "object",
+      "properties": {
+        "post_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "errand",
+            "secondhand",
+            "carpool",
+            "group_purchase",
+            "partner",
+            "help",
+            "campus_life"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "x-limit-ref": "PAR-TITLE"
+        },
+        "body": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "is_anonymous": {
+          "type": "boolean"
+        },
+        "author": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/PublicActor"
+            },
+            {
+              "$ref": "#/$defs/AnonymousPostActor"
+            }
+          ]
+        },
+        "business_state": {
+          "type": "string",
+          "enum": [
+            "active",
+            "completed",
+            "expired",
+            "deleted"
+          ]
+        },
+        "moderation_state": {
+          "type": "string",
+          "enum": [
+            "pending",
+            "approved",
+            "rejected"
+          ]
+        },
+        "resource_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "published_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "image_file_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]+$",
+            "minLength": 1
+          }
+        },
+        "topic": {
+          "type": "string",
+          "enum": [
+            "校园日常",
+            "校园美食",
+            "学习生活",
+            "校园风景",
+            "今日心情"
+          ]
+        },
+        "resource_etag": {
+          "type": "string",
+          "pattern": "^\"[^\"\\r\\n]+\"$",
+          "description": "Opaque strong resource validator, including quotes; no weak W/ prefix, wildcard, account or provider identity"
+        },
+        "details": {}
+      },
+      "required": [
+        "post_ref",
+        "category",
+        "title",
+        "body",
+        "is_anonymous",
+        "author",
+        "business_state",
+        "moderation_state",
+        "resource_version",
+        "published_at",
+        "image_file_refs",
+        "resource_etag",
+        "details"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "is_anonymous": {
+                "const": true
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "author": {
+                "$ref": "#/$defs/AnonymousPostActor"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "author": {
+                "$ref": "#/$defs/PublicActor"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "category": {
+                "const": "errand"
+              }
+            },
+            "required": [
+              "category"
+            ]
+          },
+          "then": {
+            "properties": {
+              "details": {
+                "$ref": "#/$defs/Details_errand"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "category": {
+                "const": "secondhand"
+              }
+            },
+            "required": [
+              "category"
+            ]
+          },
+          "then": {
+            "properties": {
+              "details": {
+                "$ref": "#/$defs/Details_secondhand"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "category": {
+                "const": "carpool"
+              }
+            },
+            "required": [
+              "category"
+            ]
+          },
+          "then": {
+            "properties": {
+              "details": {
+                "$ref": "#/$defs/Details_carpool"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "category": {
+                "const": "group_purchase"
+              }
+            },
+            "required": [
+              "category"
+            ]
+          },
+          "then": {
+            "properties": {
+              "details": {
+                "$ref": "#/$defs/Details_group_purchase"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "category": {
+                "const": "partner"
+              }
+            },
+            "required": [
+              "category"
+            ]
+          },
+          "then": {
+            "properties": {
+              "details": {
+                "$ref": "#/$defs/Details_partner"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "category": {
+                "const": "help"
+              }
+            },
+            "required": [
+              "category"
+            ]
+          },
+          "then": {
+            "properties": {
+              "details": {
+                "$ref": "#/$defs/Details_help"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "category": {
+                "const": "campus_life"
+              }
+            },
+            "required": [
+              "category"
+            ]
+          },
+          "then": {
+            "properties": {
+              "details": {
+                "$ref": "#/$defs/Details_campus_life"
+              }
+            }
+          }
+        }
+      ],
+      "x-service-constraints": [
+        "匿名author.post_ref必须等于外层post_ref；schema不比较跨字段值",
+        "非campus_life不得topic；公开可见性/审核版本与结束状态必须由服务端核对",
+        "details按源对象与隐私政策投影白名单，绝非提交内容原样回显；未定地点粒度/失物核验敏感字段不得公开"
+      ]
+    },
+    "ProfileView": {
+      "type": "object",
+      "properties": {
+        "profile_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "nickname": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "bio": {
+          "type": "string",
+          "x-limit-ref": "PAR-TITLE"
+        },
+        "avatar_file_ref": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_-]+$",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "profile_ref",
+        "nickname",
+        "bio",
+        "avatar_file_ref"
+      ],
+      "additionalProperties": false
+    },
+    "CommentInput": {
+      "type": "object",
+      "properties": {
+        "body": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "parent_comment_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "body"
+      ],
+      "additionalProperties": false
+    },
+    "CommentView": {
+      "type": "object",
+      "properties": {
+        "comment_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "post_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "body": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "author": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/PublicActor"
+            },
+            {
+              "$ref": "#/$defs/AnonymousPostActor"
+            }
+          ]
+        },
+        "is_post_author": {
+          "type": "boolean"
+        },
+        "resource_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "resource_etag": {
+          "type": "string",
+          "pattern": "^\"[^\"\\r\\n]+\"$",
+          "description": "Opaque strong resource validator, including quotes; no weak W/ prefix, wildcard, account or provider identity"
+        }
+      },
+      "required": [
+        "comment_ref",
+        "post_ref",
+        "body",
+        "author",
+        "is_post_author",
+        "resource_version",
+        "resource_etag"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "author": {
+                "properties": {
+                  "kind": {
+                    "const": "anonymous"
+                  }
+                },
+                "required": [
+                  "kind"
+                ]
+              }
+            },
+            "required": [
+              "author"
+            ]
+          },
+          "then": {
+            "properties": {
+              "is_post_author": {
+                "const": true
+              }
+            }
+          }
+        }
+      ]
+    },
+    "ToggleInput": {
+      "type": "object",
+      "properties": {
+        "active": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "active"
+      ],
+      "additionalProperties": false
+    },
+    "DecisionInput": {
+      "type": "object",
+      "properties": {
+        "decision": {
+          "type": "string",
+          "enum": [
+            "accept",
+            "reject"
+          ]
+        }
+      },
+      "required": [
+        "decision"
+      ],
+      "additionalProperties": false
+    },
+    "ResponseDecisionInput": {
+      "type": "object",
+      "properties": {
+        "decision": {
+          "type": "string",
+          "enum": [
+            "confirm",
+            "reject"
+          ]
+        }
+      },
+      "required": [
+        "decision"
+      ],
+      "additionalProperties": false
+    },
+    "RequestView": {
+      "type": "object",
+      "properties": {
+        "request_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "pending",
+            "accepted",
+            "rejected"
+          ]
+        },
+        "resource_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "resource_etag": {
+          "type": "string",
+          "pattern": "^\"[^\"\\r\\n]+\"$",
+          "description": "Opaque strong resource validator, including quotes; no weak W/ prefix, wildcard, account or provider identity"
+        }
+      },
+      "required": [
+        "request_ref",
+        "state",
+        "resource_version",
+        "resource_etag"
+      ],
+      "additionalProperties": false
+    },
+    "ConversationView": {
+      "type": "object",
+      "properties": {
+        "conversation_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "public",
+            "post_anonymous"
+          ]
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "pending",
+            "open",
+            "blocked"
+          ]
+        },
+        "participant": {
+          "$ref": "#/$defs/ScopedActor"
+        }
+      },
+      "required": [
+        "conversation_ref",
+        "kind",
+        "state",
+        "participant"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "post_anonymous"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "participant": {
+                "properties": {
+                  "kind": {
+                    "const": "anonymous"
+                  }
+                }
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "participant": {
+                "properties": {
+                  "kind": {
+                    "const": "public"
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "MessageInput": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "client_operation_ref": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_-]+$",
+              "minLength": 1
+            },
+            "kind": {
+              "const": "text"
+            },
+            "text": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "client_operation_ref",
+            "kind",
+            "text"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "client_operation_ref": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_-]+$",
+              "minLength": 1
+            },
+            "kind": {
+              "const": "image"
+            },
+            "image_file_refs": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9_-]+$",
+                "minLength": 1
+              },
+              "minItems": 1
+            }
+          },
+          "required": [
+            "client_operation_ref",
+            "kind",
+            "image_file_refs"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "MessageView": {
+      "type": "object",
+      "properties": {
+        "message_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "conversation_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "sequence": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "author": {
+          "$ref": "#/$defs/ScopedActor"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "text",
+            "image"
+          ]
+        },
+        "text": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "image_file_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]+$",
+            "minLength": 1
+          }
+        },
+        "stored_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "message_ref",
+        "conversation_ref",
+        "sequence",
+        "author",
+        "kind",
+        "stored_at"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "text"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "text"
+            ],
+            "not": {
+              "required": [
+                "image_file_refs"
+              ]
+            }
+          },
+          "else": {
+            "required": [
+              "image_file_refs"
+            ],
+            "not": {
+              "required": [
+                "text"
+              ]
+            },
+            "properties": {
+              "image_file_refs": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "MessageStored": {
+      "type": "object",
+      "properties": {
+        "client_operation_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "conversation_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "message_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "sequence": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "receipt": {
+          "const": "stored"
+        }
+      },
+      "required": [
+        "client_operation_ref",
+        "conversation_ref",
+        "message_ref",
+        "sequence",
+        "receipt"
+      ],
+      "additionalProperties": false
+    },
+    "NotificationView": {
+      "type": "object",
+      "properties": {
+        "notification_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "social",
+            "system",
+            "conversation"
+          ]
+        },
+        "safe_summary": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "resource_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "notification_ref",
+        "kind",
+        "safe_summary",
+        "resource_ref"
+      ],
+      "additionalProperties": false
+    },
+    "ResponseView": {
+      "type": "object",
+      "properties": {
+        "response_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "post_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "pending",
+            "confirmed",
+            "rejected",
+            "cancelled"
+          ]
+        },
+        "resource_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "resource_etag": {
+          "type": "string",
+          "pattern": "^\"[^\"\\r\\n]+\"$",
+          "description": "Opaque strong resource validator, including quotes; no weak W/ prefix, wildcard, account or provider identity"
+        }
+      },
+      "required": [
+        "response_ref",
+        "post_ref",
+        "state",
+        "resource_version",
+        "resource_etag"
+      ],
+      "additionalProperties": false
+    },
+    "ReviewInput": {
+      "type": "object",
+      "properties": {
+        "stars": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "text": {
+          "type": "string",
+          "x-limit-ref": "PAR-TITLE"
+        }
+      },
+      "required": [
+        "stars"
+      ],
+      "additionalProperties": false
+    },
+    "ReviewView": {
+      "type": "object",
+      "properties": {
+        "review_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "completion_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "stars": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "text": {
+          "type": "string",
+          "x-limit-ref": "PAR-TITLE"
+        }
+      },
+      "required": [
+        "review_ref",
+        "completion_ref",
+        "stars"
+      ],
+      "additionalProperties": false
+    },
+    "ActivityView": {
+      "type": "object",
+      "properties": {
+        "activity_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "post_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "admission": {
+          "type": "string",
+          "enum": [
+            "direct",
+            "review"
+          ]
+        },
+        "total_capacity": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "occupied_people": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "open",
+            "closed"
+          ]
+        },
+        "resource_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "resource_etag": {
+          "type": "string",
+          "pattern": "^\"[^\"\\r\\n]+\"$",
+          "description": "Opaque strong resource validator, including quotes; no weak W/ prefix, wildcard, account or provider identity"
+        }
+      },
+      "required": [
+        "activity_ref",
+        "post_ref",
+        "admission",
+        "total_capacity",
+        "occupied_people",
+        "state",
+        "resource_version",
+        "resource_etag"
+      ],
+      "additionalProperties": false
+    },
+    "ApplicationView": {
+      "type": "object",
+      "properties": {
+        "application_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "activity_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "pending",
+            "confirmed",
+            "rejected",
+            "cancelled"
+          ]
+        },
+        "participant": {
+          "$ref": "#/$defs/ScopedActor"
+        },
+        "resource_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "resource_etag": {
+          "type": "string",
+          "pattern": "^\"[^\"\\r\\n]+\"$",
+          "description": "Opaque strong resource validator, including quotes; no weak W/ prefix, wildcard, account or provider identity"
+        }
+      },
+      "required": [
+        "application_ref",
+        "activity_ref",
+        "state",
+        "participant",
+        "resource_version",
+        "resource_etag"
+      ],
+      "additionalProperties": false
+    },
+    "ReportInput": {
+      "type": "object",
+      "properties": {
+        "target_kind": {
+          "type": "string",
+          "enum": [
+            "post",
+            "comment",
+            "message"
+          ]
+        },
+        "target_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "reason": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "target_kind",
+        "target_ref",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    "FeedbackInput": {
+      "type": "object",
+      "properties": {
+        "body": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "body"
+      ],
+      "additionalProperties": false
+    },
+    "FeedbackView": {
+      "type": "object",
+      "properties": {
+        "feedback_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "submitted",
+            "processing",
+            "replied"
+          ]
+        },
+        "body": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "reply": {
+          "type": "string",
+          "x-limit-ref": "PAR-TITLE"
+        },
+        "resource_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "resource_etag": {
+          "type": "string",
+          "pattern": "^\"[^\"\\r\\n]+\"$",
+          "description": "Opaque strong resource validator, including quotes; no weak W/ prefix, wildcard, account or provider identity"
+        }
+      },
+      "required": [
+        "feedback_ref",
+        "state",
+        "body",
+        "resource_version",
+        "resource_etag"
+      ],
+      "additionalProperties": false
+    },
+    "ReviewDecisionInput": {
+      "type": "object",
+      "properties": {
+        "decision": {
+          "type": "string",
+          "enum": [
+            "approve",
+            "reject"
+          ]
+        },
+        "reason_code": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "decision",
+        "reason_code"
+      ],
+      "additionalProperties": false
+    },
+    "ModerationDecisionInput": {
+      "type": "object",
+      "properties": {
+        "content_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "content_fingerprint": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "decision": {
+          "type": "string",
+          "enum": [
+            "approve",
+            "reject"
+          ]
+        },
+        "reason_code": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "content_version",
+        "content_fingerprint",
+        "decision",
+        "reason_code"
+      ],
+      "additionalProperties": false
+    },
+    "VerificationTaskView": {
+      "type": "object",
+      "properties": {
+        "task_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "request": {
+          "$ref": "#/$defs/VerificationView"
+        },
+        "evidence_file_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]+$",
+            "minLength": 1
+          }
+        },
+        "resource_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "resource_etag": {
+          "type": "string",
+          "pattern": "^\"[^\"\\r\\n]+\"$",
+          "description": "Opaque strong resource validator, including quotes; no weak W/ prefix, wildcard, account or provider identity"
+        }
+      },
+      "required": [
+        "task_ref",
+        "request",
+        "evidence_file_refs",
+        "resource_version",
+        "resource_etag"
+      ],
+      "additionalProperties": false
+    },
+    "UploadMetadataInput": {
+      "type": "object",
+      "properties": {
+        "context_kind": {
+          "type": "string",
+          "enum": [
+            "new_post",
+            "post",
+            "conversation",
+            "self_verification"
+          ]
+        },
+        "context_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "declared_mime": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "declared_size_bytes": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "context_kind",
+        "declared_mime",
+        "declared_size_bytes"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "context_kind": {
+                "enum": [
+                  "post",
+                  "conversation"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "context_ref"
+            ]
+          },
+          "else": {
+            "not": {
+              "required": [
+                "context_ref"
+              ]
+            }
+          }
+        }
+      ],
+      "x-service-constraints": [
+        "self_verification只绑定当前本人认证用途，不需要已有申请ID；new_post只绑定当前已认证上传者临时文件，不创建帖子/草稿",
+        "post/conversation必须当前有权对应资源；用途服务端决定，不能将证明切为公开图",
+        "实际提交申请/帖子时在事务内核对文件所有者/安全状态/用途并关联到新资源；不得跨主体引用"
+      ]
+    },
+    "UploadView": {
+      "type": "object",
+      "properties": {
+        "upload_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "scan_state": {
+          "const": "quarantined"
+        },
+        "file_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "upload_ref",
+        "scan_state",
+        "file_ref"
+      ],
+      "additionalProperties": false
+    },
+    "FileAccessView": {
+      "type": "object",
+      "properties": {
+        "file_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "content_type": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "state": {
+          "const": "authorized_for_current_request"
+        }
+      },
+      "required": [
+        "file_ref",
+        "content_type",
+        "state"
+      ],
+      "additionalProperties": false
+    },
+    "ModerationEvent": {
+      "type": "object",
+      "properties": {
+        "event_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "resource_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "content_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "content_fingerprint": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "result": {
+          "type": "string",
+          "enum": [
+            "approved",
+            "rejected"
+          ]
+        }
+      },
+      "required": [
+        "event_ref",
+        "resource_ref",
+        "content_version",
+        "content_fingerprint",
+        "result"
+      ],
+      "additionalProperties": false
+    },
+    "Page_SessionView": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/SessionView"
+          }
+        },
+        "next_cursor": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_-]+$",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "items",
+        "next_cursor"
+      ],
+      "additionalProperties": false
+    },
+    "Page_CategoryView": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CategoryView"
+          }
+        },
+        "next_cursor": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_-]+$",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "items",
+        "next_cursor"
+      ],
+      "additionalProperties": false
+    },
+    "Page_PostView": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/PostView"
+          }
+        },
+        "next_cursor": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_-]+$",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "items",
+        "next_cursor"
+      ],
+      "additionalProperties": false
+    },
+    "Page_CommentView": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CommentView"
+          }
+        },
+        "next_cursor": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_-]+$",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "items",
+        "next_cursor"
+      ],
+      "additionalProperties": false
+    },
+    "Page_ConversationView": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ConversationView"
+          }
+        },
+        "next_cursor": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_-]+$",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "items",
+        "next_cursor"
+      ],
+      "additionalProperties": false
+    },
+    "Page_MessageView": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/MessageView"
+          }
+        },
+        "next_cursor": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_-]+$",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "items",
+        "next_cursor"
+      ],
+      "additionalProperties": false
+    },
+    "Page_NotificationView": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/NotificationView"
+          }
+        },
+        "next_cursor": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_-]+$",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "items",
+        "next_cursor"
+      ],
+      "additionalProperties": false
+    },
+    "Page_ReviewView": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ReviewView"
+          }
+        },
+        "next_cursor": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_-]+$",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "items",
+        "next_cursor"
+      ],
+      "additionalProperties": false
+    },
+    "Page_ApplicationView": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ApplicationView"
+          }
+        },
+        "next_cursor": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_-]+$",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "items",
+        "next_cursor"
+      ],
+      "additionalProperties": false
+    },
+    "WsSend": {
+      "type": "object",
+      "properties": {
+        "protocol_version": {
+          "const": "1"
+        },
+        "type": {
+          "const": "message.send"
+        },
+        "conversation_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "payload": {
+          "$ref": "#/$defs/MessageInput"
+        }
+      },
+      "required": [
+        "protocol_version",
+        "type",
+        "conversation_ref",
+        "payload"
+      ],
+      "additionalProperties": false
+    },
+    "WsStored": {
+      "type": "object",
+      "properties": {
+        "protocol_version": {
+          "const": "1"
+        },
+        "type": {
+          "const": "message.stored"
+        },
+        "payload": {
+          "$ref": "#/$defs/MessageStored"
+        }
+      },
+      "required": [
+        "protocol_version",
+        "type",
+        "payload"
+      ],
+      "additionalProperties": false
+    },
+    "WsMessage": {
+      "type": "object",
+      "properties": {
+        "protocol_version": {
+          "const": "1"
+        },
+        "type": {
+          "const": "message.event"
+        },
+        "payload": {
+          "$ref": "#/$defs/MessageView"
+        }
+      },
+      "required": [
+        "protocol_version",
+        "type",
+        "payload"
+      ],
+      "additionalProperties": false
+    },
+    "WsSubscribe": {
+      "type": "object",
+      "properties": {
+        "protocol_version": {
+          "const": "1"
+        },
+        "type": {
+          "const": "conversation.subscribe"
+        },
+        "conversation_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "after_sequence": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "protocol_version",
+        "type",
+        "conversation_ref",
+        "after_sequence"
+      ],
+      "additionalProperties": false
+    },
+    "WsSyncRequired": {
+      "type": "object",
+      "properties": {
+        "protocol_version": {
+          "const": "1"
+        },
+        "type": {
+          "const": "sync.required"
+        },
+        "conversation_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "minLength": 1
+        },
+        "after_sequence": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "protocol_version",
+        "type",
+        "conversation_ref",
+        "after_sequence"
+      ],
+      "additionalProperties": false
+    },
+    "WsRevoked": {
+      "type": "object",
+      "properties": {
+        "protocol_version": {
+          "const": "1"
+        },
+        "type": {
+          "const": "session.revoked"
+        }
+      },
+      "required": [
+        "protocol_version",
+        "type"
+      ],
+      "additionalProperties": false
+    },
+    "WsError": {
+      "type": "object",
+      "properties": {
+        "protocol_version": {
+          "const": "1"
+        },
+        "type": {
+          "const": "error"
+        },
+        "payload": {
+          "$ref": "#/$defs/Error"
+        }
+      },
+      "required": [
+        "protocol_version",
+        "type",
+        "payload"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

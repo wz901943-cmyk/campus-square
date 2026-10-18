@@ -1,0 +1,14 @@
+{
+  "repositories_checked": 15,
+  "tracked_files_checked": 3964,
+  "original_source_files_checked": 34,
+  "content_mtime_HEAD_and_local_status_unchanged": true,
+  "changed_workspaces": [],
+  "before_manifest_sha256": "11a045b94d90df1d7c162e908b413c1c05ea6d6c584610b1302ade7221a2b112",
+  "after_manifest_sha256": "11a045b94d90df1d7c162e908b413c1c05ea6d6c584610b1302ade7221a2b112",
+  "scope": "Existing workspaces/local Git tracked state; authorized remote PR19 merge separately recorded, no existing local branch changed",
+  "full_manifests_local_only": [
+    "D:/suyin/m0-06-tools-20261018/protected_before.json",
+    "D:/suyin/m0-06-tools-20261018/protected_after.json"
+  ]
+}

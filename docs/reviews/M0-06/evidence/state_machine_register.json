@@ -1,0 +1,242 @@
+{
+  "transitions": [
+    {
+      "id": "ST-01",
+      "domain": "post.business",
+      "from_state": "active",
+      "event": "owner_complete",
+      "to_state": "completed",
+      "guards": "本人且版本一致；不生成双方评价资格",
+      "invariant": "ordinary_completion_only",
+      "permission_rule": "PM-05"
+    },
+    {
+      "id": "ST-02",
+      "domain": "post.business",
+      "from_state": "active",
+      "event": "expiry_due",
+      "to_state": "expired",
+      "guards": "服务端时钟/已定过期条件；有限幂等重试",
+      "invariant": "no_reopen",
+      "permission_rule": "PM-05"
+    },
+    {
+      "id": "ST-03",
+      "domain": "post.business",
+      "from_state": "active|completed|expired",
+      "event": "delete",
+      "to_state": "deleted",
+      "guards": "有权本人/任务，版本一致；引用同步受限",
+      "invariant": "no_reopen",
+      "permission_rule": "PM-05"
+    },
+    {
+      "id": "ST-04",
+      "domain": "post.content",
+      "from_state": "current",
+      "event": "authorized_edit",
+      "to_state": "next_version",
+      "guards": "可编辑字段/分类合同齐备；content_version递增并进入pending审核",
+      "invariant": "business_state_unchanged",
+      "permission_rule": "PM-05"
+    },
+    {
+      "id": "ST-05",
+      "domain": "post.moderation",
+      "from_state": "pending",
+      "event": "approve_matching_version",
+      "to_state": "approved",
+      "guards": "受派审核/已认证适配器；版本+指纹匹配",
+      "invariant": "cannot_change_business_state",
+      "permission_rule": "PM-30"
+    },
+    {
+      "id": "ST-06",
+      "domain": "post.moderation",
+      "from_state": "pending",
+      "event": "reject_matching_version",
+      "to_state": "rejected",
+      "guards": "同上；必要理由仅本人/任务可见",
+      "invariant": "cannot_change_business_state",
+      "permission_rule": "PM-30"
+    },
+    {
+      "id": "ST-07",
+      "domain": "post.moderation",
+      "from_state": "any",
+      "event": "stale_version_or_fingerprint",
+      "to_state": "unchanged",
+      "guards": "旧回调/旧任务即使approve也不得覆盖",
+      "invariant": "reject_stale_result",
+      "permission_rule": "PM-30"
+    },
+    {
+      "id": "ST-08",
+      "domain": "message.request",
+      "from_state": "pending",
+      "event": "recipient_accept",
+      "to_state": "accepted",
+      "guards": "接收方当前身份/联系限制与版本核对",
+      "invariant": "sender_cannot_accept",
+      "permission_rule": "PM-14"
+    },
+    {
+      "id": "ST-09",
+      "domain": "message.request",
+      "from_state": "pending",
+      "event": "recipient_reject",
+      "to_state": "rejected",
+      "guards": "接收方有权；拒绝后不自动重开",
+      "invariant": "no_automatic_reopen",
+      "permission_rule": "PM-14"
+    },
+    {
+      "id": "ST-10",
+      "domain": "conversation",
+      "from_state": "open",
+      "event": "send",
+      "to_state": "open",
+      "guards": "当前成员且允许联系、文件合格；先持久化",
+      "invariant": "stored_not_read",
+      "permission_rule": "PM-15"
+    },
+    {
+      "id": "ST-11",
+      "domain": "conversation",
+      "from_state": "open",
+      "event": "block_or_revoke",
+      "to_state": "blocked_or_revoked",
+      "guards": "每次发送/补拉/订阅/文件重新鉴权；旧历史另受合同",
+      "invariant": "no_permission_from_old_socket",
+      "permission_rule": "PM-18"
+    },
+    {
+      "id": "ST-12",
+      "domain": "response",
+      "from_state": "pending",
+      "event": "owner_confirm",
+      "to_state": "confirmed",
+      "guards": "本人申请有效；本帖作者；容量适用时原子整笔核对",
+      "invariant": "not_mutual_completion",
+      "permission_rule": "PM-20"
+    },
+    {
+      "id": "ST-13",
+      "domain": "response",
+      "from_state": "pending",
+      "event": "owner_reject",
+      "to_state": "rejected",
+      "guards": "对象/版本/状态一致",
+      "invariant": "no_capacity_allocation",
+      "permission_rule": "PM-20"
+    },
+    {
+      "id": "ST-14",
+      "domain": "response",
+      "from_state": "pending|confirmed",
+      "event": "applicant_cancel",
+      "to_state": "cancelled",
+      "guards": "本人；具体场景可取消；成功后才释放已有占额",
+      "invariant": "release_exactly_once",
+      "permission_rule": "PM-20"
+    },
+    {
+      "id": "ST-15",
+      "domain": "activity.application",
+      "from_state": "absent",
+      "event": "apply_direct",
+      "to_state": "confirmed",
+      "guards": "本人资格、活动open、原子容量校验；发起人已计入",
+      "invariant": "allocate_once",
+      "permission_rule": "PM-22"
+    },
+    {
+      "id": "ST-16",
+      "domain": "activity.application",
+      "from_state": "absent",
+      "event": "apply_review",
+      "to_state": "pending",
+      "guards": "本人资格且活动open；不预占正式名额",
+      "invariant": "pending_zero_allocation",
+      "permission_rule": "PM-22"
+    },
+    {
+      "id": "ST-17",
+      "domain": "activity.application",
+      "from_state": "pending",
+      "event": "organizer_accept",
+      "to_state": "confirmed",
+      "guards": "组织者权限、当前资格、版本及容量在同一事务核对",
+      "invariant": "allocate_once",
+      "permission_rule": "PM-22"
+    },
+    {
+      "id": "ST-18",
+      "domain": "activity.application",
+      "from_state": "pending",
+      "event": "organizer_reject",
+      "to_state": "rejected",
+      "guards": "对应组织者且版本一致",
+      "invariant": "pending_zero_allocation",
+      "permission_rule": "PM-22"
+    },
+    {
+      "id": "ST-19",
+      "domain": "activity.application",
+      "from_state": "pending|confirmed",
+      "event": "authorized_withdraw",
+      "to_state": "cancelled",
+      "guards": "本人且退出分支合同允许；版本一致",
+      "invariant": "release_exactly_once",
+      "permission_rule": "PM-22"
+    },
+    {
+      "id": "ST-20",
+      "domain": "completion.fact",
+      "from_state": "one_or_zero_confirmations",
+      "event": "real_party_confirm",
+      "to_state": "one_or_two_confirmations",
+      "guards": "同记录真实参与一方；每方独立事实唯一",
+      "invariant": "two_distinct_parties_required",
+      "permission_rule": "PM-24"
+    },
+    {
+      "id": "ST-21",
+      "domain": "review",
+      "from_state": "absent",
+      "event": "eligible_party_review",
+      "to_state": "one_effective_review",
+      "guards": "真实双方完成同记录，每方一次，1至5星",
+      "invariant": "no_anonymous_real_identity_projection",
+      "permission_rule": "PM-24"
+    },
+    {
+      "id": "ST-22",
+      "domain": "upload",
+      "from_state": "quarantined",
+      "event": "verified_scan_and_privacy_processing",
+      "to_state": "approved_or_rejected",
+      "guards": "真实格式/恶意检测/审核/EXIF处理/资源用途齐备；服务不可用不放行",
+      "invariant": "metadata_never_implies_safe",
+      "permission_rule": "PM-27"
+    },
+    {
+      "id": "ST-23",
+      "domain": "authorization",
+      "from_state": "valid",
+      "event": "freeze_delete_or_revoke",
+      "to_state": "invalid",
+      "guards": "账号/会话/任务当前状态改变；HTTP/WS/文件同约束",
+      "invariant": "deny_existing_credentials",
+      "permission_rule": "PM-36"
+    }
+  ],
+  "forbidden_transitions": [
+    "deleted/completed/expired -> active by moderation callback",
+    "rejected request -> accepted without approved new transition",
+    "unaccepted request -> normal message delivery",
+    "single party confirmation -> mutual review eligibility",
+    "quarantined file -> public/DM delivery merely after metadata registration"
+  ],
+  "business_runtime_tests": "not_run"
+}

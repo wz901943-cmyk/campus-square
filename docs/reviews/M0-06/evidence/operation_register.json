@@ -1,0 +1,1435 @@
+{
+  "task": "M0-06",
+  "parent": "6e2dfae5b1ecd5cf05c7541d7087c8ab1cdb1091",
+  "main_observed": "6e2dfae5b1ecd5cf05c7541d7087c8ab1cdb1091",
+  "operations": [
+    {
+      "id": "API-001",
+      "method": "GET",
+      "path": "/api/v1/me",
+      "title": "本人身份投影",
+      "permission_rules": [
+        "PM-11"
+      ],
+      "request_schema": null,
+      "response_schema": "MeView",
+      "identity_and_object_preconditions": "有效本人会话；不输出外部subject、凭据或后台映射",
+      "state_preconditions": "账号/会话当前可用",
+      "idempotency": "none",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED"
+      ],
+      "implementation_gates": [],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-002",
+      "method": "GET",
+      "path": "/api/v1/me/sessions",
+      "title": "本人会话列表",
+      "permission_rules": [
+        "PM-37"
+      ],
+      "request_schema": null,
+      "response_schema": "Page_SessionView",
+      "identity_and_object_preconditions": "本人；仅本人会话元数据",
+      "state_preconditions": "旧撤销会话不能用来查询",
+      "idempotency": "none",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED"
+      ],
+      "implementation_gates": [],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-003",
+      "method": "DELETE",
+      "path": "/api/v1/me/sessions/{session_ref}",
+      "title": "撤销本人设备会话",
+      "permission_rules": [
+        "PM-37"
+      ],
+      "request_schema": null,
+      "response_schema": "CommandAck",
+      "identity_and_object_preconditions": "本人且session属于本人；不能撤他人",
+      "state_preconditions": "当前本人校验",
+      "idempotency": "natural_resource",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-004",
+      "method": "POST",
+      "path": "/api/v1/verification-requests",
+      "title": "首次学生/校友认证申请",
+      "permission_rules": [
+        "PM-03"
+      ],
+      "request_schema": "VerificationInput",
+      "response_schema": "VerificationView",
+      "identity_and_object_preconditions": "本人；证据文件为本人私密认证用途且安全合格",
+      "state_preconditions": "未认证；不能客户端指定通过结果",
+      "idempotency": "operation_key",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [
+        "G-DATA",
+        "G-IDENTITY"
+      ],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-005",
+      "method": "GET",
+      "path": "/api/v1/verification-requests/{request_ref}",
+      "title": "本人认证状态",
+      "permission_rules": [
+        "PM-03"
+      ],
+      "request_schema": null,
+      "response_schema": "VerificationView",
+      "identity_and_object_preconditions": "本人申请或独立审核任务另走后台路由",
+      "state_preconditions": "当前会话有效",
+      "idempotency": "none",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED"
+      ],
+      "implementation_gates": [],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-006",
+      "method": "POST",
+      "path": "/api/v1/me/alumni-conversions",
+      "title": "学生申请转校友",
+      "permission_rules": [
+        "PM-08"
+      ],
+      "request_schema": "ConversionInput",
+      "response_schema": "VerificationView",
+      "identity_and_object_preconditions": "本人已认证学生，最小证明",
+      "state_preconditions": "审核前身份不变，审核后保留历史",
+      "idempotency": "operation_key",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [
+        "G-DATA"
+      ],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-007",
+      "method": "GET",
+      "path": "/api/v1/me/privacy-settings",
+      "title": "本人已定隐私字段",
+      "permission_rules": [
+        "PM-11"
+      ],
+      "request_schema": null,
+      "response_schema": "PrivacyView",
+      "identity_and_object_preconditions": "本人，仅已定关注/点赞名单可见范围",
+      "state_preconditions": "默认private；无认证/平台角色自改",
+      "idempotency": "none",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED"
+      ],
+      "implementation_gates": [],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-008",
+      "method": "PATCH",
+      "path": "/api/v1/me/privacy-settings",
+      "title": "修改已定隐私字段",
+      "permission_rules": [
+        "PM-11"
+      ],
+      "request_schema": "PrivacyInput",
+      "response_schema": "PrivacyView",
+      "identity_and_object_preconditions": "本人；逐项可见性，不扩展新兴趣/主页能力",
+      "state_preconditions": "当前版本一致",
+      "idempotency": "operation_key",
+      "optimistic_version_required": true,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-009",
+      "method": "POST",
+      "path": "/api/v1/me/deletion-requests",
+      "title": "本人注销请求",
+      "permission_rules": [
+        "PM-38"
+      ],
+      "request_schema": "DeletionInput",
+      "response_schema": "CommandAck",
+      "identity_and_object_preconditions": "本人经获准安全确认；保留D044两选择",
+      "state_preconditions": "仅请求事实；真实清理/留存不得凭请求直接执行",
+      "idempotency": "operation_key",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [
+        "G-DATA",
+        "G-IDENTITY"
+      ],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-010",
+      "method": "GET",
+      "path": "/api/v1/categories",
+      "title": "七类枚举",
+      "permission_rules": [
+        "PM-01"
+      ],
+      "request_schema": null,
+      "response_schema": "Page_CategoryView",
+      "identity_and_object_preconditions": "已登录且获准浏览",
+      "state_preconditions": "固定七主类，无第八类",
+      "idempotency": "none",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED"
+      ],
+      "implementation_gates": [],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-011",
+      "method": "GET",
+      "path": "/api/v1/posts",
+      "title": "帖子列表与组合搜索",
+      "permission_rules": [
+        "PM-01"
+      ],
+      "request_schema": null,
+      "response_schema": "Page_PostView",
+      "identity_and_object_preconditions": "按当前可见性筛选；匿名安全DTO；不支持按真实作者查匿名历史",
+      "state_preconditions": "审核版本有效且符合活跃筛选",
+      "idempotency": "none",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED"
+      ],
+      "implementation_gates": [],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-012",
+      "method": "POST",
+      "path": "/api/v1/posts",
+      "title": "七类发布输入合同",
+      "permission_rules": [
+        "PM-05"
+      ],
+      "request_schema": "PostInput",
+      "response_schema": "CommandAck",
+      "identity_and_object_preconditions": "已认证学生/合格校友；文件用途/归属/安全与分类字段合同齐备",
+      "state_preconditions": "真实保存后返回pending_review或applied；不承诺立即公开",
+      "idempotency": "operation_key",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [
+        "G-FORM",
+        "G-FILE"
+      ],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-013",
+      "method": "GET",
+      "path": "/api/v1/posts/{post_ref}",
+      "title": "帖子详情",
+      "permission_rules": [
+        "PM-01"
+      ],
+      "request_schema": null,
+      "response_schema": "PostView",
+      "identity_and_object_preconditions": "当前资源可见；结束不自动等于不可查看；私密/删除对无权者统一不可用",
+      "state_preconditions": "审核/业务状态分别判断",
+      "idempotency": "none",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED"
+      ],
+      "implementation_gates": [],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-014",
+      "method": "PATCH",
+      "path": "/api/v1/posts/{post_ref}",
+      "title": "本人内容新版本编辑",
+      "permission_rules": [
+        "PM-05"
+      ],
+      "request_schema": "PostRevisionInput",
+      "response_schema": "CommandAck",
+      "identity_and_object_preconditions": "本人且合格身份；使用存量分类的字段schema；本批不接受改分类/匿名身份",
+      "state_preconditions": "If-Match；内容版本递增并重审；无重新上架",
+      "idempotency": "operation_key",
+      "optimistic_version_required": true,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [
+        "G-FORM",
+        "G-FILE"
+      ],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-015",
+      "method": "DELETE",
+      "path": "/api/v1/posts/{post_ref}",
+      "title": "本人帖子删除",
+      "permission_rules": [
+        "PM-05"
+      ],
+      "request_schema": null,
+      "response_schema": "CommandAck",
+      "identity_and_object_preconditions": "本人或另行授权任务；公开与文件引用同步受限",
+      "state_preconditions": "If-Match；删除终止活跃显示",
+      "idempotency": "natural_resource",
+      "optimistic_version_required": true,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [
+        "G-DATA"
+      ],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-016",
+      "method": "POST",
+      "path": "/api/v1/posts/{post_ref}/completion",
+      "title": "普通帖子完成",
+      "permission_rules": [
+        "PM-05"
+      ],
+      "request_schema": "Empty",
+      "response_schema": "CommandAck",
+      "identity_and_object_preconditions": "本人；不产生双方评价资格",
+      "state_preconditions": "If-Match，active到completed且不重新激活",
+      "idempotency": "operation_key",
+      "optimistic_version_required": true,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-017",
+      "method": "GET",
+      "path": "/api/v1/posts/{post_ref}/comments",
+      "title": "同帖评论稳定分页",
+      "permission_rules": [
+        "PM-09"
+      ],
+      "request_schema": null,
+      "response_schema": "Page_CommentView",
+      "identity_and_object_preconditions": "可访问帖子；匿名作者与普通参与者投影分开",
+      "state_preconditions": "仅获准评论/占位",
+      "idempotency": "none",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED"
+      ],
+      "implementation_gates": [],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-018",
+      "method": "POST",
+      "path": "/api/v1/posts/{post_ref}/comments",
+      "title": "文本评论与同帖回复",
+      "permission_rules": [
+        "PM-09"
+      ],
+      "request_schema": "CommentInput",
+      "response_schema": "CommandAck",
+      "identity_and_object_preconditions": "已认证；父评论必须属于路径同帖；服务端决定作者标识",
+      "state_preconditions": "可互动且必要审核通过才公开",
+      "idempotency": "operation_key",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-019",
+      "method": "DELETE",
+      "path": "/api/v1/comments/{comment_ref}",
+      "title": "本人评论删除",
+      "permission_rules": [
+        "PM-10"
+      ],
+      "request_schema": null,
+      "response_schema": "CommandAck",
+      "identity_and_object_preconditions": "本人评论；子回复不连带获得删除权",
+      "state_preconditions": "If-Match，引用占位/留存按后续数据合同",
+      "idempotency": "natural_resource",
+      "optimistic_version_required": true,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [
+        "G-DATA"
+      ],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-020",
+      "method": "PUT",
+      "path": "/api/v1/comments/{comment_ref}/like",
+      "title": "评论点赞状态",
+      "permission_rules": [
+        "PM-09"
+      ],
+      "request_schema": "ToggleInput",
+      "response_schema": "CommandAck",
+      "identity_and_object_preconditions": "已认证且可互动，私密行为名单不输出",
+      "state_preconditions": "active为目标状态，不是反转命令",
+      "idempotency": "natural_resource",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-021",
+      "method": "PUT",
+      "path": "/api/v1/posts/{post_ref}/like",
+      "title": "帖子点赞状态",
+      "permission_rules": [
+        "PM-13"
+      ],
+      "request_schema": "ToggleInput",
+      "response_schema": "CommandAck",
+      "identity_and_object_preconditions": "已认证且帖子当前允许互动",
+      "state_preconditions": "同用户同对象唯一；不泄漏隐藏名单",
+      "idempotency": "natural_resource",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-022",
+      "method": "PUT",
+      "path": "/api/v1/posts/{post_ref}/bookmark",
+      "title": "本人收藏状态",
+      "permission_rules": [
+        "PM-13"
+      ],
+      "request_schema": "ToggleInput",
+      "response_schema": "CommandAck",
+      "identity_and_object_preconditions": "已认证；仅本人结果",
+      "state_preconditions": "资源可访问，active为目标状态",
+      "idempotency": "natural_resource",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-023",
+      "method": "GET",
+      "path": "/api/v1/profiles/{profile_ref}",
+      "title": "公开资料最小投影",
+      "permission_rules": [
+        "PM-12"
+      ],
+      "request_schema": null,
+      "response_schema": "ProfileView",
+      "identity_and_object_preconditions": "依当前隐私，不含匿名历史、默认隐藏名单",
+      "state_preconditions": "profile_ref是公开资料引用，不是匿名作者/内部user映射",
+      "idempotency": "none",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED"
+      ],
+      "implementation_gates": [],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-024",
+      "method": "PUT",
+      "path": "/api/v1/profiles/{profile_ref}/follow",
+      "title": "关注真实公开资料",
+      "permission_rules": [
+        "PM-13"
+      ],
+      "request_schema": "ToggleInput",
+      "response_schema": "CommandAck",
+      "identity_and_object_preconditions": "已认证；只接受可见真实公开profile，不把匿名上下文转换成真实账号",
+      "state_preconditions": "目标可联系/可关注规则满足",
+      "idempotency": "natural_resource",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-025",
+      "method": "POST",
+      "path": "/api/v1/posts/{post_ref}/contact-requests",
+      "title": "帖子上下文联系请求",
+      "permission_rules": [
+        "PM-14",
+        "PM-19"
+      ],
+      "request_schema": "Empty",
+      "response_schema": "RequestView",
+      "identity_and_object_preconditions": "已认证；联系设置/拉黑核对；匿名仅创建帖子绑定上下文",
+      "state_preconditions": "请求pending不等于会话已开放；不含首条正文或图片",
+      "idempotency": "operation_key",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-026",
+      "method": "POST",
+      "path": "/api/v1/message-requests/{request_ref}/decisions",
+      "title": "接收方接受或拒绝请求",
+      "permission_rules": [
+        "PM-14"
+      ],
+      "request_schema": "DecisionInput",
+      "response_schema": "RequestView",
+      "identity_and_object_preconditions": "本人是当前请求接收方；发送方不可代接受",
+      "state_preconditions": "If-Match；pending到accepted/rejected，当前联系规则再核对",
+      "idempotency": "operation_key",
+      "optimistic_version_required": true,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-027",
+      "method": "GET",
+      "path": "/api/v1/conversations",
+      "title": "本人获准会话列表",
+      "permission_rules": [
+        "PM-16"
+      ],
+      "request_schema": null,
+      "response_schema": "Page_ConversationView",
+      "identity_and_object_preconditions": "当前成员/会话授权；每项按真实/匿名上下文投影",
+      "state_preconditions": "未接受请求不能混作open会话",
+      "idempotency": "none",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED"
+      ],
+      "implementation_gates": [],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-028",
+      "method": "GET",
+      "path": "/api/v1/conversations/{conversation_ref}/messages",
+      "title": "本会话授权增量补拉",
+      "permission_rules": [
+        "PM-16"
+      ],
+      "request_schema": null,
+      "response_schema": "Page_MessageView",
+      "identity_and_object_preconditions": "当前成员；after_sequence只在本会话有效；逐项重新鉴权",
+      "state_preconditions": "撤权/冻结拒绝；拉黑后旧历史待独立合同",
+      "idempotency": "none",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED"
+      ],
+      "implementation_gates": [
+        "G-HISTORY"
+      ],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-029",
+      "method": "POST",
+      "path": "/api/v1/conversations/{conversation_ref}/messages",
+      "title": "可靠文本/图片发送",
+      "permission_rules": [
+        "PM-15",
+        "PM-18"
+      ],
+      "request_schema": "MessageInput",
+      "response_schema": "MessageStored",
+      "identity_and_object_preconditions": "当前成员且允许发送；请求已接受/联系授权满足；未拉黑；图片合格且私有",
+      "state_preconditions": "先持久化，再stored ACK；幂等跨HTTP/WS统一",
+      "idempotency": "message_operation",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [
+        "G-FILE"
+      ],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-030",
+      "method": "PUT",
+      "path": "/api/v1/conversations/{conversation_ref}/contact-block",
+      "title": "会话上下文联系限制",
+      "permission_rules": [
+        "PM-18"
+      ],
+      "request_schema": "ToggleInput",
+      "response_schema": "CommandAck",
+      "identity_and_object_preconditions": "本人成员；身份域内部执行，禁止公开真实映射",
+      "state_preconditions": "阻断后续发送；解除权限/旧历史不从active=false推定",
+      "idempotency": "natural_resource",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [
+        "G-HISTORY"
+      ],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-031",
+      "method": "GET",
+      "path": "/api/v1/notifications",
+      "title": "本人通知最小投影",
+      "permission_rules": [
+        "PM-26"
+      ],
+      "request_schema": null,
+      "response_schema": "Page_NotificationView",
+      "identity_and_object_preconditions": "本人授权通知；匿名来源不以真实昵称/头像/ID输出",
+      "state_preconditions": "只站内事实；不假设推送送达",
+      "idempotency": "none",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED"
+      ],
+      "implementation_gates": [],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-032",
+      "method": "POST",
+      "path": "/api/v1/posts/{post_ref}/responses",
+      "title": "本人单人意向",
+      "permission_rules": [
+        "PM-20"
+      ],
+      "request_schema": "Empty",
+      "response_schema": "ResponseView",
+      "identity_and_object_preconditions": "合格本人，帖子可响应；多人代申请分支仍无公开请求合同",
+      "state_preconditions": "pending仅为申请，不占额/不形成双方完成",
+      "idempotency": "operation_key",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [
+        "G-SCENE"
+      ],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-033",
+      "method": "POST",
+      "path": "/api/v1/responses/{response_ref}/decisions",
+      "title": "本帖作者确认或拒绝意向",
+      "permission_rules": [
+        "PM-20"
+      ],
+      "request_schema": "ResponseDecisionInput",
+      "response_schema": "ResponseView",
+      "identity_and_object_preconditions": "当前帖子所有者；资格及状态核对",
+      "state_preconditions": "If-Match；拼车按整笔容量，确认非双方完成",
+      "idempotency": "operation_key",
+      "optimistic_version_required": true,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [
+        "G-SCENE"
+      ],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-034",
+      "method": "POST",
+      "path": "/api/v1/responses/{response_ref}/cancellations",
+      "title": "申请人撤回/取消",
+      "permission_rules": [
+        "PM-20"
+      ],
+      "request_schema": "Empty",
+      "response_schema": "ResponseView",
+      "identity_and_object_preconditions": "本人申请；未定场景取消分支不擅自放行",
+      "state_preconditions": "If-Match；已占额只在原子取消成功后释放",
+      "idempotency": "operation_key",
+      "optimistic_version_required": true,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [
+        "G-SCENE"
+      ],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-035",
+      "method": "POST",
+      "path": "/api/v1/completion-records/{completion_ref}/confirmations",
+      "title": "真实参与者单方确认完成",
+      "permission_rules": [
+        "PM-24"
+      ],
+      "request_schema": "Empty",
+      "response_schema": "CommandAck",
+      "identity_and_object_preconditions": "当前记录的真实一方；行为人服务端确定",
+      "state_preconditions": "每方一次确认；两方分别确认才产生互评资格",
+      "idempotency": "operation_key",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-036",
+      "method": "POST",
+      "path": "/api/v1/completion-records/{completion_ref}/reviews",
+      "title": "合格双方最小评价",
+      "permission_rules": [
+        "PM-24"
+      ],
+      "request_schema": "ReviewInput",
+      "response_schema": "ReviewView",
+      "identity_and_object_preconditions": "真实双方分别确认同一完成；每方最多一条有效评价；无同行自动资格",
+      "state_preconditions": "1至5星，4/5好评；争议无效判定另行合同",
+      "idempotency": "operation_key",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [
+        "G-REVIEW"
+      ],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-037",
+      "method": "GET",
+      "path": "/api/v1/completion-records/{completion_ref}/reviews",
+      "title": "获准参与者评价记录",
+      "permission_rules": [
+        "PM-25"
+      ],
+      "request_schema": null,
+      "response_schema": "Page_ReviewView",
+      "identity_and_object_preconditions": "仅当前记录获准参与者；不能当真实主页匿名历史接口",
+      "state_preconditions": "公共聚合投影未具备前不开放匿名差分",
+      "idempotency": "none",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED"
+      ],
+      "implementation_gates": [
+        "G-REVIEW"
+      ],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-038",
+      "method": "GET",
+      "path": "/api/v1/activities/{activity_ref}",
+      "title": "基础活动公开信息",
+      "permission_rules": [
+        "PM-22"
+      ],
+      "request_schema": null,
+      "response_schema": "ActivityView",
+      "identity_and_object_preconditions": "当前活动可见；人数不泄漏成员身份",
+      "state_preconditions": "总人数含发起人，正式occupied_people同口径",
+      "idempotency": "none",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED"
+      ],
+      "implementation_gates": [],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-039",
+      "method": "POST",
+      "path": "/api/v1/activities/{activity_ref}/applications",
+      "title": "本人活动报名",
+      "permission_rules": [
+        "PM-22"
+      ],
+      "request_schema": "Empty",
+      "response_schema": "ApplicationView",
+      "identity_and_object_preconditions": "当前合格学生/校友资格，单人本人；组织者不得重复自占名额",
+      "state_preconditions": "direct原子占额；review保存pending不占额",
+      "idempotency": "operation_key",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [
+        "G-SCENE"
+      ],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-040",
+      "method": "POST",
+      "path": "/api/v1/activity-applications/{application_ref}/decisions",
+      "title": "组织者审核报名",
+      "permission_rules": [
+        "PM-22"
+      ],
+      "request_schema": "DecisionInput",
+      "response_schema": "ApplicationView",
+      "identity_and_object_preconditions": "仅对应组织者与审核模式；当前资格再核对",
+      "state_preconditions": "If-Match；接受整笔占额且不超量；拒绝不占额",
+      "idempotency": "operation_key",
+      "optimistic_version_required": true,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [
+        "G-SCENE"
+      ],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-041",
+      "method": "POST",
+      "path": "/api/v1/activity-applications/{application_ref}/withdrawals",
+      "title": "本人退出活动",
+      "permission_rules": [
+        "PM-22"
+      ],
+      "request_schema": "Empty",
+      "response_schema": "ApplicationView",
+      "identity_and_object_preconditions": "本人报名；依活动状态/退出合同",
+      "state_preconditions": "If-Match；取消成功才释放，重复不重复扣减",
+      "idempotency": "operation_key",
+      "optimistic_version_required": true,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [
+        "G-SCENE"
+      ],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-042",
+      "method": "GET",
+      "path": "/api/v1/activities/{activity_ref}/applications",
+      "title": "本人或组织者必要名单",
+      "permission_rules": [
+        "PM-23"
+      ],
+      "request_schema": null,
+      "response_schema": "Page_ApplicationView",
+      "identity_and_object_preconditions": "本人只本人记录；组织者仅本活动必要局部参与者；其他人拒绝全名单",
+      "state_preconditions": "不含证明/完整联系方式或匿名真实关联",
+      "idempotency": "none",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED"
+      ],
+      "implementation_gates": [],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-043",
+      "method": "POST",
+      "path": "/api/v1/reports",
+      "title": "内容/消息必要举报",
+      "permission_rules": [
+        "PM-30"
+      ],
+      "request_schema": "ReportInput",
+      "response_schema": "CommandAck",
+      "identity_and_object_preconditions": "可访问/获准参与的目标；私信仅当前会话必要片段，不扩展后台全历史",
+      "state_preconditions": "仅保存举报事实与受派处理，不公开敏感正文",
+      "idempotency": "operation_key",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-044",
+      "method": "POST",
+      "path": "/api/v1/feedback",
+      "title": "本人基础反馈提交",
+      "permission_rules": [
+        "PM-33"
+      ],
+      "request_schema": "FeedbackInput",
+      "response_schema": "FeedbackView",
+      "identity_and_object_preconditions": "已认证本人；敏感反馈仅本人和任务处理者",
+      "state_preconditions": "保存后可查询；截图等残余附件边界仍待明确",
+      "idempotency": "operation_key",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-045",
+      "method": "GET",
+      "path": "/api/v1/feedback/{feedback_ref}",
+      "title": "本人反馈状态及回复",
+      "permission_rules": [
+        "PM-33"
+      ],
+      "request_schema": null,
+      "response_schema": "FeedbackView",
+      "identity_and_object_preconditions": "仅本人；后台任务另走受派路由",
+      "state_preconditions": "不进入公开建议广场",
+      "idempotency": "none",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED"
+      ],
+      "implementation_gates": [],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-046",
+      "method": "GET",
+      "path": "/api/v1/admin/identity-tasks/{task_ref}",
+      "title": "受派身份审核最小材料引用",
+      "permission_rules": [
+        "PM-28",
+        "PM-29"
+      ],
+      "request_schema": null,
+      "response_schema": "VerificationTaskView",
+      "identity_and_object_preconditions": "后台独立主体+当前任务+MFA/再次验证；不继承私信/匿名权限",
+      "state_preconditions": "任务有效且字段范围匹配",
+      "idempotency": "none",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED"
+      ],
+      "implementation_gates": [
+        "G-ADMIN",
+        "G-DATA"
+      ],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-047",
+      "method": "POST",
+      "path": "/api/v1/admin/identity-tasks/{task_ref}/decisions",
+      "title": "受派认证/转换审核",
+      "permission_rules": [
+        "PM-29"
+      ],
+      "request_schema": "ReviewDecisionInput",
+      "response_schema": "CommandAck",
+      "identity_and_object_preconditions": "当前任务及重要操作复核/MFA/再次验证齐备；配置缺失拒绝",
+      "state_preconditions": "If-Match；原状态匹配，服务端更新认证身份",
+      "idempotency": "operation_key",
+      "optimistic_version_required": true,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [
+        "G-ADMIN",
+        "G-DATA"
+      ],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-048",
+      "method": "POST",
+      "path": "/api/v1/admin/moderation-tasks/{task_ref}/decisions",
+      "title": "受派内容版本审核",
+      "permission_rules": [
+        "PM-30"
+      ],
+      "request_schema": "ModerationDecisionInput",
+      "response_schema": "CommandAck",
+      "identity_and_object_preconditions": "后台任务对象/动作/版本匹配；重要操作复核",
+      "state_preconditions": "If-Match；内容版本/指纹均匹配；旧结论不覆盖新内容或复活结束帖",
+      "idempotency": "operation_key",
+      "optimistic_version_required": true,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [
+        "G-ADMIN"
+      ],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-049",
+      "method": "POST",
+      "path": "/api/v1/admin/feedback-tasks/{task_ref}/replies",
+      "title": "受派敏感反馈回复",
+      "permission_rules": [
+        "PM-33"
+      ],
+      "request_schema": "FeedbackInput",
+      "response_schema": "CommandAck",
+      "identity_and_object_preconditions": "仅当前反馈任务，最小字段与审计",
+      "state_preconditions": "If-Match；回复状态与事实一致",
+      "idempotency": "operation_key",
+      "optimistic_version_required": true,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [
+        "G-ADMIN"
+      ],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-050",
+      "method": "POST",
+      "path": "/api/v1/uploads/metadata",
+      "title": "授权用途上传元数据",
+      "permission_rules": [
+        "PM-27",
+        "PM-28"
+      ],
+      "request_schema": "UploadMetadataInput",
+      "response_schema": "UploadView",
+      "identity_and_object_preconditions": "self_verification仅本人有效账号；new_post仅合格已认证上传者；post/conversation核对当前资源权限；服务端确定用途，不信任声明MIME/大小",
+      "state_preconditions": "初始quarantined并返回临时file_ref；创建申请/帖子时原子核对归属/用途/安全后关联；临时文件不是帖子草稿",
+      "idempotency": "operation_key",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED",
+        "STATE_CONFLICT",
+        "IDEMPOTENCY_CONFLICT",
+        "VERSION_CONFLICT"
+      ],
+      "implementation_gates": [
+        "G-FILE",
+        "G-DATA"
+      ],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "API-051",
+      "method": "GET",
+      "path": "/api/v1/files/{file_ref}/access",
+      "title": "当前授权文件引用核验",
+      "permission_rules": [
+        "PM-27",
+        "PM-28",
+        "PM-16"
+      ],
+      "request_schema": null,
+      "response_schema": "FileAccessView",
+      "identity_and_object_preconditions": "按帖子/会话/证明源对象核对当前权限与安全处理；猜URL不放行",
+      "state_preconditions": "只表示本次鉴权结果，不产生可长期分享的下载token",
+      "idempotency": "none",
+      "optimistic_version_required": false,
+      "denial_semantics": [
+        "AUTH_REQUIRED",
+        "ACTION_FORBIDDEN",
+        "RESOURCE_UNAVAILABLE",
+        "VALIDATION_FAILED"
+      ],
+      "implementation_gates": [
+        "G-FILE"
+      ],
+      "contract_status": "design_contract_with_explicit_gates",
+      "runtime_test": "not_run"
+    }
+  ],
+  "gates": [
+    {
+      "id": "G-IDENTITY",
+      "reason": "APP-DEC-01登录/凭据格式、恢复路径未定",
+      "current_behavior": "无登录提供方/刷新/MFA恢复公开端点，不把bearer抽象当JWT/微信方案批准"
+    },
+    {
+      "id": "G-ADMIN",
+      "reason": "敏感人员/审批链与实际MFA配置未提供",
+      "current_behavior": "受派审核仅定义合同；匿名追溯/私信扩展调阅/敏感赋权/解冻无路由，无批准不执行"
+    },
+    {
+      "id": "G-FORM",
+      "reason": "分类专属字段的未定必填、金额、长度/人数/时间界限",
+      "current_behavior": "本轮给封闭字段候选与已定UIC规则；受影响类别分支不得仅凭schema校验就上线"
+    },
+    {
+      "id": "G-FILE",
+      "reason": "文件私密传输、扫描/审核、大小/MIME/清理策略与服务未就绪",
+      "current_behavior": "元数据返回quarantined，不发可发送/公开凭据；真实上传/下载传输适配未冻"
+    },
+    {
+      "id": "G-DATA",
+      "reason": "M0-07用途、期限、注销/证据/备份政策未定",
+      "current_behavior": "不签真实收集/清理/导出合同；认证/注销/文件分支只保留必要受限请求设计"
+    },
+    {
+      "id": "G-HISTORY",
+      "reason": "请求接受前预览/次数、拉黑后历史、解除与恢复细节未批",
+      "current_behavior": "本批无请求正文预览；拉黑后新消息拒绝，历史/解除分支不自动开放"
+    },
+    {
+      "id": "G-SCENE",
+      "reason": "具体现场履行/活动资格、同行者代理/取消特殊状态尚待合同",
+      "current_behavior": "不一刀切禁校友；当前本人单人路径；多人代理不得默认开放"
+    },
+    {
+      "id": "G-REVIEW",
+      "reason": "匿名评价公开聚合/差分安全、争议与无效工作流未定",
+      "current_behavior": "保留P1真实口径及双方资格；仅获准记录投影，公共聚合/精度/阈值不擅定"
+    }
+  ],
+  "examples_are": "synthetic contract examples only",
+  "production_contract_frozen": false
+}

@@ -1,0 +1,10 @@
+{
+  "setup": "verified existing object copy in fresh repository, no clone attempt in this task",
+  "historical_git_transport_failure": "prior task MSYS NtCreateDirectoryObject/credential-manager failure; current task does not modify credentials",
+  "github_publication_plan": "immutable blob/tree/commit APIs with local blob/tree identity verification; new independent stacked branch only",
+  "main_changed_only_by_authorized_PR19_merge": true,
+  "PR19_merge_commit": "6e2dfae5b1ecd5cf05c7541d7087c8ab1cdb1091",
+  "PR19_merge_authorization_text": "没合并的就帮我合并了吧",
+  "M006_no_direct_main_push": true,
+  "no_force_push": true
+}

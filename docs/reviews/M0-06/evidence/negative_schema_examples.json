@@ -1,0 +1,691 @@
+{
+  "nature": "synthetic_schema_rejection_only",
+  "cases": [
+    {
+      "id": "SN-001",
+      "schema": "PostView",
+      "purpose": "匿名帖注入真实作者ID",
+      "value": {
+        "post_ref": "post_synthetic",
+        "category": "campus_life",
+        "title": "",
+        "body": "合成公开正文",
+        "is_anonymous": true,
+        "author": {
+          "kind": "anonymous",
+          "post_ref": "post_synthetic",
+          "display_name": "匿名同学 · 作者"
+        },
+        "business_state": "active",
+        "moderation_state": "approved",
+        "resource_version": 1,
+        "published_at": "2026-10-18T00:00:00+08:00",
+        "image_file_refs": [],
+        "author_id": "synthetic_forbidden",
+        "resource_etag": "\"etag_synthetic\"",
+        "details": {}
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-002",
+      "schema": "PostView",
+      "purpose": "匿名帖嵌入真实公开资料投影",
+      "value": {
+        "post_ref": "post_synthetic",
+        "category": "campus_life",
+        "title": "",
+        "body": "合成公开正文",
+        "is_anonymous": true,
+        "author": {
+          "kind": "public",
+          "profile_ref": "profile_synthetic",
+          "display_name": "合成用户",
+          "avatar_file_ref": null
+        },
+        "business_state": "active",
+        "moderation_state": "approved",
+        "resource_version": 1,
+        "published_at": "2026-10-18T00:00:00+08:00",
+        "image_file_refs": [],
+        "resource_etag": "\"etag_synthetic\"",
+        "details": {}
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-003",
+      "schema": "AnonymousPostActor",
+      "purpose": "局部匿名身份注入profile_ref",
+      "value": {
+        "kind": "anonymous",
+        "post_ref": "post_synthetic",
+        "display_name": "匿名同学 · 作者",
+        "profile_ref": "synthetic_forbidden"
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-004",
+      "schema": "ScopedActor",
+      "purpose": "匿名会话参与者注入profile_ref",
+      "value": {
+        "kind": "anonymous",
+        "participant_ref": "participant_local_synthetic",
+        "display_name": "匿名同学",
+        "profile_ref": "synthetic_forbidden"
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-005",
+      "schema": "ConversationView",
+      "purpose": "匿名会话错误输出public参与者",
+      "value": {
+        "conversation_ref": "conversation_synthetic",
+        "kind": "post_anonymous",
+        "state": "open",
+        "participant": {
+          "kind": "public",
+          "participant_ref": "participant_local_synthetic",
+          "display_name": "匿名同学",
+          "profile_ref": "synthetic_forbidden"
+        }
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-006",
+      "schema": "PostInput",
+      "purpose": "客户端注入user_id",
+      "value": {
+        "category": "campus_life",
+        "body": "仅供合同校验的合成正文",
+        "is_anonymous": true,
+        "image_file_refs": [],
+        "topic": "校园日常",
+        "details": {},
+        "user_id": "synthetic_forbidden"
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-007",
+      "schema": "PostInput",
+      "purpose": "客户端强制审核通过",
+      "value": {
+        "category": "campus_life",
+        "body": "仅供合同校验的合成正文",
+        "is_anonymous": true,
+        "image_file_refs": [],
+        "topic": "校园日常",
+        "details": {},
+        "moderation_state": "approved"
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-008",
+      "schema": "PostInput",
+      "purpose": "无有效正文",
+      "value": {
+        "category": "campus_life",
+        "body": "   ",
+        "is_anonymous": true,
+        "image_file_refs": [],
+        "topic": "校园日常",
+        "details": {}
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-009",
+      "schema": "PostInput",
+      "purpose": "缺少明确匿名选择",
+      "value": {
+        "category": "campus_life",
+        "body": "仅供合同校验的合成正文",
+        "image_file_refs": [],
+        "topic": "校园日常",
+        "details": {}
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-010",
+      "schema": "PostInput",
+      "purpose": "新增第八分类",
+      "value": {
+        "category": "emergency",
+        "body": "仅供合同校验的合成正文",
+        "is_anonymous": true,
+        "image_file_refs": [],
+        "topic": "校园日常",
+        "details": {}
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-011",
+      "schema": "PostInput",
+      "purpose": "非生活类别空白标题",
+      "value": {
+        "category": "errand",
+        "body": "仅供合同校验的合成正文",
+        "is_anonymous": true,
+        "image_file_refs": [],
+        "topic": "校园日常",
+        "details": {},
+        "title": "  "
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-012",
+      "schema": "PostInput",
+      "purpose": "非生活类别带固定话题",
+      "value": {
+        "category": "errand",
+        "body": "仅供合同校验的合成正文",
+        "is_anonymous": true,
+        "image_file_refs": [],
+        "topic": "校园日常",
+        "details": {},
+        "title": "合成标题"
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-013",
+      "schema": "PostInput",
+      "purpose": "自由新增话题",
+      "value": {
+        "category": "campus_life",
+        "body": "仅供合同校验的合成正文",
+        "is_anonymous": true,
+        "image_file_refs": [],
+        "topic": "自由创建话题",
+        "details": {}
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-014",
+      "schema": "PostInput",
+      "purpose": "话题变成多选数组",
+      "value": {
+        "category": "campus_life",
+        "body": "仅供合同校验的合成正文",
+        "is_anonymous": true,
+        "image_file_refs": [],
+        "topic": [
+          "校园日常",
+          "学习生活"
+        ],
+        "details": {}
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-015",
+      "schema": "PostInput",
+      "purpose": "嵌套details注入未知证明字段",
+      "value": {
+        "category": "campus_life",
+        "body": "仅供合同校验的合成正文",
+        "is_anonymous": true,
+        "image_file_refs": [],
+        "topic": "校园日常",
+        "details": {
+          "evidence_id": "synthetic_forbidden"
+        }
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-016",
+      "schema": "PostRevisionInput",
+      "purpose": "编辑请求改变匿名身份",
+      "value": {
+        "body": "合成修订正文",
+        "image_file_refs": [],
+        "details": {},
+        "is_anonymous": false
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-017",
+      "schema": "PostRevisionInput",
+      "purpose": "编辑请求改变分类",
+      "value": {
+        "body": "合成修订正文",
+        "image_file_refs": [],
+        "details": {},
+        "category": "carpool"
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-018",
+      "schema": "VerificationInput",
+      "purpose": "用户自报认证通过",
+      "value": {
+        "kind": "student",
+        "evidence_file_refs": [
+          "proof_synthetic"
+        ],
+        "status": "approved"
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-019",
+      "schema": "VerificationInput",
+      "purpose": "认证证据引用为空",
+      "value": {
+        "kind": "student",
+        "evidence_file_refs": []
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-020",
+      "schema": "PrivacyInput",
+      "purpose": "自授后台敏感权限",
+      "value": {
+        "likes_visibility": "private",
+        "role": "superadmin"
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-021",
+      "schema": "DeletionInput",
+      "purpose": "去身份化但未明确同意",
+      "value": {
+        "public_content_choice": "deidentify",
+        "deidentify_consent": false
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-022",
+      "schema": "CommentInput",
+      "purpose": "提前添加P2图片评论",
+      "value": {
+        "body": "合成评论",
+        "image_file_refs": [
+          "synthetic_file"
+        ]
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-023",
+      "schema": "CommentInput",
+      "purpose": "提前添加P2提及字段",
+      "value": {
+        "body": "合成评论",
+        "mentions": [
+          "synthetic_profile"
+        ]
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-024",
+      "schema": "MessageInput",
+      "purpose": "提前发送视频",
+      "value": {
+        "client_operation_ref": "message_operation_synthetic",
+        "kind": "video",
+        "text": "合成私信仅作schema校验"
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-025",
+      "schema": "MessageInput",
+      "purpose": "私信正文为空白",
+      "value": {
+        "client_operation_ref": "message_operation_synthetic",
+        "kind": "text",
+        "text": " \n "
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-026",
+      "schema": "MessageInput",
+      "purpose": "私信伪造发送者",
+      "value": {
+        "client_operation_ref": "message_operation_synthetic",
+        "kind": "text",
+        "text": "合成私信仅作schema校验",
+        "sender_id": "synthetic_forbidden"
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-027",
+      "schema": "MessageStored",
+      "purpose": "stored ACK被改为read",
+      "value": {
+        "client_operation_ref": "message_operation_synthetic",
+        "conversation_ref": "conversation_synthetic",
+        "message_ref": "message_synthetic",
+        "sequence": 1,
+        "receipt": "read"
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-028",
+      "schema": "MessageStored",
+      "purpose": "额外对方已读字段",
+      "value": {
+        "client_operation_ref": "message_operation_synthetic",
+        "conversation_ref": "conversation_synthetic",
+        "message_ref": "message_synthetic",
+        "sequence": 1,
+        "receipt": "stored",
+        "read_at": "2026-10-18T00:00:00+08:00"
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-029",
+      "schema": "MessageView",
+      "purpose": "会话序号为负",
+      "value": {
+        "message_ref": "message_synthetic",
+        "conversation_ref": "conversation_synthetic",
+        "sequence": -1,
+        "author": {
+          "kind": "anonymous",
+          "participant_ref": "participant_local_synthetic",
+          "display_name": "匿名同学"
+        },
+        "kind": "text",
+        "text": "合成消息",
+        "stored_at": "2026-10-18T00:00:00+08:00"
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-030",
+      "schema": "MessageView",
+      "purpose": "文本消息同时塞图片",
+      "value": {
+        "message_ref": "message_synthetic",
+        "conversation_ref": "conversation_synthetic",
+        "sequence": 1,
+        "author": {
+          "kind": "anonymous",
+          "participant_ref": "participant_local_synthetic",
+          "display_name": "匿名同学"
+        },
+        "kind": "text",
+        "text": "合成消息",
+        "stored_at": "2026-10-18T00:00:00+08:00",
+        "image_file_refs": [
+          "synthetic_file"
+        ]
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-031",
+      "schema": "MessageView",
+      "purpose": "消息注入真实参与者ID",
+      "value": {
+        "message_ref": "message_synthetic",
+        "conversation_ref": "conversation_synthetic",
+        "sequence": 1,
+        "author": {
+          "kind": "anonymous",
+          "participant_ref": "participant_local_synthetic",
+          "display_name": "匿名同学",
+          "user_id": "synthetic_forbidden"
+        },
+        "kind": "text",
+        "text": "合成消息",
+        "stored_at": "2026-10-18T00:00:00+08:00"
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-032",
+      "schema": "MessageView",
+      "purpose": "错误时间格式",
+      "value": {
+        "message_ref": "message_synthetic",
+        "conversation_ref": "conversation_synthetic",
+        "sequence": 1,
+        "author": {
+          "kind": "anonymous",
+          "participant_ref": "participant_local_synthetic",
+          "display_name": "匿名同学"
+        },
+        "kind": "text",
+        "text": "合成消息",
+        "stored_at": "yesterday"
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-033",
+      "schema": "ReviewInput",
+      "purpose": "评价小于1星",
+      "value": {
+        "stars": 0
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-034",
+      "schema": "ReviewInput",
+      "purpose": "评价大于5星",
+      "value": {
+        "stars": 6
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-035",
+      "schema": "ReviewInput",
+      "purpose": "新增未批准信用分",
+      "value": {
+        "stars": 5,
+        "credit_score": 100
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-036",
+      "schema": "ModerationEvent",
+      "purpose": "审核版本为零",
+      "value": {
+        "event_ref": "event_synthetic",
+        "resource_ref": "post_synthetic",
+        "content_version": 0,
+        "content_fingerprint": "fingerprint_synthetic",
+        "result": "approved"
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-037",
+      "schema": "ModerationEvent",
+      "purpose": "审核结果可重开业务状态",
+      "value": {
+        "event_ref": "event_synthetic",
+        "resource_ref": "post_synthetic",
+        "content_version": 1,
+        "content_fingerprint": "fingerprint_synthetic",
+        "result": "approved",
+        "business_state": "active"
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-038",
+      "schema": "UploadMetadataInput",
+      "purpose": "声明文件大小非正",
+      "value": {
+        "context_kind": "post",
+        "context_ref": "post_synthetic",
+        "declared_mime": "image/png",
+        "declared_size_bytes": 0
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-039",
+      "schema": "UploadMetadataInput",
+      "purpose": "客户端指定公开存储位置",
+      "value": {
+        "context_kind": "post",
+        "context_ref": "post_synthetic",
+        "declared_mime": "image/png",
+        "declared_size_bytes": 100,
+        "storage_key": "synthetic_public_key"
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-040",
+      "schema": "UploadView",
+      "purpose": "未检测直接标approved",
+      "value": {
+        "upload_ref": "upload_synthetic",
+        "scan_state": "approved",
+        "file_ref": "file_synthetic"
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-041",
+      "schema": "Error",
+      "purpose": "错误响应回显私信原值",
+      "value": {
+        "error": {
+          "code": "RESOURCE_UNAVAILABLE",
+          "message": "暂时无法访问此内容",
+          "request_ref": "request_synthetic",
+          "retryable": false,
+          "field_errors": [],
+          "raw_value": "synthetic_forbidden"
+        }
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-042",
+      "schema": "WsStored",
+      "purpose": "WebSocket ACK携带已读标记",
+      "value": {
+        "protocol_version": "1",
+        "type": "message.stored",
+        "payload": {
+          "client_operation_ref": "message_operation_synthetic",
+          "conversation_ref": "conversation_synthetic",
+          "message_ref": "message_synthetic",
+          "sequence": 1,
+          "receipt": "read"
+        }
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-043",
+      "schema": "WsSend",
+      "purpose": "WS发送注入真实身份",
+      "value": {
+        "protocol_version": "1",
+        "type": "message.send",
+        "conversation_ref": "conversation_synthetic",
+        "payload": {
+          "client_operation_ref": "message_operation_synthetic",
+          "kind": "text",
+          "text": "合成私信仅作schema校验"
+        },
+        "user_id": "synthetic_forbidden"
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-044",
+      "schema": "CommentView",
+      "purpose": "普通参与者伪装匿名帖作者",
+      "value": {
+        "comment_ref": "comment_synthetic",
+        "post_ref": "post_synthetic",
+        "body": "合成回复",
+        "author": {
+          "kind": "anonymous",
+          "post_ref": "post_synthetic",
+          "display_name": "匿名同学 · 作者"
+        },
+        "is_post_author": false,
+        "resource_version": 1,
+        "resource_etag": "\"etag_synthetic\""
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-045",
+      "schema": "ConversationView",
+      "purpose": "真实会话误用匿名参与者投影",
+      "value": {
+        "conversation_ref": "conversation_synthetic",
+        "kind": "public",
+        "state": "open",
+        "participant": {
+          "kind": "anonymous",
+          "participant_ref": "participant_local_synthetic",
+          "display_name": "匿名同学"
+        }
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-046",
+      "schema": "PostView",
+      "purpose": "并发资源返回弱ETag",
+      "value": {
+        "post_ref": "post_synthetic",
+        "category": "campus_life",
+        "title": "",
+        "body": "合成公开正文",
+        "is_anonymous": true,
+        "author": {
+          "kind": "anonymous",
+          "post_ref": "post_synthetic",
+          "display_name": "匿名同学 · 作者"
+        },
+        "business_state": "active",
+        "moderation_state": "approved",
+        "resource_version": 1,
+        "published_at": "2026-10-18T00:00:00+08:00",
+        "image_file_refs": [],
+        "resource_etag": "W/\"weak_synthetic\"",
+        "details": {}
+      },
+      "expect_schema_valid": false
+    },
+    {
+      "id": "SN-047",
+      "schema": "UploadMetadataInput",
+      "purpose": "本人证明上传错误绑定他人/尚不存在申请ID",
+      "value": {
+        "context_kind": "self_verification",
+        "context_ref": "post_synthetic",
+        "declared_mime": "image/png",
+        "declared_size_bytes": 100
+      },
+      "expect_schema_valid": false
+    }
+  ]
+}

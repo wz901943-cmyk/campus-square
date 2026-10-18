@@ -1,0 +1,101 @@
+{
+  "task": "M0-06",
+  "reviewer": "Codex assistant",
+  "reviewer_type": "delegated_assistant",
+  "recorded_at_utc": "2026-10-17T23:58:18.787288+00:00",
+  "delegation_text_carried_forward": "你帮我验收了就行",
+  "task_authorization_text": "好，继续下一步吧",
+  "merge_authorization_text": "没合并的就帮我合并了吧",
+  "review_scope": [
+    "51首批HTTP操作身份/对象/状态/拒绝/幂等",
+    "68封闭schema和HTTP/WS共同消息操作标识",
+    "匿名字段投影/错误日志/缓存与文件当前权限",
+    "23状态事件及审核版本/人数原子性/双方完成事实",
+    "75来源与35稳定子REQ/原P级保持",
+    "创建前上传与强版本校验值闭环"
+  ],
+  "findings": [
+    {
+      "id": "CR-01",
+      "status": "resolved",
+      "finding": "公开详情最初缺少分类details白名单",
+      "resolution": "补齐按category条件限定的封闭投影；未定隐私粒度仍受门禁，不原样回显数据库/提交内容"
+    },
+    {
+      "id": "CR-02",
+      "status": "resolved",
+      "finding": "If-Match前置缺少可读取的强校验值",
+      "resolution": "资源/列表项带resource_etag，单资源响应ETag一致；弱校验值与通配符不作为本批修改前置"
+    },
+    {
+      "id": "CR-03",
+      "status": "resolved",
+      "finding": "认证申请/帖子创建前上传若需已有资源会成前向依赖",
+      "resolution": "self_verification/new_post只绑定本人临时用途；提交时原子核对归属/用途/安全后关联，不创建草稿"
+    },
+    {
+      "id": "CR-04",
+      "status": "resolved",
+      "finding": "匿名评论作者与真实/匿名会话投影需要额外条件约束",
+      "resolution": "匿名作者必须是原帖作者；匿名会话ScopedActor不能返回真实profile，真实会话不混用匿名上下文"
+    },
+    {
+      "id": "CR-05",
+      "status": "resolved",
+      "finding": "旧初稿与已批UIC规则、资源编辑、报名/双方完成事实容易混同",
+      "resolution": "沿用UIC标题/话题/人数；状态维度分离；名单/同行/评价不自动扩权"
+    },
+    {
+      "id": "CR-06",
+      "status": "open_implementation_gate",
+      "finding": "8类门禁仍涉及平台、数据/文件、敏感审批与部分场景规则",
+      "resolution": "逐操作标明受限分支；不冻结未批路由/字段政策，不阻断可审查合同设计交付"
+    }
+  ],
+  "blocking_document_findings": [],
+  "remaining_implementation_gates": [
+    {
+      "id": "G-IDENTITY",
+      "reason": "APP-DEC-01登录/凭据格式、恢复路径未定",
+      "current_behavior": "无登录提供方/刷新/MFA恢复公开端点，不把bearer抽象当JWT/微信方案批准"
+    },
+    {
+      "id": "G-ADMIN",
+      "reason": "敏感人员/审批链与实际MFA配置未提供",
+      "current_behavior": "受派审核仅定义合同；匿名追溯/私信扩展调阅/敏感赋权/解冻无路由，无批准不执行"
+    },
+    {
+      "id": "G-FORM",
+      "reason": "分类专属字段的未定必填、金额、长度/人数/时间界限",
+      "current_behavior": "本轮给封闭字段候选与已定UIC规则；受影响类别分支不得仅凭schema校验就上线"
+    },
+    {
+      "id": "G-FILE",
+      "reason": "文件私密传输、扫描/审核、大小/MIME/清理策略与服务未就绪",
+      "current_behavior": "元数据返回quarantined，不发可发送/公开凭据；真实上传/下载传输适配未冻"
+    },
+    {
+      "id": "G-DATA",
+      "reason": "M0-07用途、期限、注销/证据/备份政策未定",
+      "current_behavior": "不签真实收集/清理/导出合同；认证/注销/文件分支只保留必要受限请求设计"
+    },
+    {
+      "id": "G-HISTORY",
+      "reason": "请求接受前预览/次数、拉黑后历史、解除与恢复细节未批",
+      "current_behavior": "本批无请求正文预览；拉黑后新消息拒绝，历史/解除分支不自动开放"
+    },
+    {
+      "id": "G-SCENE",
+      "reason": "具体现场履行/活动资格、同行者代理/取消特殊状态尚待合同",
+      "current_behavior": "不一刀切禁校友；当前本人单人路径；多人代理不得默认开放"
+    },
+    {
+      "id": "G-REVIEW",
+      "reason": "匿名评价公开聚合/差分安全、争议与无效工作流未定",
+      "current_behavior": "保留P1真实口径及双方资格；仅获准记录投影，公共聚合/精度/阈值不擅定"
+    }
+  ],
+  "independent_human_review": false,
+  "runtime_business_tests": "not_run",
+  "merge_ready_after_final_exact_head_and_remote_checks": true
+}
