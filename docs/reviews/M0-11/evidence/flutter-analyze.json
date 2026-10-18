@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "[tools]\\flutter-sdk\\bin\\flutter.bat",
+    "analyze",
+    "--no-pub"
+  ],
+  "cwd": "[repo]\\apps\\mobile",
+  "started_at_utc": "2026-10-18T10:11:20.890532+00:00",
+  "finished_at_utc": "2026-10-18T10:11:40.304491+00:00",
+  "exit_code": 1,
+  "stdout": "Analyzing mobile...                                             \n\n  error - The constructor being called isn't a const constructor. Try removing 'const' from the constructor invocation - lib\\main.dart:9:41 - const_with_non_const\n\n",
+  "stderr": "1 issue found. (ran in 16.7s)\n"
+}

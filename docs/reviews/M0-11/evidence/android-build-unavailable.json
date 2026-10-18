@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "[tools]\\flutter-sdk\\bin\\flutter.bat",
+    "build",
+    "apk",
+    "--debug",
+    "--no-pub"
+  ],
+  "cwd": "[repo]\\apps\\mobile",
+  "started_at_utc": "2026-10-18T10:11:45.439027+00:00",
+  "finished_at_utc": "2026-10-18T10:12:01.784796+00:00",
+  "exit_code": 1,
+  "stdout": "[1/1] Android SDK\n  ├─ [1/6] android-arm-profile/windows-x64                       1,747ms\n  ├─ [2/6] android-arm-release/windows-x64                       1,860ms\n  ├─ [3/6] android-arm64-profile/windows-x64                     1,709ms\n  ├─ [4/6] android-arm64-release/windows-x64                        5.0s\n  ├─ [5/6] android-x64-profile/windows-x64                       2,378ms\n  └─ [6/6] android-x64-release/windows-x64                       1,730ms\n",
+  "stderr": "[!] No Android SDK found. Try setting the ANDROID_HOME environment variable.\n"
+}

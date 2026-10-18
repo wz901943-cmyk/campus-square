@@ -1,18 +1,18 @@
 # 校园信息广场 · ChatGPT × Codex 知识快照 V1.0
 
-- 生成时间（UTC）：2026-10-18T06:25:45+00:00
-- Git HEAD：9d8a0da94077c7423efd05ab311cd48669b21ece
+- 生成时间（UTC）：2026-10-18T10:43:54+00:00
+- Git HEAD：5da58110a15d63d506c0c440beaad059aad48fe1
 - 设计基线：D100，V1.0 冻结、受控变更，M0–M6 阶段交付
 - 注意：这是静态快照；不自动更新 ChatGPT 项目附件，不证明最新 GitHub 仓库状态或业务测试
 
 ## 知识源索引
 
-- PROJECT_CONTEXT.md SHA256 前16位: b9e0a88d2c61bc9e
-- DECISION_LOG.md SHA256 前16位: 42eb66052ee14cb8
-- PROJECT_PROGRESS.md SHA256 前16位: e2b0893adcae4c5f
-- HANDOFF.md SHA256 前16位: 36a585477af3193f
+- PROJECT_CONTEXT.md SHA256 前16位: 3aadc5aa6411bd61
+- DECISION_LOG.md SHA256 前16位: 308e9660c4e00d7b
+- PROJECT_PROGRESS.md SHA256 前16位: 4b7cdb4be9bca943
+- HANDOFF.md SHA256 前16位: c85d23b23dccdd47
 - SYNC_POLICY.md SHA256 前16位: 4406be6800c896ab
-- AGENTS.md SHA256 前16位: 78ac00d8ee6a17e8
+- AGENTS.md SHA256 前16位: 88ab277083557e82
 - docs/requirements/DECISION_MATRIX.md SHA256 前16位: 620d3abb153b826e
 - docs/requirements/PRIORITY_SCOPE.md SHA256 前16位: adee5eaaf2449a88
 - docs/PRD.md SHA256 前16位: 27ca9705119e30be
@@ -29,6 +29,20 @@
 ---
 
 ## 来源：PROJECT_CONTEXT.md
+
+# 2026-10-18｜M0-11 本机工程骨架与可复现基础构建
+
+负责人“好，开始下一步吧”启动M0-11，并选择“本机隔离搭建（推荐）”。基准main为已合并PR #25的5da58110a15d63d506c0c440beaad059aad48fe1；独立分支feat/m0-11-engineering-foundation。[本轮入口](docs/reviews/M0-11/README.md)与[验收状态](docs/reviews/M0-11/ACCEPTANCE.md)。本轮新授权替代下方旧“不启动M0-11/不建工程”的当时限制。
+
+已建立Flutter Android/iOS空壳、Vue3管理端、FastAPI技术健康入口和worker包边界及真实依赖锁。Windows后端6项、Flutter分析/1项渲染、管理端构建与HTTP、Android debug APK及干净目录复现有实际成功证据；两个本机独立Linux引擎各6项基础用例、HTTP、Redis/Celery prefork合成闭环和双向隔离通过，探针/合成卷清理，引擎已停止。无M1业务、SQL迁移、CI、生产或真实学生数据。
+
+仅本机工程交付具备证据，local_scope_ready_ios_native_build_pending；iOS尚无macOS/Xcode原生编译、签名和真机证据。Flutter3.47.5/Dart3.13.4实际配对锁定不批准最低OS/设备/iPad正式支持或性能预算。仅APP-DEC-05构建资源方向获批，其他APP待决、20外部缺口/3合同缺口/14风险及241业务用例not_run保持。本轮不自动接入云构建、采购、Apple账户、签名或发布，不进入M0-12～15/M1，不自批独立人工review或整体阶段验收；中文Draft交付实际状态以GitHub回读为准。
+
+<!-- M0_11_CURRENT_END -->
+
+以下为本轮前历史正文，保留原始字节。旧Draft/不合并/未启动只描述各自时点；原产品、隐私和审批约束继续有效。
+
+---
 
 # 2026-10-18｜APP-DEC-05 云端 iOS 构建方向受控登记
 
@@ -307,6 +321,20 @@ GitHub 仓库经审批合并后的代码、文档与实际测试为权威事实�
 
 ## 来源：DECISION_LOG.md
 
+# 2026-10-18｜M0-11 本机工程骨架与可复现基础构建
+
+负责人“好，开始下一步吧”启动M0-11，并选择“本机隔离搭建（推荐）”。基准main为已合并PR #25的5da58110a15d63d506c0c440beaad059aad48fe1；独立分支feat/m0-11-engineering-foundation。[本轮入口](docs/reviews/M0-11/README.md)与[验收状态](docs/reviews/M0-11/ACCEPTANCE.md)。本轮新授权替代下方旧“不启动M0-11/不建工程”的当时限制。
+
+已建立Flutter Android/iOS空壳、Vue3管理端、FastAPI技术健康入口和worker包边界及真实依赖锁。Windows后端6项、Flutter分析/1项渲染、管理端构建与HTTP、Android debug APK及干净目录复现有实际成功证据；两个本机独立Linux引擎各6项基础用例、HTTP、Redis/Celery prefork合成闭环和双向隔离通过，探针/合成卷清理，引擎已停止。无M1业务、SQL迁移、CI、生产或真实学生数据。
+
+仅本机工程交付具备证据，local_scope_ready_ios_native_build_pending；iOS尚无macOS/Xcode原生编译、签名和真机证据。Flutter3.47.5/Dart3.13.4实际配对锁定不批准最低OS/设备/iPad正式支持或性能预算。仅APP-DEC-05构建资源方向获批，其他APP待决、20外部缺口/3合同缺口/14风险及241业务用例not_run保持。本轮不自动接入云构建、采购、Apple账户、签名或发布，不进入M0-12～15/M1，不自批独立人工review或整体阶段验收；中文Draft交付实际状态以GitHub回读为准。
+
+<!-- M0_11_CURRENT_END -->
+
+以下为本轮前历史正文，保留原始字节。旧Draft/不合并/未启动只描述各自时点；原产品、隐私和审批约束继续有效。
+
+---
+
 # 2026-10-18｜APP-DEC-05 云端 iOS 构建方向受控登记
 
 负责人已确认：iOS优先云端macOS + Xcode，Windows主要Flutter开发，优先现有iPhone真机测试；现有iPad作适用兼容验证，不自动扩大V1.0正式支持；实体Mac仅必要时备选，无当前采购计划。**仅构建资源方向已获项目负责人确认；APP-DEC-05其他子项继续待审批。**
@@ -534,6 +562,20 @@ PR #9 已合并，本轮 main 观察基准为 `9be5e006b4ca301b3eb6e1cc820efd189
 ---
 
 ## 来源：PROJECT_PROGRESS.md
+
+# 2026-10-18｜M0-11 本机工程骨架与可复现基础构建
+
+负责人“好，开始下一步吧”启动M0-11，并选择“本机隔离搭建（推荐）”。基准main为已合并PR #25的5da58110a15d63d506c0c440beaad059aad48fe1；独立分支feat/m0-11-engineering-foundation。[本轮入口](docs/reviews/M0-11/README.md)与[验收状态](docs/reviews/M0-11/ACCEPTANCE.md)。本轮新授权替代下方旧“不启动M0-11/不建工程”的当时限制。
+
+已建立Flutter Android/iOS空壳、Vue3管理端、FastAPI技术健康入口和worker包边界及真实依赖锁。Windows后端6项、Flutter分析/1项渲染、管理端构建与HTTP、Android debug APK及干净目录复现有实际成功证据；两个本机独立Linux引擎各6项基础用例、HTTP、Redis/Celery prefork合成闭环和双向隔离通过，探针/合成卷清理，引擎已停止。无M1业务、SQL迁移、CI、生产或真实学生数据。
+
+仅本机工程交付具备证据，local_scope_ready_ios_native_build_pending；iOS尚无macOS/Xcode原生编译、签名和真机证据。Flutter3.47.5/Dart3.13.4实际配对锁定不批准最低OS/设备/iPad正式支持或性能预算。仅APP-DEC-05构建资源方向获批，其他APP待决、20外部缺口/3合同缺口/14风险及241业务用例not_run保持。本轮不自动接入云构建、采购、Apple账户、签名或发布，不进入M0-12～15/M1，不自批独立人工review或整体阶段验收；中文Draft交付实际状态以GitHub回读为准。
+
+<!-- M0_11_CURRENT_END -->
+
+以下为本轮前历史正文，保留原始字节。旧Draft/不合并/未启动只描述各自时点；原产品、隐私和审批约束继续有效。
+
+---
 
 # 2026-10-18｜APP-DEC-05 云端 iOS 构建方向受控登记
 
@@ -1065,6 +1107,20 @@ P0 与 P1 均仅有设计和任务拆分，尚无业务代码、业务测试或�
 ---
 
 ## 来源：HANDOFF.md
+
+# 2026-10-18｜M0-11 本机工程骨架与可复现基础构建
+
+负责人“好，开始下一步吧”启动M0-11，并选择“本机隔离搭建（推荐）”。基准main为已合并PR #25的5da58110a15d63d506c0c440beaad059aad48fe1；独立分支feat/m0-11-engineering-foundation。[本轮入口](docs/reviews/M0-11/README.md)与[验收状态](docs/reviews/M0-11/ACCEPTANCE.md)。本轮新授权替代下方旧“不启动M0-11/不建工程”的当时限制。
+
+已建立Flutter Android/iOS空壳、Vue3管理端、FastAPI技术健康入口和worker包边界及真实依赖锁。Windows后端6项、Flutter分析/1项渲染、管理端构建与HTTP、Android debug APK及干净目录复现有实际成功证据；两个本机独立Linux引擎各6项基础用例、HTTP、Redis/Celery prefork合成闭环和双向隔离通过，探针/合成卷清理，引擎已停止。无M1业务、SQL迁移、CI、生产或真实学生数据。
+
+仅本机工程交付具备证据，local_scope_ready_ios_native_build_pending；iOS尚无macOS/Xcode原生编译、签名和真机证据。Flutter3.47.5/Dart3.13.4实际配对锁定不批准最低OS/设备/iPad正式支持或性能预算。仅APP-DEC-05构建资源方向获批，其他APP待决、20外部缺口/3合同缺口/14风险及241业务用例not_run保持。本轮不自动接入云构建、采购、Apple账户、签名或发布，不进入M0-12～15/M1，不自批独立人工review或整体阶段验收；中文Draft交付实际状态以GitHub回读为准。
+
+<!-- M0_11_CURRENT_END -->
+
+以下为本轮前历史正文，保留原始字节。旧Draft/不合并/未启动只描述各自时点；原产品、隐私和审批约束继续有效。
+
+---
 
 # 2026-10-18｜APP-DEC-05 云端 iOS 构建方向受控登记
 
@@ -1623,6 +1679,20 @@ PR #18已获检查通过后的明确合并授权，按精确审查HEAD普通Merg
 ---
 
 ## 来源：AGENTS.md
+
+# 2026-10-18｜M0-11 本机工程骨架与可复现基础构建
+
+负责人“好，开始下一步吧”启动M0-11，并选择“本机隔离搭建（推荐）”。基准main为已合并PR #25的5da58110a15d63d506c0c440beaad059aad48fe1；独立分支feat/m0-11-engineering-foundation。[本轮入口](docs/reviews/M0-11/README.md)与[验收状态](docs/reviews/M0-11/ACCEPTANCE.md)。本轮新授权替代下方旧“不启动M0-11/不建工程”的当时限制。
+
+已建立Flutter Android/iOS空壳、Vue3管理端、FastAPI技术健康入口和worker包边界及真实依赖锁。Windows后端6项、Flutter分析/1项渲染、管理端构建与HTTP、Android debug APK及干净目录复现有实际成功证据；两个本机独立Linux引擎各6项基础用例、HTTP、Redis/Celery prefork合成闭环和双向隔离通过，探针/合成卷清理，引擎已停止。无M1业务、SQL迁移、CI、生产或真实学生数据。
+
+仅本机工程交付具备证据，local_scope_ready_ios_native_build_pending；iOS尚无macOS/Xcode原生编译、签名和真机证据。Flutter3.47.5/Dart3.13.4实际配对锁定不批准最低OS/设备/iPad正式支持或性能预算。仅APP-DEC-05构建资源方向获批，其他APP待决、20外部缺口/3合同缺口/14风险及241业务用例not_run保持。本轮不自动接入云构建、采购、Apple账户、签名或发布，不进入M0-12～15/M1，不自批独立人工review或整体阶段验收；中文Draft交付实际状态以GitHub回读为准。
+
+<!-- M0_11_CURRENT_END -->
+
+以下为本轮前历史正文，保留原始字节。旧Draft/不合并/未启动只描述各自时点；原产品、隐私和审批约束继续有效。
+
+---
 
 # 2026-10-18｜APP-DEC-05 云端 iOS 构建方向受控登记
 

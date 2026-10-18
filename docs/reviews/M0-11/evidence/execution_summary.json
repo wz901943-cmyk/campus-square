@@ -1,0 +1,142 @@
+{
+  "base": "5da58110a15d63d506c0c440beaad059aad48fe1",
+  "generation_head": "5da58110a15d63d506c0c440beaad059aad48fe1",
+  "working_changes_present": true,
+  "verified_commands": [
+    "python-sync",
+    "python-smoke-final",
+    "admin-ci",
+    "admin-build",
+    "http-smoke",
+    "flutter-version-permitted",
+    "flutter-create",
+    "flutter-lock-enforced",
+    "flutter-analyze-final",
+    "flutter-test-final",
+    "android-build-proxy",
+    "android-native-lock",
+    "clean-python-sync",
+    "clean-python-smoke",
+    "clean-root-npm-ci",
+    "clean-admin-ci",
+    "clean-admin-build",
+    "clean-http-smoke",
+    "clean-flutter-lock",
+    "clean-flutter-analyze",
+    "clean-flutter-test",
+    "clean-android-build-locked",
+    "linux-dev-engine",
+    "linux-test-engine",
+    "linux-dev-broker-final",
+    "linux-test-broker-final",
+    "linux-dev-isolation",
+    "linux-test-isolation",
+    "linux-dev-http-final",
+    "linux-test-http-final",
+    "linux-dev-cleanup",
+    "linux-test-cleanup"
+  ],
+  "verified_command_count": 32,
+  "historical_failures": [
+    {
+      "log": "android-build-local.json",
+      "exit_code": 1,
+      "reason": null,
+      "historical": true
+    },
+    {
+      "log": "android-build-unavailable.json",
+      "exit_code": 1,
+      "reason": null,
+      "historical": true
+    },
+    {
+      "log": "flutter-analyze.json",
+      "exit_code": 1,
+      "reason": null,
+      "historical": true
+    },
+    {
+      "log": "flutter-direct-version.json",
+      "exit_code": 3221225480,
+      "reason": null,
+      "historical": true
+    },
+    {
+      "log": "flutter-test.json",
+      "exit_code": 1,
+      "reason": null,
+      "historical": true
+    },
+    {
+      "log": "linux-dev-broker.json",
+      "exit_code": 1,
+      "reason": null,
+      "historical": true
+    },
+    {
+      "log": "linux-dev-http.json",
+      "exit_code": 1,
+      "reason": null,
+      "historical": true
+    },
+    {
+      "log": "linux-dev-prepare.json",
+      "exit_code": 143,
+      "reason": null,
+      "historical": true
+    },
+    {
+      "log": "linux-test-broker.json",
+      "exit_code": 1,
+      "reason": null,
+      "historical": true
+    },
+    {
+      "log": "linux-test-http.json",
+      "exit_code": 1,
+      "reason": null,
+      "historical": true
+    },
+    {
+      "log": "linux-test-prepare.json",
+      "exit_code": 100,
+      "reason": null,
+      "historical": true
+    },
+    {
+      "log": "node-ci.json",
+      "exit_code": 4294963248,
+      "reason": null,
+      "historical": true
+    },
+    {
+      "log": "flutter-version-initial-interrupted.json",
+      "exit_code": null,
+      "reason": "Bootstrap could not write normal user state in restricted context; official direct entry emitted file permission failure; only this task startup process tree was stopped. A descendant initially refused termination; subsequent permitted SDK commands completed. No fabricated exit code.",
+      "historical": true
+    }
+  ],
+  "original_recorder_encoding_failure": {
+    "command": "admin-build",
+    "build_child_exit": 0,
+    "recorder_exit": 1,
+    "reason": "GBK console could not print checkmark; original build output was already saved; recorder fixed and clean build passed"
+  },
+  "android_sdk_legacy_false_success": {
+    "command": "android-sdk-install",
+    "exit_code": 0,
+    "actual": "only platform-tools installed; package IDs split by deprecated compatibility script",
+    "resolution": "direct CLI with --no-metrics; each expected component file checked"
+  },
+  "unrun": [
+    "iOS Xcode/macOS native build",
+    "iPhone/iPad/Android device installation and tests",
+    "business 241 cases",
+    "CI",
+    "SQL migrations",
+    "production or cloud operations"
+  ],
+  "acceptance": "local_scope_ready_ios_native_build_pending",
+  "independent_human_review": "not_reviewed"
+}

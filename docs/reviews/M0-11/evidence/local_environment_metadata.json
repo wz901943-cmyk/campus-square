@@ -1,0 +1,246 @@
+{
+  "android": {
+    "source": "https://dl.google.com/android/repository/repository2-3.xml",
+    "source_sha256": "237eefe28e55619d3e63d730f8994cc1ae6d9c171096f07a6c147297145787e6",
+    "candidates": [
+      {
+        "path": "cmdline-tools;23.0",
+        "revision": "23.0",
+        "url": "https://dl.google.com/android/repository/commandlinetools-win-16111833_latest.zip",
+        "size": 154957218,
+        "checksum": "57d04f2d75eb8e8fffc5000a987e5de4b5a63e9d",
+        "checksum_type": "sha1",
+        "license_ref": "android-sdk-license"
+      },
+      {
+        "path": "cmdline-tools;22.0",
+        "revision": "22.0",
+        "url": "https://dl.google.com/android/repository/commandlinetools-win-15859902_latest.zip",
+        "size": 155655386,
+        "checksum": "b9862337a13e2809a5159dc3a08d058091bd59f6",
+        "checksum_type": "sha1",
+        "license_ref": "android-sdk-license"
+      },
+      {
+        "path": "cmdline-tools;21.0",
+        "revision": "21.0",
+        "url": "https://dl.google.com/android/repository/commandlinetools-win-15641748_latest.zip",
+        "size": 151965705,
+        "checksum": "2bea1388b8a248040a340a08ca0638138633f687",
+        "checksum_type": "sha1",
+        "license_ref": "android-sdk-license"
+      },
+      {
+        "path": "cmdline-tools;20.0",
+        "revision": "20.0",
+        "url": "https://dl.google.com/android/repository/commandlinetools-win-14742923_latest.zip",
+        "size": 150532528,
+        "checksum": "16b3f45ddb3d85ea6bbe6a1c0b47146daf0db450",
+        "checksum_type": "sha1",
+        "license_ref": "android-sdk-license"
+      },
+      {
+        "path": "cmdline-tools;19.0",
+        "revision": "19.0",
+        "url": "https://dl.google.com/android/repository/commandlinetools-win-13114758_latest.zip",
+        "size": 143040480,
+        "checksum": "54a582f3bf73e04253602f2d1c80bd5868aac115",
+        "checksum_type": "sha1",
+        "license_ref": "android-sdk-license"
+      },
+      {
+        "path": "cmdline-tools;19.0-alpha01",
+        "revision": "19.0.01",
+        "url": "https://dl.google.com/android/repository/commandlinetools-win-12996373_latest.zip",
+        "size": 143039915,
+        "checksum": "26805d62669b20af583074f67926e31600e43185",
+        "checksum_type": "sha1",
+        "license_ref": "android-sdk-preview-license"
+      },
+      {
+        "path": "cmdline-tools;17.0",
+        "revision": "17.0",
+        "url": "https://dl.google.com/android/repository/commandlinetools-win-12700392_latest.zip",
+        "size": 141848100,
+        "checksum": "4a0902fb473afb7ce90a0ff6181d997138a15d9c",
+        "checksum_type": "sha1",
+        "license_ref": "android-sdk-license"
+      },
+      {
+        "path": "cmdline-tools;16.0",
+        "revision": "16.0",
+        "url": "https://dl.google.com/android/repository/commandlinetools-win-12266719_latest.zip",
+        "size": 143481958,
+        "checksum": "32787c10f55911fd109848906b1275723e79f659",
+        "checksum_type": "sha1",
+        "license_ref": "android-sdk-license"
+      },
+      {
+        "path": "cmdline-tools;16.0-alpha01",
+        "revision": "16.0.01",
+        "url": "https://dl.google.com/android/repository/commandlinetools-win-12172612_latest.zip",
+        "size": 143481957,
+        "checksum": "b2ae4d96dca0f10358a041adc9b79eedf399779b",
+        "checksum_type": "sha1",
+        "license_ref": "android-sdk-preview-license"
+      },
+      {
+        "path": "cmdline-tools;13.0",
+        "revision": "13.0",
+        "url": "https://dl.google.com/android/repository/commandlinetools-win-11479570_latest.zip",
+        "size": 136324801,
+        "checksum": "938b82035c25633e822bd4e048033a6b7816d3a8",
+        "checksum_type": "sha1",
+        "license_ref": "android-sdk-license"
+      },
+      {
+        "path": "cmdline-tools;12.0",
+        "revision": "12.0",
+        "url": "https://dl.google.com/android/repository/commandlinetools-win-11076708_latest.zip",
+        "size": 153583359,
+        "checksum": "3d2917302740f476999a091bc5558837c7a863c5",
+        "checksum_type": "sha1",
+        "license_ref": "android-sdk-license"
+      },
+      {
+        "path": "cmdline-tools;11.0",
+        "revision": "11.0",
+        "url": "https://dl.google.com/android/repository/commandlinetools-win-10406996_latest.zip",
+        "size": 148808043,
+        "checksum": "9b0082db87cf1738866f80160f497b8a53e149a3",
+        "checksum_type": "sha1",
+        "license_ref": "android-sdk-license"
+      },
+      {
+        "path": "cmdline-tools;10.0",
+        "revision": "10.0",
+        "url": "https://dl.google.com/android/repository/commandlinetools-win-9862592_latest.zip",
+        "size": 138709020,
+        "checksum": "5a03c5ce16f4c99ffe7bded82798b01b07a79bc0",
+        "checksum_type": "sha1",
+        "license_ref": "android-sdk-license"
+      },
+      {
+        "path": "cmdline-tools;9.0",
+        "revision": "9.0",
+        "url": "https://dl.google.com/android/repository/commandlinetools-win-9477386_latest.zip",
+        "size": 133486337,
+        "checksum": "f8cd24223fee3b4cff857c9435caa72be0d08b70",
+        "checksum_type": "sha1",
+        "license_ref": "android-sdk-license"
+      },
+      {
+        "path": "cmdline-tools;8.0",
+        "revision": "8.0",
+        "url": "https://dl.google.com/android/repository/commandlinetools-win-9123335_latest.zip",
+        "size": 120895407,
+        "checksum": "d1511ce5b61e5988b3de4b83062f0a570671074f",
+        "checksum_type": "sha1",
+        "license_ref": "android-sdk-license"
+      },
+      {
+        "path": "cmdline-tools;7.0",
+        "revision": "7.0",
+        "url": "https://dl.google.com/android/repository/commandlinetools-win-8512546_latest.zip",
+        "size": 114147385,
+        "checksum": "1bdd32ac4b9fffea04f5bc341108e8b4fea6f32c",
+        "checksum_type": "sha1",
+        "license_ref": "android-sdk-license"
+      },
+      {
+        "path": "cmdline-tools;6.0",
+        "revision": "6.0",
+        "url": "https://dl.google.com/android/repository/commandlinetools-win-8092744_latest.zip",
+        "size": 119629490,
+        "checksum": "3098050fb2bdc7cc8a07bdef4dd13035f9f78d2a",
+        "checksum_type": "sha1",
+        "license_ref": "android-sdk-license"
+      },
+      {
+        "path": "cmdline-tools;5.0",
+        "revision": "5.0",
+        "url": "https://dl.google.com/android/repository/commandlinetools-win-7583922_latest.zip",
+        "size": 109651902,
+        "checksum": "a2f359fb8b075acebcb3e3e48b4170cfe4071882",
+        "checksum_type": "sha1",
+        "license_ref": "android-sdk-license"
+      },
+      {
+        "path": "cmdline-tools;4.0",
+        "revision": "4.0",
+        "url": "https://dl.google.com/android/repository/commandlinetools-win-7302050_latest.zip",
+        "size": 103939737,
+        "checksum": "ede5b054c06a7fea51bfd27041a100bae5521803",
+        "checksum_type": "sha1",
+        "license_ref": "android-sdk-license"
+      },
+      {
+        "path": "cmdline-tools;3.0",
+        "revision": "3.0",
+        "url": "https://dl.google.com/android/repository/commandlinetools-win-6858069_latest.zip",
+        "size": 87244802,
+        "checksum": "f0bf21e0a13dfcc48e7b0166f44dcff49912d2ee",
+        "checksum_type": "sha1",
+        "license_ref": "android-sdk-license"
+      },
+      {
+        "path": "cmdline-tools;2.1",
+        "revision": "2.1",
+        "url": "https://dl.google.com/android/repository/commandlinetools-win-6609375_latest.zip",
+        "size": 86517250,
+        "checksum": "e2e19c2ff584efa87ef0cfdd1987f92881323208",
+        "checksum_type": "sha1",
+        "license_ref": "android-sdk-license"
+      },
+      {
+        "path": "cmdline-tools;latest",
+        "revision": "23.0",
+        "url": "https://dl.google.com/android/repository/commandlinetools-win-16111833_latest.zip",
+        "size": 154957218,
+        "checksum": "57d04f2d75eb8e8fffc5000a987e5de4b5a63e9d",
+        "checksum_type": "sha1",
+        "license_ref": "android-sdk-license"
+      },
+      {
+        "path": "cmdline-tools;2.0",
+        "revision": "2.0",
+        "url": "https://dl.google.com/android/repository/commandlinetools-win-6514223_latest.zip",
+        "size": 86506760,
+        "checksum": "e11b418c1d2d28589e9194915be2561f1e1e7a95",
+        "checksum_type": "sha1",
+        "license_ref": "android-sdk-license"
+      },
+      {
+        "path": "cmdline-tools;1.0",
+        "revision": "1.0",
+        "url": "https://dl.google.com/android/repository/commandlinetools-win-6200805_latest.zip",
+        "size": 81665410,
+        "checksum": "a863da8763de2febeb7429e7894fb65a092609db",
+        "checksum_type": "sha1",
+        "license_ref": "android-sdk-license"
+      }
+    ]
+  },
+  "ubuntu_index": {
+    "url": "https://cdimage.ubuntu.com/ubuntu-base/releases/24.04/release/",
+    "sha256": "755634f69f17a7dd6031d9c1f241bcfa61f0f4f4918cabe73002045a7acd0ca9",
+    "text": [
+      "ubuntu-base-24.04.3-base-amd64.tar.gz",
+      "ubuntu-base-24.04.3-base-amd64.tar.gz.zsync",
+      "ubuntu-base-24.04.4-base-amd64.tar.gz",
+      "ubuntu-base-24.04.4-base-amd64.tar.gz.zsync",
+      "ubuntu-base-24.04.5-base-amd64.tar.gz",
+      "ubuntu-base-24.04.5-base-amd64.tar.gz.zsync"
+    ]
+  },
+  "ubuntu_checksums": {
+    "url": "https://cdimage.ubuntu.com/ubuntu-base/releases/24.04/release/SHA256SUMS",
+    "sha256": "30f23cec3a46679bcf21dbe0c0a0ab51440e9b2f5ac69b3ae1d4a7a71c0ffc69",
+    "text": "6bc2cde3930ad088b3bb46fa45279e96d25bc3810f209850ecbe4722711874f9 *ubuntu-base-24.04.3-base-amd64.tar.gz\n7b2dced6dd56ad5e4a813fa25c8de307b655fdabc6ea9213175a92c48dabb048 *ubuntu-base-24.04.3-base-arm64.tar.gz\n747909a2f81d816fc6252f076757fcf6bd75a55f848a1c049ee79c0e88c0b9a0 *ubuntu-base-24.04.3-base-armhf.tar.gz\n9e0820411207fbc014c656f3dc6d13bc565a792fb10e394d06f1c1671f982d8d *ubuntu-base-24.04.3-base-ppc64el.tar.gz\nba3f7d2a887d303454559b08103b2e96a09b037dabc0e339884bb6d9e8b95d00 *ubuntu-base-24.04.3-base-riscv64.tar.gz\n00abc81458f9740126cdf98ba9d04cae55ffa60a18dc2a54b88365d617e0ae9b *ubuntu-base-24.04.3-base-s390x.tar.gz\nc1e67ef7b17a6300e136118bd1dc04725009cb376c1aad10abcf8cd453628d58 *ubuntu-base-24.04.4-base-amd64.tar.gz\n04207713ece899c3740823d33690441ad3a7f0ded1101aca744e2b0f37ac7ff2 *ubuntu-base-24.04.4-base-arm64.tar.gz\n991520b47f6586f38a78505cf016e300b6191bb8ff86a0723481ec23a37ab7f4 *ubuntu-base-24.04.4-base-armhf.tar.gz\n707f06abf5ccd204ae899dc93b2f256f4bac957a6eaa81a1403cfdd0be6acded *ubuntu-base-24.04.4-base-ppc64el.tar.gz\n1b3cdb6a9c2370491584313b79e35838eaec0ec6a8d6b67f3ffff578c34cce2d *ubuntu-base-24.04.4-base-riscv64.tar.gz\n5f7923c9176ba8c0103267081b7f0efd5ab4db3b3e7d9dbe6e01e9edabfce6f6 *ubuntu-base-24.04.4-base-s390x.tar.gz\ne77b6f10c2590cef872b33ee9f635a0e3fd1f57fb074c0e52b5c7f56147a0c86 *ubuntu-base-24.04.5-base-amd64.tar.gz\na91d5a93010193712d346d761372b7c9db6dfcf093893161c64ca107f05914f2 *ubuntu-base-24.04.5-base-arm64.tar.gz\n4fcee4d278f1c5232e085a021a85e4c6cef3853557a88d98ff380b5e5d5841bb *ubuntu-base-24.04.5-base-armhf.tar.gz\n9b13c1334eb6d6ead848d117923bcab2b3b54227afa2eabe437cb504d5eda46d *ubuntu-base-24.04.5-base-ppc64el.tar.gz\n651c516f291259ec913caa1efd0cfff738cd223adfc6617c884f07af487f08cf *ubuntu-base-24.04.5-base-riscv64.tar.gz\nff7b80afc4b92608c4580be7a7a69b0042c276c6c6d6095fc6b84bb2ce9d2bb8 *ubuntu-base-24.04.5-base-s390x.tar.gz\n"
+  },
+  "gradle_checksum": {
+    "url": "https://services.gradle.org/distributions/gradle-9.3.1-all.zip.sha256",
+    "sha256": "195f1e9fcdfd9cef96f475872e4a1c4faffaa8839a664362387bab04b963e5b8",
+    "text": "17f277867f6914d61b1aa02efab1ba7bb439ad652ca485cd8ca6842fccec6e43"
+  }
+}

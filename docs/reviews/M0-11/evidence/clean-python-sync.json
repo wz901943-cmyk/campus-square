@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "[tools]\\bin\\uv.exe",
+    "sync",
+    "--locked",
+    "--all-packages",
+    "--python",
+    "[tools]\\python\\python.exe"
+  ],
+  "cwd": "[tools]\\clean-repro",
+  "started_at_utc": "2026-10-18T10:16:08.801322+00:00",
+  "finished_at_utc": "2026-10-18T10:16:18.450509+00:00",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "Using CPython 3.13.16 interpreter at: [tools]\\python\\python.exe\nCreating virtual environment at: .venv\nResolved 48 packages in 2ms\n   Building campus-api @ file:///[tools]/clean-repro/services/api\n   Building campus-worker @ file:///[tools]/clean-repro/services/worker\nwarning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.\n         If the cache and target directories are on different filesystems, hardlinking may not be supported.\n         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.\n      Built campus-worker @ file:///[tools]/clean-repro/services/worker\n      Built campus-api @ file:///[tools]/clean-repro/services/api\nPrepared 2 packages in 6.00s\nInstalled 47 packages in 3.31s\n + alembic==1.20.0\n + amqp==5.4.1\n + annotated-doc==0.0.5\n + annotated-types==0.8.0\n + anyio==4.15.1\n + billiard==4.3.1\n + campus-api==0.0.0 (from file:///[tools]/clean-repro/services/api)\n + campus-worker==0.0.0 (from file:///[tools]/clean-repro/services/worker)\n + celery==5.6.3\n + certifi==2026.7.22\n + click==8.5.0\n + click-didyoumean==0.3.1\n + click-plugins==1.1.1.2\n + click-repl==0.4.1\n + colorama==0.4.6\n + fastapi==0.143.3\n + greenlet==3.5.6\n + h11==0.16.0\n + httpcore==1.0.9\n + httpx==0.28.1\n + idna==3.20\n + iniconfig==2.3.1\n + kombu==5.6.2\n + mako==1.4.3\n + markupsafe==3.0.4\n + opentelemetry-api==1.45.1\n + packaging==26.3\n + pluggy==1.7.0\n + prompt-toolkit==3.0.53\n + psycopg==3.3.6\n + psycopg-binary==3.3.6\n + pydantic==2.14.1\n + pydantic-core==2.50.1\n + pygments==2.21.0\n + pytest==9.1.1\n + python-dateutil==2.9.0.post0\n + redis==6.4.0\n + six==1.17.0\n + sqlalchemy==2.1.5\n + starlette==1.8.0\n + typing-extensions==4.16.0\n + typing-inspection==0.4.4\n + tzdata==2026.5\n + tzlocal==5.4.4\n + uvicorn==0.54.0\n + vine==5.1.0\n + wcwidth==0.9.2\n"
+}

@@ -21,3 +21,13 @@ build/
 .DS_Store
 .idea/
 .vscode/
+
+# M0-11 local tool artifacts
+.dart_tool/
+.flutter-plugins-dependencies
+**/local.properties
+**/.gradle/
+*.jks
+*.keystore
+*.mobileprovision
+coverage/

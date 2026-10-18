@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "[tools]\\node\\npm.cmd",
+    "install",
+    "--package-lock-only",
+    "--ignore-scripts"
+  ],
+  "cwd": "[repo]",
+  "started_at_utc": "2026-10-18T10:06:27.719013+00:00",
+  "finished_at_utc": "2026-10-18T10:06:30.246574+00:00",
+  "exit_code": 0,
+  "stdout": "\nup to date in 846ms\n",
+  "stderr": ""
+}

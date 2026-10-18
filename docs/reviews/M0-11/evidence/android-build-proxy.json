@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "[tools]\\flutter-sdk\\bin\\flutter.bat",
+    "build",
+    "apk",
+    "--debug",
+    "--no-pub"
+  ],
+  "cwd": "[repo]\\apps\\mobile",
+  "started_at_utc": "2026-10-18T10:26:06.841613+00:00",
+  "finished_at_utc": "2026-10-18T10:33:05.266562+00:00",
+  "exit_code": 0,
+  "stdout": "Running Gradle task 'assembleDebug'...                          \nRunning Gradle task 'assembleDebug'...                            415.9s\n√ Built build\\app\\outputs\\flutter-apk\\app-debug.apk\n",
+  "stderr": "Warning: SDK processing. This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.\n"
+}

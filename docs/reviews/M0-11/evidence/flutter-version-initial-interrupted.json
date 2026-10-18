@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "flutter.bat",
+    "--version",
+    "--machine"
+  ],
+  "exit_code": null,
+  "status": "interrupted",
+  "reason": "Bootstrap could not write normal user state in restricted context; official direct entry emitted file permission failure; only this task startup process tree was stopped. A descendant initially refused termination; subsequent permitted SDK commands completed. No fabricated exit code.",
+  "evidence": "flutter-direct-version.json"
+}

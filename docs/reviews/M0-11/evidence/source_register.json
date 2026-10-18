@@ -1,0 +1,59 @@
+{
+  "base": "5da58110a15d63d506c0c440beaad059aad48fe1",
+  "sources": [
+    {
+      "path": "docs/reviews/M0-00/TASK_EXECUTION_ORDER.md",
+      "base_blob": "03ee9915d3b0290b1f82f525a1f8ab6e6b4487c8",
+      "sha256": "ed2311349fea1847ec51b2b610d971bc0cacdfd24771beb16bcea94cf9f340c0"
+    },
+    {
+      "path": "docs/reviews/M0-04/TECHNICAL_DECISIONS.md",
+      "base_blob": "b92eac4101f1a8b068579c57f0a50c4901e1c62d",
+      "sha256": "31c59313058b265e23dc9804de86b3140e614cf67422545779c1b0f365ad540a"
+    },
+    {
+      "path": "docs/reviews/M0-06/README.md",
+      "base_blob": "9f97eb0e3b79ce88fa2c30c98ea9fd8ba2452066",
+      "sha256": "b079a9eb9a3cbcc14dce29559b2b3fbaaceb9e2d2627df2e49448d6817888ec7"
+    },
+    {
+      "path": "docs/reviews/M0-08/README.md",
+      "base_blob": "d69af8504b733835d41307bf3ca15d233336324e",
+      "sha256": "98379e115d520882df31821d636aec5599f6f75ea01e9acdc5fcf0b0fc58591d"
+    },
+    {
+      "path": "docs/reviews/M0-09/ENVIRONMENT_ISOLATION.md",
+      "base_blob": "054bad7bf96330e51fb584d86792eff050874004",
+      "sha256": "31e7fdfac7440a7f173a9c652f3f0d1c62ca25a614dd41a8d8fb9d60ca9f304a"
+    },
+    {
+      "path": "docs/reviews/M0-09/GAPS_AND_MILESTONE_GATES.md",
+      "base_blob": "f20dd2051e772e770637c824d9694048ae510139",
+      "sha256": "d23f5ca393ac5f88958d0b5be84a3ced7a13eef72155060547f8575bce695e9b"
+    },
+    {
+      "path": "docs/reviews/M0-10/TASK_DEPENDENCY_PLAN.md",
+      "base_blob": "ffcef3286027ac8822522f192be467acb9a8853d",
+      "sha256": "c730d15155f6c79947db2dc55c0c4cb1c08df907bad49a059ccaceca233bed02"
+    },
+    {
+      "path": "docs/reviews/CR-APP-001/IOS_CLOUD_BUILD/LOW_COST_PLAN.md",
+      "base_blob": "f85d364af6777491a03ff36811821aeb77b0ecab",
+      "sha256": "33306fe264f0f3a0888a2fd48d7fb893df441ba3051449b1731250972662432a"
+    }
+  ],
+  "requirements": [
+    "D059",
+    "D061",
+    "D062",
+    "D067",
+    "D068",
+    "D069",
+    "D070",
+    "D073",
+    "D078",
+    "D099",
+    "D100"
+  ],
+  "client_override": "CR-APP-001 Flutter Android/iOS; no Mini Program or HarmonyOS implementation"
+}

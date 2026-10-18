@@ -1,0 +1,6 @@
+{
+  "source": "current user answer",
+  "quote": "本机隔离搭建（推荐）",
+  "scope": "M0-11 local free isolated Android and Linux tooling under D:/suyin; stop before system component changes or reboot",
+  "questionItemId": "[\"request_user_input_async\",\"call_15881d748cef4ed88e4d7a119a7ba431\",0]"
+}

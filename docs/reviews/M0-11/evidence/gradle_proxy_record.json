@@ -1,0 +1,6 @@
+{
+  "scope": "task-specific GRADLE_USER_HOME only",
+  "credentials_present": false,
+  "system_proxy_changed": false,
+  "source": "existing process HTTPS_PROXY/HTTP_PROXY; value not published"
+}

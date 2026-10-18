@@ -1,0 +1,17 @@
+{
+  "at_utc": "2026-10-18T10:20:28.995625+00:00",
+  "argv": [
+    "wsl.exe",
+    "--import",
+    "CampusSquare-M011-Test",
+    "D:\\suyin\\m0-11-runtime\\linux-test",
+    "[tools]\\ubuntu-base-24.04.5-base-amd64.tar.gz",
+    "--version",
+    "2"
+  ],
+  "exit_code": 0,
+  "stdout": "操作成功完成。 \r\n",
+  "stderr": "wsl: 无法配置 networkingMode Nat) (网络，回退到 networkingMode VirtioProxy。\r\n",
+  "system_features_changed": false,
+  "reboot_requested": false
+}

@@ -1,0 +1,16 @@
+# Limit normalization to M0-11 engineering files; preserve historical bytes.
+/apps/** text eol=lf
+/services/** text eol=lf
+/packages/** text eol=lf
+/ops/** text eol=lf
+/config/** text eol=lf
+/tests/** text eol=lf
+/docs/reviews/M0-11/** text eol=lf
+/pyproject.toml text eol=lf
+/uv.lock text eol=lf
+/package.json text eol=lf
+/package-lock.json text eol=lf
+/scripts/dev.ps1 text eol=lf
+*.png binary
+/scripts/use-toolchain.ps1 text eol=lf
+/scripts/use-toolchain.ps1 text eol=lf

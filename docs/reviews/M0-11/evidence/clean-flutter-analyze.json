@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "[tools]\\flutter-sdk\\bin\\flutter.bat",
+    "analyze",
+    "--no-pub"
+  ],
+  "cwd": "[tools]\\clean-repro\\apps\\mobile",
+  "started_at_utc": "2026-10-18T10:22:13.347213+00:00",
+  "finished_at_utc": "2026-10-18T10:22:22.754532+00:00",
+  "exit_code": 0,
+  "stdout": "Analyzing mobile...                                             \nNo issues found! (ran in 6.6s)\n",
+  "stderr": ""
+}

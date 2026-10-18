@@ -1,0 +1,16 @@
+[
+  {
+    "url": "https://dl.google.com/android/repository/commandlinetools-win-16111833_latest.zip",
+    "file": "commandlinetools-win-16111833.zip",
+    "bytes": 154957218,
+    "sha256": "e5885e2e59038c0778a85fc19f01de7ce7c567c105553f7617b936b1e0e87b2b",
+    "official_checksum_verified": true
+  },
+  {
+    "url": "https://cdimage.ubuntu.com/ubuntu-base/releases/24.04/release/ubuntu-base-24.04.5-base-amd64.tar.gz",
+    "file": "ubuntu-base-24.04.5-base-amd64.tar.gz",
+    "bytes": 30028293,
+    "sha256": "e77b6f10c2590cef872b33ee9f635a0e3fd1f57fb074c0e52b5c7f56147a0c86",
+    "official_checksum_verified": true
+  }
+]

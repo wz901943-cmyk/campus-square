@@ -1,3 +1,17 @@
+# 2026-10-18｜M0-11 本机工程骨架与可复现基础构建
+
+负责人“好，开始下一步吧”启动M0-11，并选择“本机隔离搭建（推荐）”。基准main为已合并PR #25的5da58110a15d63d506c0c440beaad059aad48fe1；独立分支feat/m0-11-engineering-foundation。[本轮入口](docs/reviews/M0-11/README.md)与[验收状态](docs/reviews/M0-11/ACCEPTANCE.md)。本轮新授权替代下方旧“不启动M0-11/不建工程”的当时限制。
+
+已建立Flutter Android/iOS空壳、Vue3管理端、FastAPI技术健康入口和worker包边界及真实依赖锁。Windows后端6项、Flutter分析/1项渲染、管理端构建与HTTP、Android debug APK及干净目录复现有实际成功证据；两个本机独立Linux引擎各6项基础用例、HTTP、Redis/Celery prefork合成闭环和双向隔离通过，探针/合成卷清理，引擎已停止。无M1业务、SQL迁移、CI、生产或真实学生数据。
+
+仅本机工程交付具备证据，local_scope_ready_ios_native_build_pending；iOS尚无macOS/Xcode原生编译、签名和真机证据。Flutter3.47.5/Dart3.13.4实际配对锁定不批准最低OS/设备/iPad正式支持或性能预算。仅APP-DEC-05构建资源方向获批，其他APP待决、20外部缺口/3合同缺口/14风险及241业务用例not_run保持。本轮不自动接入云构建、采购、Apple账户、签名或发布，不进入M0-12～15/M1，不自批独立人工review或整体阶段验收；中文Draft交付实际状态以GitHub回读为准。
+
+<!-- M0_11_CURRENT_END -->
+
+以下为本轮前历史正文，保留原始字节。旧Draft/不合并/未启动只描述各自时点；原产品、隐私和审批约束继续有效。
+
+---
+
 # 2026-10-18｜APP-DEC-05 云端 iOS 构建方向受控登记
 
 负责人已确认：iOS优先云端macOS + Xcode，Windows主要Flutter开发，优先现有iPhone真机测试；现有iPad作适用兼容验证，不自动扩大V1.0正式支持；实体Mac仅必要时备选，无当前采购计划。**仅构建资源方向已获项目负责人确认；APP-DEC-05其他子项继续待审批。**

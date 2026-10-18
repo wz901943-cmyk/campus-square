@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "[tools]\\flutter-sdk\\bin\\flutter.bat",
+    "test",
+    "--no-pub"
+  ],
+  "cwd": "[tools]\\clean-repro\\apps\\mobile",
+  "started_at_utc": "2026-10-18T10:18:48.642202+00:00",
+  "finished_at_utc": "2026-10-18T10:18:58.112558+00:00",
+  "exit_code": 0,
+  "stdout": "00:00 +0: loading [tools]/clean-repro/apps/mobile/test/shell_test.dart\n00:00 +0: engineering shell renders without services\n00:00 +1: All tests passed!\n",
+  "stderr": ""
+}

@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "wsl.exe",
+    "-d",
+    "CampusSquare-M011-Test",
+    "--",
+    "/bin/sh",
+    "/mnt/d/suyin/m0-11-tools-20261018/linux_prepare_test.sh"
+  ],
+  "cwd": "[repo]",
+  "started_at_utc": "2026-10-18T10:22:01.137890+00:00",
+  "finished_at_utc": "2026-10-18T10:23:10.685547+00:00",
+  "exit_code": 100,
+  "stdout": "Err:1 http://archive.ubuntu.com/ubuntu noble InRelease\n  Temporary failure resolving 'archive.ubuntu.com'\nErr:2 http://security.ubuntu.com/ubuntu noble-security InRelease\n  Temporary failure resolving 'security.ubuntu.com'\nGet:3 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]\nErr:3 http://archive.ubuntu.com/ubuntu noble-updates InRelease\n  Connection timed out [IP: 91.189.92.22 80]\nGet:4 http://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]\nErr:4 http://archive.ubuntu.com/ubuntu noble-backports InRelease\n  Connection timed out [IP: 91.189.91.83 80]\nReading package lists...\nReading package lists...\nBuilding dependency tree...\nReading state information...\nPackage ca-certificates is not available, but is referred to by another package.\nThis may mean that the package is missing, has been obsoleted, or\nis only available from another source\n\n",
+  "stderr": "w\u0000s\u0000l\u0000:\u0000 \u0000�hKm0R \u0000l\u0000o\u0000c\u0000a\u0000l\u0000h\u0000o\u0000s\u0000t\u0000 \u0000�N\u0006tM�n\f�FO*g\\��P0R \u0000W\u0000S\u0000L\u0000\u00020N\u0000A\u0000T\u0000 \u0000!j\u000f_\u000bN�v \u0000W\u0000S\u0000L\u0000 \u0000\rN/e\u0001c \u0000l\u0000o\u0000c\u0000a\u0000l\u0000h\u0000o\u0000s\u0000t\u0000 \u0000�N\u0006t\u00020\r\u0000\n\u0000W: Failed to fetch http://archive.ubuntu.com/ubuntu/dists/noble/InRelease  Temporary failure resolving 'archive.ubuntu.com'\nW: Failed to fetch http://archive.ubuntu.com/ubuntu/dists/noble-updates/InRelease  Connection timed out [IP: 91.189.92.22 80]\nW: Failed to fetch http://archive.ubuntu.com/ubuntu/dists/noble-backports/InRelease  Connection timed out [IP: 91.189.91.83 80]\nW: Failed to fetch http://security.ubuntu.com/ubuntu/dists/noble-security/InRelease  Temporary failure resolving 'security.ubuntu.com'\nW: Some index files failed to download. They have been ignored, or old ones used instead.\nE: Package 'ca-certificates' has no installation candidate\nE: Unable to locate package curl\nE: Unable to locate package docker.io\nE: Couldn't find any package by glob 'docker.io'\nE: Couldn't find any package by regex 'docker.io'\nE: Unable to locate package iptables\nE: Unable to locate package iproute2\n"
+}

@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "wsl.exe",
+    "-d",
+    "CampusSquare-M011-Dev",
+    "--",
+    "/bin/sh",
+    "/mnt/d/suyin/m0-11-tools-20261018/linux_broker_static_hosts.sh",
+    "dev"
+  ],
+  "cwd": "[repo]",
+  "started_at_utc": "2026-10-18T10:31:44.606201+00:00",
+  "finished_at_utc": "2026-10-18T10:31:52.660671+00:00",
+  "exit_code": 0,
+  "stdout": "d54059c485a2b96deeb965b3acb1072fa163867cd8ca421e8732cf267a8da9a5\nd2edd707742ac89fb60e0e7d5a5262e4251c2f2be88b58b8805ff5896f2a7f13\n6b907cfd855496f90b1171c3ec979b26ee126adb66bc3ba23d627377ba795d1d\n{\"broker_ping\": true, \"real_non_eager_delivery\": true, \"pool\": \"prefork\", \"synthetic_result\": {\"kind\": \"synthetic\", \"value\": 8}}\ncanary=dev\n{\"name\":\"/m011-dev-redis\",\"ip\":\"172.28.11.10\",\"host_ports\":{},\"read_only\":true,\"privileged\":false}\n{\"name\":\"/m011-dev-worker\",\"ip\":\"172.28.11.2\",\"host_ports\":{},\"read_only\":true,\"privileged\":false}\ndata_root_device=2096\n",
+  "stderr": "w\u0000s\u0000l\u0000:\u0000 \u0000�hKm0R \u0000l\u0000o\u0000c\u0000a\u0000l\u0000h\u0000o\u0000s\u0000t\u0000 \u0000�N\u0006tM�n\f�FO*g\\��P0R \u0000W\u0000S\u0000L\u0000\u00020N\u0000A\u0000T\u0000 \u0000!j\u000f_\u000bN�v \u0000W\u0000S\u0000L\u0000 \u0000\rN/e\u0001c \u0000l\u0000o\u0000c\u0000a\u0000l\u0000h\u0000o\u0000s\u0000t\u0000 \u0000�N\u0006t\u00020\r\u0000\n\u0000WARNING: IPv4 forwarding is disabled. Networking will not work.\nWARNING: IPv4 forwarding is disabled. Networking will not work.\nWARNING: IPv4 forwarding is disabled. Networking will not work.\n"
+}

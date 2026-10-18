@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://storage.googleapis.com/flutter_infra_release/flutter/releases/stable/windows/flutter_windows_3.47.5-stable.zip",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://storage.flutter-io.cn/flutter_infra_release/flutter/releases/stable/windows/flutter_windows_3.47.5-stable.zip",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://api.github.com/repos/flutter/flutter/git/ref/tags/3.47.5",
+    "error": "HTTP Error 403: rate limit exceeded"
+  }
+]

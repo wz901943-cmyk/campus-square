@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "[tools]\\flutter-sdk\\bin\\flutter.bat",
+    "create",
+    "--empty",
+    "--no-pub",
+    "--platforms=android,ios",
+    "--org=org.example",
+    "--project-name=campus_square",
+    "apps/mobile"
+  ],
+  "cwd": "[repo]",
+  "started_at_utc": "2026-10-18T10:09:20.514309+00:00",
+  "finished_at_utc": "2026-10-18T10:09:43.067554+00:00",
+  "exit_code": 0,
+  "stdout": "[1/10] Material Fonts                                            1,654ms\n[2/10] Gradle Wrapper                                            1,006ms\n[3/10] Flutter SDK\n  ├─ [1/5] sky_engine                                            1,640ms\n  ├─ [2/5] flutter_gpu                                             958ms\n  ├─ [3/5] flutter_patched_sdk                                   2,246ms\n  ├─ [4/5] flutter_patched_sdk_product                           2,544ms\n  └─ [5/5] windows-x64                                              4.8s\n[10/10] windows-x64/font-subset                                  2,021ms\nCreating project apps\\mobile...\nWrote 74 files.\n\nAll done!\nYou can find general documentation for Flutter at: https://docs.flutter.dev/\nDetailed API documentation is available at: https://api.flutter.dev/\nIf you prefer video documentation, consider: https://www.youtube.com/c/flutterdev\n\nIn order to run your empty application, type:\n\n  $ cd apps\\mobile\n  $ flutter run\n\nYour empty application code is in apps\\mobile\\lib\\main.dart.\n\n",
+  "stderr": ""
+}

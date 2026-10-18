@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "[tools]\\node\\npm.cmd",
+    "ci"
+  ],
+  "cwd": "[repo]\\apps\\admin",
+  "started_at_utc": "2026-10-18T10:06:50.276298+00:00",
+  "finished_at_utc": "2026-10-18T10:06:53.968901+00:00",
+  "exit_code": 0,
+  "stdout": "\nadded 36 packages in 2s\n",
+  "stderr": ""
+}
