@@ -1,0 +1,288 @@
+{
+  "task": "M0-07",
+  "executed_at_utc": "2026-10-18T00:57:20.222282+00:00",
+  "execution_head": "fb365d086006c9963a211078bcb3c911f971bad0",
+  "worktree_changes_present": true,
+  "checks": [
+    {
+      "name": "frozen_baseline_and_narrow_scope",
+      "status": "passed",
+      "actual": {
+        "baseline_files": 526,
+        "changed_active": [
+          "AGENTS.md",
+          "CHANGELOG.md",
+          "CHATGPT_KNOWLEDGE_PACK.md",
+          "HANDOFF.md",
+          "PROJECT_CONTEXT.md",
+          "PROJECT_PROGRESS.md"
+        ],
+        "unchanged_baseline": 520,
+        "new_files": 32,
+        "historical_governance_bodies_preserved": 5
+      }
+    },
+    {
+      "name": "source_raw_hashes_and_exact_spans",
+      "status": "passed",
+      "actual": {
+        "exact_source_items": 49,
+        "external_legal_content_not_invented": true
+      }
+    },
+    {
+      "name": "data_minimization_purpose_access_and_lifecycle",
+      "status": "passed",
+      "actual": {
+        "data_classes": 25,
+        "risk_labels": "project classification only",
+        "real_collection": "blocked"
+      }
+    },
+    {
+      "name": "retention_triggers_units_and_approval_boundaries",
+      "status": "passed",
+      "actual": {
+        "retention_rules": 12,
+        "finite_backup_and_ledger_dependency": true,
+        "owner_confirmation": "explicitly_recorded",
+        "professional_applicability": "pending"
+      }
+    },
+    {
+      "name": "original_35_requirements_and_priority_preservation",
+      "status": "passed",
+      "actual": {
+        "requirements": 35,
+        "priority_and_stage": "preserved",
+        "feature_completion_claim": false
+      }
+    },
+    {
+      "name": "file_isolation_revalidation_and_failure_contract",
+      "status": "passed",
+      "actual": {
+        "file_design_rules": 12,
+        "M1_private_file_predecessor": "explicit",
+        "live_transfer_scanner": "not_run"
+      }
+    },
+    {
+      "name": "per_class_lifecycle_and_failure_walkthroughs",
+      "status": "passed",
+      "actual": {
+        "written_scenarios": 40,
+        "full_lifecycle_classes": 25,
+        "runtime_tests": 0
+      }
+    },
+    {
+      "name": "synthetic_file_log_ledger_backup_counterexamples",
+      "status": "passed",
+      "actual": {
+        "synthetic_probes": 58,
+        "passed": 58,
+        "model_only": true,
+        "real_api_storage_database_tests": 0
+      }
+    },
+    {
+      "name": "owner_policy_gate_and_truthful_acceptance",
+      "status": "passed",
+      "actual": {
+        "owner_purpose_deadline_confirmation": "approved_by_owner",
+        "delegated_document_review": "in_progress",
+        "stage_acceptance": "pending_delegated_final_review",
+        "real_collection": "blocked"
+      }
+    },
+    {
+      "name": "prior_product_anonymity_platform_and_stage_gates",
+      "status": "passed",
+      "actual": {
+        "APP_pending": 6,
+        "platform_risks_open": 14,
+        "D044_two_choices": "preserved_with_unresolved_platform_gate"
+      }
+    },
+    {
+      "name": "official_source_provenance_and_applicability_limits",
+      "status": "passed",
+      "actual": {
+        "official_sources_checked": 4,
+        "professional_project_review": "not_performed",
+        "unread_source_not_quoted": true
+      }
+    },
+    {
+      "name": "verified_predecessor_and_historical_evidence_labels",
+      "status": "passed",
+      "actual": {
+        "PR20": "merged_at_live_verified_base",
+        "M006_checks": "historical 17/17; not current rerun"
+      }
+    },
+    {
+      "name": "protected_workspaces_and_original_source_files",
+      "status": "passed",
+      "actual": {
+        "workspaces": 16,
+        "tracked_files": 4490,
+        "source_files": 34,
+        "state": "unchanged"
+      }
+    },
+    {
+      "name": "all_repository_json_syntax",
+      "status": "passed",
+      "actual": {
+        "json_files": 246
+      }
+    },
+    {
+      "name": "original_18_source_knowledge_pack_body_hashes",
+      "status": "passed",
+      "actual": {
+        "passed": true,
+        "errors": [],
+        "source_count": 18,
+        "sources": [
+          {
+            "path": "PROJECT_CONTEXT.md",
+            "normalized_utf8_sha256": "00f50b3ff220ed61e26583e415d104a69cc06bf22492f80f855ad75bf4b0abaf",
+            "index_hash_prefix": "00f50b3ff220ed61"
+          },
+          {
+            "path": "DECISION_LOG.md",
+            "normalized_utf8_sha256": "f5cd52722227ddab0b3a221c1ee85b94e633b1bebe5f42c46d917a39fa406f58",
+            "index_hash_prefix": "f5cd52722227ddab"
+          },
+          {
+            "path": "PROJECT_PROGRESS.md",
+            "normalized_utf8_sha256": "c0688f89ce826cc8312b23a85d1e0f5c22cbe9f955ebf6182811db83571d69d6",
+            "index_hash_prefix": "c0688f89ce826cc8"
+          },
+          {
+            "path": "HANDOFF.md",
+            "normalized_utf8_sha256": "3a62e024a745197bbb4de8fa6cec1e4155dd612481effc62707952c020569ef0",
+            "index_hash_prefix": "3a62e024a745197b"
+          },
+          {
+            "path": "SYNC_POLICY.md",
+            "normalized_utf8_sha256": "4406be6800c896abbb70cb0e2f59b8432d7b15ab19fbd20fd0f482bfb520fbad",
+            "index_hash_prefix": "4406be6800c896ab"
+          },
+          {
+            "path": "AGENTS.md",
+            "normalized_utf8_sha256": "5b3f73db7e94135e9ff64787e4332183134d5c6c9c60e6f43db50887095d8846",
+            "index_hash_prefix": "5b3f73db7e94135e"
+          },
+          {
+            "path": "docs/requirements/DECISION_MATRIX.md",
+            "normalized_utf8_sha256": "620d3abb153b826ee6ebea184a74681d9af88a27976c4de629f7228ffee11528",
+            "index_hash_prefix": "620d3abb153b826e"
+          },
+          {
+            "path": "docs/requirements/PRIORITY_SCOPE.md",
+            "normalized_utf8_sha256": "adee5eaaf2449a889a48991155779a63aca81c1805a4cb3d849c30abb7c12a19",
+            "index_hash_prefix": "adee5eaaf2449a88"
+          },
+          {
+            "path": "docs/PRD.md",
+            "normalized_utf8_sha256": "27ca9705119e30bee6c3eba49468662941bb5b43e563cc5116e90473d973de94",
+            "index_hash_prefix": "27ca9705119e30be"
+          },
+          {
+            "path": "docs/TECHNICAL_ARCHITECTURE.md",
+            "normalized_utf8_sha256": "f6d1a4a0580e86fd482924c74822f4bdcea1e573e1b4747b820f888ba28e18e9",
+            "index_hash_prefix": "f6d1a4a0580e86fd"
+          },
+          {
+            "path": "docs/DATABASE_DESIGN.md",
+            "normalized_utf8_sha256": "177e613997fd342eea8a2cfbd1862f8c8c6063126e05fbe917c4c233e72d1982",
+            "index_hash_prefix": "177e613997fd342e"
+          },
+          {
+            "path": "docs/ENGINEERING_STANDARDS.md",
+            "normalized_utf8_sha256": "61d60aaeadf34877863d6e60526c859539a8e392f537e44dfbd2bccde877c03b",
+            "index_hash_prefix": "61d60aaeadf34877"
+          },
+          {
+            "path": "docs/CODEX_DEVELOPMENT_PLAN.md",
+            "normalized_utf8_sha256": "c0edb92d58a1128c3c6b24ed143bbcf7b7f03f543830506b617940271ed40ac2",
+            "index_hash_prefix": "c0edb92d58a1128c"
+          },
+          {
+            "path": "docs/design/UI_DESIGN_SYSTEM.md",
+            "normalized_utf8_sha256": "eff9fc56f974bda4a4a783c5c87778075d9900afc04f59ac1940f8d2303054f6",
+            "index_hash_prefix": "eff9fc56f974bda4"
+          },
+          {
+            "path": "docs/design/UI_AND_INTERACTION.md",
+            "normalized_utf8_sha256": "fa83c8bfe13ae94495f59e511aaba20088995715b1260408fab2e62d216d5c3c",
+            "index_hash_prefix": "fa83c8bfe13ae944"
+          },
+          {
+            "path": "docs/design/PUBLISH_FORM_COMMON_SPEC.md",
+            "normalized_utf8_sha256": "bcd64ae7ff9231869d65118f5902b3758f562c1bb32ee25aaada294f5fa4af36",
+            "index_hash_prefix": "bcd64ae7ff923186"
+          },
+          {
+            "path": "docs/testing/TEST_PLAN.md",
+            "normalized_utf8_sha256": "9918e3c46b2700c7d0f95bc5cc7e21b5599959f7d511e8a02433f13e74ed274c",
+            "index_hash_prefix": "9918e3c46b2700c7"
+          },
+          {
+            "path": "docs/decisions/CHANGE_CONTROL.md",
+            "normalized_utf8_sha256": "e63a525ce04fecf66a9725997d0abca7b6f0c75f368fc382aafb7121ecd5221b",
+            "index_hash_prefix": "e63a525ce04fecf6"
+          }
+        ],
+        "generation_head": "fb365d086006c9963a211078bcb3c911f971bad0",
+        "hash_convention": "Universal-newline text re-encoded UTF-8; distinct from raw byte SHA-256."
+      }
+    },
+    {
+      "name": "local_markdown_links_and_anchors",
+      "status": "passed",
+      "actual": {
+        "passed": true,
+        "errors": [],
+        "markdown_files": 135,
+        "local_targets_checked": 2832,
+        "local_anchors_checked": 1434,
+        "external_url_occurrences_not_probed": 196,
+        "parser_scope": "Inline/reference links outside code; GFM headings/HTML IDs/line anchors; snapshot uses original source directories."
+      }
+    },
+    {
+      "name": "changed_files_secret_and_private_data_patterns",
+      "status": "passed",
+      "actual": {
+        "passed": true,
+        "errors": [],
+        "files_scanned": 38,
+        "word_xml_members_scanned": 0,
+        "findings": [],
+        "limitation": "Pattern scan cannot prove absence of every private fact or secret; no matched content emitted."
+      }
+    },
+    {
+      "name": "git_whitespace_and_object_integrity",
+      "status": "passed",
+      "actual": {
+        "whitespace": "passed",
+        "git_objects": "passed"
+      }
+    }
+  ],
+  "passed": 18,
+  "total": 18,
+  "all_passed": true,
+  "stage_acceptance": "pending_delegated_final_review",
+  "limitations": [
+    "Document structure, exact source preservation and synthetic design model only",
+    "No real authentication, API, object storage, malware/EXIF pipeline, database restore, OS/device or vendor testing",
+    "Owner purposes/deadlines explicitly confirmed; professional applicability and legal/platform compliance not accepted"
+  ]
+}

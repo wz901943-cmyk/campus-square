@@ -1,0 +1,18 @@
+{
+  "task": "M0-07",
+  "reviewer": "Codex assistant",
+  "document_review": "accepted_by_delegated_assistant",
+  "stage_acceptance": "accepted_by_delegated_assistant",
+  "new_policy_approved": true,
+  "owner_approval": "docs/reviews/M0-07/evidence/owner_policy_approval.json",
+  "independent_human_review": false,
+  "runtime_or_release_accepted": false,
+  "validation_basis": {
+    "path": "docs/reviews/M0-07/evidence/validation_preacceptance.json",
+    "sha256": "55be248cfcbb623cf1cb53aa4866c8e150a22db2d7c3c93ec43d54320578677a",
+    "passed": 18,
+    "total": 18
+  },
+  "recorded_at_utc": "2026-10-18T00:57:50.071071+00:00",
+  "blocking_document_findings": []
+}

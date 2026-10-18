@@ -1,0 +1,51 @@
+{
+  "task": "M0-07",
+  "reviewer": "Codex assistant",
+  "review_type": "delegated_document_design_review",
+  "recorded_at_utc": "2026-10-18T00:57:50.071071+00:00",
+  "document_review": "accepted_by_delegated_assistant",
+  "stage_acceptance": "accepted_by_delegated_assistant",
+  "independent_human_review": "not_reviewed",
+  "new_policy_approved": true,
+  "findings": [
+    {
+      "id": "RV-01",
+      "finding": "长期备份可能延长原件保留并恢复已删数据",
+      "resolution": "原件/临时件排除常规备份；原始谱系有限保留；账本覆盖所有可恢复副本且恢复前重放",
+      "status": "addressed_in_design_not_runtime_verified"
+    },
+    {
+      "id": "RV-02",
+      "finding": "私密签名URL可被转发且撤权不即时",
+      "resolution": "标识不作权限；会话绑定在线复核，拟代理按块检查；不承诺追回已交付字节",
+      "status": "addressed_in_design_not_runtime_verified"
+    },
+    {
+      "id": "RV-03",
+      "finding": "普通授权记录与特定影响评估记录有不同期限依据",
+      "resolution": "RT-05与RT-12分开；法定记录类型专业核验，六个月按日历月而非180天",
+      "status": "addressed_in_design_pending_professional_applicability"
+    },
+    {
+      "id": "RV-04",
+      "finding": "D044去身份化留存与Apple账号关联UGC删除张力未解",
+      "resolution": "保留原选择定义；保留分支blocked，B06 open；受控评估不擅改产品",
+      "status": "explicit_external_implementation_gate"
+    },
+    {
+      "id": "RV-05",
+      "finding": "新期限没有负责人明确政策确认",
+      "resolution": "负责人已明确确认POL-01～08，精确提案字节快照/哈希和原文回复单独记录；真实收集与专业门禁不解除",
+      "status": "resolved_by_explicit_owner_confirmation"
+    }
+  ],
+  "runtime_tests": "not_run",
+  "owner_approval": "docs/reviews/M0-07/evidence/owner_policy_approval.json",
+  "validation_basis": {
+    "path": "docs/reviews/M0-07/evidence/validation_preacceptance.json",
+    "sha256": "55be248cfcbb623cf1cb53aa4866c8e150a22db2d7c3c93ec43d54320578677a",
+    "passed": 18,
+    "total": 18
+  },
+  "blocking_document_findings": []
+}

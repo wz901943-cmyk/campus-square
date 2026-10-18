@@ -1,0 +1,27 @@
+{
+  "task": "M0-07",
+  "type": "explicit_owner_purpose_deadline_and_merge_confirmation",
+  "approved_policy_ids": [
+    "POL-01",
+    "POL-02",
+    "POL-03",
+    "POL-04",
+    "POL-05",
+    "POL-06",
+    "POL-07",
+    "POL-08"
+  ],
+  "answer": "确认 POL-01～08，按方案继续验收与合并",
+  "question_item_id": "[\"request_user_input_async\",\"call_54da4ff0e8954b9393b24e5fbac80eed\",0]",
+  "question_summary": "是否确认M0-07用途与期限确认稿中的POL-01～08；列明各用途/期限及D044保留分支仍受Apple冲突门禁限制；确认不批准真实数据收集、生产删除或上线。",
+  "approved_document": "docs/reviews/M0-07/POLICY_PROPOSAL_REVIEWED_V1.md",
+  "approved_document_raw_sha256": "874a998ab2c785fddad184811bbe8d1d7a955d3d70408ad26c021949ca1e8a03",
+  "approved_by": "project_owner_current_chat",
+  "user_message_exact_timestamp": null,
+  "recorded_at_utc": "2026-10-18T00:56:29.663404+00:00",
+  "real_data_collection_authorized": false,
+  "production_deletion_authorized": false,
+  "deployment_authorized": false,
+  "independent_human_full_review": false,
+  "professional_legal_review": false
+}

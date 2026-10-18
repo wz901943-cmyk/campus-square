@@ -1,0 +1,153 @@
+{
+  "schema": "m0-07-retention-proposal-v1",
+  "policy_status": "approved_by_owner",
+  "legal_applicability_status": "pending_professional_verification",
+  "effective_for_real_data": false,
+  "rules": [
+    {
+      "id": "RT-01",
+      "label": "账号、资料、业务关系与公开内容",
+      "trigger": "active_purpose",
+      "rule": "目的存续期间；目的结束/有效删除请求即停止相关使用，在线副本最迟7天清理。完成/到期不等于删除，不新增自动删历史功能。",
+      "proposed_value": 7,
+      "unit": "days",
+      "rationale": "保留现有使用目的；7天仅为异步清理上限，避免把软删当完成。",
+      "approved_by": "project_owner_current_chat",
+      "approved_at": null,
+      "approval_evidence": "docs/reviews/M0-07/evidence/owner_policy_approval.json"
+    },
+    {
+      "id": "RT-02",
+      "label": "认证证明原件",
+      "trigger": "final_review_or_purpose_end",
+      "rule": "最终审核结论后7天清理；未结案从提交起30天复核必要性，超期无有据处理方案则停止审核使用并升级，不自动通过或无限续存。更早撤回/注销适用RT-01。",
+      "proposed_value": 7,
+      "unit": "days",
+      "rationale": "仅供当次资格人工审核，减少证明影像暴露窗口；认证结论与原件分开。",
+      "approved_by": "project_owner_current_chat",
+      "approved_at": null,
+      "approval_evidence": "docs/reviews/M0-07/evidence/owner_policy_approval.json"
+    },
+    {
+      "id": "RT-03",
+      "label": "本人发送的私信正文与图片",
+      "trigger": "active_conversation_purpose",
+      "rule": "正常会话目的存续期间保留；注销后本人发送的正文/图片按RT-01清理，对端仅保留不含正文/真实身份的删除占位。第三方自己的消息不连带删除；需保全的片段单独有据留置。",
+      "proposed_value": 7,
+      "unit": "days",
+      "rationale": "注销不只删除登录账号；不擅加单条撤回/阅后即焚功能。",
+      "approved_by": "project_owner_current_chat",
+      "approved_at": null,
+      "approval_evidence": "docs/reviews/M0-07/evidence/owner_policy_approval.json"
+    },
+    {
+      "id": "RT-04",
+      "label": "举报、申诉、反馈必要材料",
+      "trigger": "case_final_close",
+      "rule": "必要处理期间限权保留，最终结案后30天清理；仍有法定/争议保全须有独立依据、对象范围、到期及复核，不能自动保留全历史。",
+      "proposed_value": 30,
+      "unit": "days",
+      "rationale": "支持必要受理复核，避免将举报变成长期私信副本。",
+      "approved_by": "project_owner_current_chat",
+      "approved_at": null,
+      "approval_evidence": "docs/reviews/M0-07/evidence/owner_policy_approval.json"
+    },
+    {
+      "id": "RT-05",
+      "label": "通知、授权及权利办理最小记录",
+      "trigger": "purpose_or_request_end",
+      "rule": "通知目的结束按RT-01；授权/撤回/权利办理最小结果记录在目的结束/办理完成后180天清理，若有明确法定类型另按核定范围隔离。",
+      "proposed_value": 180,
+      "unit": "days",
+      "rationale": "仅保留告知版本、动作和办理结果，不复制所涉正文；180天为待批项目建议。",
+      "approved_by": "project_owner_current_chat",
+      "approved_at": null,
+      "approval_evidence": "docs/reviews/M0-07/evidence/owner_policy_approval.json"
+    },
+    {
+      "id": "RT-06",
+      "label": "相关网络安全日志与必要敏感访问审计",
+      "trigger": "event_recorded",
+      "rule": "候选按6个日历月滚动；专业核定相关网络日志范围和适用性后不得低于适用法定下限。普通诊断不能借此全量保留，法定保全另有清单。",
+      "proposed_value": 6,
+      "unit": "calendar_months",
+      "rationale": "核对2025修正网络安全法第二十三条；六个月不是180天，也不自动覆盖所有数据。",
+      "approved_by": "project_owner_current_chat",
+      "approved_at": null,
+      "approval_evidence": "docs/reviews/M0-07/evidence/owner_policy_approval.json"
+    },
+    {
+      "id": "RT-07",
+      "label": "无正文运行诊断",
+      "trigger": "event_recorded",
+      "rule": "非必要且不属于RT-06的最小运行诊断最多7天；能用无身份计数则不存原始标识。",
+      "proposed_value": 7,
+      "unit": "days",
+      "rationale": "只排查错误类型/延时，不建立个人行为画像。",
+      "approved_by": "project_owner_current_chat",
+      "approved_at": null,
+      "approval_evidence": "docs/reviews/M0-07/evidence/owner_policy_approval.json"
+    },
+    {
+      "id": "RT-08",
+      "label": "设备推送绑定",
+      "trigger": "permission_or_binding_end",
+      "rule": "仅在有效设备绑定及该目的授权期间保留；撤回/注销立即停发并解绑，服务端最迟24小时清理token及供应商删除重试记录以外的副本。",
+      "proposed_value": 24,
+      "unit": "hours",
+      "rationale": "供应商尚未选择；授权拒绝不影响站内消息及补拉。",
+      "approved_by": "project_owner_current_chat",
+      "approved_at": null,
+      "approval_evidence": "docs/reviews/M0-07/evidence/owner_policy_approval.json"
+    },
+    {
+      "id": "RT-09",
+      "label": "本地与临时处理副本",
+      "trigger": "temporary_copy_created",
+      "rule": "证明不持久缓存；其他必要私有缓存限当前账号会话且最多24小时，退出/切号/撤权/到期取最早。未绑定上传、拒绝文件、重编码原件及临时导出最多24小时。",
+      "proposed_value": 24,
+      "unit": "hours",
+      "rationale": "缩短失控副本寿命；清理失败记录待处理，不能伪报删除。",
+      "approved_by": "project_owner_current_chat",
+      "approved_at": null,
+      "approval_evidence": "docs/reviews/M0-07/evidence/owner_policy_approval.json"
+    },
+    {
+      "id": "RT-10",
+      "label": "隔离业务备份",
+      "trigger": "backup_original_created",
+      "rule": "常规备份从原始快照生成时起最多30天；复制、异地镜像、恢复后再打包不得重置年龄。原件证明、隔离区及导出包不进入常规备份。",
+      "proposed_value": 30,
+      "unit": "days",
+      "rationale": "有限恢复窗口；避免因不可变副本而无限保留。D065备份与恢复能力仍保留。",
+      "approved_by": "project_owner_current_chat",
+      "approved_at": null,
+      "approval_evidence": "docs/reviews/M0-07/evidence/owner_policy_approval.json"
+    },
+    {
+      "id": "RT-11",
+      "label": "删除抑制账本",
+      "trigger": "last_recoverable_copy_expired",
+      "rule": "保存到所有可恢复副本过期或核验清除后再保留7天；有超期/保全副本时不能先删账本，须限权延长并告警，不能据此重新开放内容。",
+      "proposed_value": 7,
+      "unit": "days_after_last_copy",
+      "rationale": "防止恢复复活；账本只含不可公开资源引用、删除序号/时间、范围、政策版本和回执状态。",
+      "approved_by": "project_owner_current_chat",
+      "approved_at": null,
+      "approval_evidence": "docs/reviews/M0-07/evidence/owner_policy_approval.json"
+    },
+    {
+      "id": "RT-12",
+      "label": "个人信息保护影响评估报告和处理情况记录",
+      "trigger": "assessment_recorded",
+      "rule": "属于个人信息保护法第五十六条的报告和处理情况记录至少3年；具体适用与起算由专业核验。与RT-05的普通授权记录分开，不夹带原始证明或私信。",
+      "proposed_value": 3,
+      "unit": "years_minimum_if_applicable",
+      "rationale": "来源是特定法定记录类型，不把3年推广为全部个人数据保存期。",
+      "approved_by": "project_owner_current_chat",
+      "approved_at": null,
+      "approval_evidence": "docs/reviews/M0-07/evidence/owner_policy_approval.json"
+    }
+  ],
+  "owner_approval_evidence": "docs/reviews/M0-07/evidence/owner_policy_approval.json"
+}
