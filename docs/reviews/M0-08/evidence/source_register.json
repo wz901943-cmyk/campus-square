@@ -1,0 +1,573 @@
+{
+  "base": "f3d228e14f151037c3d24a2d4c1d185103fbbbb0",
+  "sources": [
+    {
+      "id": "D004",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 14,
+      "line_end": 14,
+      "excerpt": "| D004 | 如何限制用户身份？ | B | B. 微信登录 + 本校学生认证 可以浏览信息，但发布帖子、评论和私信需要完成学生身份认证。 | S012／S013／S015 | P0/P1 | 浏览可开放，写入需学生或已授权校友认证 | PRD/架构/数据库 | M1 | 未认证权限拒绝与正向E2E |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D006",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 16,
+      "line_end": 16,
+      "excerpt": "| D006 | 学生发布信息时，可以填写哪些内容？ | C | C. 根据分类显示不同发布表单（推荐） 闲置交易填写价格、成色；跑腿填写报酬、截止时间；拼车填写目的地、出发时间等。 | S018／S019／S021 | P1 | 分类差异化发布表单 | PRD/数据库 | M2 | 字段校验与分类E2E |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D009",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 19,
+      "line_end": 19,
+      "excerpt": "| D009 | 用户收到回复时，应该如何通知？ | C | C. 站内消息 + 微信订阅提醒（推荐） 所有通知保存在站内消息中心，重要回复在用户授权和平台支持的条件下通过微信提醒。 | S027／S028／S030 | P0/P1 | 站内中心；微信提醒须授权且平台支持 | PRD/架构/数据库 | M3 | 授权、通知和真实平台联调 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D010",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 20,
+      "line_end": 20,
+      "excerpt": "| D010 | 如何认证本校学生身份？ | D | D. 分阶段认证（推荐） 初期通过最少必要的证明材料人工审核；未来如果能对接学校邮箱或官方认证系统，再升级为自动认证。 | S030／S031／S033 | P0/P1 | 首版最小材料人工认证；未来官方对接再评估 | PRD/架构/数据库 | M1 | 材料权限及审核E2E |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D011",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 21,
+      "line_end": 21,
+      "excerpt": "| D011 | 是否允许匿名发布信息？ | B | B. 所有分类均可匿名发布 发帖时可以选择匿名，其他用户无法直接看到发布者身份。 | S033／S034／S036 | P0/P1 | 全分类匿名；必要真实账号关联限权 | PRD/架构/数据库/工程 | M1–M3 | 公开输出与匿名越权测试 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D012",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 22,
+      "line_end": 22,
+      "excerpt": "| D012 | 平台应该采用怎样的内容审核机制？ | C | C. 自动检测 + 人工复核（推荐） 文字和图片先经过安全检测。正常内容快速发布，疑似违规内容进入人工审核，同时支持用户举报。 | S036／S037／S039 | P0 | 必要自动检测、人工复核与举报 | PRD/架构/数据库 | M2/M4 | 审核状态、拒绝及复核测试 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D013",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 23,
+      "line_end": 23,
+      "excerpt": "| D013 | 平台是否需要支持在线交易和支付？ | B | B. 信息交流 + 简单交易管理（推荐） 支持“我有意向”“我可以帮忙”等响应操作，发布者可以确认响应者并标记完成。资金由双方自行结算，平台不经手。 | S039／S040／S042 | P0/P1 | 信息交流和响应确认；资金双方结算 | PRD/数据库 | M2/M4 | 响应状态和支付边界核对 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D014",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 24,
+      "line_end": 24,
+      "excerpt": "| D014 | 是否需要用户评价和信用体系？ | C | C. 用户评价 + 信用档案（推荐） 展示历史完成次数、好评率和评价记录，帮助学生判断是否值得信任。 | S042／S043／S045 | P1/P2 | 评价信用决定保留；首版细粒度清单M0核对，增强档案后续 | PRD/数据库 | M0/M4/后续 | 需求排期确认及评价权限测试 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D015",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 25,
+      "line_end": 25,
+      "excerpt": "| D015 | 是否需要收藏、点赞和分享功能？ | D | D. 完整社交互动 点赞、收藏、分享之外，还可以关注其他学生，查看他们公开发布的动态。 | S045／S046／S048 | P1 | 点赞收藏分享关注 | PRD/架构/数据库 | M3 | 幂等、可见性和社交E2E |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D017",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 27,
+      "line_end": 27,
+      "excerpt": "| D017 | 站内私信应该如何管理？ | D | D. 完整私信系统 + 隐私控制（推荐） 支持陌生人消息请求、聊天、图片、拉黑、举报，还可以设置谁能给自己发私信。 | S051／S052／S054 | P0/P1/P2 | 首版基础私信与隐私控制；增强交互后续 | PRD/架构/数据库 | M3/后续 | 请求、拉黑举报、匿名会话测试 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D024",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 34,
+      "line_end": 34,
+      "excerpt": "| D024 | 评论区应该具备哪些功能？ | C | C. 完整互动评论区（推荐） 支持楼中楼回复、点赞、@用户、图片评论、作者标识、评论排序、删除和举报。 | S072／S073／S075 | P1/P2 | 核心评论首版；丰富交互细粒度排期M0确认 | PRD/数据库 | M0/M3/后续 | 评论权限、排序、举报测试 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D028",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 38,
+      "line_end": 38,
+      "excerpt": "| D028 | 帖子发布后可以怎样修改和管理？ | A | A. 基础帖子编辑 已发布的帖子可以修改文字、价格、图片等内容，也可以删除。 | S084／S085／S087 | P1 | 仅基础编辑删除；不做草稿和重新发布等 | PRD/数据库 | M2 | 编辑删除及审核回归 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D033",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 43,
+      "line_end": 43,
+      "excerpt": "| D033 | 首页顶部应该如何设计？ | B | B. 搜索 + 分类 + 校园公告（推荐） 在 A 的基础上，增加可折叠的校园公告栏，方便管理员发布重要通知。 | S099／S100／S102 | P1 | 搜索分类与可折叠公告 | PRD | M2/M4 | 公告权限与页面验收 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D035",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 45,
+      "line_end": 45,
+      "excerpt": "| D035 | 「我的」页面应该如何布局？ | C | C. 社交资料 + 功能管理分区（推荐） 顶部为可爱的个人资料卡片，中间为我的发布、收藏、互助、评价快捷入口，底部为认证、隐私及设置。 | S105／S106／S108 | P1/P2 | 基础资料及管理区首版；增强装饰后续 | PRD | M3/后续 | 页面入口与隐私验收 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D043",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 53,
+      "line_end": 53,
+      "excerpt": "| D043 | 个人资料默认对谁可见？ | C | C. 分级隐私保护（推荐） 默认展示昵称、头像、简介及公开动态；关注列表、点赞记录等默认隐藏，用户可以逐项设置公开范围。 | S129／S130／S132 | P0/P1 | 分级可见性及敏感资料始终保护 | PRD/架构/数据库 | M1/M3 | 默认可见性和敏感输出测试 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D044",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 54,
+      "line_end": 54,
+      "excerpt": "| D044 | 用户注销账号后，历史帖子应该如何处理？ | C | C. 注销前让用户自主选择（推荐） 用户可选择删除自己的公开内容，或在明确同意后保留去身份化内容；注销时清除不再需要的个人信息。 | S132／S133／S135 | P0/P1 | 注销选择删除或同意去身份化；清理必要信息 | PRD/数据库 | M1/M5 | 注销、删除、恢复隐私验证 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D046",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 56,
+      "line_end": 56,
+      "excerpt": "| D046 | 如何处理违规用户？ | C | C. 分级处罚 + 违规记录 + 申诉机制（推荐） 包含 B 的全部功能，并向用户说明处罚原因、期限和申诉方式，后台保留必要的处理记录。 | S138／S139／S141 | P0/P1 | 分级处罚、记录及申诉 | PRD/数据库 | M4 | 处罚可见性、期限和申诉E2E |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D049",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 59,
+      "line_end": 59,
+      "excerpt": "| D049 | 是否需要专门的失物招领功能？ | C | C. 独立失物招领专区（推荐） 设置专门入口，分开展示寻物和招领信息，支持物品分类、地点、时间筛选，以及找回状态管理。 | S147／S148／S150 | P1 | 独立寻物招领入口和找回状态 | PRD/数据库 | M4 | 筛选、找回状态E2E |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D050",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 60,
+      "line_end": 60,
+      "excerpt": "| D050 | 是否需要校园活动组织功能？ | B | B. 活动发布 + 在线报名（推荐） 发布者填写活动时间、地点、人数上限。其他学生一键报名，发布者可以管理报名名单。 | S150／S151／S153 | P1 | 基础活动发布报名、限额名单 | PRD/数据库 | M4 | 并发名额及名单权限测试 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D051",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 61,
+      "line_end": 61,
+      "excerpt": "| D051 | 活动报名是否需要组织者审核？ | C | C. 组织者自由选择（推荐） 发布活动时可以选择「直接报名」或「审核报名」，适应不同类型活动。 | S153／S154／S156 | P0/P1 | 组织者选直接或审核；待审核不占正式名额 | PRD/数据库 | M4 | 审批、并发和状态事务测试 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D052",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 62,
+      "line_end": 62,
+      "excerpt": "| D052 | 毕业校友可以参与哪些校园功能？ | C | C. 校友保留大部分功能 + 场景限制（推荐） 校友可以发布内容、交易闲置、参与活动和社交。涉及校内即时跑腿等需求时，需要确认能够实际履行，不因校友身份一律禁止。 | S156／S157／S159 | P1 | 校友大部分功能保留，即时场景需实际履行 | PRD | M1/M4 | 校友场景权限及提示验收 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D053",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 63,
+      "line_end": 63,
+      "excerpt": "| D053 | 学生毕业后，如何转换为校友身份？ | C | C. 学生申请 + 管理员审核（推荐） 学生可以主动申请切换为校友，提交最少必要的证明；管理员审核后更新身份，原有帖子、粉丝和评价全部保留。 | S159／S160／S162 | P1 | 学生申请转校友，人工审核且保留既有数据 | PRD/数据库 | M1 | 转换审批及数据回归 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D054",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 64,
+      "line_end": 64,
+      "excerpt": "| D054 | 已经毕业的校友，第一次使用平台时如何认证？ | C | C. 新校友可以申请人工认证（推荐） 微信登录后提交本校毕业证明或其他可靠材料，管理员核实后开通校友权限。 | S162／S163／S165 | P1 | 新校友微信登录后人工材料认证 | PRD/数据库 | M1 | 认证流程及材料权限测试 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D058",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 68,
+      "line_end": 68,
+      "excerpt": "| D058 | 如何收集学生对小程序的意见和建议？ | C | C. 反馈中心 + 功能建议投票（推荐） 包含 B 的全部功能，并增加公开的功能建议广场，学生可以给喜欢的建议投票，帮助确定开发优先级。 | S174／S175／S177 | P1/P2 | 试运行基础反馈；功能建议广场投票后续 | PRD/数据库 | M6/后续 | 反馈记录和P2追踪 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D063",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 73,
+      "line_end": 73,
+      "excerpt": "| D063 | 站内聊天采用什么实时通信方案？ | D | D. WebSocket + 消息可靠性保障（推荐） 以 WebSocket 实时聊天为主，同时实现消息持久化、断线重连、离线消息同步、失败重试与去重。 | S189／S190／S192 | P0/P1 | 基础聊天WebSocket且持久化重连离线去重 | 架构/数据库 | M3 | 断线、离线、重试一致性测试 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D065",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 75,
+      "line_end": 75,
+      "excerpt": "| D065 | 如何备份和保护学生数据？ | C | C. 自动备份 + 异地备份 + 恢复验证（推荐） 定期自动备份数据库和重要图片，备份副本与生产环境隔离，定期测试能否成功恢复，并监控备份失败情况。 | S195／S196／S198 | P0 | 自动异地备份恢复；具体周期目标实施确定 | 架构/数据库/工程 | M5 | 备份、失败告警、恢复演练 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D073",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 83,
+      "line_end": 83,
+      "excerpt": "| D073 | 如何管理数据库密码、API 密钥和服务器凭据？ | C | C. 专业密钥管理方案（推荐） 包含 B 的功能；正式环境使用云服务商的密钥管理能力或专用 Secrets Manager，限制访问权限，支持密钥轮换和泄露应急处理。 | S219／S220／S222 | P0 | 专业密钥、隔离、泄露检测、轮换和最小权限 | 架构/工程 | M0/M5 | 秘密扫描及权限轮换演练 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D080",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 90,
+      "line_end": 90,
+      "excerpt": "| D080 | 数据库升级应该采用什么安全策略？ | C | C. 完整数据库安全迁移体系（推荐） 在 B 的基础上，增加迁移前备份、测试环境演练、数据兼容性检查、迁移验证、回退或恢复预案及生产高风险操作人工审批。 | S240／S241／S243 | P0 | Alembic备份预演兼容恢复，破坏性生产迁移须批准 | 数据库/工程 | M0/M5 | 迁移及恢复报告、批准记录 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D081",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 91,
+      "line_end": 91,
+      "excerpt": "| D081 | 如何安全地处理学生上传的图片和文件？ | C | C. 完整文件安全管理体系（推荐） 包含 B 的功能，增加文件内容真实性校验、恶意文件扫描、隐私元数据清理、上传隔离区、内容审核、访问权限控制和定期文件清理。 | S243／S244／S246 | P0 | 真实格式恶意检测隔离审核EXIF与分权存储 | 架构/数据库/工程 | M1–M5 | 恶意上传元数据访问测试 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D082",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 92,
+      "line_end": 92,
+      "excerpt": "| D082 | 平台应该如何管理学生个人数据的保存期限与删除？ | C | C. 完整数据生命周期与隐私管理（推荐） 在 B 的基础上，实施数据最小化、分类分级、访问权限控制、用户数据查阅与更正申请、注销处理、删除记录和备份清理规则，并定期检查隐私合规性。 | S246／S247／S249 | P0 | 数据最小化生命周期权利注销及备份删除规则 | 数据库/工程 | M1/M5 | 留存策略和删除恢复验证 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D083",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 93,
+      "line_end": 93,
+      "excerpt": "| D083 | 学生使用小程序时，如何进行隐私告知与信息授权？ | C | C. 完整透明隐私授权体系（推荐） 在 B 基础上，提供隐私管理中心，支持查看授权状态、撤回可撤回的授权、了解第三方数据处理情况，并保留必要的授权记录。 | S249／S250／S252 | P0/P1 | 透明授权与隐私管理、可撤回授权记录 | PRD/数据库/工程 | M1/M5 | 告知撤回权利请求测试 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D084",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 94,
+      "line_end": 94,
+      "excerpt": "| D084 | 如何防止管理员滥用权限查看学生隐私？ | C | C. 精细权限 + 完整安全审计（推荐） 包含 B，并对敏感资料设置按任务授权、访问理由及审计记录；重要操作要求复核，定期检查管理员权限，防止越权访问。 | S252／S253／S255 | P0 | 最小权限、任务授权、审计、复核与匿名身份保护 | 架构/数据库/工程 | M1/M4 | 越权拒绝、敏感访问审计 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D085",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 95,
+      "line_end": 95,
+      "excerpt": "| D085 | 如何保护管理后台账号，防止管理员账号被盗？ | C | C. 完整管理员账号安全体系（推荐） 在 B 基础上，增加异常登录检测、登录限流、会话过期与撤销、设备及会话管理，以及高风险操作再次验证。 | S255／S256／S258 | P0 | 管理MFA、异常登录会话、敏感操作再验证 | 架构/数据库/工程 | M1/M5 | MFA会话撤销和再验证测试 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D086",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 96,
+      "line_end": 96,
+      "excerpt": "| D086 | 如何保护普通学生的微信登录账号？ | C | C. 完整学生账号安全体系（推荐） 包含 B，并增加异常登录识别、可疑请求限流、账号冻结后的会话失效、设备会话管理、注销后的凭证撤销和安全事件记录。 | S258／S259／S261 | P0 | 微信安全会话、异常防护、冻结注销撤销 | 架构/数据库 | M1/M5 | 会话权限和凭证失效测试 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D087",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 97,
+      "line_end": 97,
+      "excerpt": "| D087 | 如何保证小程序与后端 API 的长期兼容？ | C | C. 完整 API 规范与版本兼容（推荐） 在 B 的基础上，增加 API 版本策略、旧版客户端兼容、接口废弃流程、分页和错误规范、数据结构校验及兼容性测试。 | S261／S262／S264 | P0 | OpenAPI版本、错误分页、旧版兼容与废弃流程 | 架构/工程 | M0–M5 | 契约及版本兼容测试 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D094",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 104,
+      "line_end": 104,
+      "excerpt": "| D094 | 正式上线前，如何处理微信平台审核、学校关联和合规要求？ | D | D. 持续自动化合规管理（推荐） 在 C 基础上，让 Codex 根据可核验的平台规则和监管要求协助检查产品、维护合规清单、生成整改任务及报告，重大决定仍由你或相关专业人员审核。 | S282／S283／S285 | P0/P2 | 上线资质合规实核；持续复杂自动化后续 | PRD/工程 | M5/M6/后续 | 主体类目备案审核核验清单 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "D100",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 110,
+      "line_end": 110,
+      "excerpt": "| D100 | 如何正式冻结首轮设计，并开始 Codex 开发？ | C | C. 正式设计冻结 + 受控变更 + 分阶段交付（推荐） 将 100 项决定整理为 V1.0 设计基线，确认 P0/P1/P2 和 M0–M6 路线图。Codex 可以按规范完善非关键技术细节，但改变核心需求必须进行影响分析并获得你的批准，之后正式进入开发。 | S300／S301／S302 | P0实施 | V1.0冻结受控变更；核心变化影响分析并用户批准 | 五份文档/仓库规范 | M0–M6 | 基线记录、变更单与批准证据 |",
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a"
+    },
+    {
+      "id": "ORDER-M008",
+      "path": "docs/reviews/M0-00/TASK_EXECUTION_ORDER.md",
+      "line_start": 90,
+      "line_end": 97,
+      "excerpt": "### M0-08 数据模型、约束与迁移边界评审\n\n- 依据/性质：D013–D014、D024、D049–D051、D063、D080–D084；P0/P1设计。\n- 依赖：M0-02、M0-04、M0-05、M0-06、M0-07。\n- 交付物：实体关系图、字段/枚举/空值/默认/基数/外键/唯一键/索引字典；七类表单映射；公告/反馈缺口方案；双方确认事实；M1文件依赖；首批/后续迁移清单与兼容恢复设计。\n- 验证：逐P0/P1子REQ映射模型；审查跨帖评论、跨会话发送者、幂等唯一、状态版本、名额及敏感字段权限；迁移排序无前向缺失依赖；P2表排除。此任务是设计评审，不声称DDL已执行。\n- 验收标准：无首批核心模型遗漏；公开与私有身份边界明确；首批迁移可独立落在空临时库；评价/评论可选模型仅按批准范围纳入；权限/数据用途变化另审批。\n- 停止条件：认证依赖未建files、公告/反馈无归属、响应无法证明评价资格、无状态/外键约束或夹带P2表。",
+      "raw_sha256": "ed2311349fea1847ec51b2b610d971bc0cacdfd24771beb16bcea94cf9f340c0"
+    },
+    {
+      "id": "BASE-DB",
+      "path": "docs/DATABASE_DESIGN.md",
+      "line_start": 17,
+      "line_end": 24,
+      "excerpt": "## 2 核心表与字段字典建议\n\n统一建议：内部主键用 UUID；时间用带时区时间戳；价格报酬用固定精度数值；枚举使用受约束代码；文本长度与允许值在接口合同中定义。实际长度、主键生成方案与状态枚举待 M0 明确。以下为设计字段，尚未执行 DDL。\n\n|表 / 阶段|主要字段及类型建议|关系与约束|\n|---|---|---|\n|users / M1|id UUID；account_state、campus_identity TEXT；created_at、updated_at TIMESTAMPTZ|账号状态与校园身份独立；用户不能自行改认证结果|\n|identity_bindings / M1|id、user_id UUID；provider、provider_subject TEXT|服务端核验的外部身份关联；provider 与 provider_subject 组合唯一；仅身份域访问|",
+      "raw_sha256": "0e509b9c9b9815ac7c7fa8ec0099002729500f44a7b53ef3b17afc2f3679b972"
+    },
+    {
+      "id": "BASE-COMPOSITE",
+      "path": "docs/DATABASE_DESIGN.md",
+      "line_start": 66,
+      "line_end": 66,
+      "excerpt": "普通关系使用真实外键：帖子到分类、评论到帖子、消息到会话、报名到活动和用户、证明关联到申请和文件。消息使用“会话键 + 发送参与者键”的组合外键对应参与者的同一组合，父评论使用“帖子键 + 父评论键”校验同帖，防止单个外键存在却跨资源引用。sessions 使用两个可空的主体外键及“恰有一个非空”的检查约束，消除仅靠 subject_type/id 无法建立外键的问题；会话域由服务端决定，禁止学生会话充当管理员会话。认证申请的 reviewer_id、reviewed_at 在未处理时允许为空，处理后须同时具备有效授权审核员及时间，状态转换在事务内校验。",
+      "raw_sha256": "0e509b9c9b9815ac7c7fa8ec0099002729500f44a7b53ef3b17afc2f3679b972"
+    },
+    {
+      "id": "M004-PG",
+      "path": "docs/reviews/M0-04/TECHNICAL_DECISIONS.md",
+      "line_start": 37,
+      "line_end": 37,
+      "excerpt": "| PostgreSQL | 17.11 | engineering_selection_for_isolated_probe |",
+      "raw_sha256": "4b799e937b2526d0e141ec319782c74f95c1036b3f7f9534c7539df23fbd87c6"
+    },
+    {
+      "id": "M005-ANON",
+      "path": "docs/reviews/M0-05/ANONYMITY_DATA_FLOW.md",
+      "line_start": 7,
+      "line_end": 7,
+      "excerpt": "本轮把逻辑稳定范围明确为：**公开帖子及其作者评论只在同一post上下文内识别“匿名作者”；匿名私信的参与者标识仅在同一conversation上下文内稳定。不同帖子、不同会话之间不提供可等同的作者标识。** 即使同一真实作者或同一帖子存在多个会话，也不能使用全局匿名user ID把它们串起来。帖内作者标识和会话参与者标识不共用可比较值；联系动作由服务端受保护映射建立上下文，不依赖客户端获得跨域身份。",
+      "raw_sha256": "e25184051e6caff728986119545959bc2487493ca22271af8fd6663b745ac843"
+    },
+    {
+      "id": "M005-AUDIT",
+      "path": "docs/reviews/M0-05/SENSITIVE_ACCESS_AND_SESSION_RULES.md",
+      "line_start": 42,
+      "line_end": 42,
+      "excerpt": "敏感访问记录必要的行为人、任务、理由类别、对象引用、字段范围、批准/复核引用、动作、时间和结果。敏感关联引用本身也受权限控制，不复制到普通日志。拒绝事件不得附带所求私信正文、证明原文、原始token、私密下载链接或匿名真实映射。日志、缓存、导出和备份均不能成为绕过入口；审计字段名、存储隔离、保留与访问政策由M0-06/07/08落实并实测。",
+      "raw_sha256": "99a5fbc38b8c57a8d41486a136aa90b2adb197ab2b9a8a54f384a2688d20edf1"
+    },
+    {
+      "id": "M006-STATES",
+      "path": "docs/reviews/M0-06/STATE_AND_TRANSACTION_CONTRACT.md",
+      "line_start": 39,
+      "line_end": 46,
+      "excerpt": "## 报名与容量\n\n沿用UIC-P03：total_capacity包含发起人；occupied_people使用相同单位，创建时包含发起人占额，不再为其重复报名计数。审核pending不占正式名额；直接加入或审核通过才占。资格、活动open、当前报名状态、版本、剩余容量和唯一参与事实须在同一原子决定中核对。不能先检查名额再无保护写入，不能用前端计数或缓存作为唯一事实。\n\n本批本人单人报名路径占用一个正式人数；既定拼车多人规则保留，同行资格/代理合同未具备前不开放对应请求字段。整笔人数不足一律拒绝，不部分确认；普通搭子/拼单人数是意向目标，不复用活动硬名额。本人取消/退出必须在相应场景允许时执行，只有服务端取消成功才释放曾经确认的人数，重复取消不重复释放，pending取消不减正式名额。\n\n例：total=3、occupied=2，两笔单人确认并发时最多一笔加入，另一笔容量冲突；pending十笔也不预占十个名额；确认后取消两次只减一次。这是合同算例和书面推演，不是数据库并发测试。唯一约束、锁/事务隔离方案及真实故障/恢复验证由M0-08/14及业务阶段落实。\n",
+      "raw_sha256": "5edbe77671e80f69ed9a30cde93c11733e47ae09abaefd53912723abbece189a"
+    },
+    {
+      "id": "M006-COMPLETION",
+      "path": "docs/reviews/M0-06/STATE_AND_TRANSACTION_CONTRACT.md",
+      "line_start": 47,
+      "line_end": 51,
+      "excerpt": "## 完成与评价\n\n普通帖完成、发布者确认响应、真实双方分别确认完成是不同事实。互评仅限同一合格互助/交易记录的真实双方、分别确认同一完成事实后，每方最多一条有效评价；同行者/非参与者不自动取得资格。完成次数按真实完成记录而非双方评价条数计算。\n\nSC-01/06的1至5星、4/5星好评、有效评价条数分母和零样本规则不变。争议未决不能自行判无效；撤销/无效工作流及匿名聚合差分保护仍有G-REVIEW/G-DATA。当前不冻结公开平均分、信用分、排行榜、统计精度或匿名阈值，不把受限投影伪造成0或“暂无评价”。",
+      "raw_sha256": "5edbe77671e80f69ed9a30cde93c11733e47ae09abaefd53912723abbece189a"
+    },
+    {
+      "id": "M006-GATES",
+      "path": "docs/reviews/M0-06/STAGE_EXIT_REPORT.md",
+      "line_start": 7,
+      "line_end": 19,
+      "excerpt": "## 具体未决分支\n\n| 门禁 | 原因 | 当前行为 |\n|---|---|---|\n| G-IDENTITY | APP-DEC-01登录/凭据格式、恢复路径未定 | 无登录提供方/刷新/MFA恢复公开端点，不把bearer抽象当JWT/微信方案批准 |\n| G-ADMIN | 敏感人员/审批链与实际MFA配置未提供 | 受派审核仅定义合同；匿名追溯/私信扩展调阅/敏感赋权/解冻无路由，无批准不执行 |\n| G-FORM | 分类专属字段的未定必填、金额、长度/人数/时间界限 | 本轮给封闭字段候选与已定UIC规则；受影响类别分支不得仅凭schema校验就上线 |\n| G-FILE | 文件私密传输、扫描/审核、大小/MIME/清理策略与服务未就绪 | 元数据返回quarantined，不发可发送/公开凭据；真实上传/下载传输适配未冻 |\n| G-DATA | M0-07用途、期限、注销/证据/备份政策未定 | 不签真实收集/清理/导出合同；认证/注销/文件分支只保留必要受限请求设计 |\n| G-HISTORY | 请求接受前预览/次数、拉黑后历史、解除与恢复细节未批 | 本批无请求正文预览；拉黑后新消息拒绝，历史/解除分支不自动开放 |\n| G-SCENE | 具体现场履行/活动资格、同行者代理/取消特殊状态尚待合同 | 不一刀切禁校友；当前本人单人路径；多人代理不得默认开放 |\n| G-REVIEW | 匿名评价公开聚合/差分安全、争议与无效工作流未定 | 保留P1真实口径及双方资格；仅获准记录投影，公共聚合/精度/阈值不擅定 |\n",
+      "raw_sha256": "b1e483496273b3bebdcd82bde4068737f88c710d201714223e99670b347f41e5"
+    },
+    {
+      "id": "M007-APPROVAL",
+      "path": "docs/reviews/M0-07/evidence/owner_policy_approval.json",
+      "line_start": 14,
+      "line_end": 14,
+      "excerpt": "  \"answer\": \"确认 POL-01～08，按方案继续验收与合并\",",
+      "raw_sha256": "c68a97cbcbc419531a43317a05617e1f757e893db936326db3314125d952ef93"
+    },
+    {
+      "id": "M007-POLICY",
+      "path": "docs/reviews/M0-07/POLICY_PROPOSAL.md",
+      "line_start": 1,
+      "line_end": 5,
+      "excerpt": "# 2026-10-18｜POL-01～08已获负责人明确确认\n\n负责人回复“确认 POL-01～08，按方案继续验收与合并”。原提案字节快照与哈希、完整边界见[批准记录](evidence/owner_policy_approval.json)及[已审原稿](POLICY_PROPOSAL_REVIEWED_V1.md)。以下保留原提案正文；其中“待确认/未批准”是提交确认时的历史状态，当前政策已获项目方确认。具体数值仍不等于法律适用性/专业审核/真实数据收集或生产删除批准，D044保留分支门禁不解除。\n\n---",
+      "raw_sha256": "eb8a7d3235ff69f8314131994f1e3571ebba5ccbb3b7a2a184b62d7bb0e9f9cd"
+    },
+    {
+      "id": "M007-RESTORE",
+      "path": "docs/reviews/M0-07/BACKUP_AND_RESTORE_CONTRACT.md",
+      "line_start": 17,
+      "line_end": 26,
+      "excerpt": "## 恢复前重放步骤\n\n1. 明确获批恢复任务/目标/原因，在隔离网络和独立凭据下选择受支持且未过期快照；验证快照/对象谱系与完整性。\n2. 取得可信、完整、最新删除账本与权限/授权撤回控制事实。核对序号连续/高水位及覆盖范围；缺失、损坏、旧账本、未知副本或密钥权限缺口均阻断。\n3. 还原业务库与对象到隔离区，保持外部流量、推送、任务消费和公开索引关闭；旧快照中的有效session不能自动恢复有效。\n4. 按单调序号重放该快照之后及相关更早未清完的删除/撤回/冻结事实，去除或限制主体、正文、对象版本、关系、缓存、搜索与队列。到期只清理获准范围，保全仍按当前依据隔离。\n5. 验证重复重放幂等、旧审批/扫描回调不能复活、匿名投影无真实键、所有应删引用/附件不可读取；重建索引仅取过滤后的安全投影。\n6. 在关闭写入的最后窗口取得新的删除/撤权水位并补放，处理与恢复并发发生的新请求；水位追不齐则不切流。形成逐层回执与实际剩余范围。\n7. 真实兼容/恢复检查及应需的高风险批准齐备后才能恢复服务；不是本轮文档批准自动放行。恢复新备份继承旧数据原始年龄，不能清零保留计时。\n",
+      "raw_sha256": "97ec3f5f784a1c8f89b8195d6fcd871b0068fcc848b313a5511acc817044d30d"
+    },
+    {
+      "id": "M007-PRIVATE",
+      "path": "docs/reviews/M0-07/RIGHTS_AND_DELETION_CONTRACT.md",
+      "line_start": 21,
+      "line_end": 25,
+      "excerpt": "## 多参与者内容与匿名统计\n\nPOL-03建议：注销清理本人发送的私信正文与图片，对端只获不含正文/真实身份的删除占位；保留对方自己仍有处理目的的消息，不因此公开已删参与者映射。举报有据保全限独立受控片段，不能重开会话或全量读取历史。拉黑/解除后的历史访问仍受M0-06 G-HISTORY；本稿不新增解除拉黑、消息撤回、已读回执或账号恢复功能。\n\n删除并不自动构成评价争议无效判定；不得擅改已批准“真实完成次数、有效好评数/有效评价条数、4/5星好评、零样本暂无评价”。删除对双方记录和聚合的具体影响、匿名差分与重新评价仍受G-REVIEW，受影响公开投影保持受限，不能以伪造0或“暂无评价”掩盖非零事实。",
+      "raw_sha256": "be49f66388e45625b1fb15f47c19db921afddc63500ab315252124f7e7cfb7c8"
+    },
+    {
+      "id": "APP-PENDING",
+      "path": "docs/reviews/CR-APP-001/PENDING_DECISIONS.md",
+      "line_start": 39,
+      "line_end": 44,
+      "excerpt": "| APP-DEC-01 | 主账号登录提供方、自有手机号/微信移动应用等组合、实名与校园认证分层及iOS等价隐私登录 | B03；M0-05/06/09及M1实现合同；Apple 4.8例外不凭“校园”推定 | pending_user_approval |\n| APP-DEC-02 | SC-04小程序码如何受控替代、卡片/QR/海报的精确物料与阶段/可见性用例 | B04；原三物料P1、M2主要实现/M3联动/M6真实验证不撤销。HTTPS二维码只是候选 | pending_user_approval |\n| APP-DEC-03 | 实际地域、个人/组织运营主体、Android渠道及iOS分发方式 | B01/R14；Apple大陆ICP有条件要求、Google Play目标API仅在选该渠道时适用；无渠道选择或备案满足证据 | pending_user_approval |\n| APP-DEC-04 | 推送服务、无GMS设备覆盖/兜底、供应商数据流和费用 | B07/R08/R09；站内事实与补拉不依赖服务商送达承诺 | pending_user_approval |\n| APP-DEC-05 | 最低OS、真机矩阵、macOS/Xcode构建资源、性能和费用预算 | B05/R11/R13；60 FPS及统计/场景是建议，未实测、未采购；target API不是最低OS | pending_user_approval |\n| APP-DEC-06 | Apple匿名聊天用途风险应对、实际审核材料与SC-04受影响合同签署顺序 | B02/B04；不删除匿名P0、不保证过审；若需变更核心业务另走CR | pending_user_approval |",
+      "raw_sha256": "106d1d5c9637605e67e3db837469ca938c4d4081449412ddb9f19fd8a117f634"
+    },
+    {
+      "id": "UIC-P01",
+      "path": "docs/reviews/M0-03C/PRODUCT_DECISION_PROPOSALS.md",
+      "line_start": 13,
+      "line_end": 19,
+      "excerpt": "## UIC-P01｜标题必填\n\n建议：校园生活标题选填，其余六个主类及其子场景标题必填；所有类别仍需有效正文。标题具体长度、字符计数、截断规则由后续M0-04/06参数合同另定，图示0/30不自动成为上限。必填星号、字段说明与前后端校验一致。\n\n原状态：公共表单初稿是“除校园生活外原则上必填”；三联图跑腿标题未标红星，不能证明服务端允许空标题。新状态若批准：消除必填歧义，不增加分类、字段或功能。依据：[公共初稿](../../design/PUBLISH_FORM_COMMON_SPEC.md#L8)、[D006/PRD](../../PRD.md#L58)、[原发现UIA-F03](../M0-03A/DIFFERENCES_AND_GAPS.md)。\n\n影响：七类发布/作者编辑字段校验、错误说明及后续API合同；P级及匿名权限不变，不改原图、不回写旧初稿。后续验证至少覆盖校园生活空标题、其他六类空标题/纯空白、编辑和服务端一致性。当前未运行这些业务测试。",
+      "raw_sha256": "e11198fc7837358bf170994fb5f47bcbc47ce1cb05722e2e3c02de2e1153ad87"
+    },
+    {
+      "id": "UIC-P02",
+      "path": "docs/reviews/M0-03C/PRODUCT_DECISION_PROPOSALS.md",
+      "line_start": 21,
+      "line_end": 27,
+      "excerpt": "## UIC-P02｜固定话题与个人兴趣\n\n建议：校园生活的“话题标签”选填，仅提供图UI-REF-033可见的五个固定选项：校园日常、校园美食、学习生活、校园风景、今日心情；一次至多选择一个。允许不选，不提供自由输入、创建新标签或自定义话题；不会增加基于话题的搜索/推荐能力。\n\n个人主页/关注列表已有兴趣标记仅登记为图示。首版本方案不批准新增兴趣字典、兴趣编辑或高级主页定制入口，具体展示依据仍须来源/隐私合同明确；相关后续能力及原P2边界保留，不能把“本方案未批准编辑”解释为删除已存在的正式需求。\n\n原状态：有五个预设选项的最终确认图，但字典、是否多选和个人兴趣编辑范围未作独立规则批准。新状态若批准：为校园生活提供有限可选枚举，维持“不设自定义帖子标签”。依据：[UI-REF-033原图](../../design/references/ui-originals/picture/E40B7897-9ED6-4B91-B1F4-F5904EEFDA4B.PNG)、[UI交互基线](../../design/UI_AND_INTERACTION.md#L9)、[原发现UIA-F02](../M0-03A/DIFFERENCES_AND_GAPS.md)。",
+      "raw_sha256": "e11198fc7837358bf170994fb5f47bcbc47ce1cb05722e2e3c02de2e1153ad87"
+    },
+    {
+      "id": "UIC-P03",
+      "path": "docs/reviews/M0-03C/PRODUCT_DECISION_PROPOSALS.md",
+      "line_start": 31,
+      "line_end": 44,
+      "excerpt": "## UIC-P03｜各场景人数及代申请\n\n建议统一先区分“人数目标”和“服务端正式占额”，不把人数与商品份数混算：\n\n| 场景 | 建议口径 | 申请、确认与取消 |\n|---|---|---|\n| 拼车 | 计划总人数含发起人；一次申请可包含本人及符合本校该场景资格的同行者；人数是本次希望占用的全部名额 | 未确认申请不占正式名额；发布者确认时按本次人数整体校验并占额，剩余不足整笔拒绝，不静默部分确认；确认前撤回不改变正式名额，确认后取消经服务端确认才释放相应人数 |\n| 活动 | 人数上限含发起人；直接报名与审核报名沿用既有D051两模式 | 直接报名经服务端成功才正式加入；审核中的申请不占正式名额，通过才占额；退出成功后更新名额。重复/并发/已关闭由后续合同完整校验 |\n| 普通搭子 | 希望人数是意向目标，可不设置；不自动启用活动报名系统或硬名额事务 | 意向仍由发布者确认；不将“希望人数”写成已确认参加者数量，不由目标人数自动宣告完成 |\n| 拼单 | 目标人数含发起人，是参与目标；商品数量/份数另计 | 本轮不批准把目标人数复用为活动报名名额、支付成团或平台履约；仍为意向及发布者确认，目标达成后的关闭/取消合同后续明确 |\n\n拼车同行者须符合本校相应参与资格；资格验证、代申请授权、重复参与、取消与对象权限由M0-05/06/08细化。合同不具备前不能实现代申请分支，不能默许校外或未核验同行者。代申请不自动创建同行账号、私信成员或评价资格；不公开真实证件材料、不新建邀请渠道。人数最小/最大值、时间边界和具体错误码仍待后续参数/API合同。\n\n原状态：UI-REF-004/034体现拼车多人申请，多个表单体现总人数含发起人，但精确占额与跨场景语义待决。新状态若批准：明确计数与参与事实；仍不把“申请确认”当成双方完成或互评资格。依据：[D013](../../requirements/DECISION_MATRIX.md#L23)、[D050/051](../../requirements/DECISION_MATRIX.md#L60)、[原发现UIA-F06](../M0-03A/DIFFERENCES_AND_GAPS.md)。",
+      "raw_sha256": "e11198fc7837358bf170994fb5f47bcbc47ce1cb05722e2e3c02de2e1153ad87"
+    },
+    {
+      "id": "SC-01",
+      "path": "docs/reviews/M0-02/SCOPE_DECISION_REGISTER.md",
+      "line_start": 11,
+      "line_end": 11,
+      "excerpt": "| SC-01 | P1真实完成次数、双方有效评价资格、最小提交/展示、评价记录、“我的”评价入口；评价匿名隔离P0；增强信用档案展示P2，不引入信用分/权重/排行榜 | REQ-D014-02/03/04/05/07；REQ-D035-01（05同时受SC-06约束） | approved |",
+      "raw_sha256": "93c3b6a2a11d97479fb3064ca9e5988784a08fe84563274a852c639621931968"
+    },
+    {
+      "id": "SC-02",
+      "path": "docs/reviews/M0-02/SCOPE_DECISION_REGISTER.md",
+      "line_start": 12,
+      "line_end": 12,
+      "excerpt": "| SC-02 | P1楼中楼文本、点赞/取消、作者标识及匿名保护、至少一种稳定排序、本人/授权管理员删除、举报及必要审核；@/图片评论/未另批高级排序P2；八项原能力保留 | REQ-D024-01/02/03/04/06/07 | approved |",
+      "raw_sha256": "93c3b6a2a11d97479fb3064ca9e5988784a08fe84563274a852c639621931968"
+    },
+    {
+      "id": "SC-03",
+      "path": "docs/reviews/M0-02/SCOPE_DECISION_REGISTER.md",
+      "line_start": 13,
+      "line_end": 13,
+      "excerpt": "| SC-03 | 图片发送/接收P1；会话鉴权、真实类型/安全检测、隔离审核、EXIF/GPS、私有存储、生命周期、离线补拉和幂等可靠性完整适用 | REQ-D017-05 | approved |",
+      "raw_sha256": "93c3b6a2a11d97479fb3064ca9e5988784a08fe84563274a852c639621931968"
+    },
+    {
+      "id": "SC-04",
+      "path": "docs/reviews/M0-02/SCOPE_DECISION_REGISTER.md",
+      "line_start": 14,
+      "line_end": 14,
+      "excerpt": "| SC-04 | 卡片/小程序码/海报均P1；M2实现主要分享能力，M3完成所需社交联动，M6实际平台与传播验证 | REQ-D020-01/02/03阶段（不增加原14候选计数） | approved |",
+      "raw_sha256": "93c3b6a2a11d97479fb3064ca9e5988784a08fe84563274a852c639621931968"
+    },
+    {
+      "id": "SC-05",
+      "path": "docs/reviews/M0-02/SCOPE_DECISION_REGISTER.md",
+      "line_start": 15,
+      "line_end": 15,
+      "excerpt": "| SC-05 | M4实现基础反馈提交、存储、后台受理及回复；M6真实运营收集处理跟进；公开建议广场/投票P2；敏感反馈不公开、授权访问和审计 | REQ-D058-02及REQ-D058-01/03阶段 | approved |",
+      "raw_sha256": "93c3b6a2a11d97479fb3064ca9e5988784a08fe84563274a852c639621931968"
+    },
+    {
+      "id": "SC-06",
+      "path": "docs/reviews/M0-02/SCOPE_DECISION_REGISTER.md",
+      "line_start": 16,
+      "line_end": 16,
+      "excerpt": "| SC-06 | 5星制，4/5星好评；有效好评数÷有效评价总数×100%；零有效评价显示“暂无评价”；每参与者每合格完成记录最多有效评价对方一次；正式无效的争议/撤销评价排除；匿名隔离P0 | REQ-D014-05（及关联评价资格/展示约束） | approved |",
+      "raw_sha256": "93c3b6a2a11d97479fb3064ca9e5988784a08fe84563274a852c639621931968"
+    },
+    {
+      "id": "UIB-F01",
+      "path": "docs/design/M0_03B_FORM_FIELD_SPEC.md",
+      "line_start": 26,
+      "line_end": 29,
+      "excerpt": "### UIB-F01｜跑腿发布\n\n所属主类：校园跑腿；参考：ARCHIVE-THREE-PANEL-V1。公共字段全部适用，按场景明确是否显示。\n",
+      "raw_sha256": "e01a056f4910764dd7e61702ce833a428794db3a7f290378b354239cdfc5a171"
+    },
+    {
+      "id": "UIB-F02",
+      "path": "docs/design/M0_03B_FORM_FIELD_SPEC.md",
+      "line_start": 41,
+      "line_end": 44,
+      "excerpt": "### UIB-F02｜闲置发布\n\n所属主类：闲置交易；参考：ARCHIVE-THREE-PANEL-V1。公共字段全部适用，按场景明确是否显示。\n",
+      "raw_sha256": "e01a056f4910764dd7e61702ce833a428794db3a7f290378b354239cdfc5a171"
+    },
+    {
+      "id": "UIB-F03",
+      "path": "docs/design/M0_03B_FORM_FIELD_SPEC.md",
+      "line_start": 56,
+      "line_end": 59,
+      "excerpt": "### UIB-F03｜拼车发布\n\n所属主类：拼车出行；参考：UI-REF-001。公共字段全部适用，按场景明确是否显示。\n",
+      "raw_sha256": "e01a056f4910764dd7e61702ce833a428794db3a7f290378b354239cdfc5a171"
+    },
+    {
+      "id": "UIB-F04",
+      "path": "docs/design/M0_03B_FORM_FIELD_SPEC.md",
+      "line_start": 72,
+      "line_end": 75,
+      "excerpt": "### UIB-F04｜求代买/帮带发布\n\n所属主类：代购拼单；参考：UI-REF-032。公共字段全部适用，按场景明确是否显示。\n",
+      "raw_sha256": "e01a056f4910764dd7e61702ce833a428794db3a7f290378b354239cdfc5a171"
+    },
+    {
+      "id": "UIB-F05",
+      "path": "docs/design/M0_03B_FORM_FIELD_SPEC.md",
+      "line_start": 88,
+      "line_end": 91,
+      "excerpt": "### UIB-F05｜拼单发布\n\n所属主类：代购拼单；参考：UI-REF-029。公共字段全部适用，按场景明确是否显示。\n",
+      "raw_sha256": "e01a056f4910764dd7e61702ce833a428794db3a7f290378b354239cdfc5a171"
+    },
+    {
+      "id": "UIB-F06",
+      "path": "docs/design/M0_03B_FORM_FIELD_SPEC.md",
+      "line_start": 104,
+      "line_end": 107,
+      "excerpt": "### UIB-F06｜找搭子发布\n\n所属主类：搭子组队；参考：UI-REF-009。公共字段全部适用，按场景明确是否显示。\n",
+      "raw_sha256": "e01a056f4910764dd7e61702ce833a428794db3a7f290378b354239cdfc5a171"
+    },
+    {
+      "id": "UIB-F07",
+      "path": "docs/design/M0_03B_FORM_FIELD_SPEC.md",
+      "line_start": 120,
+      "line_end": 123,
+      "excerpt": "### UIB-F07｜活动发布\n\n所属主类：搭子组队；参考：UI-REF-024。公共字段全部适用，按场景明确是否显示。\n",
+      "raw_sha256": "e01a056f4910764dd7e61702ce833a428794db3a7f290378b354239cdfc5a171"
+    },
+    {
+      "id": "UIB-F08",
+      "path": "docs/design/M0_03B_FORM_FIELD_SPEC.md",
+      "line_start": 136,
+      "line_end": 139,
+      "excerpt": "### UIB-F08｜普通求助发布\n\n所属主类：其他求助；参考：UI-REF-023。公共字段全部适用，按场景明确是否显示。\n",
+      "raw_sha256": "e01a056f4910764dd7e61702ce833a428794db3a7f290378b354239cdfc5a171"
+    },
+    {
+      "id": "UIB-F09",
+      "path": "docs/design/M0_03B_FORM_FIELD_SPEC.md",
+      "line_start": 151,
+      "line_end": 154,
+      "excerpt": "### UIB-F09｜寻找失物发布\n\n所属主类：其他求助；参考：UI-REF-036。公共字段全部适用，按场景明确是否显示。\n",
+      "raw_sha256": "e01a056f4910764dd7e61702ce833a428794db3a7f290378b354239cdfc5a171"
+    },
+    {
+      "id": "UIB-F10",
+      "path": "docs/design/M0_03B_FORM_FIELD_SPEC.md",
+      "line_start": 166,
+      "line_end": 169,
+      "excerpt": "### UIB-F10｜拾物招领发布\n\n所属主类：其他求助；参考：UI-REF-013。公共字段全部适用，按场景明确是否显示。\n",
+      "raw_sha256": "e01a056f4910764dd7e61702ce833a428794db3a7f290378b354239cdfc5a171"
+    },
+    {
+      "id": "UIB-F11",
+      "path": "docs/design/M0_03B_FORM_FIELD_SPEC.md",
+      "line_start": 181,
+      "line_end": 184,
+      "excerpt": "### UIB-F11｜校园生活发布\n\n所属主类：校园生活；参考：UI-REF-033。公共字段全部适用，按场景明确是否显示。\n",
+      "raw_sha256": "e01a056f4910764dd7e61702ce833a428794db3a7f290378b354239cdfc5a171"
+    }
+  ]
+}

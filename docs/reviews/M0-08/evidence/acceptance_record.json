@@ -1,0 +1,18 @@
+{
+  "task": "M0-08",
+  "status": "accepted_by_delegated_assistant",
+  "reviewer": "Codex assistant",
+  "delegation_carried_forward": "你帮我验收了就行",
+  "independent_human_review": false,
+  "new_product_data_policy_or_sensitive_permission_approved": false,
+  "runtime_or_release_accepted": false,
+  "validation_basis": {
+    "path": "docs/reviews/M0-08/evidence/validation_preacceptance.json",
+    "sha256": "dad4036eb1131014db0f060f5bf00530f3008367de000bf721ac6562946fe3c7",
+    "passed": 20,
+    "total": 20
+  },
+  "blocking_document_findings": [],
+  "recorded_at_utc": "2026-10-18T01:30:15.670314+00:00",
+  "conclusion": "M0-08数据模型、约束与迁移边界设计交付通过委托助手验收；不表示DDL/DB/业务运行或上线通过"
+}

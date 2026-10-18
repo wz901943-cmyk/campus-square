@@ -1,0 +1,1029 @@
+{
+  "operations": [
+    {
+      "id": "API-001",
+      "method": "GET",
+      "path": "/api/v1/me",
+      "tables": [
+        "users",
+        "profiles",
+        "privacy_settings"
+      ],
+      "request_schema": null,
+      "response_schema": "MeView",
+      "permission_rules": [
+        "PM-11"
+      ],
+      "implementation_gates": [],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-002",
+      "method": "GET",
+      "path": "/api/v1/me/sessions",
+      "tables": [
+        "sessions"
+      ],
+      "request_schema": null,
+      "response_schema": "Page_SessionView",
+      "permission_rules": [
+        "PM-37"
+      ],
+      "implementation_gates": [],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-003",
+      "method": "DELETE",
+      "path": "/api/v1/me/sessions/{session_ref}",
+      "tables": [
+        "sessions"
+      ],
+      "request_schema": null,
+      "response_schema": "CommandAck",
+      "permission_rules": [
+        "PM-37"
+      ],
+      "implementation_gates": [],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-004",
+      "method": "POST",
+      "path": "/api/v1/verification-requests",
+      "tables": [
+        "verification_requests",
+        "verification_evidence",
+        "identity_review_tasks",
+        "identity_review_events"
+      ],
+      "request_schema": "VerificationInput",
+      "response_schema": "VerificationView",
+      "permission_rules": [
+        "PM-03"
+      ],
+      "implementation_gates": [
+        "G-DATA",
+        "G-IDENTITY"
+      ],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-005",
+      "method": "GET",
+      "path": "/api/v1/verification-requests/{request_ref}",
+      "tables": [
+        "verification_requests",
+        "verification_evidence",
+        "identity_review_tasks",
+        "identity_review_events"
+      ],
+      "request_schema": null,
+      "response_schema": "VerificationView",
+      "permission_rules": [
+        "PM-03"
+      ],
+      "implementation_gates": [],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-006",
+      "method": "POST",
+      "path": "/api/v1/me/alumni-conversions",
+      "tables": [
+        "verification_requests",
+        "verification_evidence",
+        "identity_review_tasks",
+        "identity_review_events"
+      ],
+      "request_schema": "ConversionInput",
+      "response_schema": "VerificationView",
+      "permission_rules": [
+        "PM-08"
+      ],
+      "implementation_gates": [
+        "G-DATA"
+      ],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-007",
+      "method": "GET",
+      "path": "/api/v1/me/privacy-settings",
+      "tables": [
+        "privacy_settings"
+      ],
+      "request_schema": null,
+      "response_schema": "PrivacyView",
+      "permission_rules": [
+        "PM-11"
+      ],
+      "implementation_gates": [],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-008",
+      "method": "PATCH",
+      "path": "/api/v1/me/privacy-settings",
+      "tables": [
+        "privacy_settings"
+      ],
+      "request_schema": "PrivacyInput",
+      "response_schema": "PrivacyView",
+      "permission_rules": [
+        "PM-11"
+      ],
+      "implementation_gates": [],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-009",
+      "method": "POST",
+      "path": "/api/v1/me/deletion-requests",
+      "tables": [
+        "deletion_requests",
+        "deletion_events",
+        "deletion_stream_state",
+        "cleanup_receipts",
+        "policy_versions"
+      ],
+      "request_schema": "DeletionInput",
+      "response_schema": "CommandAck",
+      "permission_rules": [
+        "PM-38"
+      ],
+      "implementation_gates": [
+        "G-DATA",
+        "G-IDENTITY"
+      ],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-010",
+      "method": "GET",
+      "path": "/api/v1/categories",
+      "tables": [
+        "categories"
+      ],
+      "request_schema": null,
+      "response_schema": "Page_CategoryView",
+      "permission_rules": [
+        "PM-01"
+      ],
+      "implementation_gates": [],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-011",
+      "method": "GET",
+      "path": "/api/v1/posts",
+      "tables": [
+        "posts",
+        "post_owners",
+        "post_images",
+        "post_locations",
+        "moderation_tasks",
+        "outbox_events",
+        "post_errand_details",
+        "post_secondhand_details",
+        "post_carpool_details",
+        "post_group_purchase_details",
+        "post_partner_details",
+        "post_help_details"
+      ],
+      "request_schema": null,
+      "response_schema": "Page_PostView",
+      "permission_rules": [
+        "PM-01"
+      ],
+      "implementation_gates": [],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-012",
+      "method": "POST",
+      "path": "/api/v1/posts",
+      "tables": [
+        "posts",
+        "post_owners",
+        "post_images",
+        "post_locations",
+        "moderation_tasks",
+        "outbox_events",
+        "post_errand_details",
+        "post_secondhand_details",
+        "post_carpool_details",
+        "post_group_purchase_details",
+        "post_partner_details",
+        "post_help_details"
+      ],
+      "request_schema": "PostInput",
+      "response_schema": "CommandAck",
+      "permission_rules": [
+        "PM-05"
+      ],
+      "implementation_gates": [
+        "G-FORM",
+        "G-FILE"
+      ],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-013",
+      "method": "GET",
+      "path": "/api/v1/posts/{post_ref}",
+      "tables": [
+        "posts",
+        "post_owners",
+        "post_images",
+        "post_locations",
+        "moderation_tasks",
+        "outbox_events",
+        "post_errand_details",
+        "post_secondhand_details",
+        "post_carpool_details",
+        "post_group_purchase_details",
+        "post_partner_details",
+        "post_help_details"
+      ],
+      "request_schema": null,
+      "response_schema": "PostView",
+      "permission_rules": [
+        "PM-01"
+      ],
+      "implementation_gates": [],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-014",
+      "method": "PATCH",
+      "path": "/api/v1/posts/{post_ref}",
+      "tables": [
+        "posts",
+        "post_owners",
+        "post_images",
+        "post_locations",
+        "moderation_tasks",
+        "outbox_events",
+        "post_errand_details",
+        "post_secondhand_details",
+        "post_carpool_details",
+        "post_group_purchase_details",
+        "post_partner_details",
+        "post_help_details"
+      ],
+      "request_schema": "PostRevisionInput",
+      "response_schema": "CommandAck",
+      "permission_rules": [
+        "PM-05"
+      ],
+      "implementation_gates": [
+        "G-FORM",
+        "G-FILE"
+      ],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-015",
+      "method": "DELETE",
+      "path": "/api/v1/posts/{post_ref}",
+      "tables": [
+        "posts",
+        "post_owners",
+        "post_images",
+        "post_locations",
+        "moderation_tasks",
+        "outbox_events",
+        "post_errand_details",
+        "post_secondhand_details",
+        "post_carpool_details",
+        "post_group_purchase_details",
+        "post_partner_details",
+        "post_help_details"
+      ],
+      "request_schema": null,
+      "response_schema": "CommandAck",
+      "permission_rules": [
+        "PM-05"
+      ],
+      "implementation_gates": [
+        "G-DATA"
+      ],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-016",
+      "method": "POST",
+      "path": "/api/v1/posts/{post_ref}/completion",
+      "tables": [
+        "posts",
+        "post_owners",
+        "post_images",
+        "post_locations",
+        "moderation_tasks",
+        "outbox_events",
+        "post_errand_details",
+        "post_secondhand_details",
+        "post_carpool_details",
+        "post_group_purchase_details",
+        "post_partner_details",
+        "post_help_details"
+      ],
+      "request_schema": "Empty",
+      "response_schema": "CommandAck",
+      "permission_rules": [
+        "PM-05"
+      ],
+      "implementation_gates": [],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-017",
+      "method": "GET",
+      "path": "/api/v1/posts/{post_ref}/comments",
+      "tables": [
+        "comments",
+        "comment_owners",
+        "moderation_tasks"
+      ],
+      "request_schema": null,
+      "response_schema": "Page_CommentView",
+      "permission_rules": [
+        "PM-09"
+      ],
+      "implementation_gates": [],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-018",
+      "method": "POST",
+      "path": "/api/v1/posts/{post_ref}/comments",
+      "tables": [
+        "comments",
+        "comment_owners",
+        "moderation_tasks"
+      ],
+      "request_schema": "CommentInput",
+      "response_schema": "CommandAck",
+      "permission_rules": [
+        "PM-09"
+      ],
+      "implementation_gates": [],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-019",
+      "method": "DELETE",
+      "path": "/api/v1/comments/{comment_ref}",
+      "tables": [
+        "comments",
+        "comment_owners",
+        "moderation_tasks"
+      ],
+      "request_schema": null,
+      "response_schema": "CommandAck",
+      "permission_rules": [
+        "PM-10"
+      ],
+      "implementation_gates": [
+        "G-DATA"
+      ],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-020",
+      "method": "PUT",
+      "path": "/api/v1/comments/{comment_ref}/like",
+      "tables": [
+        "comment_likes"
+      ],
+      "request_schema": "ToggleInput",
+      "response_schema": "CommandAck",
+      "permission_rules": [
+        "PM-09"
+      ],
+      "implementation_gates": [],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-021",
+      "method": "PUT",
+      "path": "/api/v1/posts/{post_ref}/like",
+      "tables": [
+        "post_interactions"
+      ],
+      "request_schema": "ToggleInput",
+      "response_schema": "CommandAck",
+      "permission_rules": [
+        "PM-13"
+      ],
+      "implementation_gates": [],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-022",
+      "method": "PUT",
+      "path": "/api/v1/posts/{post_ref}/bookmark",
+      "tables": [
+        "post_interactions"
+      ],
+      "request_schema": "ToggleInput",
+      "response_schema": "CommandAck",
+      "permission_rules": [
+        "PM-13"
+      ],
+      "implementation_gates": [],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-023",
+      "method": "GET",
+      "path": "/api/v1/profiles/{profile_ref}",
+      "tables": [
+        "profiles"
+      ],
+      "request_schema": null,
+      "response_schema": "ProfileView",
+      "permission_rules": [
+        "PM-12"
+      ],
+      "implementation_gates": [],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-024",
+      "method": "PUT",
+      "path": "/api/v1/profiles/{profile_ref}/follow",
+      "tables": [
+        "follows"
+      ],
+      "request_schema": "ToggleInput",
+      "response_schema": "CommandAck",
+      "permission_rules": [
+        "PM-13"
+      ],
+      "implementation_gates": [],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-025",
+      "method": "POST",
+      "path": "/api/v1/posts/{post_ref}/contact-requests",
+      "tables": [
+        "message_requests",
+        "conversations",
+        "conversation_participants",
+        "conversation_participant_accounts",
+        "user_blocks"
+      ],
+      "request_schema": "Empty",
+      "response_schema": "RequestView",
+      "permission_rules": [
+        "PM-14",
+        "PM-19"
+      ],
+      "implementation_gates": [],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-026",
+      "method": "POST",
+      "path": "/api/v1/message-requests/{request_ref}/decisions",
+      "tables": [
+        "message_requests",
+        "conversations",
+        "conversation_participants",
+        "conversation_participant_accounts",
+        "user_blocks"
+      ],
+      "request_schema": "DecisionInput",
+      "response_schema": "RequestView",
+      "permission_rules": [
+        "PM-14"
+      ],
+      "implementation_gates": [],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-027",
+      "method": "GET",
+      "path": "/api/v1/conversations",
+      "tables": [
+        "conversations",
+        "conversation_participants",
+        "conversation_participant_accounts"
+      ],
+      "request_schema": null,
+      "response_schema": "Page_ConversationView",
+      "permission_rules": [
+        "PM-16"
+      ],
+      "implementation_gates": [],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-028",
+      "method": "GET",
+      "path": "/api/v1/conversations/{conversation_ref}/messages",
+      "tables": [
+        "messages",
+        "message_attachments",
+        "conversation_files",
+        "outbox_events"
+      ],
+      "request_schema": null,
+      "response_schema": "Page_MessageView",
+      "permission_rules": [
+        "PM-16"
+      ],
+      "implementation_gates": [
+        "G-HISTORY"
+      ],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-029",
+      "method": "POST",
+      "path": "/api/v1/conversations/{conversation_ref}/messages",
+      "tables": [
+        "messages",
+        "message_attachments",
+        "conversation_files",
+        "outbox_events"
+      ],
+      "request_schema": "MessageInput",
+      "response_schema": "MessageStored",
+      "permission_rules": [
+        "PM-15",
+        "PM-18"
+      ],
+      "implementation_gates": [
+        "G-FILE"
+      ],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-030",
+      "method": "PUT",
+      "path": "/api/v1/conversations/{conversation_ref}/contact-block",
+      "tables": [
+        "user_blocks",
+        "conversations"
+      ],
+      "request_schema": "ToggleInput",
+      "response_schema": "CommandAck",
+      "permission_rules": [
+        "PM-18"
+      ],
+      "implementation_gates": [
+        "G-HISTORY"
+      ],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-031",
+      "method": "GET",
+      "path": "/api/v1/notifications",
+      "tables": [
+        "notifications"
+      ],
+      "request_schema": null,
+      "response_schema": "Page_NotificationView",
+      "permission_rules": [
+        "PM-26"
+      ],
+      "implementation_gates": [],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-032",
+      "method": "POST",
+      "path": "/api/v1/posts/{post_ref}/responses",
+      "tables": [
+        "responses"
+      ],
+      "request_schema": "Empty",
+      "response_schema": "ResponseView",
+      "permission_rules": [
+        "PM-20"
+      ],
+      "implementation_gates": [
+        "G-SCENE"
+      ],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-033",
+      "method": "POST",
+      "path": "/api/v1/responses/{response_ref}/decisions",
+      "tables": [
+        "responses"
+      ],
+      "request_schema": "ResponseDecisionInput",
+      "response_schema": "ResponseView",
+      "permission_rules": [
+        "PM-20"
+      ],
+      "implementation_gates": [
+        "G-SCENE"
+      ],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-034",
+      "method": "POST",
+      "path": "/api/v1/responses/{response_ref}/cancellations",
+      "tables": [
+        "responses"
+      ],
+      "request_schema": "Empty",
+      "response_schema": "ResponseView",
+      "permission_rules": [
+        "PM-20"
+      ],
+      "implementation_gates": [
+        "G-SCENE"
+      ],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-035",
+      "method": "POST",
+      "path": "/api/v1/completion-records/{completion_ref}/confirmations",
+      "tables": [
+        "completion_records",
+        "completion_parties",
+        "completion_confirmations"
+      ],
+      "request_schema": "Empty",
+      "response_schema": "CommandAck",
+      "permission_rules": [
+        "PM-24"
+      ],
+      "implementation_gates": [],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-036",
+      "method": "POST",
+      "path": "/api/v1/completion-records/{completion_ref}/reviews",
+      "tables": [
+        "completion_records",
+        "completion_parties",
+        "completion_confirmations",
+        "reviews"
+      ],
+      "request_schema": "ReviewInput",
+      "response_schema": "ReviewView",
+      "permission_rules": [
+        "PM-24"
+      ],
+      "implementation_gates": [
+        "G-REVIEW"
+      ],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-037",
+      "method": "GET",
+      "path": "/api/v1/completion-records/{completion_ref}/reviews",
+      "tables": [
+        "completion_records",
+        "completion_parties",
+        "completion_confirmations",
+        "reviews"
+      ],
+      "request_schema": null,
+      "response_schema": "Page_ReviewView",
+      "permission_rules": [
+        "PM-25"
+      ],
+      "implementation_gates": [
+        "G-REVIEW"
+      ],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-038",
+      "method": "GET",
+      "path": "/api/v1/activities/{activity_ref}",
+      "tables": [
+        "activities",
+        "activity_organizers",
+        "activity_applications",
+        "activity_participants"
+      ],
+      "request_schema": null,
+      "response_schema": "ActivityView",
+      "permission_rules": [
+        "PM-22"
+      ],
+      "implementation_gates": [],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-039",
+      "method": "POST",
+      "path": "/api/v1/activities/{activity_ref}/applications",
+      "tables": [
+        "activities",
+        "activity_organizers",
+        "activity_applications",
+        "activity_participants"
+      ],
+      "request_schema": "Empty",
+      "response_schema": "ApplicationView",
+      "permission_rules": [
+        "PM-22"
+      ],
+      "implementation_gates": [
+        "G-SCENE"
+      ],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-040",
+      "method": "POST",
+      "path": "/api/v1/activity-applications/{application_ref}/decisions",
+      "tables": [
+        "activities",
+        "activity_organizers",
+        "activity_applications",
+        "activity_participants"
+      ],
+      "request_schema": "DecisionInput",
+      "response_schema": "ApplicationView",
+      "permission_rules": [
+        "PM-22"
+      ],
+      "implementation_gates": [
+        "G-SCENE"
+      ],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-041",
+      "method": "POST",
+      "path": "/api/v1/activity-applications/{application_ref}/withdrawals",
+      "tables": [
+        "activities",
+        "activity_organizers",
+        "activity_applications",
+        "activity_participants"
+      ],
+      "request_schema": "Empty",
+      "response_schema": "ApplicationView",
+      "permission_rules": [
+        "PM-22"
+      ],
+      "implementation_gates": [
+        "G-SCENE"
+      ],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-042",
+      "method": "GET",
+      "path": "/api/v1/activities/{activity_ref}/applications",
+      "tables": [
+        "activities",
+        "activity_organizers",
+        "activity_applications",
+        "activity_participants"
+      ],
+      "request_schema": null,
+      "response_schema": "Page_ApplicationView",
+      "permission_rules": [
+        "PM-23"
+      ],
+      "implementation_gates": [],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-043",
+      "method": "POST",
+      "path": "/api/v1/reports",
+      "tables": [
+        "reports",
+        "report_evidence",
+        "report_tasks"
+      ],
+      "request_schema": "ReportInput",
+      "response_schema": "CommandAck",
+      "permission_rules": [
+        "PM-30"
+      ],
+      "implementation_gates": [],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-044",
+      "method": "POST",
+      "path": "/api/v1/feedback",
+      "tables": [
+        "feedback",
+        "feedback_tasks",
+        "feedback_replies"
+      ],
+      "request_schema": "FeedbackInput",
+      "response_schema": "FeedbackView",
+      "permission_rules": [
+        "PM-33"
+      ],
+      "implementation_gates": [],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-045",
+      "method": "GET",
+      "path": "/api/v1/feedback/{feedback_ref}",
+      "tables": [
+        "feedback",
+        "feedback_tasks",
+        "feedback_replies"
+      ],
+      "request_schema": null,
+      "response_schema": "FeedbackView",
+      "permission_rules": [
+        "PM-33"
+      ],
+      "implementation_gates": [],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-046",
+      "method": "GET",
+      "path": "/api/v1/admin/identity-tasks/{task_ref}",
+      "tables": [
+        "identity_review_tasks",
+        "identity_review_events",
+        "verification_requests"
+      ],
+      "request_schema": null,
+      "response_schema": "VerificationTaskView",
+      "permission_rules": [
+        "PM-28",
+        "PM-29"
+      ],
+      "implementation_gates": [
+        "G-ADMIN",
+        "G-DATA"
+      ],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-047",
+      "method": "POST",
+      "path": "/api/v1/admin/identity-tasks/{task_ref}/decisions",
+      "tables": [
+        "identity_review_tasks",
+        "identity_review_events",
+        "verification_requests"
+      ],
+      "request_schema": "ReviewDecisionInput",
+      "response_schema": "CommandAck",
+      "permission_rules": [
+        "PM-29"
+      ],
+      "implementation_gates": [
+        "G-ADMIN",
+        "G-DATA"
+      ],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-048",
+      "method": "POST",
+      "path": "/api/v1/admin/moderation-tasks/{task_ref}/decisions",
+      "tables": [
+        "moderation_tasks",
+        "moderation_events"
+      ],
+      "request_schema": "ModerationDecisionInput",
+      "response_schema": "CommandAck",
+      "permission_rules": [
+        "PM-30"
+      ],
+      "implementation_gates": [
+        "G-ADMIN"
+      ],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-049",
+      "method": "POST",
+      "path": "/api/v1/admin/feedback-tasks/{task_ref}/replies",
+      "tables": [
+        "feedback_tasks",
+        "feedback_replies"
+      ],
+      "request_schema": "FeedbackInput",
+      "response_schema": "CommandAck",
+      "permission_rules": [
+        "PM-33"
+      ],
+      "implementation_gates": [
+        "G-ADMIN"
+      ],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-050",
+      "method": "POST",
+      "path": "/api/v1/uploads/metadata",
+      "tables": [
+        "file_uploads",
+        "files",
+        "file_processing_events",
+        "post_upload_contexts",
+        "conversation_upload_contexts"
+      ],
+      "request_schema": "UploadMetadataInput",
+      "response_schema": "UploadView",
+      "permission_rules": [
+        "PM-27",
+        "PM-28"
+      ],
+      "implementation_gates": [
+        "G-FILE",
+        "G-DATA"
+      ],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    },
+    {
+      "id": "API-051",
+      "method": "GET",
+      "path": "/api/v1/files/{file_ref}/access",
+      "tables": [
+        "files",
+        "file_artifacts",
+        "sessions",
+        "conversation_participant_accounts",
+        "identity_review_tasks"
+      ],
+      "request_schema": null,
+      "response_schema": "FileAccessView",
+      "permission_rules": [
+        "PM-27",
+        "PM-28",
+        "PM-16"
+      ],
+      "implementation_gates": [
+        "G-FILE"
+      ],
+      "additional_rule": "Current permission/state/DTO projection and transaction guards still required; no ORM full serialization",
+      "implementation": "not_started"
+    }
+  ],
+  "denominator": 51
+}

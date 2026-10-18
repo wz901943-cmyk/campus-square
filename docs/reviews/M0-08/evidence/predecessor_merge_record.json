@@ -1,0 +1,13 @@
+{
+  "pr": 21,
+  "merged": true,
+  "merge_sha": "f3d228e14f151037c3d24a2d4c1d185103fbbbb0",
+  "tree_sha": "dff2266fc8c3cd8b428879baa487a7908817dfc6",
+  "reviewed_head": "e6f5a655de78275b597c816694bff8c99e60d721",
+  "after_merge_checks": {
+    "passed": 18,
+    "total": 18,
+    "historical_for_this_task": true
+  },
+  "M007_owner_policy": "explicitly approved in original bound record, unchanged"
+}

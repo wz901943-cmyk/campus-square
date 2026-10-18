@@ -1,0 +1,308 @@
+{
+  "task": "M0-08",
+  "executed_at_utc": "2026-10-18T01:29:17.760143+00:00",
+  "execution_head": "f3d228e14f151037c3d24a2d4c1d185103fbbbb0",
+  "worktree_changes_present": true,
+  "checks": [
+    {
+      "name": "immutable_baseline_old_bodies_and_narrow_design_scope",
+      "status": "passed",
+      "actual": {
+        "baseline_files": 560,
+        "unchanged_baseline": 554,
+        "active_changes": [
+          "AGENTS.md",
+          "CHANGELOG.md",
+          "CHATGPT_KNOWLEDGE_PACK.md",
+          "HANDOFF.md",
+          "PROJECT_CONTEXT.md",
+          "PROJECT_PROGRESS.md"
+        ],
+        "new_stage_files": 30,
+        "historical_governance_bodies_preserved": 5,
+        "DDL_and_business_files_added": 0
+      }
+    },
+    {
+      "name": "source_raw_hashes_and_exact_spans",
+      "status": "passed",
+      "actual": {
+        "exact_source_items": 71,
+        "unchanged_predecessor_bytes": true
+      }
+    },
+    {
+      "name": "entity_column_key_constraint_and_phase_catalog",
+      "status": "passed",
+      "actual": {
+        "entities": 80,
+        "columns": 558,
+        "foreign_keys": 131,
+        "row_checks": 161,
+        "first_batch_entities": 27,
+        "phases": 8
+      }
+    },
+    {
+      "name": "first_batch_closure_and_phased_forward_dependency_plan",
+      "status": "passed",
+      "actual": {
+        "first_batch_entities": 27,
+        "phased_batches": 8,
+        "static_dependency_order": "passed",
+        "real_empty_database_upgrade": "not_run"
+      }
+    },
+    {
+      "name": "seven_categories_eleven_forms_and_closed_field_mapping",
+      "status": "passed",
+      "actual": {
+        "categories": 7,
+        "ui_form_variants": 11,
+        "source": "exact M0-06 closed properties; pending requiredness stays gated"
+      }
+    },
+    {
+      "name": "all_51_existing_operation_model_dependencies",
+      "status": "passed",
+      "actual": {
+        "operations": 51,
+        "original_DTO_PM_and_gates_preserved": true
+      }
+    },
+    {
+      "name": "stable_requirements_priorities_stages_and_P2_exclusion",
+      "status": "passed",
+      "actual": {
+        "stable_requirements": 35,
+        "P2_entities_added": 0,
+        "business_completion_claim": false
+      }
+    },
+    {
+      "name": "row_integrity_vs_transaction_and_authorization_boundaries",
+      "status": "passed",
+      "actual": {
+        "transaction_and_authorization_contracts": 29,
+        "cross_table_CHECK_claim": false,
+        "actual_guard_or_trigger_execution": "not_run"
+      }
+    },
+    {
+      "name": "synthetic_catalog_relations_and_atomic_capacity_examples",
+      "status": "passed",
+      "actual": {
+        "synthetic_design_probes": 64,
+        "passed": 64,
+        "actual_PostgreSQL_or_concurrency_tests": 0
+      }
+    },
+    {
+      "name": "written_ownership_state_privacy_and_recovery_walkthroughs",
+      "status": "passed",
+      "actual": {
+        "written_cases": 45,
+        "database_tests": 0
+      }
+    },
+    {
+      "name": "approved_M007_purposes_deadlines_and_protected_domains",
+      "status": "passed",
+      "actual": {
+        "original_owner_policies": 8,
+        "new_policy_approval": false,
+        "real_collection_authorization": false,
+        "local_cache_export_bodies": "outside relational DB; purpose-controlled client/temporary domains"
+      }
+    },
+    {
+      "name": "acceptance_delegation_platform_gates_and_stop_scope",
+      "status": "passed",
+      "actual": {
+        "delegated_acceptance": "pending",
+        "APP_pending": 6,
+        "risks_open": 14,
+        "M009_not_started": true,
+        "real_DDL": "not_run"
+      }
+    },
+    {
+      "name": "live_verified_predecessor_and_historical_evidence_labels",
+      "status": "passed",
+      "actual": {
+        "PR21": "merged at live verified base",
+        "M007_validation": "historical 18/18, not current rerun"
+      }
+    },
+    {
+      "name": "protected_existing_workspaces_sources_and_local_state",
+      "status": "passed",
+      "actual": {
+        "workspaces": 17,
+        "tracked_files": 5050,
+        "original_source_files": 34,
+        "unchanged": true
+      }
+    },
+    {
+      "name": "official_technical_sources_and_execution_limits",
+      "status": "passed",
+      "actual": {
+        "PostgreSQL17_primary_sources": 4,
+        "technical_version_upgrade": false,
+        "DB_execution": false
+      }
+    },
+    {
+      "name": "all_repository_json_syntax",
+      "status": "passed",
+      "actual": {
+        "json_files": 262
+      }
+    },
+    {
+      "name": "original_18_knowledge_sources_body_and_hashes",
+      "status": "passed",
+      "actual": {
+        "passed": true,
+        "errors": [],
+        "source_count": 18,
+        "sources": [
+          {
+            "path": "PROJECT_CONTEXT.md",
+            "normalized_utf8_sha256": "f2bb860082404b0ef56e667ec3eb4caecae5b9b81cb93b6ce11e92b77916f6f2",
+            "index_hash_prefix": "f2bb860082404b0e"
+          },
+          {
+            "path": "DECISION_LOG.md",
+            "normalized_utf8_sha256": "f5cd52722227ddab0b3a221c1ee85b94e633b1bebe5f42c46d917a39fa406f58",
+            "index_hash_prefix": "f5cd52722227ddab"
+          },
+          {
+            "path": "PROJECT_PROGRESS.md",
+            "normalized_utf8_sha256": "42930b26d931680d52d75a6e37e19fb15330981e33facbbfa247da26534dde9c",
+            "index_hash_prefix": "42930b26d931680d"
+          },
+          {
+            "path": "HANDOFF.md",
+            "normalized_utf8_sha256": "9e2994f797a3f04c851c3d550899725c93bd3a80d8cec23d49af9a2a096db6d4",
+            "index_hash_prefix": "9e2994f797a3f04c"
+          },
+          {
+            "path": "SYNC_POLICY.md",
+            "normalized_utf8_sha256": "4406be6800c896abbb70cb0e2f59b8432d7b15ab19fbd20fd0f482bfb520fbad",
+            "index_hash_prefix": "4406be6800c896ab"
+          },
+          {
+            "path": "AGENTS.md",
+            "normalized_utf8_sha256": "4672433fbe9611131ac42bb6fd736ec722be5ec77c0fc3a02dd36f01c616ff7f",
+            "index_hash_prefix": "4672433fbe961113"
+          },
+          {
+            "path": "docs/requirements/DECISION_MATRIX.md",
+            "normalized_utf8_sha256": "620d3abb153b826ee6ebea184a74681d9af88a27976c4de629f7228ffee11528",
+            "index_hash_prefix": "620d3abb153b826e"
+          },
+          {
+            "path": "docs/requirements/PRIORITY_SCOPE.md",
+            "normalized_utf8_sha256": "adee5eaaf2449a889a48991155779a63aca81c1805a4cb3d849c30abb7c12a19",
+            "index_hash_prefix": "adee5eaaf2449a88"
+          },
+          {
+            "path": "docs/PRD.md",
+            "normalized_utf8_sha256": "27ca9705119e30bee6c3eba49468662941bb5b43e563cc5116e90473d973de94",
+            "index_hash_prefix": "27ca9705119e30be"
+          },
+          {
+            "path": "docs/TECHNICAL_ARCHITECTURE.md",
+            "normalized_utf8_sha256": "f6d1a4a0580e86fd482924c74822f4bdcea1e573e1b4747b820f888ba28e18e9",
+            "index_hash_prefix": "f6d1a4a0580e86fd"
+          },
+          {
+            "path": "docs/DATABASE_DESIGN.md",
+            "normalized_utf8_sha256": "177e613997fd342eea8a2cfbd1862f8c8c6063126e05fbe917c4c233e72d1982",
+            "index_hash_prefix": "177e613997fd342e"
+          },
+          {
+            "path": "docs/ENGINEERING_STANDARDS.md",
+            "normalized_utf8_sha256": "61d60aaeadf34877863d6e60526c859539a8e392f537e44dfbd2bccde877c03b",
+            "index_hash_prefix": "61d60aaeadf34877"
+          },
+          {
+            "path": "docs/CODEX_DEVELOPMENT_PLAN.md",
+            "normalized_utf8_sha256": "c0edb92d58a1128c3c6b24ed143bbcf7b7f03f543830506b617940271ed40ac2",
+            "index_hash_prefix": "c0edb92d58a1128c"
+          },
+          {
+            "path": "docs/design/UI_DESIGN_SYSTEM.md",
+            "normalized_utf8_sha256": "eff9fc56f974bda4a4a783c5c87778075d9900afc04f59ac1940f8d2303054f6",
+            "index_hash_prefix": "eff9fc56f974bda4"
+          },
+          {
+            "path": "docs/design/UI_AND_INTERACTION.md",
+            "normalized_utf8_sha256": "fa83c8bfe13ae94495f59e511aaba20088995715b1260408fab2e62d216d5c3c",
+            "index_hash_prefix": "fa83c8bfe13ae944"
+          },
+          {
+            "path": "docs/design/PUBLISH_FORM_COMMON_SPEC.md",
+            "normalized_utf8_sha256": "bcd64ae7ff9231869d65118f5902b3758f562c1bb32ee25aaada294f5fa4af36",
+            "index_hash_prefix": "bcd64ae7ff923186"
+          },
+          {
+            "path": "docs/testing/TEST_PLAN.md",
+            "normalized_utf8_sha256": "9918e3c46b2700c7d0f95bc5cc7e21b5599959f7d511e8a02433f13e74ed274c",
+            "index_hash_prefix": "9918e3c46b2700c7"
+          },
+          {
+            "path": "docs/decisions/CHANGE_CONTROL.md",
+            "normalized_utf8_sha256": "e63a525ce04fecf66a9725997d0abca7b6f0c75f368fc382aafb7121ecd5221b",
+            "index_hash_prefix": "e63a525ce04fecf6"
+          }
+        ],
+        "generation_head": "f3d228e14f151037c3d24a2d4c1d185103fbbbb0",
+        "hash_convention": "Universal-newline text re-encoded UTF-8; distinct from raw byte SHA-256."
+      }
+    },
+    {
+      "name": "all_local_markdown_links_and_anchors",
+      "status": "passed",
+      "actual": {
+        "passed": true,
+        "errors": [],
+        "markdown_files": 149,
+        "local_targets_checked": 2949,
+        "local_anchors_checked": 1434,
+        "external_url_occurrences_not_probed": 204,
+        "parser_scope": "Inline/reference links outside code; GFM headings/HTML IDs/line anchors; snapshot uses original source directories."
+      }
+    },
+    {
+      "name": "changed_files_secret_and_private_data_patterns",
+      "status": "passed",
+      "actual": {
+        "passed": true,
+        "errors": [],
+        "files_scanned": 36,
+        "word_xml_members_scanned": 0,
+        "findings": [],
+        "limitation": "Pattern scan cannot prove absence of every private fact or secret; no matched content emitted."
+      }
+    },
+    {
+      "name": "git_whitespace_and_object_integrity",
+      "status": "passed",
+      "actual": {
+        "whitespace": "passed",
+        "git_objects": "passed"
+      }
+    }
+  ],
+  "passed": 20,
+  "total": 20,
+  "all_passed": true,
+  "limitations": [
+    "Source-bound design and isolated relation/catalog/capacity models only",
+    "No SQL parser, PostgreSQL DDL/constraints, Alembic migration, real concurrency, authorization, device or recovery tests",
+    "No new data purpose/deadline, professional legal approval, production operation or launch acceptance"
+  ]
+}

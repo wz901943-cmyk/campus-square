@@ -1,0 +1,65 @@
+{
+  "task": "M0-08",
+  "reviewer": "Codex assistant",
+  "review_type": "delegated_design_review",
+  "status": "accepted_by_delegated_assistant",
+  "independent_human_review": "not_reviewed",
+  "findings": [
+    {
+      "id": "RV-01",
+      "finding": "元数据上传时尚无真实字节，若size/hash非空会伪装已收件",
+      "resolution": "quarantined允许真实字段未知；可用状态要求真实信息且TX-FILE安全检查",
+      "status": "addressed_in_design"
+    },
+    {
+      "id": "RV-02",
+      "finding": "报名成员/组织者各自存在不保证同申请人/同帖子",
+      "resolution": "活动参与者-申请人和组织者-活动-帖子补复合候选键/FK",
+      "status": "addressed_in_design"
+    },
+    {
+      "id": "RV-03",
+      "finding": "M2举报若无任务或提前开放M3目标会缺安全链",
+      "resolution": "report_tasks置M2；M2临时限制，M3先目标/列/FK/CHECK齐备再开放",
+      "status": "addressed_in_design"
+    },
+    {
+      "id": "RV-04",
+      "finding": "普通CHECK不能证明跨表当前权限/容量/双方资格",
+      "resolution": "29项事务合同明确再鉴权、一致性边界和真实验证，不声称已执行触发器",
+      "status": "explicit_runtime_gate"
+    },
+    {
+      "id": "RV-05",
+      "finding": "sequence分配跳号不等于已提交删除账本断口",
+      "resolution": "新增事务内deletion_stream_state水位；不依赖bigserial无缺口假设",
+      "status": "addressed_in_design_not_runtime_verified"
+    },
+    {
+      "id": "RV-06",
+      "finding": "同表多类/持久投递事实可能被错误按最长或诊断RT清理",
+      "resolution": "按行真实用途分类；outbox不使用诊断RT-07，不改原已批期限",
+      "status": "addressed_in_design"
+    },
+    {
+      "id": "RV-07",
+      "finding": "已处理认证、待审报名及approved内容有可表达的行级缺口",
+      "resolution": "补必要审核员/时间、pending无participant、reviewed_version匹配和幂等expiry条件",
+      "status": "addressed_in_design"
+    },
+    {
+      "id": "RV-08",
+      "finding": "源码初稿的可选评论/信用模型与SC批准层不一致",
+      "resolution": "按已批SC分别纳入P1事实和排除P2表，公告/反馈/文件依赖独立补齐",
+      "status": "addressed_in_design"
+    }
+  ],
+  "recorded_at_utc": "2026-10-18T01:28:57.551964+00:00",
+  "validation_basis": {
+    "path": "docs/reviews/M0-08/evidence/validation_preacceptance.json",
+    "sha256": "dad4036eb1131014db0f060f5bf00530f3008367de000bf721ac6562946fe3c7",
+    "passed": 20,
+    "total": 20
+  },
+  "blocking_document_findings": []
+}

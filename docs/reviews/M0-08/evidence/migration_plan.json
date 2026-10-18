@@ -1,0 +1,1117 @@
+{
+  "base": "f3d228e14f151037c3d24a2d4c1d185103fbbbb0",
+  "first_batch_phases": [
+    10,
+    20,
+    30
+  ],
+  "batches": [
+    {
+      "phase": 10,
+      "label": "M1基础控制面",
+      "create_order": [
+        "admin_accounts",
+        "deletion_stream_state",
+        "outbox_events",
+        "policy_versions",
+        "users",
+        "admin_role_grants",
+        "audit_events",
+        "data_rights_requests",
+        "deletion_requests",
+        "idempotency_operations",
+        "identity_bindings",
+        "privacy_settings",
+        "purpose_authorizations",
+        "retention_holds",
+        "security_events",
+        "sessions",
+        "deletion_events",
+        "cleanup_receipts"
+      ],
+      "add_columns_before_constraints": [],
+      "add_foreign_keys_after_targets_exist": [],
+      "check_changes": [
+        {
+          "table": "users",
+          "constraint_id": "users_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "users",
+          "constraint_id": "users_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "users",
+          "constraint_id": "users_ck_003",
+          "action": "install"
+        },
+        {
+          "table": "admin_accounts",
+          "constraint_id": "admin_accounts_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "admin_accounts",
+          "constraint_id": "admin_accounts_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "admin_accounts",
+          "constraint_id": "admin_accounts_ck_003",
+          "action": "install"
+        },
+        {
+          "table": "policy_versions",
+          "constraint_id": "policy_versions_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "sessions",
+          "constraint_id": "sessions_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "sessions",
+          "constraint_id": "sessions_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "sessions",
+          "constraint_id": "sessions_ck_003",
+          "action": "install"
+        },
+        {
+          "table": "privacy_settings",
+          "constraint_id": "privacy_settings_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "privacy_settings",
+          "constraint_id": "privacy_settings_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "privacy_settings",
+          "constraint_id": "privacy_settings_ck_003",
+          "action": "install"
+        },
+        {
+          "table": "purpose_authorizations",
+          "constraint_id": "purpose_authorizations_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "data_rights_requests",
+          "constraint_id": "data_rights_requests_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "data_rights_requests",
+          "constraint_id": "data_rights_requests_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "deletion_requests",
+          "constraint_id": "deletion_requests_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "deletion_requests",
+          "constraint_id": "deletion_requests_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "deletion_requests",
+          "constraint_id": "deletion_requests_ck_003",
+          "action": "install"
+        },
+        {
+          "table": "deletion_requests",
+          "constraint_id": "deletion_requests_ck_004",
+          "action": "install"
+        },
+        {
+          "table": "retention_holds",
+          "constraint_id": "retention_holds_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "retention_holds",
+          "constraint_id": "retention_holds_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "retention_holds",
+          "constraint_id": "retention_holds_ck_003",
+          "action": "install"
+        },
+        {
+          "table": "deletion_events",
+          "constraint_id": "deletion_events_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "deletion_events",
+          "constraint_id": "deletion_events_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "cleanup_receipts",
+          "constraint_id": "cleanup_receipts_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "admin_role_grants",
+          "constraint_id": "admin_role_grants_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "admin_role_grants",
+          "constraint_id": "admin_role_grants_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "idempotency_operations",
+          "constraint_id": "idempotency_operations_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "idempotency_operations",
+          "constraint_id": "idempotency_operations_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "idempotency_operations",
+          "constraint_id": "idempotency_operations_ck_003",
+          "action": "install"
+        },
+        {
+          "table": "idempotency_operations",
+          "constraint_id": "idempotency_operations_ck_004",
+          "action": "install"
+        },
+        {
+          "table": "idempotency_operations",
+          "constraint_id": "idempotency_operations_ck_005",
+          "action": "install"
+        },
+        {
+          "table": "outbox_events",
+          "constraint_id": "outbox_events_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "outbox_events",
+          "constraint_id": "outbox_events_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "deletion_stream_state",
+          "constraint_id": "deletion_stream_state_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "deletion_stream_state",
+          "constraint_id": "deletion_stream_state_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "deletion_stream_state",
+          "constraint_id": "deletion_stream_state_ck_003",
+          "action": "install"
+        }
+      ],
+      "executed": false,
+      "mode": "design_plan_only"
+    },
+    {
+      "phase": 20,
+      "label": "M1私有文件",
+      "create_order": [
+        "file_uploads",
+        "files",
+        "file_artifacts",
+        "file_processing_events",
+        "profiles"
+      ],
+      "add_columns_before_constraints": [],
+      "add_foreign_keys_after_targets_exist": [],
+      "check_changes": [
+        {
+          "table": "file_uploads",
+          "constraint_id": "file_uploads_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "file_uploads",
+          "constraint_id": "file_uploads_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "file_uploads",
+          "constraint_id": "file_uploads_ck_004",
+          "action": "install"
+        },
+        {
+          "table": "file_uploads",
+          "constraint_id": "file_uploads_ck_005",
+          "action": "install"
+        },
+        {
+          "table": "file_uploads",
+          "constraint_id": "file_uploads_ck_006",
+          "action": "install"
+        },
+        {
+          "table": "files",
+          "constraint_id": "files_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "files",
+          "constraint_id": "files_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "files",
+          "constraint_id": "files_ck_003",
+          "action": "install"
+        },
+        {
+          "table": "files",
+          "constraint_id": "files_ck_004",
+          "action": "install"
+        },
+        {
+          "table": "file_artifacts",
+          "constraint_id": "file_artifacts_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "file_processing_events",
+          "constraint_id": "file_processing_events_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "file_processing_events",
+          "constraint_id": "file_processing_events_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "file_processing_events",
+          "constraint_id": "file_processing_events_ck_003",
+          "action": "install"
+        }
+      ],
+      "executed": false,
+      "mode": "design_plan_only"
+    },
+    {
+      "phase": 30,
+      "label": "M1认证申请",
+      "create_order": [
+        "verification_requests",
+        "identity_review_tasks",
+        "verification_evidence",
+        "identity_review_events"
+      ],
+      "add_columns_before_constraints": [],
+      "add_foreign_keys_after_targets_exist": [],
+      "check_changes": [
+        {
+          "table": "verification_requests",
+          "constraint_id": "verification_requests_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "verification_requests",
+          "constraint_id": "verification_requests_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "verification_requests",
+          "constraint_id": "verification_requests_ck_003",
+          "action": "install"
+        },
+        {
+          "table": "verification_requests",
+          "constraint_id": "verification_requests_ck_004",
+          "action": "install"
+        },
+        {
+          "table": "verification_requests",
+          "constraint_id": "verification_requests_ck_005",
+          "action": "install"
+        },
+        {
+          "table": "verification_evidence",
+          "constraint_id": "verification_evidence_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "identity_review_tasks",
+          "constraint_id": "identity_review_tasks_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "identity_review_tasks",
+          "constraint_id": "identity_review_tasks_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "identity_review_events",
+          "constraint_id": "identity_review_events_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "identity_review_events",
+          "constraint_id": "identity_review_events_ck_002",
+          "action": "install"
+        }
+      ],
+      "executed": false,
+      "mode": "design_plan_only"
+    },
+    {
+      "phase": 40,
+      "label": "M2内容及必要治理",
+      "create_order": [
+        "announcements",
+        "categories",
+        "locations",
+        "posts",
+        "moderation_tasks",
+        "post_carpool_details",
+        "post_errand_details",
+        "post_group_purchase_details",
+        "post_help_details",
+        "post_locations",
+        "post_owners",
+        "post_partner_details",
+        "post_secondhand_details",
+        "post_upload_contexts",
+        "reports",
+        "moderation_events",
+        "post_images",
+        "report_evidence",
+        "report_tasks"
+      ],
+      "add_columns_before_constraints": [],
+      "add_foreign_keys_after_targets_exist": [],
+      "check_changes": [
+        {
+          "table": "file_uploads",
+          "constraint_id": "file_uploads_ck_003",
+          "action": "install"
+        },
+        {
+          "table": "categories",
+          "constraint_id": "categories_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "posts",
+          "constraint_id": "posts_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "posts",
+          "constraint_id": "posts_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "posts",
+          "constraint_id": "posts_ck_003",
+          "action": "install"
+        },
+        {
+          "table": "posts",
+          "constraint_id": "posts_ck_004",
+          "action": "install"
+        },
+        {
+          "table": "posts",
+          "constraint_id": "posts_ck_005",
+          "action": "install"
+        },
+        {
+          "table": "posts",
+          "constraint_id": "posts_ck_006",
+          "action": "install"
+        },
+        {
+          "table": "posts",
+          "constraint_id": "posts_ck_007",
+          "action": "install"
+        },
+        {
+          "table": "posts",
+          "constraint_id": "posts_ck_008",
+          "action": "install"
+        },
+        {
+          "table": "post_locations",
+          "constraint_id": "post_locations_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "post_errand_details",
+          "constraint_id": "post_errand_details_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "post_secondhand_details",
+          "constraint_id": "post_secondhand_details_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "post_carpool_details",
+          "constraint_id": "post_carpool_details_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "post_carpool_details",
+          "constraint_id": "post_carpool_details_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "post_group_purchase_details",
+          "constraint_id": "post_group_purchase_details_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "post_group_purchase_details",
+          "constraint_id": "post_group_purchase_details_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "post_group_purchase_details",
+          "constraint_id": "post_group_purchase_details_ck_003",
+          "action": "install"
+        },
+        {
+          "table": "post_partner_details",
+          "constraint_id": "post_partner_details_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "post_partner_details",
+          "constraint_id": "post_partner_details_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "post_partner_details",
+          "constraint_id": "post_partner_details_ck_003",
+          "action": "install"
+        },
+        {
+          "table": "post_partner_details",
+          "constraint_id": "post_partner_details_ck_004",
+          "action": "install"
+        },
+        {
+          "table": "post_partner_details",
+          "constraint_id": "post_partner_details_ck_005",
+          "action": "install"
+        },
+        {
+          "table": "post_help_details",
+          "constraint_id": "post_help_details_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "post_help_details",
+          "constraint_id": "post_help_details_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "post_images",
+          "constraint_id": "post_images_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "post_images",
+          "constraint_id": "post_images_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "moderation_tasks",
+          "constraint_id": "moderation_tasks_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "moderation_tasks",
+          "constraint_id": "moderation_tasks_ck_003",
+          "action": "install"
+        },
+        {
+          "table": "moderation_tasks",
+          "constraint_id": "moderation_tasks_ck_004",
+          "action": "install"
+        },
+        {
+          "table": "moderation_tasks",
+          "constraint_id": "moderation_tasks_ck_005",
+          "action": "install"
+        },
+        {
+          "table": "moderation_events",
+          "constraint_id": "moderation_events_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "moderation_events",
+          "constraint_id": "moderation_events_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "reports",
+          "constraint_id": "reports_ck_003",
+          "action": "install"
+        },
+        {
+          "table": "reports",
+          "constraint_id": "reports_ck_004",
+          "action": "install"
+        },
+        {
+          "table": "reports",
+          "constraint_id": "reports_ck_005",
+          "action": "install"
+        },
+        {
+          "table": "report_evidence",
+          "constraint_id": "report_evidence_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "announcements",
+          "constraint_id": "announcements_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "announcements",
+          "constraint_id": "announcements_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "announcements",
+          "constraint_id": "announcements_ck_003",
+          "action": "install"
+        },
+        {
+          "table": "report_tasks",
+          "constraint_id": "report_tasks_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "file_uploads",
+          "constraint_id": "file_uploads_ck_001",
+          "action": "replace_after_new_guard_installed"
+        },
+        {
+          "table": "file_uploads",
+          "constraint_id": "file_uploads_ck_002",
+          "action": "replace_after_new_guard_installed"
+        }
+      ],
+      "executed": false,
+      "mode": "design_plan_only"
+    },
+    {
+      "phase": 50,
+      "label": "M3社交与消息",
+      "create_order": [
+        "comments",
+        "conversations",
+        "device_push_bindings",
+        "follows",
+        "notifications",
+        "post_interactions",
+        "user_blocks",
+        "comment_likes",
+        "comment_owners",
+        "conversation_participants",
+        "conversation_upload_contexts",
+        "message_requests",
+        "conversation_participant_accounts",
+        "messages",
+        "conversation_files",
+        "message_attachments"
+      ],
+      "add_columns_before_constraints": [
+        {
+          "table": "moderation_tasks",
+          "columns": [
+            "comment_id",
+            "message_id"
+          ]
+        },
+        {
+          "table": "reports",
+          "columns": [
+            "comment_id",
+            "conversation_id",
+            "message_id"
+          ]
+        }
+      ],
+      "add_foreign_keys_after_targets_exist": [
+        {
+          "table": "moderation_tasks",
+          "foreign_key": {
+            "columns": [
+              "comment_id"
+            ],
+            "target": "comments",
+            "references": [
+              "id"
+            ],
+            "on_delete": "NO ACTION",
+            "on_update": "NO ACTION",
+            "match": "SIMPLE",
+            "phase": 50,
+            "cardinality": {
+              "child_to_parent": "0..1",
+              "parent_to_child": "0..many"
+            }
+          }
+        },
+        {
+          "table": "moderation_tasks",
+          "foreign_key": {
+            "columns": [
+              "message_id"
+            ],
+            "target": "messages",
+            "references": [
+              "id"
+            ],
+            "on_delete": "NO ACTION",
+            "on_update": "NO ACTION",
+            "match": "SIMPLE",
+            "phase": 50,
+            "cardinality": {
+              "child_to_parent": "0..1",
+              "parent_to_child": "0..many"
+            }
+          }
+        },
+        {
+          "table": "reports",
+          "foreign_key": {
+            "columns": [
+              "comment_id"
+            ],
+            "target": "comments",
+            "references": [
+              "id"
+            ],
+            "on_delete": "NO ACTION",
+            "on_update": "NO ACTION",
+            "match": "SIMPLE",
+            "phase": 50,
+            "cardinality": {
+              "child_to_parent": "0..1",
+              "parent_to_child": "0..many"
+            }
+          }
+        },
+        {
+          "table": "reports",
+          "foreign_key": {
+            "columns": [
+              "conversation_id",
+              "message_id"
+            ],
+            "target": "messages",
+            "references": [
+              "conversation_id",
+              "id"
+            ],
+            "on_delete": "NO ACTION",
+            "on_update": "NO ACTION",
+            "match": "FULL",
+            "phase": 50,
+            "cardinality": {
+              "child_to_parent": "0..1",
+              "parent_to_child": "0..many"
+            }
+          }
+        }
+      ],
+      "check_changes": [
+        {
+          "table": "moderation_tasks",
+          "constraint_id": "moderation_tasks_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "reports",
+          "constraint_id": "reports_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "reports",
+          "constraint_id": "reports_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "comments",
+          "constraint_id": "comments_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "comments",
+          "constraint_id": "comments_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "comments",
+          "constraint_id": "comments_ck_003",
+          "action": "install"
+        },
+        {
+          "table": "comments",
+          "constraint_id": "comments_ck_004",
+          "action": "install"
+        },
+        {
+          "table": "post_interactions",
+          "constraint_id": "post_interactions_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "conversations",
+          "constraint_id": "conversations_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "conversations",
+          "constraint_id": "conversations_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "conversations",
+          "constraint_id": "conversations_ck_003",
+          "action": "install"
+        },
+        {
+          "table": "conversations",
+          "constraint_id": "conversations_ck_004",
+          "action": "install"
+        },
+        {
+          "table": "conversations",
+          "constraint_id": "conversations_ck_005",
+          "action": "install"
+        },
+        {
+          "table": "conversation_participants",
+          "constraint_id": "conversation_participants_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "conversation_participants",
+          "constraint_id": "conversation_participants_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "message_requests",
+          "constraint_id": "message_requests_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "message_requests",
+          "constraint_id": "message_requests_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "message_requests",
+          "constraint_id": "message_requests_ck_003",
+          "action": "install"
+        },
+        {
+          "table": "messages",
+          "constraint_id": "messages_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "messages",
+          "constraint_id": "messages_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "conversation_files",
+          "constraint_id": "conversation_files_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "device_push_bindings",
+          "constraint_id": "device_push_bindings_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "file_uploads",
+          "constraint_id": "file_uploads_ck_003",
+          "action": "replace_after_new_guard_installed"
+        },
+        {
+          "table": "moderation_tasks",
+          "constraint_id": "moderation_tasks_ck_003",
+          "action": "replace_after_new_guard_installed"
+        },
+        {
+          "table": "reports",
+          "constraint_id": "reports_ck_003",
+          "action": "replace_after_new_guard_installed"
+        }
+      ],
+      "executed": false,
+      "mode": "design_plan_only"
+    },
+    {
+      "phase": 60,
+      "label": "M4参与和评价",
+      "create_order": [
+        "activities",
+        "lost_private_features",
+        "responses",
+        "activity_organizers",
+        "activity_participants",
+        "completion_records",
+        "activity_applications",
+        "completion_parties",
+        "completion_confirmations",
+        "reviews"
+      ],
+      "add_columns_before_constraints": [],
+      "add_foreign_keys_after_targets_exist": [],
+      "check_changes": [
+        {
+          "table": "responses",
+          "constraint_id": "responses_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "responses",
+          "constraint_id": "responses_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "responses",
+          "constraint_id": "responses_ck_003",
+          "action": "install"
+        },
+        {
+          "table": "completion_records",
+          "constraint_id": "completion_records_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "completion_parties",
+          "constraint_id": "completion_parties_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "completion_parties",
+          "constraint_id": "completion_parties_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "completion_parties",
+          "constraint_id": "completion_parties_ck_003",
+          "action": "install"
+        },
+        {
+          "table": "completion_parties",
+          "constraint_id": "completion_parties_ck_004",
+          "action": "install"
+        },
+        {
+          "table": "reviews",
+          "constraint_id": "reviews_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "reviews",
+          "constraint_id": "reviews_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "reviews",
+          "constraint_id": "reviews_ck_003",
+          "action": "install"
+        },
+        {
+          "table": "reviews",
+          "constraint_id": "reviews_ck_004",
+          "action": "install"
+        },
+        {
+          "table": "activities",
+          "constraint_id": "activities_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "activities",
+          "constraint_id": "activities_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "activities",
+          "constraint_id": "activities_ck_003",
+          "action": "install"
+        },
+        {
+          "table": "activities",
+          "constraint_id": "activities_ck_004",
+          "action": "install"
+        },
+        {
+          "table": "activities",
+          "constraint_id": "activities_ck_005",
+          "action": "install"
+        },
+        {
+          "table": "activities",
+          "constraint_id": "activities_ck_006",
+          "action": "install"
+        },
+        {
+          "table": "activity_participants",
+          "constraint_id": "activity_participants_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "activity_participants",
+          "constraint_id": "activity_participants_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "activity_participants",
+          "constraint_id": "activity_participants_ck_003",
+          "action": "install"
+        },
+        {
+          "table": "activity_applications",
+          "constraint_id": "activity_applications_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "activity_applications",
+          "constraint_id": "activity_applications_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "activity_applications",
+          "constraint_id": "activity_applications_ck_003",
+          "action": "install"
+        },
+        {
+          "table": "activity_applications",
+          "constraint_id": "activity_applications_ck_004",
+          "action": "install"
+        },
+        {
+          "table": "lost_private_features",
+          "constraint_id": "lost_private_features_ck_001",
+          "action": "install"
+        }
+      ],
+      "executed": false,
+      "mode": "design_plan_only"
+    },
+    {
+      "phase": 70,
+      "label": "M4反馈申诉",
+      "create_order": [
+        "feedback",
+        "penalties",
+        "appeals",
+        "feedback_attachments",
+        "feedback_tasks",
+        "feedback_replies"
+      ],
+      "add_columns_before_constraints": [],
+      "add_foreign_keys_after_targets_exist": [],
+      "check_changes": [
+        {
+          "table": "penalties",
+          "constraint_id": "penalties_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "penalties",
+          "constraint_id": "penalties_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "appeals",
+          "constraint_id": "appeals_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "feedback",
+          "constraint_id": "feedback_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "feedback",
+          "constraint_id": "feedback_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "feedback_tasks",
+          "constraint_id": "feedback_tasks_ck_001",
+          "action": "install"
+        }
+      ],
+      "executed": false,
+      "mode": "design_plan_only"
+    },
+    {
+      "phase": 80,
+      "label": "M5备份恢复元数据",
+      "create_order": [
+        "backup_copies",
+        "restore_runs"
+      ],
+      "add_columns_before_constraints": [],
+      "add_foreign_keys_after_targets_exist": [],
+      "check_changes": [
+        {
+          "table": "backup_copies",
+          "constraint_id": "backup_copies_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "backup_copies",
+          "constraint_id": "backup_copies_ck_002",
+          "action": "install"
+        },
+        {
+          "table": "backup_copies",
+          "constraint_id": "backup_copies_ck_003",
+          "action": "install"
+        },
+        {
+          "table": "restore_runs",
+          "constraint_id": "restore_runs_ck_001",
+          "action": "install"
+        },
+        {
+          "table": "restore_runs",
+          "constraint_id": "restore_runs_ck_002",
+          "action": "install"
+        }
+      ],
+      "executed": false,
+      "mode": "design_plan_only"
+    }
+  ],
+  "ddl_or_alembic_executed": false,
+  "database_target": null
+}
