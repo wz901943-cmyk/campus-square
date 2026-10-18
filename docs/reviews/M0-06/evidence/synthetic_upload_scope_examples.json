@@ -1,0 +1,21 @@
+{
+  "nature": "shape examples for pre-resource uploads, not live file transfer",
+  "examples": [
+    {
+      "schema": "UploadMetadataInput",
+      "value": {
+        "context_kind": "new_post",
+        "declared_mime": "image/png",
+        "declared_size_bytes": 100
+      }
+    },
+    {
+      "schema": "UploadMetadataInput",
+      "value": {
+        "context_kind": "self_verification",
+        "declared_mime": "image/png",
+        "declared_size_bytes": 100
+      }
+    }
+  ]
+}

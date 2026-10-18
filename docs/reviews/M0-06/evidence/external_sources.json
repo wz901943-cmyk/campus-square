@@ -1,0 +1,32 @@
+{
+  "checked_on": "2026-10-18",
+  "selected_openapi": "3.1.1 explicitly selected design version; not claimed latest",
+  "sources": [
+    {
+      "url": "https://spec.openapis.org/oas/v3.1.1.html",
+      "purpose": "HTTP interface description and JSON Schema-compatible schema objects"
+    },
+    {
+      "url": "https://json-schema.org/draft/2020-12/json-schema-core",
+      "purpose": "Draft 2020-12 local schema validation"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "purpose": "HTTP errors, conditional If-Match and preconditions"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc6585.html",
+      "purpose": "429 and Retry-After conditions"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc6455.html",
+      "purpose": "WebSocket transport; stored ACK and business protocol are project design, not RFC delivery guarantees"
+    }
+  ],
+  "openapi_official_structure_schema": {
+    "url": "https://spec.openapis.org/oas/3.1/schema/2022-10-07",
+    "sha256": "da01ba28852cac0de53893797cb8d1942bc3b05084f526dcc216717dec314ed0",
+    "scope": "Official OpenAPI 3.1 document shape; embedded schemas independently checked; not a dedicated OpenAPI semantic linter"
+  },
+  "fetch_note": "web reader rejected schema octet-stream; downloaded same official URL with Python urllib and parsed JSON successfully"
+}

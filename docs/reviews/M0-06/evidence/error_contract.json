@@ -1,0 +1,71 @@
+{
+  "codes": [
+    {
+      "code": "INVALID_REQUEST",
+      "http_status": 400,
+      "retryable_in_principle": false,
+      "client_action": "修正请求后作为新的有效意图，不自动重放"
+    },
+    {
+      "code": "AUTH_REQUIRED",
+      "http_status": 401,
+      "retryable_in_principle": false,
+      "client_action": "经选定安全登录/恢复后再获取当前权限，不重放旧账号写入"
+    },
+    {
+      "code": "ACTION_FORBIDDEN",
+      "http_status": 403,
+      "retryable_in_principle": false,
+      "client_action": "只有当前授权确有变化后才重新评估"
+    },
+    {
+      "code": "RESOURCE_UNAVAILABLE",
+      "http_status": 404,
+      "retryable_in_principle": false,
+      "client_action": "无权存在性统一；不暴露私有/已删/不存在区别"
+    },
+    {
+      "code": "STATE_CONFLICT",
+      "http_status": 409,
+      "retryable_in_principle": false,
+      "client_action": "刷新当前状态并由用户确认适用操作"
+    },
+    {
+      "code": "IDEMPOTENCY_CONFLICT",
+      "http_status": 409,
+      "retryable_in_principle": false,
+      "client_action": "同键不同语义载荷不覆盖；不得换键规避未知原事实"
+    },
+    {
+      "code": "OPERATION_IN_PROGRESS",
+      "http_status": 409,
+      "retryable_in_principle": true,
+      "client_action": "同一scope/key查验或有限重试，时限/预算待配置"
+    },
+    {
+      "code": "VERSION_CONFLICT",
+      "http_status": 412,
+      "retryable_in_principle": false,
+      "client_action": "刷新获准当前版本，用户确认后重新提交修改"
+    },
+    {
+      "code": "VALIDATION_FAILED",
+      "http_status": 422,
+      "retryable_in_principle": false,
+      "client_action": "只返回本接口公开字段/code，修正后再提交"
+    },
+    {
+      "code": "RATE_LIMITED",
+      "http_status": 429,
+      "retryable_in_principle": true,
+      "client_action": "实际Retry-After/已批预算内重试同一安全意图"
+    },
+    {
+      "code": "DEPENDENCY_NOT_READY",
+      "http_status": 503,
+      "retryable_in_principle": true,
+      "client_action": "依赖或已批合同就绪后，依明确重试预算；不能安全降级"
+    }
+  ],
+  "retryable_semantics": "true不授权无限/立即/改键重试；所有重放先当前权限检查，不回显敏感值"
+}

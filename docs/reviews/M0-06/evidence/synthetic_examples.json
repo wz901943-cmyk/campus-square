@@ -1,0 +1,702 @@
+{
+  "nature": "synthetic_schema_fixtures_not_real_API_tests",
+  "examples": [
+    {
+      "schema": "Empty",
+      "value": {}
+    },
+    {
+      "schema": "CommandAck",
+      "value": {
+        "resource_ref": "resource_synthetic",
+        "result": "applied",
+        "resource_version": 1,
+        "resource_etag": "\"etag_synthetic\""
+      }
+    },
+    {
+      "schema": "Error",
+      "value": {
+        "error": {
+          "code": "RESOURCE_UNAVAILABLE",
+          "message": "暂时无法访问此内容",
+          "request_ref": "request_synthetic",
+          "retryable": false,
+          "field_errors": []
+        }
+      }
+    },
+    {
+      "schema": "PublicActor",
+      "value": {
+        "kind": "public",
+        "profile_ref": "profile_synthetic",
+        "display_name": "合成用户",
+        "avatar_file_ref": null
+      }
+    },
+    {
+      "schema": "AnonymousPostActor",
+      "value": {
+        "kind": "anonymous",
+        "post_ref": "post_synthetic",
+        "display_name": "匿名同学 · 作者"
+      }
+    },
+    {
+      "schema": "ScopedActor",
+      "value": {
+        "kind": "anonymous",
+        "participant_ref": "participant_local_synthetic",
+        "display_name": "匿名同学"
+      }
+    },
+    {
+      "schema": "MeView",
+      "value": {
+        "self_ref": "self_synthetic",
+        "campus_identity": "student",
+        "account_state": "active"
+      }
+    },
+    {
+      "schema": "SessionView",
+      "value": {
+        "session_ref": "session_synthetic",
+        "is_current": true,
+        "expires_at": "2026-10-18T00:00:00+08:00"
+      }
+    },
+    {
+      "schema": "VerificationInput",
+      "value": {
+        "kind": "student",
+        "evidence_file_refs": [
+          "proof_synthetic"
+        ]
+      }
+    },
+    {
+      "schema": "ConversionInput",
+      "value": {
+        "evidence_file_refs": [
+          "proof_synthetic"
+        ]
+      }
+    },
+    {
+      "schema": "VerificationView",
+      "value": {
+        "request_ref": "verification_synthetic",
+        "kind": "student",
+        "state": "pending",
+        "resource_version": 1,
+        "resource_etag": "\"etag_synthetic\""
+      }
+    },
+    {
+      "schema": "PrivacyInput",
+      "value": {
+        "likes_visibility": "private"
+      }
+    },
+    {
+      "schema": "PrivacyView",
+      "value": {
+        "following_visibility": "private",
+        "likes_visibility": "private",
+        "resource_version": 1,
+        "resource_etag": "\"etag_synthetic\""
+      }
+    },
+    {
+      "schema": "DeletionInput",
+      "value": {
+        "public_content_choice": "deidentify",
+        "deidentify_consent": true
+      }
+    },
+    {
+      "schema": "CategoryView",
+      "value": {
+        "code": "campus_life",
+        "label": "校园生活"
+      }
+    },
+    {
+      "schema": "PostInput",
+      "value": {
+        "category": "campus_life",
+        "body": "仅供合同校验的合成正文",
+        "is_anonymous": true,
+        "image_file_refs": [],
+        "topic": "校园日常",
+        "details": {}
+      }
+    },
+    {
+      "schema": "PostRevisionInput",
+      "value": {
+        "body": "合成修订正文",
+        "image_file_refs": [],
+        "details": {}
+      }
+    },
+    {
+      "schema": "PostView",
+      "value": {
+        "post_ref": "post_synthetic",
+        "category": "campus_life",
+        "title": "",
+        "body": "合成公开正文",
+        "is_anonymous": true,
+        "author": {
+          "kind": "anonymous",
+          "post_ref": "post_synthetic",
+          "display_name": "匿名同学 · 作者"
+        },
+        "business_state": "active",
+        "moderation_state": "approved",
+        "resource_version": 1,
+        "published_at": "2026-10-18T00:00:00+08:00",
+        "image_file_refs": [],
+        "resource_etag": "\"etag_synthetic\"",
+        "details": {}
+      }
+    },
+    {
+      "schema": "ProfileView",
+      "value": {
+        "profile_ref": "profile_synthetic",
+        "nickname": "合成用户",
+        "bio": "",
+        "avatar_file_ref": null
+      }
+    },
+    {
+      "schema": "CommentInput",
+      "value": {
+        "body": "合成评论"
+      }
+    },
+    {
+      "schema": "CommentView",
+      "value": {
+        "comment_ref": "comment_synthetic",
+        "post_ref": "post_synthetic",
+        "body": "合成回复",
+        "author": {
+          "kind": "anonymous",
+          "post_ref": "post_synthetic",
+          "display_name": "匿名同学 · 作者"
+        },
+        "is_post_author": true,
+        "resource_version": 1,
+        "resource_etag": "\"etag_synthetic\""
+      }
+    },
+    {
+      "schema": "ToggleInput",
+      "value": {
+        "active": true
+      }
+    },
+    {
+      "schema": "DecisionInput",
+      "value": {
+        "decision": "accept"
+      }
+    },
+    {
+      "schema": "ResponseDecisionInput",
+      "value": {
+        "decision": "confirm"
+      }
+    },
+    {
+      "schema": "RequestView",
+      "value": {
+        "request_ref": "contact_synthetic",
+        "state": "pending",
+        "resource_version": 1,
+        "resource_etag": "\"etag_synthetic\""
+      }
+    },
+    {
+      "schema": "ConversationView",
+      "value": {
+        "conversation_ref": "conversation_synthetic",
+        "kind": "post_anonymous",
+        "state": "open",
+        "participant": {
+          "kind": "anonymous",
+          "participant_ref": "participant_local_synthetic",
+          "display_name": "匿名同学"
+        }
+      }
+    },
+    {
+      "schema": "MessageInput",
+      "value": {
+        "client_operation_ref": "message_operation_synthetic",
+        "kind": "text",
+        "text": "合成私信仅作schema校验"
+      }
+    },
+    {
+      "schema": "MessageView",
+      "value": {
+        "message_ref": "message_synthetic",
+        "conversation_ref": "conversation_synthetic",
+        "sequence": 1,
+        "author": {
+          "kind": "anonymous",
+          "participant_ref": "participant_local_synthetic",
+          "display_name": "匿名同学"
+        },
+        "kind": "text",
+        "text": "合成消息",
+        "stored_at": "2026-10-18T00:00:00+08:00"
+      }
+    },
+    {
+      "schema": "MessageStored",
+      "value": {
+        "client_operation_ref": "message_operation_synthetic",
+        "conversation_ref": "conversation_synthetic",
+        "message_ref": "message_synthetic",
+        "sequence": 1,
+        "receipt": "stored"
+      }
+    },
+    {
+      "schema": "NotificationView",
+      "value": {
+        "notification_ref": "notification_synthetic",
+        "kind": "social",
+        "safe_summary": "收到一条合成通知",
+        "resource_ref": "post_synthetic"
+      }
+    },
+    {
+      "schema": "ResponseView",
+      "value": {
+        "response_ref": "response_synthetic",
+        "post_ref": "post_synthetic",
+        "state": "pending",
+        "resource_version": 1,
+        "resource_etag": "\"etag_synthetic\""
+      }
+    },
+    {
+      "schema": "ReviewInput",
+      "value": {
+        "stars": 5
+      }
+    },
+    {
+      "schema": "ReviewView",
+      "value": {
+        "review_ref": "review_synthetic",
+        "completion_ref": "completion_synthetic",
+        "stars": 5
+      }
+    },
+    {
+      "schema": "ActivityView",
+      "value": {
+        "activity_ref": "activity_synthetic",
+        "post_ref": "post_synthetic",
+        "admission": "review",
+        "total_capacity": 3,
+        "occupied_people": 1,
+        "state": "open",
+        "resource_version": 1,
+        "resource_etag": "\"etag_synthetic\""
+      }
+    },
+    {
+      "schema": "ApplicationView",
+      "value": {
+        "application_ref": "application_synthetic",
+        "activity_ref": "activity_synthetic",
+        "state": "pending",
+        "participant": {
+          "kind": "anonymous",
+          "participant_ref": "participant_local_synthetic",
+          "display_name": "匿名同学"
+        },
+        "resource_version": 1,
+        "resource_etag": "\"etag_synthetic\""
+      }
+    },
+    {
+      "schema": "ReportInput",
+      "value": {
+        "target_kind": "comment",
+        "target_ref": "comment_synthetic",
+        "reason": "合成举报原因"
+      }
+    },
+    {
+      "schema": "FeedbackInput",
+      "value": {
+        "body": "合成反馈仅作合同校验"
+      }
+    },
+    {
+      "schema": "FeedbackView",
+      "value": {
+        "feedback_ref": "feedback_synthetic",
+        "state": "submitted",
+        "body": "合成反馈",
+        "resource_version": 1,
+        "resource_etag": "\"etag_synthetic\""
+      }
+    },
+    {
+      "schema": "ReviewDecisionInput",
+      "value": {
+        "decision": "approve",
+        "reason_code": "synthetic_reason"
+      }
+    },
+    {
+      "schema": "ModerationDecisionInput",
+      "value": {
+        "content_version": 1,
+        "content_fingerprint": "fingerprint_synthetic",
+        "decision": "approve",
+        "reason_code": "synthetic_reason"
+      }
+    },
+    {
+      "schema": "VerificationTaskView",
+      "value": {
+        "task_ref": "task_synthetic",
+        "request": {
+          "request_ref": "verification_synthetic",
+          "kind": "student",
+          "state": "pending",
+          "resource_version": 1,
+          "resource_etag": "\"etag_synthetic\""
+        },
+        "evidence_file_refs": [
+          "proof_synthetic"
+        ],
+        "resource_version": 1,
+        "resource_etag": "\"etag_synthetic\""
+      }
+    },
+    {
+      "schema": "UploadMetadataInput",
+      "value": {
+        "context_kind": "post",
+        "context_ref": "post_synthetic",
+        "declared_mime": "image/png",
+        "declared_size_bytes": 100
+      }
+    },
+    {
+      "schema": "UploadView",
+      "value": {
+        "upload_ref": "upload_synthetic",
+        "scan_state": "quarantined",
+        "file_ref": "file_synthetic"
+      }
+    },
+    {
+      "schema": "FileAccessView",
+      "value": {
+        "file_ref": "file_synthetic",
+        "content_type": "image/png",
+        "state": "authorized_for_current_request"
+      }
+    },
+    {
+      "schema": "ModerationEvent",
+      "value": {
+        "event_ref": "event_synthetic",
+        "resource_ref": "post_synthetic",
+        "content_version": 1,
+        "content_fingerprint": "fingerprint_synthetic",
+        "result": "approved"
+      }
+    },
+    {
+      "schema": "Details_errand",
+      "value": {}
+    },
+    {
+      "schema": "Details_secondhand",
+      "value": {}
+    },
+    {
+      "schema": "Details_carpool",
+      "value": {}
+    },
+    {
+      "schema": "Details_group_purchase",
+      "value": {}
+    },
+    {
+      "schema": "Details_partner",
+      "value": {}
+    },
+    {
+      "schema": "Details_help",
+      "value": {}
+    },
+    {
+      "schema": "Details_campus_life",
+      "value": {}
+    },
+    {
+      "schema": "Page_SessionView",
+      "value": {
+        "items": [
+          {
+            "session_ref": "session_synthetic",
+            "is_current": true,
+            "expires_at": "2026-10-18T00:00:00+08:00"
+          }
+        ],
+        "next_cursor": null
+      }
+    },
+    {
+      "schema": "Page_CategoryView",
+      "value": {
+        "items": [
+          {
+            "code": "campus_life",
+            "label": "校园生活"
+          }
+        ],
+        "next_cursor": null
+      }
+    },
+    {
+      "schema": "Page_PostView",
+      "value": {
+        "items": [
+          {
+            "post_ref": "post_synthetic",
+            "category": "campus_life",
+            "title": "",
+            "body": "合成公开正文",
+            "is_anonymous": true,
+            "author": {
+              "kind": "anonymous",
+              "post_ref": "post_synthetic",
+              "display_name": "匿名同学 · 作者"
+            },
+            "business_state": "active",
+            "moderation_state": "approved",
+            "resource_version": 1,
+            "published_at": "2026-10-18T00:00:00+08:00",
+            "image_file_refs": [],
+            "resource_etag": "\"etag_synthetic\"",
+            "details": {}
+          }
+        ],
+        "next_cursor": null
+      }
+    },
+    {
+      "schema": "Page_CommentView",
+      "value": {
+        "items": [
+          {
+            "comment_ref": "comment_synthetic",
+            "post_ref": "post_synthetic",
+            "body": "合成回复",
+            "author": {
+              "kind": "anonymous",
+              "post_ref": "post_synthetic",
+              "display_name": "匿名同学 · 作者"
+            },
+            "is_post_author": true,
+            "resource_version": 1,
+            "resource_etag": "\"etag_synthetic\""
+          }
+        ],
+        "next_cursor": null
+      }
+    },
+    {
+      "schema": "Page_ConversationView",
+      "value": {
+        "items": [
+          {
+            "conversation_ref": "conversation_synthetic",
+            "kind": "post_anonymous",
+            "state": "open",
+            "participant": {
+              "kind": "anonymous",
+              "participant_ref": "participant_local_synthetic",
+              "display_name": "匿名同学"
+            }
+          }
+        ],
+        "next_cursor": null
+      }
+    },
+    {
+      "schema": "Page_MessageView",
+      "value": {
+        "items": [
+          {
+            "message_ref": "message_synthetic",
+            "conversation_ref": "conversation_synthetic",
+            "sequence": 1,
+            "author": {
+              "kind": "anonymous",
+              "participant_ref": "participant_local_synthetic",
+              "display_name": "匿名同学"
+            },
+            "kind": "text",
+            "text": "合成消息",
+            "stored_at": "2026-10-18T00:00:00+08:00"
+          }
+        ],
+        "next_cursor": null
+      }
+    },
+    {
+      "schema": "Page_NotificationView",
+      "value": {
+        "items": [
+          {
+            "notification_ref": "notification_synthetic",
+            "kind": "social",
+            "safe_summary": "收到一条合成通知",
+            "resource_ref": "post_synthetic"
+          }
+        ],
+        "next_cursor": null
+      }
+    },
+    {
+      "schema": "Page_ReviewView",
+      "value": {
+        "items": [
+          {
+            "review_ref": "review_synthetic",
+            "completion_ref": "completion_synthetic",
+            "stars": 5
+          }
+        ],
+        "next_cursor": null
+      }
+    },
+    {
+      "schema": "Page_ApplicationView",
+      "value": {
+        "items": [
+          {
+            "application_ref": "application_synthetic",
+            "activity_ref": "activity_synthetic",
+            "state": "pending",
+            "participant": {
+              "kind": "anonymous",
+              "participant_ref": "participant_local_synthetic",
+              "display_name": "匿名同学"
+            },
+            "resource_version": 1,
+            "resource_etag": "\"etag_synthetic\""
+          }
+        ],
+        "next_cursor": null
+      }
+    },
+    {
+      "schema": "WsSend",
+      "value": {
+        "protocol_version": "1",
+        "type": "message.send",
+        "conversation_ref": "conversation_synthetic",
+        "payload": {
+          "client_operation_ref": "message_operation_synthetic",
+          "kind": "text",
+          "text": "合成私信仅作schema校验"
+        }
+      }
+    },
+    {
+      "schema": "WsStored",
+      "value": {
+        "protocol_version": "1",
+        "type": "message.stored",
+        "payload": {
+          "client_operation_ref": "message_operation_synthetic",
+          "conversation_ref": "conversation_synthetic",
+          "message_ref": "message_synthetic",
+          "sequence": 1,
+          "receipt": "stored"
+        }
+      }
+    },
+    {
+      "schema": "WsMessage",
+      "value": {
+        "protocol_version": "1",
+        "type": "message.event",
+        "payload": {
+          "message_ref": "message_synthetic",
+          "conversation_ref": "conversation_synthetic",
+          "sequence": 1,
+          "author": {
+            "kind": "anonymous",
+            "participant_ref": "participant_local_synthetic",
+            "display_name": "匿名同学"
+          },
+          "kind": "text",
+          "text": "合成消息",
+          "stored_at": "2026-10-18T00:00:00+08:00"
+        }
+      }
+    },
+    {
+      "schema": "WsSubscribe",
+      "value": {
+        "protocol_version": "1",
+        "type": "conversation.subscribe",
+        "conversation_ref": "conversation_synthetic",
+        "after_sequence": 0
+      }
+    },
+    {
+      "schema": "WsSyncRequired",
+      "value": {
+        "protocol_version": "1",
+        "type": "sync.required",
+        "conversation_ref": "conversation_synthetic",
+        "after_sequence": 0
+      }
+    },
+    {
+      "schema": "WsRevoked",
+      "value": {
+        "protocol_version": "1",
+        "type": "session.revoked"
+      }
+    },
+    {
+      "schema": "WsError",
+      "value": {
+        "protocol_version": "1",
+        "type": "error",
+        "payload": {
+          "error": {
+            "code": "RESOURCE_UNAVAILABLE",
+            "message": "暂时无法访问此内容",
+            "request_ref": "request_synthetic",
+            "retryable": false,
+            "field_errors": []
+          }
+        }
+      }
+    }
+  ]
+}

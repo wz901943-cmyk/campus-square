@@ -1,0 +1,607 @@
+{
+  "parent": "6e2dfae5b1ecd5cf05c7541d7087c8ab1cdb1091",
+  "main_observed": "6e2dfae5b1ecd5cf05c7541d7087c8ab1cdb1091",
+  "sources": [
+    {
+      "id": "D004",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 14,
+      "line_end": 14,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D004 | 如何限制用户身份？ | B | B. 微信登录 + 本校学生认证 可以浏览信息，但发布帖子、评论和私信需要完成学生身份认证。 | S012／S013／S015 | P0/P1 | 浏览可开放，写入需学生或已授权校友认证 | PRD/架构/数据库 | M1 | 未认证权限拒绝与正向E2E |"
+    },
+    {
+      "id": "D006",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 16,
+      "line_end": 16,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D006 | 学生发布信息时，可以填写哪些内容？ | C | C. 根据分类显示不同发布表单（推荐） 闲置交易填写价格、成色；跑腿填写报酬、截止时间；拼车填写目的地、出发时间等。 | S018／S019／S021 | P1 | 分类差异化发布表单 | PRD/数据库 | M2 | 字段校验与分类E2E |"
+    },
+    {
+      "id": "D007",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 17,
+      "line_end": 17,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D007 | 如何管理帖子的状态？ | C | C. 完成状态 + 自动过期（推荐） 可以手动标记完成；有截止时间的帖子到期自动关闭，已结束的帖子默认不出现在活跃信息流。 | S021／S022／S024 | P1 | 完成、过期与活跃流排除 | PRD/数据库 | M2 | 状态及定时任务测试 |"
+    },
+    {
+      "id": "D010",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 20,
+      "line_end": 20,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D010 | 如何认证本校学生身份？ | D | D. 分阶段认证（推荐） 初期通过最少必要的证明材料人工审核；未来如果能对接学校邮箱或官方认证系统，再升级为自动认证。 | S030／S031／S033 | P0/P1 | 首版最小材料人工认证；未来官方对接再评估 | PRD/架构/数据库 | M1 | 材料权限及审核E2E |"
+    },
+    {
+      "id": "D011",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 21,
+      "line_end": 21,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D011 | 是否允许匿名发布信息？ | B | B. 所有分类均可匿名发布 发帖时可以选择匿名，其他用户无法直接看到发布者身份。 | S033／S034／S036 | P0/P1 | 全分类匿名；必要真实账号关联限权 | PRD/架构/数据库/工程 | M1–M3 | 公开输出与匿名越权测试 |"
+    },
+    {
+      "id": "D012",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 22,
+      "line_end": 22,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D012 | 平台应该采用怎样的内容审核机制？ | C | C. 自动检测 + 人工复核（推荐） 文字和图片先经过安全检测。正常内容快速发布，疑似违规内容进入人工审核，同时支持用户举报。 | S036／S037／S039 | P0 | 必要自动检测、人工复核与举报 | PRD/架构/数据库 | M2/M4 | 审核状态、拒绝及复核测试 |"
+    },
+    {
+      "id": "D013",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 23,
+      "line_end": 23,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D013 | 平台是否需要支持在线交易和支付？ | B | B. 信息交流 + 简单交易管理（推荐） 支持“我有意向”“我可以帮忙”等响应操作，发布者可以确认响应者并标记完成。资金由双方自行结算，平台不经手。 | S039／S040／S042 | P0/P1 | 信息交流和响应确认；资金双方结算 | PRD/数据库 | M2/M4 | 响应状态和支付边界核对 |"
+    },
+    {
+      "id": "D017",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 27,
+      "line_end": 27,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D017 | 站内私信应该如何管理？ | D | D. 完整私信系统 + 隐私控制（推荐） 支持陌生人消息请求、聊天、图片、拉黑、举报，还可以设置谁能给自己发私信。 | S051／S052／S054 | P0/P1/P2 | 首版基础私信与隐私控制；增强交互后续 | PRD/架构/数据库 | M3/后续 | 请求、拉黑举报、匿名会话测试 |"
+    },
+    {
+      "id": "D024",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 34,
+      "line_end": 34,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D024 | 评论区应该具备哪些功能？ | C | C. 完整互动评论区（推荐） 支持楼中楼回复、点赞、@用户、图片评论、作者标识、评论排序、删除和举报。 | S072／S073／S075 | P1/P2 | 核心评论首版；丰富交互细粒度排期M0确认 | PRD/数据库 | M0/M3/后续 | 评论权限、排序、举报测试 |"
+    },
+    {
+      "id": "D025",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 35,
+      "line_end": 35,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D025 | 搜索与筛选功能应该做到什么程度？ | B | B. 高级搜索与筛选（推荐） 支持关键词、分类、价格范围、发布时间、校园地点、帖子状态等条件组合筛选，并支持最新优先等排序方式。 | S075／S076／S078 | P1 | 关键词及分类价格时间地点状态组合筛选 | PRD/数据库 | M2 | 组合查询和索引验证 |"
+    },
+    {
+      "id": "D026",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 36,
+      "line_end": 36,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D026 | 如何防止学生刷屏和重复发布？ | C | C. 智能防刷屏机制（推荐） 限制短时间连续发布，自动识别重复内容，对异常高频账号加强限制，正常学生不受严格的每日数量约束。 | S078／S079／S081 | P0/P1 | 防短时刷屏、重复和高频异常 | PRD/架构 | M2 | 限流去重及正常使用回归 |"
+    },
+    {
+      "id": "D028",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 38,
+      "line_end": 38,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D028 | 帖子发布后可以怎样修改和管理？ | A | A. 基础帖子编辑 已发布的帖子可以修改文字、价格、图片等内容，也可以删除。 | S084／S085／S087 | P1 | 仅基础编辑删除；不做草稿和重新发布等 | PRD/数据库 | M2 | 编辑删除及审核回归 |"
+    },
+    {
+      "id": "D043",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 53,
+      "line_end": 53,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D043 | 个人资料默认对谁可见？ | C | C. 分级隐私保护（推荐） 默认展示昵称、头像、简介及公开动态；关注列表、点赞记录等默认隐藏，用户可以逐项设置公开范围。 | S129／S130／S132 | P0/P1 | 分级可见性及敏感资料始终保护 | PRD/架构/数据库 | M1/M3 | 默认可见性和敏感输出测试 |"
+    },
+    {
+      "id": "D044",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 54,
+      "line_end": 54,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D044 | 用户注销账号后，历史帖子应该如何处理？ | C | C. 注销前让用户自主选择（推荐） 用户可选择删除自己的公开内容，或在明确同意后保留去身份化内容；注销时清除不再需要的个人信息。 | S132／S133／S135 | P0/P1 | 注销选择删除或同意去身份化；清理必要信息 | PRD/数据库 | M1/M5 | 注销、删除、恢复隐私验证 |"
+    },
+    {
+      "id": "D048",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 58,
+      "line_end": 58,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D048 | 学生毕业后，账号应该如何处理？ | D | D. 在校生与校友共同使用 允许毕业生继续使用大部分功能，个人主页显示校友身份，还可以发布经验分享和校园生活回忆。 | S144／S145／S147 | P1 | 在校生及校友可共同使用 | PRD/数据库 | M1/M4 | 身份转换与场景权限测试 |"
+    },
+    {
+      "id": "D049",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 59,
+      "line_end": 59,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D049 | 是否需要专门的失物招领功能？ | C | C. 独立失物招领专区（推荐） 设置专门入口，分开展示寻物和招领信息，支持物品分类、地点、时间筛选，以及找回状态管理。 | S147／S148／S150 | P1 | 独立寻物招领入口和找回状态 | PRD/数据库 | M4 | 筛选、找回状态E2E |"
+    },
+    {
+      "id": "D050",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 60,
+      "line_end": 60,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D050 | 是否需要校园活动组织功能？ | B | B. 活动发布 + 在线报名（推荐） 发布者填写活动时间、地点、人数上限。其他学生一键报名，发布者可以管理报名名单。 | S150／S151／S153 | P1 | 基础活动发布报名、限额名单 | PRD/数据库 | M4 | 并发名额及名单权限测试 |"
+    },
+    {
+      "id": "D051",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 61,
+      "line_end": 61,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D051 | 活动报名是否需要组织者审核？ | C | C. 组织者自由选择（推荐） 发布活动时可以选择「直接报名」或「审核报名」，适应不同类型活动。 | S153／S154／S156 | P0/P1 | 组织者选直接或审核；待审核不占正式名额 | PRD/数据库 | M4 | 审批、并发和状态事务测试 |"
+    },
+    {
+      "id": "D052",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 62,
+      "line_end": 62,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D052 | 毕业校友可以参与哪些校园功能？ | C | C. 校友保留大部分功能 + 场景限制（推荐） 校友可以发布内容、交易闲置、参与活动和社交。涉及校内即时跑腿等需求时，需要确认能够实际履行，不因校友身份一律禁止。 | S156／S157／S159 | P1 | 校友大部分功能保留，即时场景需实际履行 | PRD | M1/M4 | 校友场景权限及提示验收 |"
+    },
+    {
+      "id": "D053",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 63,
+      "line_end": 63,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D053 | 学生毕业后，如何转换为校友身份？ | C | C. 学生申请 + 管理员审核（推荐） 学生可以主动申请切换为校友，提交最少必要的证明；管理员审核后更新身份，原有帖子、粉丝和评价全部保留。 | S159／S160／S162 | P1 | 学生申请转校友，人工审核且保留既有数据 | PRD/数据库 | M1 | 转换审批及数据回归 |"
+    },
+    {
+      "id": "D054",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 64,
+      "line_end": 64,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D054 | 已经毕业的校友，第一次使用平台时如何认证？ | C | C. 新校友可以申请人工认证（推荐） 微信登录后提交本校毕业证明或其他可靠材料，管理员核实后开通校友权限。 | S162／S163／S165 | P1 | 新校友微信登录后人工材料认证 | PRD/数据库 | M1 | 认证流程及材料权限测试 |"
+    },
+    {
+      "id": "D063",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 73,
+      "line_end": 73,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D063 | 站内聊天采用什么实时通信方案？ | D | D. WebSocket + 消息可靠性保障（推荐） 以 WebSocket 实时聊天为主，同时实现消息持久化、断线重连、离线消息同步、失败重试与去重。 | S189／S190／S192 | P0/P1 | 基础聊天WebSocket且持久化重连离线去重 | 架构/数据库 | M3 | 断线、离线、重试一致性测试 |"
+    },
+    {
+      "id": "D079",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 89,
+      "line_end": 89,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D079 | 平台的后台异步任务应该如何处理？ | C | C. 完整异步任务与定时调度体系（推荐） 在 B 的基础上增加定时任务、失败重试、任务去重、超时控制、失败任务追踪和后台监控。 | S237／S238／S240 | P0/P1 | 必要队列定时任务重试去重超时监控 | 架构/数据库 | M2–M5 | 任务幂等超时失败和恢复测试 |"
+    },
+    {
+      "id": "D081",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 91,
+      "line_end": 91,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D081 | 如何安全地处理学生上传的图片和文件？ | C | C. 完整文件安全管理体系（推荐） 包含 B 的功能，增加文件内容真实性校验、恶意文件扫描、隐私元数据清理、上传隔离区、内容审核、访问权限控制和定期文件清理。 | S243／S244／S246 | P0 | 真实格式恶意检测隔离审核EXIF与分权存储 | 架构/数据库/工程 | M1–M5 | 恶意上传元数据访问测试 |"
+    },
+    {
+      "id": "D082",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 92,
+      "line_end": 92,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D082 | 平台应该如何管理学生个人数据的保存期限与删除？ | C | C. 完整数据生命周期与隐私管理（推荐） 在 B 的基础上，实施数据最小化、分类分级、访问权限控制、用户数据查阅与更正申请、注销处理、删除记录和备份清理规则，并定期检查隐私合规性。 | S246／S247／S249 | P0 | 数据最小化生命周期权利注销及备份删除规则 | 数据库/工程 | M1/M5 | 留存策略和删除恢复验证 |"
+    },
+    {
+      "id": "D084",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 94,
+      "line_end": 94,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D084 | 如何防止管理员滥用权限查看学生隐私？ | C | C. 精细权限 + 完整安全审计（推荐） 包含 B，并对敏感资料设置按任务授权、访问理由及审计记录；重要操作要求复核，定期检查管理员权限，防止越权访问。 | S252／S253／S255 | P0 | 最小权限、任务授权、审计、复核与匿名身份保护 | 架构/数据库/工程 | M1/M4 | 越权拒绝、敏感访问审计 |"
+    },
+    {
+      "id": "D085",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 95,
+      "line_end": 95,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D085 | 如何保护管理后台账号，防止管理员账号被盗？ | C | C. 完整管理员账号安全体系（推荐） 在 B 基础上，增加异常登录检测、登录限流、会话过期与撤销、设备及会话管理，以及高风险操作再次验证。 | S255／S256／S258 | P0 | 管理MFA、异常登录会话、敏感操作再验证 | 架构/数据库/工程 | M1/M5 | MFA会话撤销和再验证测试 |"
+    },
+    {
+      "id": "D086",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 96,
+      "line_end": 96,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D086 | 如何保护普通学生的微信登录账号？ | C | C. 完整学生账号安全体系（推荐） 包含 B，并增加异常登录识别、可疑请求限流、账号冻结后的会话失效、设备会话管理、注销后的凭证撤销和安全事件记录。 | S258／S259／S261 | P0 | 微信安全会话、异常防护、冻结注销撤销 | 架构/数据库 | M1/M5 | 会话权限和凭证失效测试 |"
+    },
+    {
+      "id": "D087",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 97,
+      "line_end": 97,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D087 | 如何保证小程序与后端 API 的长期兼容？ | C | C. 完整 API 规范与版本兼容（推荐） 在 B 的基础上，增加 API 版本策略、旧版客户端兼容、接口废弃流程、分页和错误规范、数据结构校验及兼容性测试。 | S261／S262／S264 | P0 | OpenAPI版本、错误分页、旧版兼容与废弃流程 | 架构/工程 | M0–M5 | 契约及版本兼容测试 |"
+    },
+    {
+      "id": "D088",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 98,
+      "line_end": 98,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D088 | 如何处理校园网络不稳定、断网和请求失败？ | C | C. 完整弱网优化与断线恢复（推荐） 在 B 的基础上，增加近期内容缓存、网络恢复后的数据刷新、请求去重、操作状态反馈，以及避免重复发布和重复报名的保护机制。 | S264／S265／S267 | P0/P1 | 非敏感缓存重试恢复幂等；不加草稿复杂离线队列 | 架构/工程 | M2–M5 | 弱网与重复发帖报名测试 |"
+    },
+    {
+      "id": "D098",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 108,
+      "line_end": 108,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D098 | 如何冻结第一版功能范围？ | C | C. 完整核心版 + P0/P1/P2 优先级冻结（推荐） 保留第 59 项核心范围，将安全与上线必要条件列为 P0，首版核心功能列为 P1，高级功能列为 P2；先完成 P0/P1，后续再迭代 P2。 | S294／S295／S297 | P0/P1/P2 | 首版仅P0/P1；高级功能P2，明确冻结 | PRD/工程/方案 | M0–M6 | 优先级矩阵与版本验收 |"
+    },
+    {
+      "id": "D100",
+      "path": "docs/requirements/DECISION_MATRIX.md",
+      "line_start": 110,
+      "line_end": 110,
+      "raw_sha256": "3b5c7dddf1e16186a3313800e3d78060388829ec3c0ded9bd9c6093a96edea3a",
+      "excerpt": "| D100 | 如何正式冻结首轮设计，并开始 Codex 开发？ | C | C. 正式设计冻结 + 受控变更 + 分阶段交付（推荐） 将 100 项决定整理为 V1.0 设计基线，确认 P0/P1/P2 和 M0–M6 路线图。Codex 可以按规范完善非关键技术细节，但改变核心需求必须进行影响分析并获得你的批准，之后正式进入开发。 | S300／S301／S302 | P0实施 | V1.0冻结受控变更；核心变化影响分析并用户批准 | 五份文档/仓库规范 | M0–M6 | 基线记录、变更单与批准证据 |"
+    },
+    {
+      "id": "M004-PARAMETERS",
+      "path": "docs/reviews/M0-04/evidence/parameter_register.json",
+      "line_start": 1,
+      "line_end": 639,
+      "raw_sha256": "60ecd5036300a9bdcda19a375d5b89e7e44a27fd9df4fdf2e236a1e35820a5a6",
+      "excerpt": "{\n  \"counting\": \"NFC then Unicode scalar count, reject lone surrogates; not UTF-8 bytes, UTF-16 units or grapheme clusters\",\n  \"parameters\": [\n    {\n      \"id\": \"PAR-TITLE\",\n      \"key\": \"title_max\",\n      \"candidate_value\": 80,\n      \"unit\": \"Unicode scalar values after NFC\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Preserve readable titles; reject over-limit input rather than silently truncate.\",\n      \"downstream_dependencies\": [\n        \"M0-06\",\n        \"UIC-P01\"\n      ]\n    },\n    {\n      \"id\": \"PAR-BODY\",\n      \"key\": \"body_max\",\n      \"candidate_value\": 5000,\n      \"unit\": \"Unicode scalar values after NFC\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Concrete candidate replacing screenshot counters; every category needs nonblank body.\",\n      \"downstream_dependencies\": [\n        \"M0-06\",\n        \"UIC-P01\"\n      ]\n    },\n    {\n      \"id\": \"PAR-INTENT\",\n      \"key\": \"intent_max\",\n      \"candidate_value\": 500,\n      \"unit\": \"Unicode scalar values after NFC\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Bound request payload; no new conversation or participation semantics.\",\n      \"downstream_dependencies\": [\n        \"M0-06\"\n      ]\n    },\n    {\n      \"id\": \"PAR-MESSAGE\",\n      \"key\": \"message_text_max\",\n      \"candidate_value\": 2000,\n      \"unit\": \"Unicode scalar values after NFC\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Bound text payload; basic messaging remains P1.\",\n      \"downstream_dependencies\": [\n        \"M0-06\",\n        \"M3\"\n      ]\n    },\n    {\n      \"id\": \"PAR-SEARCH\",\n      \"key\": \"search_max\",\n      \"candidate_value\": 64,\n      \"unit\": \"Unicode scalar values after NFC\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Bound query work; parameterize SQL and escape wildcard syntax.\",\n      \"downstream_dependencies\": [\n        \"M0-06\",\n        \"M2\"\n      ]\n    },\n    {\n      \"id\": \"PAR-SEARCH-MIN\",\n      \"key\": \"search_min\",\n      \"candidate_value\": 1,\n      \"unit\": \"Unicode scalar value\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Keep one- and two-character Chinese searches possible; do not silently disable them to suit trigram indexes.\",\n      \"downstream_dependencies\": [\n        \"M0-06\",\n        \"M0-10\"\n      ]\n    },\n    {\n      \"id\": \"PAR-IMAGE-COUNT\",\n      \"key\": \"post_image_count\",\n      \"candidate_value\": 9,\n      \"unit\": \"files per post\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Candidate only; image requiredness remains a per-category contract question.\",\n      \"downstream_dependencies\": [\n        \"M0-06\",\n        \"M0-07\"\n      ]\n    },\n    {\n      \"id\": \"PAR-IMAGE-BYTES\",\n      \"key\": \"image_max_bytes\",\n      \"candidate_value\": 10485760,\n      \"unit\": \"bytes per file\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"10 MiB candidate; validate decoded size independently.\",\n      \"downstream_dependencies\": [\n        \"M0-06\",\n        \"M0-07\"\n      ]\n    },\n    {\n      \"id\": \"PAR-IMAGE-PIXELS\",\n      \"key\": \"image_max_pixels\",\n      \"candidate_value\": 24000000,\n      \"unit\": \"decoded pixels per file\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Reject decompression abuse before public use; not a safety guarantee by itself.\",\n      \"downstream_dependencies\": [\n        \"M0-07\"\n      ]\n    },\n    {\n      \"id\": \"PAR-IMAGE-EDGE\",\n      \"key\": \"image_max_edge\",\n      \"candidate_value\": 8192,\n      \"unit\": \"pixels per edge\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Bound decoder memory; EXIF/GPS cleanup and quarantine still mandatory.\",\n      \"downstream_dependencies\": [\n        \"M0-07\"\n      ]\n    },\n    {\n      \"id\": \"PAR-IMAGE-TYPES\",\n      \"key\": \"public_image_types\",\n      \"candidate_value\": [\n        \"image/jpeg\",\n        \"image/png\",\n        \"image/webp\"\n      ],\n      \"unit\": \"MIME allowlist\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Public-post candidate only; reject SVG/animated content unless separately specified; proof-file formats remain undecided.\",\n      \"downstream_dependencies\": [\n        \"M0-06\",\n        \"M0-07\"\n      ]\n    },\n    {\n      \"id\": \"PAR-UPLOAD-TOTAL\",\n      \"key\": \"upload_request_bytes\",\n      \"candidate_value\": 104857600,\n      \"unit\": \"bytes per request\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"100 MiB transport cap must still enforce per-file/count/decoded caps.\",\n      \"downstream_dependencies\": [\n        \"M0-06\",\n        \"M0-07\"\n      ]\n    },\n    {\n      \"id\": \"PAR-SESSION-ACCESS\",\n      \"key\": \"access_token_ttl\",\n      \"candidate_value\": 900,\n      \"unit\": \"seconds\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Security-sensitive candidate, not provider selection or session policy approval.\",\n      \"downstream_dependencies\": [\n        \"APP-DEC-01\",\n        \"M0-05\",\n        \"M0-07\"\n      ]\n    },\n    {\n      \"id\": \"PAR-SESSION-REFRESH\",\n      \"key\": \"refresh_absolute_ttl\",\n      \"candidate_value\": 2592000,\n      \"unit\": \"seconds\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"30-day candidate requires device/revocation/rotation/privacy contract; not a data-retention policy.\",\n      \"downstream_dependencies\": [\n        \"APP-DEC-01\",\n        \"M0-05\",\n        \"M0-07\"\n      ]\n    },\n    {\n      \"id\": \"PAR-MFA\",\n      \"key\": \"sensitive_reauth_window\",\n      \"candidate_value\": 300,\n      \"unit\": \"seconds\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Candidate re-verification freshness; protected-role MFA requirements unchanged.\",\n      \"downstream_dependencies\": [\n        \"M0-05\"\n      ]\n    },\n    {\n      \"id\": \"PAR-CONNECT\",\n      \"key\": \"http_connect_timeout\",\n      \"candidate_value\": 5,\n      \"unit\": \"seconds\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Connection setup limit; retries do not create a new write identity.\",\n      \"downstream_dependencies\": [\n        \"M0-06\"\n      ]\n    },\n    {\n      \"id\": \"PAR-READ\",\n      \"key\": \"http_read_timeout\",\n      \"candidate_value\": 30,\n      \"unit\": \"seconds\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Read inactivity timeout; no automatic inference that the business action failed.\",\n      \"downstream_dependencies\": [\n        \"M0-06\"\n      ]\n    },\n    {\n      \"id\": \"PAR-DEADLINE\",\n      \"key\": \"http_total_deadline\",\n      \"candidate_value\": 45,\n      \"unit\": \"seconds\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Total client budget; endpoint-specific server limits remain explicit.\",\n      \"downstream_dependencies\": [\n        \"M0-06\"\n      ]\n    },\n    {\n      \"id\": \"PAR-SERVER\",\n      \"key\": \"server_request_deadline\",\n      \"candidate_value\": 25,\n      \"unit\": \"seconds\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Server budget below client total; uploads and WS use separate budgets.\",\n      \"downstream_dependencies\": [\n        \"M0-06\"\n      ]\n    },\n    {\n      \"id\": \"PAR-RETRY\",\n      \"key\": \"retry_delays\",\n      \"candidate_value\": [\n        1,\n        2,\n        4\n      ],\n      \"unit\": \"seconds before bounded jitter\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Only retry safe operations or same-key writes; no offline publishing queue.\",\n      \"downstream_dependencies\": [\n        \"M0-06\",\n        \"D088\"\n      ]\n    },\n    {\n      \"id\": \"PAR-IDEMPOTENCY\",\n      \"key\": \"idempotency_window\",\n      \"candidate_value\": 86400,\n      \"unit\": \"seconds\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Candidate replay lifetime; database uniqueness/state must outlive cache loss; payload conflicts reject.\",\n      \"downstream_dependencies\": [\n        \"M0-06\",\n        \"M0-07\",\n        \"M0-08\"\n      ]\n    },\n    {\n      \"id\": \"PAR-DB-STATEMENT\",\n      \"key\": \"statement_timeout\",\n      \"candidate_value\": 5000,\n      \"unit\": \"milliseconds\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Guard unbounded queries; not a measured performance target.\",\n      \"downstream_dependencies\": [\n        \"M0-06\",\n        \"M0-08\"\n      ]\n    },\n    {\n      \"id\": \"PAR-DB-LOCK\",\n      \"key\": \"lock_timeout\",\n      \"candidate_value\": 1000,\n      \"unit\": \"milliseconds\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Fail bounded contention; replay semantics handled in contract.\",\n      \"downstream_dependencies\": [\n        \"M0-06\",\n        \"M0-08\"\n      ]\n    },\n    {\n      \"id\": \"PAR-DB-POOL\",\n      \"key\": \"connection_pool_size\",\n      \"candidate_value\": 5,\n      \"unit\": \"connections per API process\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Starting candidate; total connections = processes times pool/overflow plus workers and admin.\",\n      \"downstream_dependencies\": [\n        \"M0-09\",\n        \"M0-10\"\n      ]\n    },\n    {\n      \"id\": \"PAR-DB-OVERFLOW\",\n      \"key\": \"connection_pool_overflow\",\n      \"candidate_value\": 5,\n      \"unit\": \"connections per API process\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Bound burst pool and reserve database headroom.\",\n      \"downstream_dependencies\": [\n        \"M0-09\",\n        \"M0-10\"\n      ]\n    },\n    {\n      \"id\": \"PAR-PAGE\",\n      \"key\": \"page_default\",\n      \"candidate_value\": 20,\n      \"unit\": \"items per page\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Bounded cursor pagination candidate; deterministic tie-breaking required.\",\n      \"downstream_dependencies\": [\n        \"M0-06\"\n      ]\n    },\n    {\n      \"id\": \"PAR-PAGE-MAX\",\n      \"key\": \"page_max\",\n      \"candidate_value\": 100,\n      \"unit\": \"items per page\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Upper bound is endpoint-specific and remains subject to privacy filtering.\",\n      \"downstream_dependencies\": [\n        \"M0-06\"\n      ]\n    },\n    {\n      \"id\": \"PAR-WS-PING\",\n      \"key\": \"ws_ping_interval\",\n      \"candidate_value\": 25,\n      \"unit\": \"seconds\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Foreground heartbeat proposal; does not promise background sockets.\",\n      \"downstream_dependencies\": [\n        \"M0-06\",\n        \"M3\"\n      ]\n    },\n    {\n      \"id\": \"PAR-WS-PONG\",\n      \"key\": \"ws_pong_timeout\",\n      \"candidate_value\": 10,\n      \"unit\": \"seconds\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Reconnect and persistent cursor recovery still needed.\",\n      \"downstream_dependencies\": [\n        \"M0-06\",\n        \"M3\"\n      ]\n    },\n    {\n      \"id\": \"PAR-QUEUE-SOFT\",\n      \"key\": \"task_soft_limit\",\n      \"candidate_value\": 60,\n      \"unit\": \"seconds\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Linux worker candidate; task-class-specific limits needed.\",\n      \"downstream_dependencies\": [\n        \"M0-06\",\n        \"M0-09\"\n      ]\n    },\n    {\n      \"id\": \"PAR-QUEUE-HARD\",\n      \"key\": \"task_hard_limit\",\n      \"candidate_value\": 90,\n      \"unit\": \"seconds\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Hard limit exceeds soft; not safe for non-idempotent side effects by itself.\",\n      \"downstream_dependencies\": [\n        \"M0-06\",\n        \"M0-09\"\n      ]\n    },\n    {\n      \"id\": \"PAR-QUEUE-VISIBILITY\",\n      \"key\": \"broker_visibility_timeout\",\n      \"candidate_value\": 300,\n      \"unit\": \"seconds\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Greater than hard task time; no long countdown jobs; DB due-state plus singleton beat scans.\",\n      \"downstream_dependencies\": [\n        \"M0-06\",\n        \"M0-09\"\n      ]\n    },\n    {\n      \"id\": \"PAR-TIME\",\n      \"key\": \"display_timezone\",\n      \"candidate_value\": \"Asia/Shanghai\",\n      \"unit\": \"IANA timezone\",\n      \"status\": \"noncritical_engineering_selection\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Store UTC instants with timezone, accept RFC3339 offsets; server decides expiry at now >= deadline.\",\n      \"downstream_dependencies\": [\n        \"M0-06\"\n      ]\n    },\n    {\n      \"id\": \"PAR-MONEY\",\n      \"key\": \"money_minor_unit\",\n      \"candidate_value\": 1,\n      \"unit\": \"fen (CNY minor unit)\",\n      \"status\": \"engineering_candidate_pending_contract_review\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Integer storage/decimal parsing candidate; zero, upper bound and fee meaning remain pending; no payment.\",\n      \"downstream_dependencies\": [\n        \"M0-06\"\n      ]\n    },\n    {\n      \"id\": \"PAR-CAPACITY\",\n      \"key\": \"capacity_limits\",\n      \"candidate_value\": null,\n      \"unit\": \"people; item quantities separately\",\n      \"status\": \"pending_owner_or_contract_decision\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Approved include-initiator/whole-request rules preserved; maxima and authorization are not invented.\",\n      \"downstream_dependencies\": [\n        \"UIC-P03\",\n        \"M0-05\",\n        \"M0-06\",\n        \"M0-08\"\n      ]\n    },\n    {\n      \"id\": \"PAR-RATING\",\n      \"key\": \"rating_display_precision\",\n      \"candidate_value\": null,\n      \"unit\": \"percentage display digits\",\n      \"status\": \"pending_contract_decision\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"Existing formula/denominator unchanged; display rounding not self-approved.\",\n      \"downstream_dependencies\": [\n        \"SC-01\",\n        \"SC-06\",\n        \"M0-06\",\n        \"M0-08\"\n      ]\n    },\n    {\n      \"id\": \"PAR-ACCESS\",\n      \"key\": \"device_and_accessibility_budget\",\n      \"candidate_value\": null,\n      \"unit\": \"logical units; device matrix\",\n      \"status\": \"pending_owner_approval\",\n      \"decision_maker\": \"assistant_proposal\",\n      \"approved_by\": null,\n      \"approved_at\": null,\n      \"approval_evidence\": null,\n      \"source\": \"M0-04 engineering proposal; not inferred from screenshots\",\n      \"rationale\": \"M0-03C visual candidates and APP-DEC-05 remain pending; no approval implied by probe.\",\n      \"downstream_dependencies\": [\n        \"M0-03\",\n        \"APP-DEC-05\",\n        \"M0-10\"\n      ]\n    }\n  ],\n  \"production_policy_approved\": false\n}"
+    },
+    {
+      "id": "M005-ACCEPT",
+      "path": "docs/reviews/M0-05/evidence/acceptance_record.json",
+      "line_start": 1,
+      "line_end": 58,
+      "raw_sha256": "ffe99599d4c6bf67259f08d9adeabc5e036d7a3bbf3f8ade36ba081dc5e4fe36",
+      "excerpt": "{\n  \"task\": \"M0-05\",\n  \"status\": \"accepted_by_delegated_assistant\",\n  \"delegation_text\": \"你帮我验收了就行\",\n  \"reviewer\": \"Codex assistant\",\n  \"reviewer_type\": \"delegated_assistant\",\n  \"scope\": \"仅M0-05权限设计交付；具体未批准的敏感能力仍拒绝执行\",\n  \"independent_human_review\": false,\n  \"product_decisions_approved\": false,\n  \"merge_authorized\": false,\n  \"runtime_or_release_accepted\": false,\n  \"recorded_at_utc\": \"2026-10-17T16:05:58.679276+00:00\",\n  \"findings\": [\n    {\n      \"id\": \"RV-01\",\n      \"status\": \"resolved\",\n      \"finding\": \"首次来源表摘录摘要未同步及相对链接错误\",\n      \"resolution\": \"已修正导航与链接，失败原记录保留，原检查规则不削弱\"\n    },\n    {\n      \"id\": \"RV-02\",\n      \"status\": \"resolved_before_validation\",\n      \"finding\": \"资源owner/member容易误解成单独授权，未认证资料修改边界需明确\",\n      \"resolution\": \"增加身份与上下文共同前置；公开资料修改须已定义字段合同，未认证其他写入不默认放行\"\n    },\n    {\n      \"id\": \"RV-03\",\n      \"status\": \"resolved_before_validation\",\n      \"finding\": \"UIC-P03提案需与正式批准来源共同关联\",\n      \"resolution\": \"补充原批准记录及UIB角色原文的精确来源/哈希\"\n    },\n    {\n      \"id\": \"RV-04\",\n      \"status\": \"open_implementation_gate\",\n      \"finding\": \"真实敏感人员/审批链与若干下游合同未具备\",\n      \"resolution\": \"矩阵明确pending/当前拒绝，未增加敏感权限；留对应合同与批准门禁，不阻断本轮设计交付\"\n    }\n  ],\n  \"conclusion\": \"M0-05权限设计交付委托助手验收通过；尚未批准或配置的具体敏感能力仍不允许执行\",\n  \"validation_basis\": {\n    \"path\": \"docs/reviews/M0-05/evidence/validation_preacceptance.json\",\n    \"sha256\": \"31805627ac40780b8f9185b4b805994340005198a96de10369b821fb1f9d437a\",\n    \"passed\": 12,\n    \"total\": 12,\n    \"all_passed\": true\n  },\n  \"protected_sources_checked\": true,\n  \"blocking_document_findings\": [],\n  \"remaining_implementation_gates\": [\n    \"APP-DEC-01..06全部待批与14项原风险open\",\n    \"敏感调阅/匿名追溯/赋权/解冻的实际人员及批准复核链未配置，未授权分支拒绝\",\n    \"请求预览/次数、拉黑后历史与安全恢复入口待M0-06合同\",\n    \"校友现场履行、拼车同行资格/代授权待具体合同\",\n    \"匿名评价/统计投影及数据用途/期限待M0-06/07\",\n    \"MFA实现、候选会话数值与撤权传播尚未运行验证\",\n    \"M0整体、M0-04独立人验、PR合并及上线独立记录\"\n  ]\n}"
+    },
+    {
+      "id": "M005-ANON",
+      "path": "docs/reviews/M0-05/ANONYMITY_DATA_FLOW.md",
+      "line_start": 1,
+      "line_end": 50,
+      "raw_sha256": "e25184051e6caff728986119545959bc2487493ca22271af8fd6663b745ac843",
+      "excerpt": "# M0-05｜匿名稳定范围、标识与数据流\n\n## AN-01 既定边界与本轮实施细化\n\n所有七类均可匿名；对普通用户隐藏真实昵称、头像及账号关联。作者在自己匿名帖下回复保持匿名作者身份；其他参与者不因此获得任意匿名评论能力。联系匿名作者进入帖子绑定匿名会话，不转真实账号主页/私信。依据D011、D017、D024、D043及REQ-D011-01、REQ-D017-03、REQ-D024-05；[架构原文](../../TECHNICAL_ARCHITECTURE.md)已要求帖子/会话上下文内展示身份，具体算法待实施评审。\n\n本轮把逻辑稳定范围明确为：**公开帖子及其作者评论只在同一post上下文内识别“匿名作者”；匿名私信的参与者标识仅在同一conversation上下文内稳定。不同帖子、不同会话之间不提供可等同的作者标识。** 即使同一真实作者或同一帖子存在多个会话，也不能使用全局匿名user ID把它们串起来。帖内作者标识和会话参与者标识不共用可比较值；联系动作由服务端受保护映射建立上下文，不依赖客户端获得跨域身份。\n\n这是落实既定上下文隔离的设计细化，不改变匿名范围、不新增身份显露交互。具体字段名、生成算法、密钥、存储/轮换/生命周期仍留M0-06/07/08；禁止直接使用内部账号ID、手机号、外部登录subject、真实昵称/头像，或其可枚举/全局稳定变体作公开匿名标识。任何拟改变稳定范围、跨帖关联或允许用户主动显露身份的方案另走D100，不在本轮默认通过。\n\n## AN-02 受保护控制面与公开投影\n\n```mermaid\nflowchart LR\n  A[当前有效会话与校园资格] --> B[服务端对象权限判定]\n  B --> C[受保护身份域: 作者/成员映射]\n  C --> D[帖子或会话局部展示投影]\n  D --> E[列表/详情/评论/私信]\n  D --> F[通知/分享/搜索/文件引用]\n  C --> G[独立敏感任务门禁]\n  G --> H[获批个案必要字段与受限审计]\n```\n\nC不能被E/F的DTO、错误、缓存键、URL、附件名、日志或导出反向公开；H审批/人员配置缺失时拒绝，不能因图中存在连线就认为已授权调阅。本人“我的帖子”管理页也只在本人控制面核对，不把其真实user关联复制到公共接口。\n\n## AN-03 跨功能投影检查表\n\n| 表面 | 必须保持的输出与拒绝 | 后续实现验证 |\n|---|---|---|\n| 七类列表/详情/搜索 | 匿名展示白名单；无真实作者ID/昵称/头像/主页地址；错误不泄漏映射 | 逐类别、分页、过滤、异常与不同观看者 |\n| 真实主页/公开动态 | 不展示该账号匿名历史，计数/排序/时间差不能反向定位 | 真实与匿名账号混合数据、精确增量与缓存 |\n| 关注/点赞/收藏 | 默认隐藏名单；不能关注匿名上下文为真实账号；计数/动态不泄漏 | 权限组合、反向列表、操作前后差分 |\n| 作者评论与楼中楼 | 服务端核对后仅匿名作者标识；普通参与者不伪装作者 | 同帖/跨帖父评论、编辑/删除/占位 |\n| 帖子绑定私信 | 会话局部参与者标识，无真实成员ID/头像/主页；普通真实会话不能替换匿名会话 | 会话列表、请求、补拉、搜索、附件与重连 |\n| 拉黑与反滥用 | 身份域内部执行必要联系限制，不向对方公开跨上下文真实账号关系 | 更换请求/重连/多上下文绕过，允许的错误字段 |\n| 通知/推送 | 不以真实头像/昵称/内部ID泄漏匿名来源；无未经批准的正文预览 | 前台后台、通知中心、设备日志、供应商数据流 |\n| 分享卡片/码/海报/深链 | 当前资源鉴权、匿名安全投影；不含私密token/作者关联；替代方案待APP-DEC-02 | 删除/审核/过期访问，真实平台另验 |\n| 响应/报名名单 | 组织者只获本活动必要字段；匿名对象不连真实主页/证明，同行者不成为聊天成员 | 本人/组织者/普通参与者/跨活动 |\n| 完成次数/评价/好评率 | 已批准真实口径保留；不能用评价详情、时间或精确统计增量定位匿名作者 | M0-06/07形成匿名安全展示合同，再测差分与组合攻击 |\n| 文件与缓存 | 存储键/URL/元数据不含真实身份；私密文件鉴权；缓存隔离随权限撤销 | EXIF/GPS、下载、共享缓存、账号切换与注销 |\n| 日志/导出/错误/审计 | 不复制正文、证明、原始凭证或公开映射；敏感审计单独限权 | 全链路失败、管理员拒绝、诊断与导出 |\n| 后续@/P2 | 不提前实现；未来不得借@定位匿名作者 | 进入对应获批阶段再验证 |\n\n## AN-04 明确实施门禁\n\n匿名真实映射仅用于必要受控治理，普通管理员不可以读取；超级管理员、身份审核员或举报处理员均不能仅凭角色名获得映射权。[敏感授权规则](SENSITIVE_ACCESS_AND_SESSION_RULES.md)明确当前审批人员/链未配置，不得执行身份追溯。\n\n评价与真实完成统计是既定P1，不因匿名风险删除、延期改P或伪造零样本。具体匿名聚合与展示策略尚需M0-06/07合同；在解决泄漏前，受影响投影保持受限/未实现并说明原因，不能对真实非零样本显示“暂无评价”，也不能默认泄漏精确差分。本轮不自定匿名聚合阈值、时间模糊数值或新的统计口径。\n\n匿名保护不保证消除用户在正文主动透露身份造成的推断。此处不增加“解除匿名”功能，也不将截图确认或助手验收解释为用户同意公开真实身份。本轮仅书面走查；无接口、设备或攻击运行结果。"
+    },
+    {
+      "id": "M005-EXIT",
+      "path": "docs/reviews/M0-05/STAGE_EXIT_REPORT.md",
+      "line_start": 1,
+      "line_end": 27,
+      "raw_sha256": "bcd7e67710c45c417b7d03698f94a7b8e63d7dffd57da9163ea3b538c5e7a465",
+      "excerpt": "# M0-05｜阶段出口与实施门禁\n\n**结论：M0-05权限设计交付委托助手验收通过。** 实际检查与原始授权绑定于[最终验收](FINAL_ACCEPTANCE.md)和机器记录；下列实施门禁保持。\n\n## 本轮出口\n\n交付身份/上下文角色、动作-对象-状态矩阵、敏感字段访问者及依据、匿名稳定范围与数据流、任务授权/MFA/再次验证/撤权规则、书面正反场景及来源索引。对应M0-05原任务要求，未创建业务工程或真实权限配置。\n\n负责人已明确委托助手验收。验收必须以实际文档审查和检查为依据；结论在[验收记录](evidence/acceptance_record.json)登记，验收者标识Codex助手，不能写成独立人工review或负责人逐项批准新政策。M0整体、M0-04独立人验、PR合并和上线分别记录。\n\n## 仍需保留的具体门禁\n\n| 门禁 | 当前处理 | 对后续的影响 |\n|---|---|---|\n| 登录提供方/校园身份分层APP-DEC-01 | pending_user_approval；本轮不选登录SDK/主账号组合 | 阻断提供方特有合同与真实登录；不阻断通用对象权限设计 |\n| 匿名追溯/全私信调阅、敏感赋权/解冻审批 | 实际人员、批准/复核链和任务配置未提供；当前一律不执行未授权分支 | 敏感能力实施/配置前须明确批准；本轮无自批、无默认superadmin通行 |\n| 请求接受前预览/次数、拉黑后旧历史、恢复入口 | 原细节仍待M0-06安全合同；当前不开放未定义访问 | 不借本设计默许预览/历史，保留既有P1联系与申诉需求 |\n| 校友现场资格/拼车同行者代授权 | 保留多数功能及UIC-P03；具体资格/代理合同未就绪的分支阻断 | M0-06/08及相应业务场景细化；不一律禁用校友、不默认外校/同行账号 |\n| 匿名评价/统计投影及数据生命周期 | 真实口径不改；公开组合/差分风险必须由后续合同解决，不伪造零样本 | M0-06/07明确安全展示/留存，P1不擅改P2 |\n| MFA实现/候选会话数值/撤权传播 | 既定强制角色与敏感再次验证保留；具体技术与阈值未实测定稿 | 后续真实实现及权限/WS/文件/缓存测试，不以候选TTL替代撤销 |\n| 其他5项APP待决、14风险及设备/运行/上线 | 原台账不改，仍pending/open/not_run | 本轮委托文档验收不批准服务商、渠道、预算、真实数据或发布 |\n\n匿名稳定范围在本轮明确为单帖及单会话局部标识，私密映射只留身份域。敏感解封权限没有模糊放行：缺少已批独立敏感任务/审批链就拒绝，具体新授权保持待配置。本设计的接受不等于批准当前缺失的能力；若要开放，须先获得明确授权和实际配置，不能把设计PR当运行许可。\n\n## 后续顺序与停止点\n\n本次交付独立Draft PR，委托助手验收不推定合并授权，不直接修改main或强推。完成M0-05后停止，不自动启动M0-06、M0-07或M1。下一项建议按既定依赖开展M0-06 API/DTO/状态合同；M0-07数据政策可在另行授权后安排，仍受未决分支约束。"
+    },
+    {
+      "id": "M005-MATRIX",
+      "path": "docs/reviews/M0-05/IDENTITY_AND_PERMISSION_MATRIX.md",
+      "line_start": 1,
+      "line_end": 91,
+      "raw_sha256": "31c4efec5ba9f65399747ec1c11b12f467f8b4c6489e16b7470af5876c928db1",
+      "excerpt": "# M0-05｜身份、对象与状态权限矩阵\n\n## 判定顺序及语义\n\n先验证请求的会话主体与当前账号状态，再验证校园认证及场景资格，随后核对对象关系、对象/审核版本/业务状态、隐私投影、联系限制和任务授权。后台还要核对角色、MFA/再次验证、任务是否撤销与复核要求。任何必要前置缺失、未知、失效或发生冲突时不放行；客户端隐藏按钮不构成鉴权。所有列表、单项、搜索、HTTP/WS、补拉、通知、缓存、导出与附件必须保持同一限制。\n\n`conditional`只说明条件全部满足时可执行既定范围；`deny`是明确拒绝；`pending`是原合同/批准尚未具备，当前分支不执行；`out_of_v1`保持P2后续。未匹配动作默认拒绝。审计只记录必要事实，不能为审计另存私信正文、证明原文或公开匿名映射。\n\n账号、校园身份、对象关系和后台角色是独立维度。以下角色是逻辑职责，非已创建的账号、产品新增角色或人员任命；actual_admin_persons=null。身份审核员不同时自动成为内容/敏感调查员，超级管理员也不自动有读取私密数据的权限。\n\nactors列是身份候选与附加关系，**不是OR授权**：student/alumni按实际身份择一；owner/member只表达必须由服务端核对的对象关系，不能单独授予业务权限。后台还必须同时有当前任务、动作/字段授权及全部安全前置。本人认证、会话/授权管理与注销等自服务流程单列；不能借这些例外开放未认证业务互动。\n\n## 身份与上下文角色\n\n| 代码 | 主体 | 边界 |\n|---|---|---|\n| guest | 未建立有效会话的访问者 | 未定开放范围；不能推定匿名游客可浏览全部内容 |\n| unverified | 已登录未校园认证 | 允许范围内浏览、本人认证与安全/权利流程；互动拒绝 |\n| student | 已认证在校生 | 受账号、资源、场景、隐私和状态限制的P1互动 |\n| alumni | 已认证本校校友 | 多数功能保留；具体现场履行与活动资格逐对象判断 |\n| owner | 资源所有者/发起人 | 上下文关系，不是可自报的永久角色；不跨资源授予权限 |\n| member | 会话成员/完成记录参与者 | 服务端从当前资源核对的关系，不从客户端ID信任 |\n| identity_reviewer | 身份审核任务角色 | 仅受派认证任务的必要材料与处理，不继承私信/匿名映射 |\n| content_reviewer | 内容/举报审核任务角色 | 仅受派内容对象与最小举报片段 |\n| operator | 普通运营任务角色 | 必要公告/配置/处理摘要；无默认敏感数据权限 |\n| feedback_handler | 反馈处理任务角色 | 仅分配反馈的必要字段与回复 |\n| appeal_handler | 处罚申诉处理任务角色 | 仅分配申诉与必要处罚事实；不自动获得底层私密内容 |\n| superadmin | 超级管理员 | 角色治理与获批任务；无全库/匿名/私信的自动通行权 |\n| sensitive_case_reader | 独立敏感任务授权持有人 | 只表示经另行合法批准后才可能成立的上下文资格；当前未配置、未授予 |\n| organization | 组织负责人/组织管理员 | 既有P2后续，不实现、不继承平台权限 |\n\n## 状态与叠加约束\n\n| 维度 | 状态及行为 |\n|---|---|\n| 会话 | 缺失、过期、撤销或主体验证失败不得读取受保护数据/写入/刷新/继续WS；不自定游客公开范围 |\n| 账号 | 正常仍需其他条件；冻结/注销撤销旧会话；部分处罚按具体已批准限制，不把所有处罚等同冻结；申诉/恢复走另行获准安全入口 |\n| 校园身份 | 未认证不能互动；学生与认证校友按场景参与；申请中/拒绝不获得自报的认证权限 |\n| 内容 | 可见性、审核状态、内容版本、业务状态分开；审核通过不复活已结束内容，旧分享/缓存不绕过删除或私密限制 |\n| 联系 | 请求待接受不默认开放聊天；拒绝/拉黑后不继续发送；旧消息读取边界待合同，不自行宣布永久可读或删除 |\n| 任务 | 未派发、过期、撤销、对象/动作/字段超范围或复核缺失即阻断；曾经授权不等于持续授权 |\n| 场景 | 校友实际履行、活动资格、真实参与与完成事实分别核对；代申请不自动获得账号/聊天/互评资格 |\n\n## 动作-对象-状态矩阵\n\n所有规则均有[来源精确摘录](SOURCE_TRACEABILITY.md)和[机器规则](evidence/policy_register.json)。下表“字段”是上限，仍受逐字段投影及当前授权约束；拒绝审计不得暴露被请求的敏感内容。逻辑role代码不是API字段。\n\n| ID | 动作/对象 | 主体 | 结果与条件 | 允许字段上限 | 审计预期 | 来源 |\n|---|---|---|---|---|---|---|\n| PM-01 | 浏览：可见帖子/搜索/详情 | unverified, student, alumni | **conditional**：有效登录；内容可见性/审核/删除/业务状态分别核对；历史详情不复活活跃流 | 公开投影；匿名投影另受AN约束 | 非敏感访问摘要，不记搜索关联作者映射 | D004, D010, D011, D025, D028, D043 |\n| PM-02 | 浏览：无会话访问的内容 | guest | **pending**：未批准游客公开范围；此分支不开放受保护资源 | 无受保护字段 | 拒绝类别；无内部身份或内容正文 | D004, D043 |\n| PM-03 | 提交/查看：本人在校生/首次校友认证申请 | unverified | **conditional**：有效账号；申请属于本人；材料最小化；不能自行填写已通过结果 | 本人提交资料、本人申请状态/必要拒绝说明 | 申请变更及行为人；不复制证明正文 | D010, D054, D081, D084 |\n| PM-04 | 互动写入：帖子/评论/私信/点赞收藏关注/报名/基础反馈 | unverified | **deny**：未校园认证；不能以按钮隐藏替代服务端拒绝 | 不写入业务事实 | 拒绝动作与对象类型 | D004, D010, D048, REQ-D058-01 |\n| PM-05 | 创建/编辑/删除/标记普通帖完成：本人帖子 | student, alumni, owner | **conditional**：已认证且账号可用；编辑/删除/完成须本人关系；分类字段/审核版本/业务状态满足；完成不生成双方评价资格；普通用户修改他人内容拒绝 | 本人管理所需最小字段，公开输出仍脱离匿名映射 | 行为人、对象、动作、结果与版本；不复制正文 | D006, D007, D011, D013, D028, D052 |\n| PM-06 | 修改/删除：他人帖子或评论 | student, alumni | **deny**：普通用户不因知道ID、关注关系或曾私信取得所有权 | 无管理字段 | 越权拒绝，无对象存在性敏感差异 | D024, D084, REQ-D024-07 |\n| PM-07 | 发起/响应：七类校园场景 | alumni | **conditional**：不能按校友身份一律禁止；核对实际履行条件与具体活动资格；未定资格不可擅自放行现场分支 | 场景必要信息；不索取额外证件作为默认资格 | 资格判断依据/结果；条件未定标阻断 | D048, D052 |\n| PM-08 | 申请身份转换：本人学生转校友 | student, owner | **conditional**：本人发起；最小证明；管理员审核后更新，原帖子/粉丝/评价保留；未审核不改身份 | 本人申请及状态 | 转换申请、审核与结果；敏感材料不进日志 | D053, D084 |\n| PM-09 | 评论/回复/点赞/取消：可访问帖内评论 | student, alumni | **conditional**：当前身份合格；父评论与帖子一致；互动状态及审核满足；作者关系服务端判定 | 普通参与者正常展示；匿名帖作者仅帖子内匿名作者标识 | 最小操作事实及拒绝结果 | D024, REQ-D024-01, REQ-D024-02, REQ-D024-05 |\n| PM-10 | 删除：本人评论 | student, alumni, owner | **conditional**：有效认证/账号/本人关系；子回复占位及留存由后续合同；不删除他人回复 | 删除结果与必要占位 | 删除对象/行为人/结果 | REQ-D024-07, D084 |\n| PM-11 | 查看/修改：本人资料/隐私设置 | unverified, student, alumni, owner | **conditional**：有效会话且本人；本人隐私/授权自服务沿既定权利；公开资料修改需已明确可管理字段合同，未认证其他写入不默认放行；身份/认证结果/平台角色不得自改 | 本人可管理资料与授权状态，不含后台映射接口 | 隐私授权变化摘要；不记敏感值 | D043, D083, D086 |\n| PM-12 | 查看：他人主页/关注列表/点赞记录 | unverified, student, alumni | **conditional**：昵称头像简介与公开动态按已定规则；关注/点赞默认隐藏；匿名内容不得按真实主页、列表或计数关联 | 当前可见投影；不暴露匿名关联 | 非敏感访问摘要 | D011, D043, REQ-D011-01 |\n| PM-13 | 关注/点赞/收藏：允许互动的资源/真实公开账号 | student, alumni | **conditional**：资源可访问且可互动；不能关注匿名上下文为真实用户或据此定位真实作者；名单/计数不侧漏 | 本人操作结果及可公开计数，默认隐藏的行为名单不返回 | 幂等动作摘要；不把匿名映射写进公开轨迹 | D011, D015, D043, REQ-D024-02 |\n| PM-14 | 发起/接受/拒绝：陌生人消息请求 | student, alumni, member | **conditional**：联系设置/拉黑/双方身份先核对；只允许请求相关最小动作；预览字段/首条次数及拒绝后历史合同待M0-06 | 不默认开放完整会话/图片/历史 | 请求状态变化与结果；无正文 | D017, REQ-D017-01, REQ-D017-04 |\n| PM-15 | 发送：已获准会话文本/图片 | student, alumni, member | **conditional**：真实成员关系；请求已接受或合同允许的联系状态；未拉黑；双方当前适用限制通过；图片通过私有文件安全流程 | 当前上下文消息；服务端持久化ACK不表示对方已读 | 消息ID/结果/序号元数据；无正文/链接凭据 | D017, D063, D081, REQ-D017-05, REQ-D017-06 |\n| PM-16 | 读取/补拉/订阅：本人获准会话及附件 | student, alumni, member | **conditional**：每次HTTP/WS订阅/补拉/下载均核对成员、当前会话授权和账号/会话状态；撤权后旧连接不能继续读取；拉黑后的旧历史可读范围待合同 | 成员获准片段与当前匿名投影；附件不公开 | 读取范围与结果的必要元数据，无正文 | D017, D063, D081, D086, REQ-D017-03 |\n| PM-17 | 读取/补拉/订阅：他人会话/附件 | unverified, student, alumni, operator, content_reviewer, superadmin | **deny**：非成员或只有后台角色而没有独立敏感任务，不因ID/存储键/已知URL放行 | 无私信正文/附件 | 越权拒绝；不返回成员身份 | D017, D081, D084 |\n| PM-18 | 继续发送：被拉黑或不允许联系的上下文 | student, alumni, member | **deny**：不能换请求、重连或匿名上下文绕过当前生效联系限制；跨上下文反滥用在身份域内部判断 | 不投递新消息 | 拒绝事实，不将真实账号关联暴露给对方 | D017, REQ-D017-04 |\n| PM-19 | 联系发布者/作者回复：匿名帖子上下文 | student, alumni, owner, member | **conditional**：联系进入该帖绑定匿名会话；不跳转真实私信/主页；匿名作者回复仅本人帖子；普通评论者不获任意匿名能力 | 帖/会话局部不透明标识与匿名作者展示 | 受限内部操作事实；公共通知不含映射 | D011, D017, D024, D043, REQ-D017-03, REQ-D024-05 |\n| PM-20 | 提交/确认/取消：本人意向与作者管理的响应 | student, alumni, owner | **conditional**：合格参与者；本人只管本人申请，作者只管本帖响应；确认响应不代表双方完成；取消规则依合同 | 最小响应事实，不公开证明/匿名真实关联 | 对象、行为人、版本、结果 | D013, D052, UIC-P03, REQ-D014-01 |\n| PM-21 | 代申请：拼车同行者 | student, alumni, owner | **pending**：UIC-P03允许合格多人申请；同行资格/代授权/重复与取消合同未具备前阻断该分支；不自动开同行账号/聊天成员/评价资格 | 禁止默认收集或公开证件，未签合同不提交代申请 | 阻断原因，不生成虚构参与事实 | UIC-P03, D052, REQ-D014-02 |\n| PM-22 | 直接报名/审核通过/退出：具体活动 | student, alumni, owner | **conditional**：符合该活动真实资格；组织者仅管理自己的活动；直接/审核两模式；待审不占额，通过原子占额；取消成功才释放；不把普通搭子/拼单套为活动 | 本人状态、组织者必要名单；名单不含证明/匿名映射 | 资格、模式、对象和状态变更；并发细节M0-06/08 | D050, D051, D052, UIC-P03 |\n| PM-23 | 读取：活动报名/响应名单 | student, alumni, owner | **conditional**：申请人仅本人记录；组织者仅本活动必要名单；其他参与者无完整名单默认权；匿名活动字段未满足隔离时阻断敏感展示 | 必要人数/状态/上下文参与者；不返回认证材料/联系方式全量 | 按对象范围记录敏感名单访问 | D043, D050, D084, UIC-P03 |\n| PM-24 | 双方确认/评价：合格互助交易完成记录 | student, alumni, member | **conditional**：同一记录真实双方分别确认后才获资格；每方至多一条有效评价；非参与者/单方确认/代同行者不自动获资格 | 最小评价和已批准真实统计，受匿名投影约束 | 参与资格/事实ID/版本/结果；不公开内部身份 | REQ-D014-01, REQ-D014-02, REQ-D014-03, REQ-D014-05 |\n| PM-25 | 展示：评价记录/好评率/完成次数/评价入口 | unverified, student, alumni | **conditional**：沿用SC-01/06真实口径与零样本；匿名记录不能借时间/标签/精确增量关联真实账号；安全投影方案未就绪则标受限/未实现，不伪造0或暂无评价 | 已获准的匿名安全字段；公开聚合策略待M0-06/07 | 必要聚合访问；无匿名映射或私信内容 | REQ-D014-04, REQ-D014-05, REQ-D014-06, REQ-D035-01 |\n| PM-26 | 读取/分享：卡片/码/海报/通知/深链 | unverified, student, alumni | **conditional**：源资源当前可见性重新检查；无私密token/真实匿名作者；SC-04替代方案仍待APP-DEC-02，不擅定QR渠道 | 允许公开且按匿名投影裁剪的内容；推送最小化 | 无敏感正文/真实作者关联的投递结果 | D011, D020, D043, REQ-D020-01, REQ-D020-02, REQ-D020-03 |\n| PM-27 | 上传/下载：帖子图片 | student, alumni, owner | **conditional**：上传者及关联资源动作获准；真实格式/扫描/隔离审核/EXIF清理通过；下载继承源帖子当前权限；非公开源不复用公开缓存 | 安全处理后且获准的图，不含身份存储键 | 文件引用/检测结果与权限结论，不记私密URL | D081, REQ-D011-01 |\n| PM-28 | 上传/查看：认证证明 | unverified, student, alumni, owner, identity_reviewer | **conditional**：本人仅本人申请；审核员须受派任务且权限仍有效、MFA与敏感再次验证满足；无公共存储URL | 当前申请最小必要证明，不能联读无关私信/映射 | 受限证据引用/任务/理由/结果；不复制材料 | D010, D054, D081, D084, D085 |\n| PM-29 | 处理：本人被分配的认证/转换任务 | identity_reviewer | **conditional**：当前授权/MFA/再次验证与任务/对象匹配；不得自报通过；重要操作按已批准复核规则；配置缺失则不执行 | 任务必要申请字段和结果 | 审核人/理由/原状态/新状态/结果/复核引用 | D010, D053, D054, D084, D085 |\n| PM-30 | 审核/删除：受派帖子/评论/举报对象 | content_reviewer | **conditional**：对象/动作/任务授权有效；重要操作复核；审核绑定内容版本；不因举报获得全部账号材料/整段私信 | 必要内容/举报片段，屏蔽无关身份字段 | 任务、行为人、版本、理由、结果 | D012, D024, D046, D084, REQ-D024-07, REQ-D024-08 |\n| PM-31 | 查看：认证材料/私信全文/匿名映射 | operator, content_reviewer, feedback_handler, appeal_handler, superadmin | **deny**：单凭运营、审核、反馈、申诉或超级管理员角色不授予敏感读取；认证专员与敏感任务例外各按独立规则核验 | 无未授权敏感字段 | 敏感拒绝审计不含所求敏感值 | D019, D084, D085 |\n| PM-32 | 申请/执行：个案匿名身份追溯或私信扩展调阅 | sensitive_case_reader | **pending**：独立敏感权限、具体任务/对象/字段、理由、有效期、复核与再次验证齐备才可能允许；审批人及委托规则未配置，当前不得执行；不由超级管理员自批 | 仅获批个案必要字段；不提供批量映射导出 | 申请/批准/复核/执行/拒绝全链最小审计；明文结果不回流普通日志 | D084, D085, D072 |\n| PM-33 | 提交/查看/回复：基础反馈 | student, alumni, owner, feedback_handler | **conditional**：提交者合格；本人仅本人；处理者限受派任务；敏感反馈不公开、无公开建议广场；附件边界M0-07保留来源 | 必要反馈/回复；不向普通运营全量公开 | 任务/动作/结果与必要分类，无敏感正文 | REQ-D058-01, REQ-D058-02, REQ-D058-03, D084 |\n| PM-34 | 处理/申诉：分级处罚记录 | appeal_handler, content_reviewer, owner | **conditional**：账号本人可见必要处罚原因/期限/申诉；处理者须对应处罚/申诉任务和动作授权；解冻/恢复不能从泛化角色推定 | 必要处罚事实；底层证明/私信另需独立权限 | 原因类别/期限/状态/任务/复核引用 | D046, D084, D086 |\n| PM-35 | 分配角色/敏感权限/解除冻结：角色/账号权限状态 | superadmin | **pending**：职责规划不等于已批准的授予/解冻动作；现有人员/审批链为空，未配置的高风险动作阻断；改变敏感权限须负责人明确批准 | 无自动赋权或自解冻 | 申请、授权依据与拒绝，不制造批准人 | D019, D072, D084, D085 |\n| PM-36 | 业务读取/写入/续期/WS发送：冻结/注销/撤销或过期凭据 | unverified, student, alumni, member, owner | **deny**：先检查当前账号与会话状态；旧令牌/刷新/长连接/签名附件不能延续权限；处罚申诉/恢复须另经获准安全入口，不复用被撤销凭证 | 无受保护数据；匿名错误不暴露内部状态细节 | 拒绝类型与会话事件，不记原始令牌 | D044, D046, D085, D086 |\n| PM-37 | 会话管理/退出/撤回授权：本人会话与授权记录 | unverified, student, alumni, owner | **conditional**：有效本人身份校验；本人会话管理不能撤销别人会话；撤回非必要授权不扩大为禁止无关基础浏览 | 本人会话元数据与授权状态，无凭据摘要/原值 | 撤销/撤回事件，不记密码/验证码/token | D083, D085, D086 |\n| PM-38 | 请求注销：本人账号及内容选择 | unverified, student, alumni, owner | **conditional**：本人有效认证与适用再次确认；删除公开内容或明确同意去身份化二选沿用D044；不自定私信/证明/备份期限；撤销凭据 | 本人请求与处理状态；无全库导出权 | 选择、确认、请求状态；清理和恢复证据后续独立 | D044, D082, D083, D086 |\n| PM-39 | 读取/导出：审计/日志/统计 | operator, superadmin, content_reviewer | **conditional**：仅经分配的非敏感摘要；敏感审计与导出本身需独立对象/字段授权，当前无默认配置；日志不能包含正文/证明/秘密/匿名映射 | 最小非敏感统计；禁止全量库/明文敏感导出 | 导出请求范围和拒绝/结果；无导出内容副本 | D073, D082, D084, D085 |\n| PM-40 | 组织管理/@/增强聊天/图片评论：后续P2能力 | organization, student, alumni | **out_of_v1**：保持既定P2及后续来源，不创建首版权限或实现；未来@仍不能定位匿名作者 | 本轮无新字段 | 无虚构已执行操作 | D056, REQ-D024-03, REQ-D024-04, REQ-D045-02, REQ-D058-04 |\n\n“本人的资源”由服务端在身份域核对，不把user_id/author=true等客户端声称当授权。匿名对象的管理能力只在本人受保护控制面判断，公开详情不返回可复用的真实所有者字段。具体错误码、分页、状态转换和原子事务留M0-06/08，本轮矩阵不冒充已经实现的授权引擎。"
+    },
+    {
+      "id": "M005-SENSITIVE",
+      "path": "docs/reviews/M0-05/SENSITIVE_ACCESS_AND_SESSION_RULES.md",
+      "line_start": 1,
+      "line_end": 44,
+      "raw_sha256": "99a5fbc38b8c57a8d41486a136aa90b2adb197ab2b9a8a54f384a2688d20edf1",
+      "excerpt": "# M0-05｜敏感字段、任务授权与会话规则\n\n## SA-01 字段访问者与依据\n\n| 字段/数据类 | 可访问者与必要条件 | 明确拒绝/当前缺口 | 依据 |\n|---|---|---|---|\n| 真实账号ID与外部登录subject绑定 | 服务端身份域核验；不能作为匿名公开DTO字段 | 普通用户、普通运营、客户端公开日志不能取映射；登录提供方待批 | D004/D011/D073/D084/APP-DEC-01 |\n| 登录凭据/验证码/token及摘要 | 原值只在必要认证链路使用；存储/验证方案后续合同 | 不进入日志/审计/导出，不把摘要当普通账号资料输出 | D073/D085/D086 |\n| 学生/校友最小证明与文件 | 本人对应申请、受派身份审核员；对象/任务/MFA/再次验证满足 | 普通运营/内容审核/超级管理员无默认读取权；材料字段与期限M0-07 | D010/D054/D081/D084/D085 |\n| 认证/转换申请与审核结果 | 本人进度及必要说明、对应任务审核员 | 用户不能自改结果；审核员不得横跨无关任务；复核配置缺失则阻断重要处理 | D053/D054/D084 |\n| 匿名作者/成员真实映射 | 受保护身份域完成既定业务；独立获批个案才可能调阅 | 人员、审批链及敏感任务配置当前null，拒绝执行调阅/批量导出 | D011/D017/D084 |\n| 私信正文/图片及历史 | 当前授权会话成员；举报任务只含获准必要片段 | 非成员不得读取；全历史扩展调阅需独立批准，不因举报自动放行 | D017/D081/D084/REQ-D017-05 |\n| 会话成员关系/请求/拉黑设置 | 服务端核对与本人获准设置；匿名仅局部展示 | 不将真实成员或跨上下文限制关联公开给对方；旧历史边界待合同 | D017/D043/REQ-D017-03 |\n| 昵称/头像/简介/公开动态 | 依据当前隐私可见性投影 | 匿名作者上下文不能用真实资料填充；不含证明和受限身份属性 | D043/REQ-D011-01 |\n| 关注/点赞/收藏与行为名单 | 本人及隐私规则明确允许的观看者 | 关注/点赞默认隐藏；匿名行为不回流真实主页 | D043/D011 |\n| 响应/活动名单及场景资格 | 本人记录、对应组织者必要名单 | 无全量联系方式/证明，同行者不能被默认为成员；资格/代授权合同未具备不执行代申请 | D050/D051/D052/UIC-P03 |\n| 完成/评价记录与统计 | 真实合格双方及当前匿名安全的公开投影 | 不改变1至5星/4至5好评/有效评价条数分母；匿名差分策略仍待合同 | SC-01/06、REQ-D014-01～06 |\n| 举报/处罚/申诉 | 本人必要处罚说明、分配任务处理者必要片段 | 不以申诉角色获得所有证明/私信/映射；解冻审批未配置不自解冻 | D046/D084 |\n| 反馈正文/回复及敏感附件 | 本人及对应受派处理者 | 敏感反馈不公开，截图等残余边界留后续合同，不擅加或删除 | SC-05/REQ-D058-01～03 |\n| 授权/注销/数据权利请求 | 本人有效校验及获批受限处理任务 | 不把本人权利请求变成读取其他参与者完整数据的导出权 | D044/D082/D083 |\n| 审计/安全事件/导出/备份 | 对应受批任务/字段的受限角色；普通运营只获必要非敏感摘要 | 审计不另存正文/证明/秘密；实际人员/保留期限/备份恢复权限未配置 | D065/D073/D082/D084/D085 |\n\n## SA-02 任务授权与审批生命周期\n\n逻辑授权记录至少包含任务/案件引用、申请主体、明确用途和理由、对象集合、动作/字段范围、适用环境、有效边界、批准依据、重要操作复核引用、撤销状态及审计引用。此表是后续合同的必要信息清单，不是已建数据库schema。人员、审批者/复核者、敏感能力持有人及精确有效期均无现成授权；未知值保持null，不从“管理员”“负责人”或助手身份自动补齐。\n\n申请→核对必要性与已批准权限→明确批准/重要操作复核→在任务范围内执行→记录结果→到期/撤销。每次访问及变更重新核对当前授权；角色退出/撤销、任务关闭或必要批准缺失时拒绝。理由文本、工单号、MFA成功均不能替代批准。解冻、敏感角色授予与匿名追溯未有具体审批配置，当前不执行；对这些能力的新增、扩大或规则变更须依据D072/D084/D100明确批准。\n\n本轮不授予独立敏感权限，不指定真实人员，也不把产品负责人的“帮我验收”当作允许读取真实学生资料或批准全部APP待决。批准人、执行人和复核人的职责与隔离须在实际权限配置前明确；不能由执行人自批敏感个案。没有合格复核链时保持阻断，不用虚构第二人补齐。\n\n## SA-03 MFA、再次验证与会话\n\n1. 超级管理员、身份审核员强制MFA，沿用PRD/架构；MFA方式/注册恢复/设备策略仍待M1合同。其他后台角色的MFA配置未明确，不声称已豁免或全部强制；敏感操作仍须满足已批安全前置，配置缺失不执行。\n2. 管理端和用户会话的主体、权限、设备/过期/撤销相互区分；用户token不能被解释成管理员会话。客户端角色缓存/按钮/账号ID不可信，后台角色变更后旧权限必须失效。\n3. 高风险操作再次验证，不以曾经登录、仍在线或一个静态MFA标记续权。M0-04的access=900秒、refresh=2592000秒、再次验证窗口=300秒仍是候选，不能借本轮验收变成已批准安全政策；数值保持原登记不修改。\n4. 冻结/注销后的旧access、refresh、WS连接和受保护附件授权不能继续生效。身份/任务/联系权限变化须在发送、补拉、订阅、下载和敏感写入时按最新状态核验；撤权传播/缓存/事件技术方案和实测时延待M0-06/08/M1，不以候选TTL代替即时撤销要求。\n5. 部分处罚按其实际已批准限制执行，不能将所有处罚都映射冻结。本人处罚理由/期限/申诉能力保留；冻结后的恢复或申诉入口必须另有获准的安全认证路径，不用已撤销的旧凭证绕过，也不默认封死申诉。具体路由/错误码和恢复合同留后续。\n6. 注销保留D044自主选择、数据最小化和删除/去身份化条件；证件/私信/审计/备份期限、恢复删除重放由M0-07定稿。本轮不执行真实注销、删除或数据导出。\n\n## SA-04 审计边界\n\n敏感访问记录必要的行为人、任务、理由类别、对象引用、字段范围、批准/复核引用、动作、时间和结果。敏感关联引用本身也受权限控制，不复制到普通日志。拒绝事件不得附带所求私信正文、证明原文、原始token、私密下载链接或匿名真实映射。日志、缓存、导出和备份均不能成为绕过入口；审计字段名、存储隔离、保留与访问政策由M0-06/07/08落实并实测。\n\n以上是设计要求与书面检查，当前真实管理员、学生材料、权限服务、MFA设备、会话撤销系统均未配置或运行。"
+    },
+    {
+      "id": "REQ-D011-01",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 40,
+      "line_end": 40,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D011-01 | 所有分类匿名发布的跨功能隐私 | P0 | 源基线映射 | M2–M5 | 身份与文件权限 | 主页、关注、评论、评价、分享、通知、私信、日志均验证匿名隔离 |"
+    },
+    {
+      "id": "REQ-D014-01",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 9,
+      "line_end": 9,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D014-01 | 互助/交易完成事实可追踪 | P1 | 源基线映射 | M2/M4 | 双方真实参与记录与完成状态 | 真实完成次数只统计真实有效完成记录；用于评价资格的互助/交易记录须双方分别确认同一完成事实，保留双方/对应响应/行为人/版本；普通帖子完成仍按D007/D013，不由单一confirmed_at、接单或发布者确认申请推断互评资格；完成次数不按评价条数重复计数 |"
+    },
+    {
+      "id": "REQ-D014-02",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 10,
+      "line_end": 10,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D014-02 | 有效双向评价资格 | P1 | 原候选·已批准 | M4 | SC-01已批准；同一记录双方确认完成、授权身份与后续争议合同 | 仅同一互助/交易记录中分别确认完成的参与双方获得互评资格；每名参与者针对同一符合资格的完成记录最多有效评价对方一次；非参与者、重复及越权拒绝；普通帖子完成规则不变 |"
+    },
+    {
+      "id": "REQ-D014-03",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 11,
+      "line_end": 11,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D014-03 | 提交与查看最小评价 | P1 | 原候选·已批准 | M4 | SC-01/SC-06已批准；评价资格、5星规则、匿名保护、审核与后续数据政策 | P1支持最小评价提交、展示及记录；使用1至5星并按已批准资格去重；非参与者不能伪造评价；正式无效的争议或撤销评价不计统计；撤销/争议工作流留后续合同，评价与展示不得泄漏匿名身份 |"
+    },
+    {
+      "id": "REQ-D014-04",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 12,
+      "line_end": 12,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D014-04 | 已完成次数与基础评价记录 | P1 | 原候选·已批准 | M4 | SC-01已批准；真实完成事实、评价记录与主页展示权限 | P1展示有依据的真实完成次数和基础评价记录；完成次数按完成记录而非评价条数统计；仅统计真实有效事实；匿名来源不可经关联、时间或聚合变化推断 |"
+    },
+    {
+      "id": "REQ-D014-05",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 13,
+      "line_end": 13,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D014-05 | 5星评价及有效评价好评率 | P1 | 原候选·已批准 | M4 | SC-01/SC-06已批准；有效评价资格、唯一性与正式无效判定；争议工作流及数据生命周期后续细化 | 采用1至5星；4星和5星为好评；好评率=有效好评数量÷有效评价总数量×100%；无有效评价只显示“暂无评价”，不显示好评百分比（包括100%）；每名参与者对同一符合评价资格的完成记录最多有效评价对方一次；被正式判定无效的争议或撤销评价不计统计；资格、统计和展示不得暴露匿名发布者真实身份 |"
+    },
+    {
+      "id": "REQ-D014-06",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 14,
+      "line_end": 14,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D014-06 | 评价匿名隔离与聚合安全 | P0 | 源基线映射 | M4/M5 | M0-05隐私与权限、M0-07数据政策 | 作者真实关联、时间、标签、聚合变化及日志/导出均不能泄漏匿名身份 |"
+    },
+    {
+      "id": "REQ-D014-07",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 15,
+      "line_end": 15,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D014-07 | 增强信用档案展示（P2分期已批准） | P2 | 原候选·已批准 | 后续 | SC-01已批准P2分期；具体增强设计仍需后续明确，不引入信用算法 | 增强信用档案展示保留为P2，不计首版；本次只批准分期，不批准未定义装饰或排名；不得自行引入信用分、权重、排行榜或扩展统计口径 |"
+    },
+    {
+      "id": "REQ-D017-01",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 16,
+      "line_end": 16,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D017-01 | 陌生人消息请求与接收设置 | P1 | 源基线映射 | M3 | M0-05权限合同 | 未接受请求的收发受限；拒绝/拉黑有效且不可绕过 |"
+    },
+    {
+      "id": "REQ-D017-02",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 17,
+      "line_end": 17,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D017-02 | 基础文本私信和持久化 | P1 | 源基线映射 | M3 | 会话模型/内容审核与访问控制 | 成功状态区分本地等待/服务端接收；断线后可补拉，重复消息幂等 |"
+    },
+    {
+      "id": "REQ-D017-03",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 18,
+      "line_end": 18,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D017-03 | 匿名帖专属会话隔离 | P0 | 源基线映射 | M3 | M0-05匿名DTO与后端授权 | 匿名会话无法由会话成员ID/通知/公开主页关联发布者真实身份 |"
+    },
+    {
+      "id": "REQ-D017-04",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 19,
+      "line_end": 19,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D017-04 | 聊天拉黑举报与联系隐私 | P0/P1 | 源基线映射 | M3 | 举报最小处理闭环及对象权限 | 拉黑后拒绝发送；举报有受理审计；非参与者不能查看私信 |"
+    },
+    {
+      "id": "REQ-D017-05",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 20,
+      "line_end": 20,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D017-05 | 私信图片发送/接收 | P1 | 原候选·已批准 | M3 | SC-03已批准P1；M0-05/06/07/08的会话鉴权、私有文件、安全审核及生命周期合同 | P1图片发送/接收仅限授权会话成员；验证真实图片类型与安全检测，隔离审核、EXIF/GPS清理、私有存储及文件生命周期；失败不得送达；离线补拉、ACK丢失重试和幂等可靠性完整适用；具体期限待数据政策明确 |"
+    },
+    {
+      "id": "REQ-D017-06",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 21,
+      "line_end": 21,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D017-06 | 已纳入范围消息的离线可靠投递 | P0/P1 | 源基线映射 | M3/M5 | SC-03已批准图片P1；文本和图片消息、幂等键、服务端ACK及离线补拉合同 | P1文本和图片均须可靠保存、离线补拉；ACK丢失/重复请求不形成重复消息；不得将服务端接收冒充对方已读；匿名会话隔离、拉黑举报与消息可靠性不延期 |"
+    },
+    {
+      "id": "REQ-D020-01",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 22,
+      "line_end": 22,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D020-01 | 帖子分享卡片 | P1 | 源基线映射 | M2/M3/M6 | SC-04已批准M2实现主要能力/M3社交联动/M6真实验证；公开可见性、匿名输出与微信条件 | 分享卡片不输出匿名作者身份；审核/删除/过期内容不能绕开详情权限 |"
+    },
+    {
+      "id": "REQ-D020-02",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 23,
+      "line_end": 23,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D020-02 | 小程序码生成与访问 | P1 | 源基线映射 | M2/M3/M6 | SC-04已批准M2实现主要能力/M3社交联动/M6真实验证；微信主体/接口资格待M0-09及后续真实核验 | 小程序码映射公开可访问资源，不包含私密令牌；联调未完成不得标已测试 |"
+    },
+    {
+      "id": "REQ-D020-03",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 24,
+      "line_end": 24,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D020-03 | 分享海报及下载 | P1 | 源基线映射 | M2/M3/M6 | SC-04已批准M2实现主要能力/M3社交联动/M6真实验证；素材许可、匿名可见性与图像生成条件 | 海报不泄漏匿名真实身份、敏感位置信息或认证材料；截图核验 |"
+    },
+    {
+      "id": "REQ-D024-01",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 25,
+      "line_end": 25,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D024-01 | 楼中楼文本评论/回复 | P1 | 原候选·已批准 | M3 | SC-02已批准P1；同帖父评论、身份与服务端对象权限 | 不同帖子父评论ID拒绝；稳定分页；匿名帖作者仍以匿名回复 |"
+    },
+    {
+      "id": "REQ-D024-02",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 26,
+      "line_end": 26,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D024-02 | 评论点赞与取消 | P1 | 原候选·已批准 | M3 | SC-02已批准P1；认证用户、幂等与私密点赞记录 | 同用户-评论组合去重；计数可靠且不显示默认隐藏的点赞轨迹 |"
+    },
+    {
+      "id": "REQ-D024-03",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 27,
+      "line_end": 27,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D024-03 | @用户提及 | P2 | 原候选·已批准 | 后续 | SC-02已批准P2；后续提及权限、通知去重及匿名不可定位 | @用户保留为已批准P2，不计首版；不得通过@定位匿名帖作者；未来进入实现前须明确提及权限、通知和反滥用合同 |"
+    },
+    {
+      "id": "REQ-D024-04",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 28,
+      "line_end": 28,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D024-04 | 图片评论 | P2 | 原候选·已批准 | 后续 | SC-02已批准P2；后续上传隔离、审核、文件权限与EXIF清理 | 图片评论保留为已批准P2，不计首版且不视为删除；未来实现仍须完整权限/审核/删除/异常保护，不因P2削弱安全要求 |"
+    },
+    {
+      "id": "REQ-D024-05",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 29,
+      "line_end": 29,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D024-05 | 评论作者及匿名作者标识 | P0/P1 | 源基线映射 | M3 | 匿名上下文身份映射与最小DTO | 匿名帖作者回复显示匿名作者；普通参与者不能伪装原帖作者 |"
+    },
+    {
+      "id": "REQ-D024-06",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 30,
+      "line_end": 30,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D024-06 | 评论排序与稳定分页 | P1 | 原候选·已批准 | M3 | SC-02已批准P1至少一种稳定排序；高级排序P2，稳定次序/分页合同后续细化 | P1至少一种稳定排序，分页无遗漏或重复；@、图片评论及未另行批准的高级排序保留P2，不擅定热度算法或新增首版排序承诺 |"
+    },
+    {
+      "id": "REQ-D024-07",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 31,
+      "line_end": 31,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D024-07 | 本人/授权管理员删除评论 | P1 | 原候选·已批准 | M3 | SC-02已批准P1；本人/管理员对象和任务权限、引用占位、后续数据政策 | 普通用户仅能删除本人评论，不能删除他人内容；管理员仅按对象/任务授权删除并记录审计；有子回复处理及审核留存策略 |"
+    },
+    {
+      "id": "REQ-D024-08",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 32,
+      "line_end": 32,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D024-08 | 评论举报及必要内容审核 | P0/P1 | 源基线映射 | M3 | M2/M3最小受理/处理与审计 | 违规文本/图片阻止公开；举报有可追踪处理；不可将审核整体拖至M4 |"
+    },
+    {
+      "id": "REQ-D035-01",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 33,
+      "line_end": 33,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D035-01 | 我的页面评价入口与真实功能一致 | P1 | 原候选·已批准 | M3/M4 | SC-01已批准P1评价与记录；主页匿名保护、真实接口与状态合同 | “我的”页面提供与P1最小评价提交/展示及记录一致的评价入口；不展示虚假评价详情或虚假好评率；入口、详情和聚合数据不得反向关联匿名身份；实现与业务测试仍待后续实际交付 |"
+    },
+    {
+      "id": "REQ-D045-01",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 38,
+      "line_end": 38,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D045-01 | 基本消息可靠保存 | P0/P1 | 源基线映射 | M3 | D017身份与消息合同 | 持续保存、幂等、补拉和隐私保护为首版底线 |"
+    },
+    {
+      "id": "REQ-D045-02",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 39,
+      "line_end": 39,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D045-02 | 已读/引用/置顶/免打扰/自动消失 | P2 | 源基线映射 | 后续 | 基本持久聊天 | 增强交互独立跟踪；服务器ACK不得冒充对方已读 |"
+    },
+    {
+      "id": "REQ-D058-01",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 34,
+      "line_end": 34,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D058-01 | 基础意见反馈提交 | P1 | 源基线映射 | M4/M6 | SC-05已批准M4提交/存储/后台处理及回复，M6真实运营；身份、私密访问和数据政策 | 认证用户可提交，服务端校验，保存成功后可查询本人反馈状态；个人信息、安全漏洞等敏感反馈不公开，仅本人及按任务授权处理人员可见，不进入公开建议广场或公开日志 |"
+    },
+    {
+      "id": "REQ-D058-02",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 35,
+      "line_end": 35,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D058-02 | 后台反馈受理及回复 | P1 | 原候选·已批准 | M4/M6 | SC-05已批准M4受理/回复；管理员任务/对象权限、审计及反馈状态合同 | 管理员仅按任务授权受理/分类/回复并审计；普通用户无后台越权；个人信息、安全漏洞等敏感反馈不公开，仅本人及按任务授权处理人员可见 |"
+    },
+    {
+      "id": "REQ-D058-03",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 36,
+      "line_end": 36,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D058-03 | 试运营反馈整理与跟进 | P1 | 源基线映射 | M6 | SC-05已批准M4基础反馈开发、M6真实运营收集处理跟进；真实自愿用户及上线门禁 | M4须有基础反馈提交、存储、后台受理及回复的实际开发证据；M6在合法批准后进行真实运营收集、处理和跟进；运营过程不替代M4开发或业务验证；敏感反馈不公开 |"
+    },
+    {
+      "id": "REQ-D058-04",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 37,
+      "line_end": 37,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D058-04 | 公开建议广场与投票 | P2 | 源基线映射 | 后续 | 基础反馈先交付 | 单独后续任务；首版分母不计公开投票和复杂共创分析 |"
+    },
+    {
+      "id": "REQ-D059-01",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 41,
+      "line_end": 41,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D059-01 | 完整核心版分期界限 | P0/P1/P2 | 源基线映射 | M0–M6 | D098冻结策略 | 首版分母仅批准的P0/P1，不能以100项D作为已实现功能总数 |"
+    },
+    {
+      "id": "REQ-D098-01",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 42,
+      "line_end": 42,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D098-01 | P0/P1/P2冻结与变更门禁 | P0 | 源基线映射 | M0–M6 | 用户审查候选子范围 | 候选P级不自动批准；核心变更必须有影响分析和明确批准 |"
+    },
+    {
+      "id": "REQ-D100-01",
+      "path": "docs/reviews/M0-02/SUBREQUIREMENT_SCOPE_MATRIX.md",
+      "line_start": 43,
+      "line_end": 43,
+      "raw_sha256": "85bf79ae5ad270c70367bd12ea7bc5106324064000fdf301f03eb5457f7fa821",
+      "excerpt": "| REQ-D100-01 | 人工审批及阶段退出条件 | P0 | 源基线映射 | M0–M6 | 受控变更+验收证据 | PR合并、结构验证与M0-02人工验收分别记录 |"
+    },
+    {
+      "id": "TASK-06",
+      "path": "docs/reviews/M0-00/TASK_EXECUTION_ORDER.md",
+      "line_start": 72,
+      "line_end": 80,
+      "raw_sha256": "ed2311349fea1847ec51b2b610d971bc0cacdfd24771beb16bcea94cf9f340c0",
+      "excerpt": "### M0-06 API、DTO与业务状态合同\n\n- 依据/性质：D007、D011–D013、D017、D024–D028、D051、D063、D079、D087–D088；P0/P1合同。\n- 依赖：M0-02、M0-04、M0-05。\n- 交付物：HTTP/WS版本、错误/分页、字段白名单与匿名DTO、状态机、幂等合同、审核版本及事件、消息ACK/补拉、报名容量事务合同；外部适配器模拟/真实边界。\n- 验证：合同结构校验与请求/响应样例核对；同帖父评论/同会话成员；旧审核回调、已关闭帖子、ACK丢失、重复报名、拉黑/请求未接受等场景推演；字段与UI/范围一致。\n- 验收标准：每条首批接口有身份/对象/状态前置、公开字段、拒绝与幂等语义；无真实用户关联泄漏；服务端已接收不等于对方已读；没有资金/草稿/重发/P2接口。后续数据政策定稿需同步有关字段合同。\n- 停止条件：使用DB对象全量公开序列化、匿名真实ID暴露、需求未定却固化API，或把模拟样例当真实接口测试。\n"
+    },
+    {
+      "id": "UIC-APPROVAL",
+      "path": "docs/reviews/M0-03C/evidence/product_approval.json",
+      "line_start": 1,
+      "line_end": 43,
+      "raw_sha256": "90a59e57666470ca917dc54339967c4ce10d65bf5c33c34c80ea4b6b4fd11f1e",
+      "excerpt": "{\n  \"record_id\": \"M0-03C-PRODUCT-APPROVAL-20261017\",\n  \"recorded_at_utc\": \"2026-10-17T07:25:16.725486+00:00\",\n  \"approval_source\": \"explicit_current_user_reply_to_specific_three_item_question\",\n  \"question_item_id\": \"[\\\"request_user_input_async\\\",\\\"call_e5a1615f46b4416a97a8df3431f8a181\\\",0]\",\n  \"approver\": \"current_user\",\n  \"approval_date\": \"2026-10-17\",\n  \"approval_timezone\": \"Asia/Shanghai\",\n  \"original_message_timestamp\": null,\n  \"original_message_permalink\": null,\n  \"exact_reply\": \"批准上述三项方案\",\n  \"proposal_path\": \"docs/reviews/M0-03C/evidence/product_proposal_before_approval.txt\",\n  \"proposal_sha256\": \"2a84b1d4813d0f0fb9021ba4ed55df33794215cebaedb892c32d8c35bf46f189\",\n  \"approved_items\": [\n    {\n      \"id\": \"UIC-P01\",\n      \"status\": \"approved\",\n      \"summary\": \"校园生活标题选填，其余六类及子场景必填；长度及计数另定。\"\n    },\n    {\n      \"id\": \"UIC-P02\",\n      \"status\": \"approved\",\n      \"summary\": \"校园生活话题可不选或单选五个图示固定话题之一；不加自由标签、兴趣编辑或高级主页功能。\"\n    },\n    {\n      \"id\": \"UIC-P03\",\n      \"status\": \"approved\",\n      \"summary\": \"拼车/活动/拼单总人数含发起人；拼车合格多人申请待确认不占额、整体占额、不足整笔拒绝、成功取消释放；同行者不自动获得账号/会话/评价资格；活动两模式保留；搭子/拼单人数为目标。\"\n    }\n  ],\n  \"exclusions\": [\n    \"APP-DEC-01..06\",\n    \"material_license_clearance\",\n    \"visual_candidate_acceptance\",\n    \"full_M0_03_acceptance\",\n    \"M0_04_start\",\n    \"Flutter_HarmonyOS_implementation\",\n    \"deployment\"\n  ],\n  \"independent_github_approve_review\": false,\n  \"notice\": \"项目负责人明确批准三项产品规则；并非归档/阶段独立人工验收。原问题链接的完整影响分析按原字节封存，精确原消息时间/URL未知。 封存为原始UTF-8文本以保留原字节及原相对链接上下文；没有改写原提案。\",\n  \"proposal_original_relative_link_base\": \"docs/reviews/M0-03C/PRODUCT_DECISION_PROPOSALS.md\"\n}"
+    }
+  ],
+  "source_status": "M0-05 delegated acceptance preserved; PR19 merged by explicit current user authorization; old unmerged wording is historical"
+}

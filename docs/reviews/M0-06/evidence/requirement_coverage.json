@@ -1,0 +1,444 @@
+{
+  "stable_requirements": 35,
+  "rows": [
+    {
+      "req_id": "REQ-D014-01",
+      "parent_d": "D014",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "contract_with_G_REVIEW_gate",
+      "operations": [
+        "API-035",
+        "API-036",
+        "API-037"
+      ],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D014-02",
+      "parent_d": "D014",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "contract_with_G_REVIEW_gate",
+      "operations": [
+        "API-035",
+        "API-036",
+        "API-037"
+      ],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D014-03",
+      "parent_d": "D014",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "contract_with_G_REVIEW_gate",
+      "operations": [
+        "API-035",
+        "API-036",
+        "API-037"
+      ],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D014-04",
+      "parent_d": "D014",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "contract_with_G_REVIEW_gate",
+      "operations": [
+        "API-035",
+        "API-036",
+        "API-037"
+      ],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D014-05",
+      "parent_d": "D014",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "contract_with_G_REVIEW_gate",
+      "operations": [
+        "API-035",
+        "API-036",
+        "API-037"
+      ],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D014-06",
+      "parent_d": "D014",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "contract_with_G_REVIEW_gate",
+      "operations": [
+        "API-035",
+        "API-036",
+        "API-037"
+      ],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D014-07",
+      "parent_d": "D014",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "P2_preserved_not_in_first_batch",
+      "operations": [],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D017-01",
+      "parent_d": "D017",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "contract_input",
+      "operations": [
+        "API-025",
+        "API-026",
+        "API-027",
+        "API-028",
+        "API-029",
+        "API-030"
+      ],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D017-02",
+      "parent_d": "D017",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "contract_input",
+      "operations": [
+        "API-025",
+        "API-026",
+        "API-027",
+        "API-028",
+        "API-029",
+        "API-030"
+      ],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D017-03",
+      "parent_d": "D017",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "contract_input",
+      "operations": [
+        "API-025",
+        "API-026",
+        "API-027",
+        "API-028",
+        "API-029",
+        "API-030"
+      ],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D017-04",
+      "parent_d": "D017",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "contract_input",
+      "operations": [
+        "API-025",
+        "API-026",
+        "API-027",
+        "API-028",
+        "API-029",
+        "API-030"
+      ],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D017-05",
+      "parent_d": "D017",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "contract_input",
+      "operations": [
+        "API-025",
+        "API-026",
+        "API-027",
+        "API-028",
+        "API-029",
+        "API-030"
+      ],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D017-06",
+      "parent_d": "D017",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "contract_input",
+      "operations": [
+        "API-025",
+        "API-026",
+        "API-027",
+        "API-028",
+        "API-029",
+        "API-030"
+      ],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D020-01",
+      "parent_d": "D020",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "blocked_APP_DEC_02_no_route_frozen",
+      "operations": [],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D020-02",
+      "parent_d": "D020",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "blocked_APP_DEC_02_no_route_frozen",
+      "operations": [],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D020-03",
+      "parent_d": "D020",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "blocked_APP_DEC_02_no_route_frozen",
+      "operations": [],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D024-01",
+      "parent_d": "D024",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "contract_input",
+      "operations": [
+        "API-017",
+        "API-018",
+        "API-019",
+        "API-020"
+      ],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D024-02",
+      "parent_d": "D024",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "contract_input",
+      "operations": [
+        "API-017",
+        "API-018",
+        "API-019",
+        "API-020"
+      ],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D024-03",
+      "parent_d": "D024",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "P2_preserved_not_in_first_batch",
+      "operations": [],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D024-04",
+      "parent_d": "D024",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "P2_preserved_not_in_first_batch",
+      "operations": [],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D024-05",
+      "parent_d": "D024",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "contract_input",
+      "operations": [
+        "API-017",
+        "API-018",
+        "API-019",
+        "API-020"
+      ],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D024-06",
+      "parent_d": "D024",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "contract_input",
+      "operations": [
+        "API-017",
+        "API-018",
+        "API-019",
+        "API-020"
+      ],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D024-07",
+      "parent_d": "D024",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "contract_input",
+      "operations": [
+        "API-017",
+        "API-018",
+        "API-019",
+        "API-020"
+      ],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D024-08",
+      "parent_d": "D024",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "contract_input",
+      "operations": [
+        "API-017",
+        "API-018",
+        "API-019",
+        "API-020"
+      ],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D035-01",
+      "parent_d": "D035",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "entry_follows_real_eligibility_G_REVIEW",
+      "operations": [
+        "API-036",
+        "API-037"
+      ],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D058-01",
+      "parent_d": "D058",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "contract_input",
+      "operations": [
+        "API-044",
+        "API-045",
+        "API-049"
+      ],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D058-02",
+      "parent_d": "D058",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "contract_input",
+      "operations": [
+        "API-044",
+        "API-045",
+        "API-049"
+      ],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D058-03",
+      "parent_d": "D058",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "contract_input",
+      "operations": [
+        "API-044",
+        "API-045",
+        "API-049"
+      ],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D058-04",
+      "parent_d": "D058",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "P2_preserved_not_in_first_batch",
+      "operations": [],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D045-01",
+      "parent_d": "D045",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "contract_input",
+      "operations": [
+        "API-028",
+        "API-029"
+      ],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D045-02",
+      "parent_d": "D045",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "P2_preserved_not_in_first_batch",
+      "operations": [],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D011-01",
+      "parent_d": "D011",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "contract_input",
+      "operations": [
+        "API-011",
+        "API-013",
+        "API-018",
+        "API-027",
+        "API-029",
+        "API-031"
+      ],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D059-01",
+      "parent_d": "D059",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "governance_invariant_no_new_business_route",
+      "operations": [],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D098-01",
+      "parent_d": "D098",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "governance_invariant_no_new_business_route",
+      "operations": [],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    },
+    {
+      "req_id": "REQ-D100-01",
+      "parent_d": "D100",
+      "original_scope_source": "docs/reviews/M0-02/evidence/subrequirements.json",
+      "status": "governance_invariant_no_new_business_route",
+      "operations": [],
+      "implementation": "not_started",
+      "runtime_test": "not_run"
+    }
+  ],
+  "priority_source_unchanged": true,
+  "no_new_requirement_ids": true,
+  "denominator_not_100_D": true
+}

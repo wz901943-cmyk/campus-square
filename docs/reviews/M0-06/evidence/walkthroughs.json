@@ -1,0 +1,505 @@
+{
+  "cases": [
+    {
+      "id": "CT-001",
+      "title": "同帖父评论",
+      "operations": [
+        "API-018"
+      ],
+      "input_state": "父评论属于当前post",
+      "expected_contract_result": "允许符合身份/审核的文本回复",
+      "invariant": "同帖关系核对不是字符串schema就能证明",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-002",
+      "title": "跨帖父评论",
+      "operations": [
+        "API-018"
+      ],
+      "input_state": "父评论属于另一post",
+      "expected_contract_result": "RESOURCE_UNAVAILABLE或安全拒绝，不写入",
+      "invariant": "拒绝不得暴露他人对象存在性",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-003",
+      "title": "成员与发送者组合",
+      "operations": [
+        "API-029"
+      ],
+      "input_state": "client注入他人发送者或非成员conversation",
+      "expected_contract_result": "拒绝",
+      "invariant": "发送者只从当前会话身份/成员关系确定",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-004",
+      "title": "匿名跨上下文引用",
+      "operations": [
+        "API-013",
+        "API-027",
+        "API-029"
+      ],
+      "input_state": "同作者不同帖/会话",
+      "expected_contract_result": "仅局部标识，不返回等同真实身份引用",
+      "invariant": "schema不能证明随机标识生成/跨字段相等；真实测试后续",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-005",
+      "title": "匿名PostView嵌套公开资料",
+      "operations": [
+        "API-013"
+      ],
+      "input_state": "is_anonymous=true但author为PublicActor",
+      "expected_contract_result": "schema拒绝",
+      "invariant": "匿名投影不能含profile_ref",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-006",
+      "title": "完成后旧审核通过",
+      "operations": [
+        "API-048"
+      ],
+      "input_state": "business=completed，新回调approve内容有效",
+      "expected_contract_result": "允许合法内容审核事实但business仍completed，不回活跃流",
+      "invariant": "审核状态与业务状态分开",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-007",
+      "title": "编辑后旧审核回调",
+      "operations": [
+        "API-014",
+        "API-048"
+      ],
+      "input_state": "content_version已递增，回调旧version/指纹",
+      "expected_contract_result": "STATE_CONFLICT/忽略旧事件且审计，不覆盖新版本",
+      "invariant": "不能用旧approve公开新内容",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-008",
+      "title": "并发编辑丢失更新",
+      "operations": [
+        "API-014"
+      ],
+      "input_state": "If-Match旧版本",
+      "expected_contract_result": "412 VERSION_CONFLICT，不覆盖",
+      "invariant": "版本条件先于修改",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-009",
+      "title": "同键同载荷重试",
+      "operations": [
+        "API-012"
+      ],
+      "input_state": "同身份/动作/资源/规范化载荷/键",
+      "expected_contract_result": "重放同一事实或processing，不新建",
+      "invariant": "重放前重新鉴权；不返回已无权内容",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-010",
+      "title": "同键换载荷",
+      "operations": [
+        "API-012"
+      ],
+      "input_state": "同scope/key，载荷摘要不同",
+      "expected_contract_result": "409 IDEMPOTENCY_CONFLICT",
+      "invariant": "不覆盖原事实",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-011",
+      "title": "跨人猜幂等键",
+      "operations": [
+        "API-012"
+      ],
+      "input_state": "不同主体或已撤权",
+      "expected_contract_result": "拒绝读取他人结果",
+      "invariant": "键不是权限凭证",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-012",
+      "title": "写入超时结果未知",
+      "operations": [
+        "API-012"
+      ],
+      "input_state": "客户端未收到结果",
+      "expected_contract_result": "同操作键确认/重试；不新造键或显示成功",
+      "invariant": "无离线发布/草稿队列",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-013",
+      "title": "消息ACK丢失跨通道重试",
+      "operations": [
+        "API-029"
+      ],
+      "input_state": "HTTP已持久化，WS同operation再次发送",
+      "expected_contract_result": "同message_ref/sequence，不重复消息",
+      "invariant": "stored不是对方已读",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-014",
+      "title": "ACK早于持久化",
+      "operations": [
+        "API-029"
+      ],
+      "input_state": "数据库提交失败",
+      "expected_contract_result": "不得返回stored",
+      "invariant": "transport写成功不代表持久业务事实",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-015",
+      "title": "消息序号缺口/乱序",
+      "operations": [
+        "API-028"
+      ],
+      "input_state": "收到更大sequence或重复event",
+      "expected_contract_result": "按同会话游标补拉、去重；不假定全局顺序",
+      "invariant": "权限过滤优先；不能把sequence缺口解读成漏出敏感消息",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-016",
+      "title": "未接受请求直接发图",
+      "operations": [
+        "API-025",
+        "API-029"
+      ],
+      "input_state": "请求pending",
+      "expected_contract_result": "拒绝正常发送；本批无请求正文/图片预览合同",
+      "invariant": "P1请求能力保留，未决预览不默许",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-017",
+      "title": "被拉黑重连",
+      "operations": [
+        "API-029",
+        "API-030"
+      ],
+      "input_state": "旧WS仍在线或换请求",
+      "expected_contract_result": "拒绝新消息，不以旧连接续权",
+      "invariant": "解除/旧历史仍待独立合同",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-018",
+      "title": "撤销后重放成功响应",
+      "operations": [
+        "API-029",
+        "API-051"
+      ],
+      "input_state": "曾发送成功但当前会话/任务已撤销",
+      "expected_contract_result": "重新鉴权并拒绝敏感结果/附件",
+      "invariant": "幂等缓存不保存可直接复用的敏感响应通行证",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-019",
+      "title": "直接报名最后一个名额",
+      "operations": [
+        "API-039"
+      ],
+      "input_state": "total=3，occupied=2，两个单人申请并发",
+      "expected_contract_result": "最多一个confirmed，另一个容量冲突",
+      "invariant": "纯合同推演，不声称数据库并发测试",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-020",
+      "title": "审核待批不占额",
+      "operations": [
+        "API-039",
+        "API-040"
+      ],
+      "input_state": "review模式、pending申请若干",
+      "expected_contract_result": "occupied保持正式已确认人数",
+      "invariant": "pending不能进入正式名单或占额",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-021",
+      "title": "审核通过整笔占额",
+      "operations": [
+        "API-040"
+      ],
+      "input_state": "pending，剩余不足本次人数",
+      "expected_contract_result": "整笔拒绝，不部分确认",
+      "invariant": "当前本人单人路径；多人代理分支未开放",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-022",
+      "title": "重复报名/重复审批",
+      "operations": [
+        "API-039",
+        "API-040"
+      ],
+      "input_state": "相同参与资格或重复操作键",
+      "expected_contract_result": "同一正式事实不重复占额",
+      "invariant": "对象唯一约束+幂等+事务三者都要实现",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-023",
+      "title": "取消重复释放",
+      "operations": [
+        "API-034",
+        "API-041"
+      ],
+      "input_state": "已confirmed取消后重复请求",
+      "expected_contract_result": "只释放一次；pending取消不减正式人数",
+      "invariant": "不得出现负占额",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-024",
+      "title": "容量包含发起人",
+      "operations": [
+        "API-038",
+        "API-039"
+      ],
+      "input_state": "创建活动容量含发起人",
+      "expected_contract_result": "occupied初始化含发起人，不能二次为本人报名占额",
+      "invariant": "保持UIC-P03已批口径",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-025",
+      "title": "代申请同行者",
+      "operations": [
+        "API-032"
+      ],
+      "input_state": "试图传同行者/代理账号列表",
+      "expected_contract_result": "未知字段拒绝；未具备资格/代授权合同分支阻断",
+      "invariant": "不删除UIC-P03，不给同行账号/聊天/评价资格",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-026",
+      "title": "校友实际场景资格",
+      "operations": [
+        "API-032",
+        "API-039"
+      ],
+      "input_state": "认证校友，现场履行条件待核",
+      "expected_contract_result": "按对象资格而非校友标签一刀切；未明具体分支阻断",
+      "invariant": "D052保留多数功能",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-027",
+      "title": "接单并非双方完成",
+      "operations": [
+        "API-033",
+        "API-036"
+      ],
+      "input_state": "只confirmed响应，尚非双方分别完成",
+      "expected_contract_result": "评价拒绝",
+      "invariant": "真实双方独立完成事实不可推定",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-028",
+      "title": "每方一次有效评价",
+      "operations": [
+        "API-035",
+        "API-036"
+      ],
+      "input_state": "双方已确认同记录，某方再次评价",
+      "expected_contract_result": "有效唯一拒绝重复",
+      "invariant": "双方评价条数不翻倍计算完成次数",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-029",
+      "title": "零评价与匿名差分",
+      "operations": [
+        "API-037"
+      ],
+      "input_state": "真实无评价或匿名记录可能反推真实身份",
+      "expected_contract_result": "真零显示暂无评价；受限投影不伪造0/暂无",
+      "invariant": "公开聚合策略仍门禁，不改变已批星级/分母",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-030",
+      "title": "分享替代方案未批",
+      "operations": [],
+      "input_state": "APP-DEC-02未批准",
+      "expected_contract_result": "不固化小程序码替代路由/物料字段",
+      "invariant": "三物料P1及原阶段保留",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-031",
+      "title": "未审核上传被当可发图",
+      "operations": [
+        "API-050",
+        "API-029"
+      ],
+      "input_state": "元数据注册成功但实际扫描未过",
+      "expected_contract_result": "只quarantined；发送引用拒绝",
+      "invariant": "成功登记不等于文件安全",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-032",
+      "title": "私密文件猜ID",
+      "operations": [
+        "API-051"
+      ],
+      "input_state": "无源对象权限，只知道file_ref",
+      "expected_contract_result": "统一不可用，无真实存储键/token",
+      "invariant": "文件链接不代替鉴权",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-033",
+      "title": "客户端改用途/存储位置",
+      "operations": [
+        "API-050"
+      ],
+      "input_state": "把证明文件context改为post或指定公开key",
+      "expected_contract_result": "当前用途关系不符/未知字段拒绝",
+      "invariant": "用途由服务端资源域决定",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-034",
+      "title": "普通运营读审核材料",
+      "operations": [
+        "API-046"
+      ],
+      "input_state": "仅运营或superadmin，无分配任务/MFA",
+      "expected_contract_result": "拒绝",
+      "invariant": "角色不是私密数据通行证",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-035",
+      "title": "缺复核审批配置",
+      "operations": [
+        "API-047",
+        "API-048"
+      ],
+      "input_state": "重要任务没有已批复核/MFA链",
+      "expected_contract_result": "DEPENDENCY_NOT_READY或安全拒绝，不执行",
+      "invariant": "M0-06不自批真实敏感权限",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-036",
+      "title": "错误响应和日志回显",
+      "operations": [
+        "API-018",
+        "API-029"
+      ],
+      "input_state": "正文/证明/凭据触发错误",
+      "expected_contract_result": "只安全字段名/code；无raw_value/原值/stack",
+      "invariant": "schema与运行日志都要后续真实验证",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-037",
+      "title": "私密与不存在对象枚举",
+      "operations": [
+        "API-013",
+        "API-028",
+        "API-051"
+      ],
+      "input_state": "无权对象/已删/不存在",
+      "expected_contract_result": "统一RESOURCE_UNAVAILABLE，不以不同原因泄漏",
+      "invariant": "对于无权者统一安全反馈",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-038",
+      "title": "冻结/注销旧凭据",
+      "operations": [
+        "API-001",
+        "API-028",
+        "API-029"
+      ],
+      "input_state": "旧access/refresh/WS仍在客户端",
+      "expected_contract_result": "拒绝受保护读写，撤销/隔离缓存",
+      "invariant": "未批恢复入口不能用失效凭据绕过",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-039",
+      "title": "分页游标跨权限使用",
+      "operations": [
+        "API-011",
+        "API-028"
+      ],
+      "input_state": "游标换筛选、用户或conversation",
+      "expected_contract_result": "拒绝或重新开始获准查询，不输出越权数据",
+      "invariant": "游标绑定查询/范围并在每页重鉴权",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    },
+    {
+      "id": "CT-040",
+      "title": "闭合DTO新增字段兼容",
+      "operations": [
+        "API-013"
+      ],
+      "input_state": "服务器直接加未协商字段",
+      "expected_contract_result": "旧投影保持原白名单；新合同需兼容评审",
+      "invariant": "additionalProperties=false时不能宣称任意加字段无损兼容",
+      "review_method": "source_bound_contract_walkthrough",
+      "runtime_test": "not_run"
+    }
+  ],
+  "runtime_tests": "not_run",
+  "count_meaning": "distinct written contract scenarios, not API/security test count"
+}

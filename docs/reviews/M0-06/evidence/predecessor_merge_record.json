@@ -1,0 +1,22 @@
+{
+  "pr_number": 19,
+  "url": "https://github.com/wz901943-cmyk/campus-square/pull/19",
+  "reviewed_head": "edbbd43d6e90f9ef36be8784b47c5354998daa19",
+  "previous_main": "758589ed7768f93ccbc4390f3a613bd97bb108ef",
+  "merge_commit": "6e2dfae5b1ecd5cf05c7541d7087c8ab1cdb1091",
+  "merged_at": "2026-10-17T16:23:23Z",
+  "merged": true,
+  "merge_authorization_text": "没合并的就帮我合并了吧",
+  "premerge_local_checks": {
+    "passed": 13,
+    "total": 13,
+    "output": "D:/suyin/m0-06-tools-20261018/pr19_premerge_validation.json"
+  },
+  "github_reviews": 0,
+  "github_review_threads": 0,
+  "github_commit_statuses": 0,
+  "github_check_runs": 0,
+  "independent_APPROVE_review": false,
+  "method": "merge",
+  "force_push": false
+}
