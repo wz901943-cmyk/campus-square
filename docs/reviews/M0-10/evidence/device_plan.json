@@ -1,0 +1,21 @@
+{
+  "platform": "Flutter Android+iOS first; HarmonyOS future not started",
+  "dimensions": [
+    "low-memory/slow-storage Android",
+    "mainstream Android",
+    "non-GMS/manufacturer background limits",
+    "minimum approved iPhone tier",
+    "actual OS/API and refresh rate",
+    "light/dark/system themes",
+    "font scale/screen reader/reduced motion",
+    "offline/reconnect/background/process restart/low memory"
+  ],
+  "models": null,
+  "minimum_OS": null,
+  "macOS_Xcode_resource": null,
+  "assigned_person": null,
+  "APP_DEC_05": "pending_user_approval",
+  "actual_devices_tested": 0,
+  "performance_mode": "physical device Profile for UI/raster traces; Release functional/package/startup tests separate; emulator/debug supplementary only",
+  "workloads": "300 posts/0–9 images/3x60s from prior CR are candidate inputs only; actual dataset, image sizes, duration/repeats/network and approval must be recorded before pass/fail"
+}

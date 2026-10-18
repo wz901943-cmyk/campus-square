@@ -1,0 +1,182 @@
+{
+  "executed_at_utc": "2026-10-18T05:49:04.682628+00:00",
+  "method": "static_test_design_and_dependency_audit_only",
+  "summary": {
+    "task_nodes": 57,
+    "edges": 191,
+    "planned_business_cases": 241,
+    "all_business_cases_not_run": true,
+    "six_layers": 6,
+    "requirements": 35,
+    "first_batch_models": 27,
+    "effective_response_phase": 40,
+    "actual_migrations_or_business_tests": 0
+  },
+  "probes": [
+    {
+      "name": "valid_source_bound_design",
+      "expected": "accepted",
+      "actual": "accepted",
+      "passed": true,
+      "method": "static_plan_integrity_audit_not_product_test"
+    },
+    {
+      "name": "cycle",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_integrity_audit_not_product_test"
+    },
+    {
+      "name": "unknown_prerequisite",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_integrity_audit_not_product_test"
+    },
+    {
+      "name": "missing_M1-VERIFY_M1-FILE-BASE",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_integrity_audit_not_product_test"
+    },
+    {
+      "name": "missing_M1-VERIFY_M1-DATA-BASE",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_integrity_audit_not_product_test"
+    },
+    {
+      "name": "missing_M2-POST_M2-MOD-BASE",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_integrity_audit_not_product_test"
+    },
+    {
+      "name": "missing_M3-REPORT_M2-REPORT",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_integrity_audit_not_product_test"
+    },
+    {
+      "name": "missing_M3-RELIABLE_M3-FILES",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_integrity_audit_not_product_test"
+    },
+    {
+      "name": "missing_M4-REVIEW_M4-COMPLETION",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_integrity_audit_not_product_test"
+    },
+    {
+      "name": "missing_M6-FEEDBACK-OPS_M4-FEEDBACK",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_integrity_audit_not_product_test"
+    },
+    {
+      "name": "business_pass_without_run",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_integrity_audit_not_product_test"
+    },
+    {
+      "name": "fake_actual_result",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_integrity_audit_not_product_test"
+    },
+    {
+      "name": "fake_evidence_exists",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_integrity_audit_not_product_test"
+    },
+    {
+      "name": "missing_expected",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_integrity_audit_not_product_test"
+    },
+    {
+      "name": "missing_real_DB_contention_plan",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_integrity_audit_not_product_test"
+    },
+    {
+      "name": "missing_requirement_route",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_integrity_audit_not_product_test"
+    },
+    {
+      "name": "P2_in_first_release",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_integrity_audit_not_product_test"
+    },
+    {
+      "name": "threshold_self_approved",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_integrity_audit_not_product_test"
+    },
+    {
+      "name": "stage_self_approved",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_integrity_audit_not_product_test"
+    },
+    {
+      "name": "fake_issue",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_integrity_audit_not_product_test"
+    },
+    {
+      "name": "responses_still_M4",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_integrity_audit_not_product_test"
+    },
+    {
+      "name": "DDL_claim",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_integrity_audit_not_product_test"
+    },
+    {
+      "name": "expanded_response_fields",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "method": "static_plan_integrity_audit_not_product_test"
+    }
+  ],
+  "passed": 23,
+  "total": 23,
+  "all_passed": true,
+  "actual_business_test_execution_count": 0
+}

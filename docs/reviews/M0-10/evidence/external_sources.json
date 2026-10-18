@@ -1,0 +1,27 @@
+{
+  "checked_on": "2026-10-18",
+  "official_sources": [
+    {
+      "id": "FL-PERF",
+      "url": "https://docs.flutter.dev/perf/ui-performance",
+      "application": "Use physical Android/iOS Profile traces; debug/emulator performance is not release-device acceptance. No SDK version or threshold approved."
+    },
+    {
+      "id": "FL-E2E",
+      "url": "https://docs.flutter.dev/testing/integration-tests",
+      "application": "Integration test method supports user-path design; package/plugins/platform-native coverage must be verified later, not inferred as already installed."
+    },
+    {
+      "id": "PG-ISO",
+      "url": "https://www.postgresql.org/docs/17/transaction-iso.html",
+      "application": "Use independent real transactions, controlled interleaving, commits and bounded retries; a static example does not validate concurrency."
+    },
+    {
+      "id": "PG-CONSTRAINT",
+      "url": "https://www.postgresql.org/docs/17/ddl-constraints.html",
+      "application": "Test real PK/FK/unique/null/check behavior at installed migration phase; not all catalog checks simultaneously active."
+    }
+  ],
+  "new_tool_version_or_dependency_selected": false,
+  "threshold_approval": false
+}

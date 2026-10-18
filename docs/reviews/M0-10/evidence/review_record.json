@@ -1,0 +1,56 @@
+{
+  "status": "accepted_by_delegated_assistant",
+  "reviewer": "Codex assistant",
+  "independent_reviewer": false,
+  "document_findings": [
+    {
+      "id": "DR-01",
+      "finding": "responses原目录phase60与M2响应承诺冲突",
+      "resolution": "独立工程依赖补充60→40，原模型/证据保留，首批27不扩，完成/评价仍M4",
+      "status": "closed_for_design_future_migration_required"
+    },
+    {
+      "id": "DR-02",
+      "finding": "D025完整筛选与当前搜索合同未齐",
+      "resolution": "G10-SEARCH公开记录完整筛选/排序和参数语义前置，新增计划不预造参数名/假称已实现",
+      "status": "design_handled_implementation_gate_open"
+    },
+    {
+      "id": "DR-03",
+      "finding": "公告及处罚申诉不在首批51API闭合合同",
+      "resolution": "G10-ANNOUNCE/GOV保持open，M2公告与M4治理阶段不变，未来补受审合同",
+      "status": "design_handled_implementation_gates_open"
+    },
+    {
+      "id": "DR-04",
+      "finding": "分期表级测试要按真实阶段归属，PM也不能把M1保护拖后",
+      "resolution": "backup/restore M5，社交表M3、失物M4、响应补充M2；40PM按对应早期任务映射",
+      "status": "closed_before_preacceptance"
+    },
+    {
+      "id": "DR-05",
+      "finding": "游客/未认证浏览与模拟/真实提供方必须区分",
+      "resolution": "PM-02游客保护范围待批默认拒绝；有会话未认证按PM-01；mock与真实环境分列",
+      "status": "closed_before_preacceptance"
+    },
+    {
+      "id": "DR-06",
+      "finding": "静态覆盖/计划记录不得冒充业务通过或整个项目分母",
+      "resolution": "241业务用例not_run、35重点REQ与100D不同分母、未来证据exists=false、23静态检查单列",
+      "status": "closed_before_preacceptance"
+    }
+  ],
+  "APP_pending": 6,
+  "platform_risks_open": 14,
+  "external_gaps_open": 20,
+  "stage_or_threshold_approval": false,
+  "reviewed_at_utc": "2026-10-18T05:49:53.667851+00:00",
+  "independent_human_full_review": "not_reviewed",
+  "open_contract_gaps": [
+    "G10-SEARCH",
+    "G10-ANNOUNCE",
+    "G10-GOV"
+  ],
+  "open_external_gaps": 20,
+  "blocking_document_findings": []
+}

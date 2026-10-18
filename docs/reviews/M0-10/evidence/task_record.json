@@ -1,0 +1,19 @@
+{
+  "task": "M0-10",
+  "start_authorization": "开始下一步吧",
+  "delegated_acceptance": "你帮我验收了就行",
+  "ordinary_merge_authorization": "你帮我验收完没问题就可以合并了",
+  "base": "b7309f22e539f0ed290f40e571dcc6a3dc4729d1",
+  "branch": "docs/m0-10-test-design",
+  "scope": "来源约束的六层测试设计、证据矩阵、测法与待批阈值、任务依赖补充和阶段门禁；不执行业务用例",
+  "policy_change": false,
+  "stage_promise_change": false,
+  "new_threshold_approval": false,
+  "new_runtime_or_CI_created": false,
+  "actual_people_assigned": null,
+  "independent_human_review": "not_reviewed",
+  "business_tests": "not_run",
+  "production_operations": "not_run",
+  "next_task": "M0-11 Monorepo、依赖锁定与可复现基础构建",
+  "next_task_started": false
+}
